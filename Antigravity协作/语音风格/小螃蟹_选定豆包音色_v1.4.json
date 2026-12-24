@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.4",
+  "date": "2026-12-05",
+  "owner": "安安 (Antigravity协作)",
+  "status": "user_selected_doubao_voice_id_pending_backend_and_speaker_check",
+  "supersedes": "Antigravity协作/语音风格/小螃蟹_软萌小正太声线与豆包评估单_v1.3.json",
+  "selected_voice_candidate": {
+    "provider": "火山引擎 · 豆包语音合成大模型 (Volcengine Doubao TTS)",
+    "voice_type": "ICL_uranus_male_bvsc336_tob_v3",
+    "console_display_name": "深沉正阳 3.0",
+    "console_tagline": "乖巧伶俐、童言稚气的小弟弟",
+    "console_source_url": "https://console.volcengine.com/speech/new/voices",
+    "selected_by": "鲨鱼 (2026-12-05 20:49 官方控制台实听选定，21:01 截图核实中文名与简介)",
+    "style_summary": "软萌小正太（官方简介：乖巧伶俐、童言稚气的小弟弟）+ 平时呆萌、排错/安全提醒奶凶护主反差 + 豆包大模型 3.0 活人感",
+    "expected_resource_family": "uranus / 3.0 (v3) 大模型音色体系（实际 X-Api-Resource-Id 须由点点按火山引擎官方控制台该音色详情页核准，避免 55000000 resource ID mismatch）"
+  },
+  "verification_status": {
+    "console_audition_by_user": "passed (2026-12-05)",
+    "api_account_and_billing": "not_activated (待确认试用额度/费用并获用户授权，严禁自动付费)",
+    "t1_t8_16khz_wav_check": "pending",
+    "s3_h4_speaker_audition": "pending",
+    "xiaozhi_backend_integration": "pending (开源 xiaozhi-esp32-server 支持 DoubaoTTS，实际接入由点点评估)"
+  },
+  "engineering_notes_for_team": {
+    "for_diandian": [
+      "后续核对 S3 语音后端与小智服务时，以 voice_type = ICL_uranus_male_bvsc336_tob_v3 作为用户唯一首选候选音色",
+      "重点核对 ICL_uranus_* 对应的接口端点、X-Api-Resource-Id（如 seed-tts-2.0）、16kHz PCM/OPUS 输出格式及免费额度/单价，先给用户确认费用边界后再决定是否开通",
+      "16 套芯片短音效 (+1半音/1.05x) 与豆包人声严格分层，采用「短提示音 -> ~100ms 留白 -> 豆包人声」统一单 codec owner 队列播放，不把 SFX 变调参数套给人声"
+    ],
+    "for_yanyan": [
+      "对话提示词与短句口吻对齐「软萌小正太（平时呆萌有气口）+ 排错/安全提醒奶凶认真护主」双面反差",
+      "保持回复待朗读文本无 emoji/Markdown/代码块、T3 轻敲门 <=12 字、禁催睡、无摄像头红线"
+    ],
+    "security_boundary": "AppID / Access Token / API Key 严禁写入聊天记录、共享文档或代码仓库，须仅通过本地隔离配置管理"
+  },
+  "standard_audition_script_t1_t8": [
+    { "id": "T1", "face_enum": "FACE_WAKE",    "sfx_prefix": "SFX_WAKE",    "text": "诶？喊我啦？……在呢在呢！鲨鱼今天想先弄哪个呀？" },
+    { "id": "T2", "face_enum": "FACE_PARTY",   "sfx_prefix": "SFX_PARTY",   "text": "哇哦！全绿通过啦！这也太厉害了吧，嘿嘿。" },
+    { "id": "T3", "face_enum": "FACE_CHECKIN", "sfx_prefix": "SFX_CHECKIN", "text": "诶鲨鱼，喝口水歇两秒？" },
+    { "id": "T4", "face_enum": "FACE_CALM",    "sfx_prefix": "SFX_CALM",    "text": "唔……等一下哦。这里尺寸好像撞上了，硬塞会坏的，咱先核一下间距吧。" },
+    { "id": "T5", "face_enum": "FACE_SERIOUS", "sfx_prefix": "SFX_SERIOUS", "text": "先别通电！等一下，正负极和共地得再查一遍才稳妥。" },
+    { "id": "T6", "face_enum": "FACE_TEARY",   "sfx_prefix": "SFX_TEARY",   "text": "呜……肚子空空的，快没电了啦。能不能先喂我充一下电呀？" },
+    { "id": "T7", "face_enum": "FACE_COMFORT", "sfx_prefix": null,          "text": "没事啦，卡住很正常的。别急，咱把它拆成最小的一步，我陪你慢慢啃。" },
+    { "id": "T8", "face_enum": "FACE_SURE",    "sfx_prefix": "SFX_SURE",    "text": "好哒！那我乖乖静音陪你，有事直接叫我哦。" }
+  ]
+}

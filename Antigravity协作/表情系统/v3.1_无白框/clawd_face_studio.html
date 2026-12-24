@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>小螃蟹 Clawd 表情工坊 v3 · 30套像素表情 + 对话联动</title>
+<style>
+  :root {
+    --bg: #0f1115;
+    --panel: #171a21;
+    --panel-2: #1f242e;
+    --border: #2b3140;
+    --text: #eef1f6;
+    --muted: #9aa3b2;
+    --crab: #f07b3f;
+    --crab-dim: rgba(240, 123, 63, 0.16);
+    --calm: #5ea3f7;
+    --calm-dim: rgba(94, 163, 247, 0.15);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+    line-height: 1.5;
+  }
+  header {
+    padding: 16px 26px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: #13161c;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--crab-dim);
+    color: var(--crab);
+    border: 1px solid rgba(240, 123, 63, 0.35);
+  }
+  .badge.blue {
+    background: var(--calm-dim);
+    color: var(--calm);
+    border-color: rgba(94, 163, 247, 0.35);
+  }
+  .sub { font-size: 12px; color: var(--muted); }
+  main {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 20px 22px 44px;
+    display: grid;
+    grid-template-columns: 1.32fr 0.88fr;
+    gap: 18px;
+  }
+  @media (max-width: 980px) { main { grid-template-columns: 1fr; } }
+  .col { display: flex; flex-direction: column; gap: 16px; }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 18px;
+  }
+  .card h2 {
+    margin: 0 0 11px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .stage {
+    background: #08090c;
+    border: 1px solid #242936;
+    border-radius: 12px;
+    padding: 20px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+  .crab-shell {
+    padding: 15px 24px;
+    border-radius: 40px;
+    background: linear-gradient(180deg, #f28444 0%, #df6b2c 100%);
+    box-shadow: inset 0 2px 4px rgba(255,255,255,0.28), 0 10px 28px rgba(0,0,0,0.45);
+    transition: all 0.2s ease;
+  }
+  .crab-shell.plain {
+    padding: 0; border-radius: 10px; background: transparent; box-shadow: none;
+  }
+  .oled-bezel {
+    background: #050608;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 2px solid #222631;
+    box-shadow: inset 0 0 12px rgba(0,0,0,0.9);
+  }
+  canvas#oledMain {
+    display: block; background: #000;
+    image-rendering: pixelated; image-rendering: crisp-edges; border-radius: 2px;
+  }
+  .mini-row {
+    width: 100%; display: flex; flex-wrap: wrap;
+    align-items: center; justify-content: space-between;
+    gap: 12px; padding-top: 8px; border-top: 1px dashed #252b38;
+  }
+  .real-scale-box { display: flex; align-items: center; gap: 12px; }
+  canvas#oledReal {
+    display: block; background: #000; border: 4px solid #151820; border-radius: 4px;
+    image-rendering: pixelated; width: 210px; height: 52.5px;
+  }
+  .action-bar { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; align-items: center; }
+  .dwell-bar {
+    margin-top: 10px;
+    padding: 8px 12px;
+    background: #11141a;
+    border: 1px solid #252b38;
+    border-radius: 9px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .dwell-bar input[type="range"] { width: 150px; }
+  .dwell-bar strong { color: var(--text); font-family: ui-monospace, Consolas, monospace; min-width: 44px; }
+  button {
+    background: var(--panel-2); color: var(--text);
+    border: 1px solid var(--border); border-radius: 8px;
+    padding: 7px 11px; font-size: 12.5px; cursor: pointer;
+    transition: all 0.14s ease; font-family: inherit;
+  }
+  button:hover { border-color: #556078; background: #262c39; }
+  button.primary {
+    background: var(--crab); border-color: var(--crab); color: #14100d; font-weight: 700;
+  }
+  button.primary:hover { filter: brightness(1.08); }
+  button.active {
+    background: var(--crab-dim); border-color: var(--crab); color: #ffd3ba; font-weight: 600;
+  }
+  .tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 11px; }
+  .tabs button { padding: 5px 10px; font-size: 12px; border-radius: 999px; }
+  .expr-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+  @media (max-width: 580px) { .expr-grid { grid-template-columns: repeat(2, 1fr); } }
+  .expr-btn {
+    text-align: left; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px;
+  }
+  .expr-btn .name { font-size: 12.5px; font-weight: 600; }
+  .expr-btn .tag { font-size: 10.5px; color: var(--muted); }
+  .expr-btn.active .tag { color: #f6b38f; }
+  .chat-box {
+    background: #0d1016; border: 1px solid #262c3a; border-radius: 10px;
+    padding: 10px 12px; max-height: 190px; overflow-y: auto;
+    display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px;
+  }
+  .msg { font-size: 12.5px; padding: 7px 10px; border-radius: 9px; max-width: 92%; }
+  .msg.user { align-self: flex-end; background: #283244; color: #eef3fc; }
+  .msg.crab { align-self: flex-start; background: #1b2029; border: 1px solid #2d3444; color: #e7ecf5; }
+  .msg.crab .meta {
+    display: block; font-size: 10.5px; color: var(--crab);
+    margin-bottom: 2px; font-family: ui-monospace, Consolas, monospace;
+  }
+  .msg.crab.calm .meta { color: var(--calm); }
+  .chat-input-row { display: flex; gap: 7px; }
+  .chat-input-row input {
+    flex: 1; background: #0d1016; border: 1px solid var(--border); border-radius: 8px;
+    padding: 8px 11px; color: var(--text); font-size: 13px; font-family: inherit; outline: none;
+  }
+  .chat-input-row input:focus { border-color: var(--crab); }
+  .quick-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+  .quick-chips button { padding: 4px 8px; font-size: 11.5px; color: #c7d0df; }
+
+  .controls { display: flex; flex-direction: column; gap: 11px; }
+  .ctrl-row { display: flex; flex-direction: column; gap: 4px; }
+  .ctrl-head { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+  .ctrl-head strong { color: var(--text); font-family: ui-monospace, Consolas, monospace; }
+  input[type="range"] { width: 100%; accent-color: var(--crab); cursor: pointer; }
+  .preset-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .preset-row button { padding: 4px 8px; font-size: 11.5px; }
+  .toggle-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; padding-top: 4px; }
+  label.toggle {
+    display: flex; align-items: center; gap: 7px; font-size: 11.5px; color: var(--text);
+    background: var(--panel-2); border: 1px solid var(--border);
+    border-radius: 8px; padding: 7px 9px; cursor: pointer; user-select: none;
+  }
+  label.toggle input { accent-color: var(--crab); }
+  .export-box {
+    margin-top: 10px; background: #0b0d12; border: 1px solid var(--border);
+    border-radius: 10px; padding: 10px 12px;
+  }
+  .export-box pre {
+    margin: 6px 0 0; font-size: 11px; color: #c8d3e6;
+    font-family: ui-monospace, Consolas, monospace; white-space: pre-wrap; word-break: break-all;
+  }
+  .story-pill { font-size: 12px; color: var(--crab); font-weight: 600; }
+  .status-line { font-size: 11.5px; color: var(--muted); font-family: ui-monospace, Consolas, monospace; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>小螃蟹 · Clawd 表情工坊 v3 <span class="badge">30 套像素表情</span> <span class="badge blue">含委屈眼泪 & 趣味小剧场</span> <span class="badge">安安</span></h1>
+    <div class="sub">默认锁定你的定版配置（14×16 · 间距 54px · 复古白框）· 轮播停留放慢至 4 秒并可自由调节 / 随时暂停</div>
+  </div>
+  <div class="status-line" id="statLine">FACE_IDLE · 14×16 · gap 54px · margin 23px</div>
+</header>
+
+<main>
+  <div class="col">
+    <section class="card">
+      <h2>
+        <span>实时 OLED 预览（128×32 单色白光）</span>
+        <span class="story-pill" id="storyBadge"></span>
+      </h2>
+      <div class="stage">
+        <div class="crab-shell" id="crabShell">
+          <div class="oled-bezel">
+            <canvas id="oledMain" width="640" height="160"></canvas>
+          </div>
+        </div>
+        <div class="mini-row">
+          <div class="real-scale-box">
+            <canvas id="oledReal" width="128" height="32"></canvas>
+            <div class="sub">
+              <strong style="color:#eef1f6;">约 1:1 真实观感参考</strong><br />
+              微雪 2.23寸 有效区 55×14mm
+            </div>
+          </div>
+          <div class="preset-row">
+            <button onclick="setScale(4)" id="sc4">4×</button>
+            <button onclick="setScale(5)" id="sc5" class="active">5×</button>
+            <button onclick="setScale(6)" id="sc6">6×</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-bar">
+        <button class="primary" onclick="triggerBlink()">眨眼一次（Space）</button>
+        <button onclick="stepFace(-1)">◀ 上一个</button>
+        <button onclick="stepFace(1)">下一个 ▶</button>
+        <button id="btnDemo" onclick="toggleStory()">▶ 轮播全套 30 表情</button>
+        <button onclick="triggerDoubleBlink()">连眨两下</button>
+        <button onclick="triggerGlance(-1)">左偷看</button>
+        <button onclick="triggerGlance(1)">右偷看</button>
+      </div>
+
+      <div class="dwell-bar">
+        <span>轮播每套停留时长：</span>
+        <input type="range" id="rngDwell" min="2.0" max="8.0" step="0.5" value="4.0" />
+        <strong id="valDwell">4.0 秒</strong>
+        <span>（点击任意表情卡片会立刻停住，方便你慢慢细看）</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>
+        <span>30 套 Clawd 风格像素表情库</span>
+        <span class="sub">左右方向键 ◀/▶ 切换 · 点击即定格欣赏</span>
+      </h2>
+      <div class="tabs" id="catTabs"></div>
+      <div class="expr-grid" id="exprGrid"></div>
+    </section>
+  </div>
+
+  <div class="col">
+    <section class="card">
+      <h2>
+        <span>对话联动 & 主动关心体验台</span>
+        <button onclick="triggerProactiveCheckin()">💬 模拟主动关心进度</button>
+      </h2>
+      <div class="sub" style="margin-bottom:8px;">已把每段过渡节奏放慢得更自然，回复结束后情绪表情会稳定停留给你看：</div>
+      <div class="chat-box" id="chatBox"></div>
+      <div class="chat-input-row">
+        <input id="chatInput" type="text" placeholder="试试：委屈 / 哭唧唧 / 尴尬了 / 好晕 / 一起写代码 / 喝杯咖啡..." />
+        <button class="primary" onclick="sendChat()">发送</button>
+      </div>
+      <div class="quick-chips">
+        <button onclick="quickAsk('别凶我，我好委屈呀')">委屈眼泪</button>
+        <button onclick="quickAsk('呜呜太难了我要哭唧唧')">爆哭卖惨</button>
+        <button onclick="quickAsk('哎呀刚才接错线了有点尴尬')">汗颜尴尬</button>
+        <button onclick="quickAsk('信息太多脑子绕晕啦')">晕乎乎</button>
+        <button onclick="quickAsk('陪我一起写代码调程序吧')">Clawd搬砖</button>
+        <button onclick="quickAsk('忙完一阵了，喝杯咖啡摸个鱼')">喝咖啡休息</button>
+        <button onclick="quickAsk('帮我冷静分析一下这个电路有没有隐患')">理性分析</button>
+        <button onclick="quickAsk('3D打印一次成功啦！')">放烟花庆祝</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2><span>双眼几何比例（鲨鱼定版）</span></h2>
+      <div class="controls">
+        <div class="ctrl-row">
+          <div class="ctrl-head"><span>眼宽 (EYE_W)</span><strong id="valW">16 px</strong></div>
+          <input type="range" id="rngW" min="10" max="28" step="2" value="16" />
+        </div>
+        <div class="ctrl-row">
+          <div class="ctrl-head"><span>眼高 (EYE_H)</span><strong id="valH">22 px</strong></div>
+          <input type="range" id="rngH" min="8" max="24" step="2" value="22" />
+        </div>
+        <div class="ctrl-row">
+          <div class="ctrl-head"><span>两眼内侧间距 (EYE_GAP)</span><strong id="valGap">62 px</strong></div>
+          <input type="range" id="rngGap" min="20" max="68" step="2" value="62" />
+          <div class="preset-row">
+            <button onclick="applyPreset(16,22,62,false)">⭐ 鲨鱼 v3.1 (16×22, 距62, 无白框)</button>
+            <button onclick="applyPreset(14,20,62,false)">14×20 备选 (距62, 无白框)</button>
+            <button onclick="applyPreset(14,16,54,true)">v3 验收基线 (14×16, 距54, 白框)</button>
+            <button onclick="applyPreset(18,16,44,false)">原备选 (18×16, 距44)</button>
+            <button onclick="applyPreset(18,16,36,true)">F16 初始 (18×16, 距36)</button>
+          </div>
+        </div>
+        <div class="ctrl-row">
+          <div class="ctrl-head"><span>垂直偏移 (BASE_Y_OFFSET)</span><strong id="valY">0 px</strong></div>
+          <input type="range" id="rngY" min="-3" max="3" step="1" value="0" />
+        </div>
+        <div class="toggle-grid">
+          <label class="toggle"><input type="checkbox" id="chkProps" checked /> 像素小装饰 (✦ / 眼泪 / 咖啡)</label>
+          <label class="toggle"><input type="checkbox" id="chkMicro" checked /> 待机偷看 + 呼吸感</label>
+          <label class="toggle"><input type="checkbox" id="chkShell" checked /> 橙色蟹壳嵌入预览</label>
+          <label class="toggle"><input type="checkbox" id="chkGrid" checked /> 像素晶格纹理</label>
+          <label class="toggle"><input type="checkbox" id="chkBorder" /> 显示调试白框 (v3.1 默认关)</label>
+          <label class="toggle"><input type="checkbox" id="chkAutoBlink" checked /> 自动自然眨眼</label>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>
+        <span>导出到 ESP32-S2（crab_faces.h）</span>
+        <div class="preset-row">
+          <button onclick="copyConfig()">复制配置</button>
+          <button onclick="downloadConfig()">下载 .h</button>
+        </div>
+      </h2>
+      <div class="export-box"><pre id="codeOut"></pre></div>
+    </section>
+  </div>
+</main>
+
+<script>
+const W = 128, H = 32;
+
+const CATEGORIES = [
+  { key: 'all',    label: '全部 (30)' },
+  { key: 'new',    label: '✨ 新增趣味 (6)' },
+  { key: 'voice',  label: '语音核心 (6)' },
+  { key: 'lively', label: '可爱活泼 (6)' },
+  { key: 'calm',   label: '理性冷静 (6)' },
+  { key: 'mood',   label: '陪伴小剧场 (6)' },
+];
+
+const FACES = [
+  // A. 语音核心 (0..5)
+  { idx: 0,  id: 'FACE_IDLE',     cat: 'voice',  cn: '待机 · 自然眨眼',   tag: '0 · 呼吸/偷看/双连眨' },
+  { idx: 1,  id: 'FACE_WAKE',     cat: 'voice',  cn: '唤醒 · 我在呢！',   tag: '1 · 弹跳起身 + ✦' },
+  { idx: 2,  id: 'FACE_LISTEN',   cat: 'voice',  cn: '聆听 · 认真听',     tag: '2 · 侧边像素声波' },
+  { idx: 3,  id: 'FACE_THINK',    cat: 'voice',  cn: '思考 · Clawd动脑',  tag: '3 · 斜视 + 思考点' },
+  { idx: 4,  id: 'FACE_TALK',     cat: 'voice',  cn: '说话 · 活泼播报',   tag: '4 · 5段像素语音条' },
+  { idx: 5,  id: 'FACE_ERROR',    cat: 'voice',  cn: '断网 · 迷糊晕晕',   tag: '5 · 8-bit × × 提示' },
+
+  // B. 可爱活泼 & 欢乐 (6..11)
+  { idx: 6,  id: 'FACE_HAPPY',    cat: 'lively', cn: '开心 · 像素笑眼',   tag: '6 · 阶梯 ^ ^ + 星花' },
+  { idx: 7,  id: 'FACE_WINK',     cat: 'lively', cn: '放电 · 俏皮Wink',   tag: '7 · 左方眼 + 右 > 眨眼' },
+  { idx: 8,  id: 'FACE_LAUGH',    cat: 'lively', cn: '大笑 · 乐疯啦',     tag: '8 · 欢脱笑眼 + 蹦跳嘴' },
+  { idx: 9,  id: 'FACE_LOVE',     cat: 'lively', cn: '超喜欢 · 爱心眼',   tag: '9 · 跳动像素 ♥ ♥' },
+  { idx: 10, id: 'FACE_STARRY',   cat: 'lively', cn: '星星眼 · 崇拜你',   tag: '10 · 闪耀四角星 ✦ ✦' },
+  { idx: 11, id: 'FACE_PLAYFUL',  cat: 'lively', cn: '搞怪 · 吐舌嘻嘻',   tag: '11 · 眯眼 + 小方块舌头' },
+
+  // C. 理性冷静 & 靠谱搭档 (12..17)
+  { idx: 12, id: 'FACE_CALM',     cat: 'calm',   cn: '冷静 · 理性分析',   tag: '12 · 平静凝视 + 扫描线' },
+  { idx: 13, id: 'FACE_FOCUS',    cat: 'calm',   cn: '专注 · 核查模式',   tag: '13 · 精准窄眼扫描' },
+  { idx: 14, id: 'FACE_SURE',     cat: 'calm',   cn: '确认 · 收到没问题', tag: '14 · 稳重点头 + ✓' },
+  { idx: 15, id: 'FACE_SERIOUS',  cat: 'calm',   cn: '认真 · 冷静提醒',   tag: '15 · 平直粗眉 + 克制 !' },
+  { idx: 16, id: 'FACE_CURIOUS',  cat: 'calm',   cn: '疑惑 · 挑眉琢磨',   tag: '16 · 大小眼 + 问号 ?' },
+  { idx: 17, id: 'FACE_CHECKIN',  cat: 'calm',   cn: '主动关心 · 问进度', tag: '17 · 关切靠拢 + 小气泡' },
+
+  // D. 情绪与陪伴小剧场 (18..23)
+  { idx: 18, id: 'FACE_SURPRISE', cat: 'mood',   cn: '惊讶 · 瞪大眼',     tag: '18 · 空心瞪眼 + !' },
+  { idx: 19, id: 'FACE_SHY',      cat: 'mood',   cn: '害羞 · 被夸啦',     tag: '19 · 微垂眼 + /// 红晕' },
+  { idx: 20, id: 'FACE_ANGRY',    cat: 'mood',   cn: '傲娇 · 鼓脸生气',   tag: '20 · 45°像素怒眉' },
+  { idx: 21, id: 'FACE_COMFORT',  cat: 'mood',   cn: '安慰 · 摸摸头',     tag: '21 · 柔和眉眼 + 暖心 ♥' },
+  { idx: 22, id: 'FACE_SLEEP',    cat: 'mood',   cn: '困倦 · 打盹休眠',   tag: '22 · 扁平一线 + zZ' },
+  { idx: 23, id: 'FACE_PARTY',    cat: 'mood',   cn: '庆祝 · 达成里程碑', tag: '23 · 笑眼 + 像素烟花' },
+
+  // E. ✨ 新增趣味与委屈表情 (24..29)
+  { idx: 24, id: 'FACE_TEARY',    cat: 'new',    cn: '委屈 · 眼泪汪汪',   tag: '24 · 含泪颤抖 + 泪珠滑落' },
+  { idx: 25, id: 'FACE_CRY',      cat: 'new',    cn: '爆哭 · 瀑布眼泪',   tag: '25 · > < 挤眼 + 滚动泪瀑' },
+  { idx: 26, id: 'FACE_SWEAT',    cat: 'new',    cn: '汗颜 · 尴尬冷汗',   tag: '26 · 呆萌右瞟 + 滴落大汗' },
+  { idx: 27, id: 'FACE_DIZZY',    cat: 'new',    cn: '晕乎乎 · 脑子转圈', tag: '27 · 旋转 8-bit 像素漩涡' },
+  { idx: 28, id: 'FACE_CODING',   cat: 'new',    cn: '搬砖 · Clawd敲代码',tag: '28 · 扫屏 + 噼里啪啦键盘' },
+  { idx: 29, id: 'FACE_COFFEE',   cat: 'new',    cn: '摸鱼 · 喝咖啡充电', tag: '29 · 惬意半眯 + 冒热气杯' },
+];
+
+const PROACTIVE_SCENES = [
+  {
+    mode: 'lively', faceA: 'FACE_CHECKIN', faceB: 'FACE_COFFEE',
+    text: '哒哒哒~ 鲨鱼！盯着屏幕好一会儿啦，先泡杯咖啡或喝口水歇五分钟吧？你的首批 3D 打印小试件准备约什么时候印呀？'
+  },
+  {
+    mode: 'calm', faceA: 'FACE_CHECKIN', faceB: 'FACE_CALM',
+    text: '进度小巡检：S2 屏幕已经稳稳点亮，下一步最值的是把 S3 语音板先在桌面跑通。等你手头忙完，随时喊我切回冷静模式一起核接线！'
+  },
+  {
+    mode: 'lively', faceA: 'FACE_CHECKIN', faceB: 'FACE_TEARY',
+    text: '小螃蟹委屈巴巴地探出头……好久没跟我说话啦！今天有没有什么想分享的小进展？哪怕吐槽两句我也认真听着呀。'
+  },
+  {
+    mode: 'lively', faceA: 'FACE_CHECKIN', faceB: 'FACE_CODING',
+    text: '正在后台假装努力敲代码中！如果你现在也在赶方案或调程序，我陪你一起开着搬砖模式打气～'
+  },
+];
+
+const state = {
+  face: 'FACE_TEARY', // 打开就能先看到新做的委屈眼泪！
+  cat: 'all',
+  eyeW: 16,
+  eyeH: 22,
+  eyeGap: 62,
+  baseYOffset: 0,
+  showProps: true,
+  microLife: true,
+  showShell: true,
+  showGrid: true,
+  showBorder: false,
+  autoBlink: true,
+  scale: 5,
+  dwellMs: 4000, // 默认 4 秒停留，不再一闪而过
+  faceStartMs: performance.now(),
+  blinkStartMs: -9999,
+  blinkDoublePending: false,
+  nextAutoBlinkMs: performance.now() + 2800,
+  glanceDir: 0,
+  glanceUntilMs: 0,
+  nextAutoGlanceMs: performance.now() + 3600,
+  storyOn: false,
+  storyIdx: 0,
+  storyNextMs: 0,
+  proactiveIdx: 0,
+  chatTimers: [],
+};
+
+const fb = new Uint8Array(W * H);
+
+function clearFB() { fb.fill(0); }
+function setPx(x, y, on = 1) {
+  x = Math.round(x); y = Math.round(y);
+  if (x < 0 || x >= W || y < 0 || y >= H) return;
+  fb[y * W + x] = on ? 1 : 0;
+}
+function fillRect(x, y, w, h, on = 1) {
+  const x0 = Math.round(x), y0 = Math.round(y), w0 = Math.round(w), h0 = Math.round(h);
+  for (let dy = 0; dy < h0; dy++) for (let dx = 0; dx < w0; dx++) setPx(x0 + dx, y0 + dy, on);
+}
+function drawBitmap(x, y, rows) {
+  for (let r = 0; r < rows.length; r++) {
+    const line = rows[r];
+    for (let c = 0; c < line.length; c++) if (line[c] === '#') setPx(x + c, y + r, 1);
+  }
+}
+
+// 8-bit 像素点阵素材（全部适配 1px 复古白框安全区）
+const BMP_SPARK_BIG = ['...#...','...#...','..###..','#######','..###..','...#...','...#...'];
+const BMP_SPARK_SM  = ['..#..','.###.','#####','.###.','..#..'];
+const BMP_QMARK     = ['.####.','##..##','....##','..###.','..##..','......','..##..','..##..'];
+const BMP_BANG      = ['##','##','##','##','##','..','##','##'];
+const BMP_Z_SM      = ['####','..#.','.#..','####'];
+const BMP_Z_BIG     = ['######','....##','...##.','..##..','.##...','######'];
+const BMP_HEART_EYE = [
+  '..####....####..','.######..######.','################','################',
+  '################','################','################','.##############.',
+  '.##############.','..############..','...##########...','....########....',
+  '.....######.....','......####......','.......##.......','.......##.......',
+];
+const BMP_HEART_SM  = ['.##.##.','#######','#######','.#####.','..###..','...#...'];
+const BMP_STAR_EYE  = [
+  '.......##.......','.......##.......','......####......','......####......',
+  '.....######.....','....########....','..############..','################',
+  '################','..############..','....########....','.....######.....',
+  '......####......','......####......','.......##.......','.......##.......',
+];
+const BMP_CHECK     = ['........##','.......###','......###.','##...###..','###.###...','.#####....','..###.....'];
+const BMP_BUBBLE    = ['.##########.','############','##..##..####','############','.##########.','...##.......','..##........'];
+const BMP_DROP_SM   = ['.#.','###','###','.#.'];
+const BMP_SWEAT_DROP = ['..##..','..##..','.####.','######','##..##','.####.'];
+const BMP_CUP = [
+  '##########...',
+  '##########.##',
+  '##......##..#',
+  '##......##..#',
+  '##########.##',
+  '.########....',
+  '..######.....',
+];
+const BMP_SWIRL_A = [
+  '..############..',
+  '.##############.',
+  '##............##',
+  '##............##',
+  '##..########..##',
+  '##..########..##',
+  '##..##....##..##',
+  '##..##.##.##..##',
+  '##..##.##.##..##',
+  '##..##........##',
+  '##..########..##',
+  '##..########..##',
+  '##............##',
+  '##............##',
+  '.############...',
+  '..##########....',
+];
+const BMP_SWIRL_B = [
+  '....##########..',
+  '...############.',
+  '##............##',
+  '##............##',
+  '##..########..##',
+  '##..########..##',
+  '##........##..##',
+  '##..##.##.##..##',
+  '##..##.##.##..##',
+  '##..##....##..##',
+  '##..########..##',
+  '##..########..##',
+  '##............##',
+  '##............##',
+  '.##############.',
+  '..############..',
+];
+
+function clampGeometry() {
+  const maxSpan = W - 12;
+  if (state.eyeW * 2 + state.eyeGap > maxSpan) {
+    state.eyeGap = Math.max(16, maxSpan - state.eyeW * 2);
+    document.getElementById('rngGap').value = state.eyeGap;
+  }
+}
+
+function eyeCenters() {
+  const total = state.eyeW * 2 + state.eyeGap;
+  const leftX = Math.floor((W - total) / 2);
+  const rightX = leftX + state.eyeW + state.eyeGap;
+  const baseY = Math.floor((H - state.eyeH) / 2) + state.baseYOffset;
+  return { leftX, rightX, baseY, margin: leftX };
+}
+
+function drawHappyEye(x, y, w, h) {
+  const thick = h >= 20 ? 6 : 5;
+  const topY = y + Math.floor((h - (thick + 4)) / 2);
+  const t1 = Math.floor((w * 3) / 10);
+  const t2 = Math.floor((w * 6) / 10);
+  for (let i = 0; i < w; i++) {
+    const d2 = Math.abs(2 * i - (w - 1));
+    const dy = d2 <= t1 ? 0 : (d2 <= t2 ? 2 : 4);
+    fillRect(x + i, topY + dy, 1, thick, 1);
+  }
+}
+
+function drawWinkChevron(x, y, w, h, flipRight = false) {
+  const cy = y + Math.floor(h / 2);
+  const span = Math.min(w, 12);
+  const ox = x + Math.floor((w - span) / 2);
+  const steps = Math.floor(span / 2);
+  for (let i = 0; i <= steps; i++) {
+    const dy = Math.round((i * 5) / Math.max(1, steps));
+    const px = flipRight ? (ox + span - 2 - i * 2) : (ox + i * 2);
+    fillRect(px, cy - dy - 1, 2, 2, 1);
+    fillRect(px, cy + dy - 1, 2, 2, 1);
+  }
+}
+
+function drawCrossEye(x, y, w, h) {
+  const size = Math.min(w, h);
+  const ox = x + Math.floor((w - size) / 2);
+  const oy = y + Math.floor((h - size) / 2);
+  const t = size >= 16 ? 4 : (size >= 8 ? 3 : 2);
+  for (let i = 0; i <= size - t; i++) {
+    fillRect(ox + i, oy + i, t, t, 1);
+    fillRect(ox + (size - t - i), oy + i, t, t, 1);
+  }
+}
+
+function renderFrame(now) {
+  clearFB();
+  clampGeometry();
+  const { leftX, rightX, baseY } = eyeCenters();
+  const t = now - state.faceStartMs;
+  const w = state.eyeW, h = state.eyeH;
+
+  const blinkable = ['FACE_IDLE','FACE_LISTEN','FACE_SHY','FACE_CALM','FACE_CHECKIN','FACE_COMFORT','FACE_TEARY','FACE_SWEAT'];
+  if (state.autoBlink && blinkable.includes(state.face)) {
+    if (now >= state.nextAutoBlinkMs) {
+      triggerBlink(state.face === 'FACE_IDLE' && Math.random() < 0.24);
+      state.nextAutoBlinkMs = now + (state.face === 'FACE_CALM' ? 3800 : 2700) + Math.random() * 2000;
+    }
+  }
+  if (state.blinkDoublePending && now - state.blinkStartMs > 250) {
+    state.blinkDoublePending = false;
+    state.blinkStartMs = now;
+  }
+  if (state.microLife && state.face === 'FACE_IDLE' && now >= state.nextAutoGlanceMs) {
+    const r = Math.random();
+    state.glanceDir = r < 0.35 ? -1 : (r < 0.7 ? 1 : 0);
+    state.glanceUntilMs = now + 1200 + Math.random() * 800;
+    state.nextAutoGlanceMs = state.glanceUntilMs + 2400 + Math.random() * 2200;
+  }
+  const glanceOffset = (state.microLife && now < state.glanceUntilMs) ? state.glanceDir * 4 : 0;
+
+  const bt = now - state.blinkStartMs;
+  let blinkH = h;
+  if (bt >= 0 && bt < 180) {
+    if (bt < 35) blinkH = Math.max(4, Math.floor(h * 0.45));
+    else if (bt < 130) blinkH = 2;
+    else blinkH = Math.max(4, Math.floor(h * 0.55));
+  }
+  const breathY = (state.microLife && ((Math.floor(now / 1200) % 2) === 1)) ? 1 : 0;
+  const cx = Math.floor(W / 2);
+
+  switch (state.face) {
+    case 'FACE_IDLE': {
+      const y = baseY + Math.floor((h - blinkH) / 2) + (blinkH === h ? breathY : 0);
+      fillRect(leftX + glanceOffset, y, w, blinkH, 1);
+      fillRect(rightX + glanceOffset, y, w, blinkH, 1);
+      break;
+    }
+    case 'FACE_WAKE': {
+      const cycle = t % 1600;
+      const pop = cycle < 320 ? 4 : (cycle < 520 ? -2 : 0);
+      const eh = Math.min(22, Math.max(8, h + pop));
+      const y = Math.max(3, baseY + Math.floor((h - eh) / 2) - (cycle < 320 ? 1 : 0));
+      fillRect(leftX, y, w, eh, 1);
+      fillRect(rightX, y, w, eh, 1);
+      if (state.showProps) {
+        const p = Math.floor(t / 200) % 2;
+        drawBitmap(W - 14, 4, p === 0 ? BMP_SPARK_BIG : BMP_SPARK_SM);
+        drawBitmap(7, 20, p === 0 ? BMP_SPARK_SM : BMP_SPARK_BIG);
+      }
+      break;
+    }
+    case 'FACE_LISTEN': {
+      const eh = Math.min(20, blinkH === h ? h + 2 : blinkH);
+      const y = baseY + Math.floor((h - eh) / 2) - 1;
+      fillRect(leftX, y, w, eh, 1);
+      fillRect(rightX, y, w, eh, 1);
+      if (state.showProps) {
+        const tick = Math.floor(now / 150);
+        const hs = [4, 10, 14, 8, 12, 6];
+        const h1 = hs[tick % 6], h2 = hs[(tick + 2) % 6];
+        fillRect(6, Math.floor((H - h1) / 2), 2, h1, 1);
+        fillRect(10, Math.floor((H - h2) / 2), 2, h2, 1);
+        fillRect(W - 12, Math.floor((H - h2) / 2), 2, h2, 1);
+        fillRect(W - 8, Math.floor((H - h1) / 2), 2, h1, 1);
+      }
+      break;
+    }
+    case 'FACE_THINK': {
+      const step = Math.floor(t / 850) % 4;
+      const dx = step < 2 ? -4 : 4;
+      const eh = Math.max(8, h - 2);
+      const y = Math.max(3, baseY - 3);
+      fillRect(leftX + dx, y, w, eh, 1);
+      fillRect(rightX + dx, y, w, eh, 1);
+      if (state.showProps) {
+        const dot = Math.floor(now / 300) % 3;
+        for (let i = 0; i < 3; i++) {
+          fillRect(cx - 9 + i * 8, i === dot ? 22 : 24, 4, i === dot ? 4 : 2, 1);
+        }
+        if (Math.floor(now / 360) % 2 === 0) drawBitmap(W - 12, 4, BMP_SPARK_SM);
+      }
+      break;
+    }
+    case 'FACE_TALK': {
+      const beat = Math.floor(now / 130) % 6;
+      const bob = (beat === 1 || beat === 4) ? -1 : 0;
+      const tb = (Math.floor(now / 2800) % 10 === 0) && ((now % 2800) < 120);
+      const eh = tb ? 2 : h;
+      const y = baseY + Math.floor((h - eh) / 2) + bob - 1;
+      fillRect(leftX, y, w, eh, 1);
+      fillRect(rightX, y, w, eh, 1);
+      if (state.showProps) {
+        const bars = [
+          [2, 6, 10, 6, 2], [4, 8, 4, 8, 4], [2, 4, 8, 4, 2],
+          [6, 10, 6, 10, 6], [2, 6, 4, 6, 2], [2, 2, 4, 2, 2],
+        ][beat];
+        for (let i = 0; i < 5; i++) {
+          const bh = bars[i];
+          fillRect(cx - 11 + i * 5, 27 - bh, 3, bh, 1);
+        }
+      }
+      break;
+    }
+    case 'FACE_ERROR': {
+      drawCrossEye(leftX, baseY, w, h);
+      drawCrossEye(rightX, baseY, w, h);
+      if (state.showProps && Math.floor(now / 450) % 2 === 0) {
+        fillRect(cx - 7, 25, 14, 2, 1);
+      }
+      break;
+    }
+    case 'FACE_HAPPY': {
+      const bounce = (Math.floor(now / 280) % 2 === 0) ? -2 : 1;
+      drawHappyEye(leftX, baseY + bounce, w, h);
+      drawHappyEye(rightX, baseY + bounce, w, h);
+      if (state.showProps) {
+        const alt = Math.floor(now / 300) % 2;
+        drawBitmap(5, alt ? 5 : 8, alt ? BMP_SPARK_BIG : BMP_SPARK_SM);
+        drawBitmap(W - 13, alt ? 8 : 5, alt ? BMP_SPARK_SM : BMP_SPARK_BIG);
+      }
+      break;
+    }
+    case 'FACE_WINK': {
+      const bob = (Math.floor(now / 480) % 2 === 0) ? 0 : -1;
+      fillRect(leftX, baseY + bob, w, h, 1);
+      drawWinkChevron(rightX, baseY + bob, w, h, false);
+      if (state.showProps) {
+        const p = Math.floor(now / 320) % 2;
+        drawBitmap(W - 13, 5, p === 0 ? BMP_SPARK_BIG : BMP_SPARK_SM);
+      }
+      break;
+    }
+    case 'FACE_LAUGH': {
+      const open = (Math.floor(now / 170) % 2 === 0);
+      const bounce = open ? -2 : 1;
+      drawHappyEye(leftX, baseY - 1 + bounce, w, h);
+      drawHappyEye(rightX, baseY - 1 + bounce, w, h);
+      if (state.showProps) {
+        const my = open ? 18 : 20;
+        fillRect(cx - 8, my, 16, 2, 1);
+        fillRect(cx - 6, my + 2, 12, open ? 4 : 2, 1);
+        fillRect(cx - 4, my + (open ? 6 : 4), 8, 2, 1);
+        fillRect(7, open ? 8 : 11, 2, 2, 1);
+        fillRect(W - 9, open ? 11 : 8, 2, 2, 1);
+      }
+      break;
+    }
+    case 'FACE_LOVE': {
+      const beat = (Math.floor(now / 320) % 2 === 0);
+      const hy = Math.max(2, baseY + Math.floor((h - 16) / 2) + (beat ? -1 : 1));
+      const lx = leftX + Math.floor((w - 16) / 2);
+      const rx = rightX + Math.floor((w - 16) / 2);
+      drawBitmap(lx, hy, BMP_HEART_EYE);
+      drawBitmap(rx, hy, BMP_HEART_EYE);
+      if (state.showProps && beat) drawBitmap(cx - 3, 21, BMP_HEART_SM);
+      break;
+    }
+    case 'FACE_STARRY': {
+      const alt = (Math.floor(now / 260) % 2 === 0);
+      const sy = Math.max(2, baseY + Math.floor((h - 16) / 2));
+      const lx = leftX + Math.floor((w - 16) / 2);
+      const rx = rightX + Math.floor((w - 16) / 2);
+      drawBitmap(lx, sy + (alt ? -1 : 0), BMP_STAR_EYE);
+      drawBitmap(rx, sy + (alt ? 0 : -1), BMP_STAR_EYE);
+      if (state.showProps) {
+        drawBitmap(6, alt ? 5 : 19, BMP_SPARK_SM);
+        drawBitmap(W - 11, alt ? 19 : 5, BMP_SPARK_SM);
+      }
+      break;
+    }
+    case 'FACE_PLAYFUL': {
+      const wiggle = (Math.floor(now / 300) % 2 === 0) ? -1 : 1;
+      const eh = Math.max(8, h - 4);
+      fillRect(leftX, baseY, w, eh, 1);
+      drawWinkChevron(rightX, baseY - 1, w, h, false);
+      if (state.showProps) {
+        fillRect(cx - 7, 19, 14, 2, 1);
+        fillRect(cx + wiggle, 21, 6, 5, 1);
+        fillRect(cx + wiggle + 1, 26, 4, 1, 1);
+        fillRect(cx + wiggle + 2, 21, 2, 3, 0);
+      }
+      break;
+    }
+    case 'FACE_CALM': {
+      const eh = Math.min(blinkH, Math.max(8, h - 4));
+      const y = baseY + Math.floor((h - eh) / 2);
+      fillRect(leftX, y, w, eh, 1);
+      fillRect(rightX, y, w, eh, 1);
+      if (state.showProps) {
+        fillRect(cx - 14, 24, 28, 2, 1);
+        const pos = Math.floor((now / 100) % 24);
+        fillRect(cx - 14 + pos, 23, 4, 4, 1);
+      }
+      break;
+    }
+    case 'FACE_FOCUS': {
+      const eh = Math.max(6, Math.floor(h * 0.45));
+      const y = baseY + Math.floor((h - eh) / 2);
+      fillRect(leftX, y, w, eh, 1);
+      fillRect(rightX, y, w, eh, 1);
+      const scan = Math.floor((now / 140) % Math.max(2, w - 4));
+      fillRect(leftX + 1 + scan, y + 1, 2, Math.max(2, eh - 2), 0);
+      fillRect(rightX + 1 + scan, y + 1, 2, Math.max(2, eh - 2), 0);
+      if (state.showProps) {
+        fillRect(6, 7, 2, 18, 1); fillRect(6, 7, 5, 2, 1); fillRect(6, 23, 5, 2, 1);
+        fillRect(W - 8, 7, 2, 18, 1); fillRect(W - 11, 7, 5, 2, 1); fillRect(W - 11, 23, 5, 2, 1);
+      }
+      break;
+    }
+    case 'FACE_SURE': {
+      const cycle = t % 2200;
+      const nod = (cycle > 180 && cycle < 500) ? 3 : 0;
+      const eh = Math.max(10, h - 2);
+      const y = baseY + Math.floor((h - eh) / 2) + nod;
+      fillRect(leftX, y, w, eh, 1);
+      fillRect(rightX, y, w, eh, 1);
+      if (state.showProps) drawBitmap(cx - 5, 13, BMP_CHECK);
+      break;
+    }
+    case 'FACE_SERIOUS': {
+      const eh = Math.max(10, h - 4);
+      const y = baseY + 3;
+      fillRect(leftX, y, w, eh, 1);
+      fillRect(rightX, y, w, eh, 1);
+      fillRect(leftX - 1, y - 4, w + 2, 2, 1);
+      fillRect(rightX - 1, y - 4, w + 2, 2, 1);
+      if (state.showProps && Math.floor(now / 520) % 2 === 0) drawBitmap(cx - 1, 12, BMP_BANG);
+      break;
+    }
+    case 'FACE_CURIOUS': {
+      const lh = Math.min(20, h + 2);
+      const rh = Math.max(8, h - 6);
+      fillRect(leftX, baseY + Math.floor((h - lh) / 2) + 1, w, lh, 1);
+      fillRect(rightX, Math.max(4, baseY - 2), w, rh, 1);
+      if (state.showProps) {
+        const qy = (Math.floor(now / 380) % 2 === 0) ? 4 : 6;
+        drawBitmap(W - 12, qy, BMP_QMARK);
+      }
+      break;
+    }
+    case 'FACE_CHECKIN': {
+      const eh = Math.min(20, blinkH === h ? h + 1 : blinkH);
+      const y = baseY + Math.floor((h - eh) / 2);
+      fillRect(leftX + 2, y, w, eh, 1);
+      fillRect(rightX - 2, y, w, eh, 1);
+      if (state.showProps) {
+        const by = (Math.floor(now / 450) % 2 === 0) ? 11 : 13;
+        drawBitmap(cx - 6, by, BMP_BUBBLE);
+        if (Math.floor(now / 500) % 2 === 0) drawBitmap(W - 11, 5, BMP_SPARK_SM);
+      }
+      break;
+    }
+    case 'FACE_SURPRISE': {
+      const eh = Math.min(22, h + 6);
+      const y = Math.max(4, baseY + Math.floor((h - eh) / 2));
+      fillRect(leftX, y, w, eh, 1);
+      fillRect(rightX, y, w, eh, 1);
+      if ((t % 1800) < 1100 && w >= 10 && eh >= 12) {
+        fillRect(leftX + 3, y + 4, w - 6, eh - 8, 0);
+        fillRect(rightX + 3, y + 4, w - 6, eh - 8, 0);
+      }
+      if (state.showProps) {
+        const by = (Math.floor(now / 260) % 2 === 0) ? 5 : 7;
+        drawBitmap(W - 10, by, BMP_BANG);
+        drawBitmap(8, by, BMP_BANG);
+      }
+      break;
+    }
+    case 'FACE_SHY': {
+      const eh = Math.max(2, blinkH === h ? Math.max(8, h - 4) : blinkH);
+      const y = baseY + Math.floor((h - eh) / 2) + 2;
+      fillRect(leftX + 2, y, w, eh, 1);
+      fillRect(rightX - 2, y, w, eh, 1);
+      if (state.showProps) {
+        const by = Math.min(H - 6, baseY + h + 1);
+        for (let k = 0; k < 3; k++) {
+          fillRect(leftX - 3 + k * 4, by, 2, 2, 1);
+          fillRect(leftX - 4 + k * 4, by + 2, 2, 2, 1);
+          fillRect(rightX + w - 7 + k * 4, by, 2, 2, 1);
+          fillRect(rightX + w - 8 + k * 4, by + 2, 2, 2, 1);
+        }
+      }
+      break;
+    }
+    case 'FACE_ANGRY': {
+      const shake = (Math.floor(now / 130) % 2 === 0) ? -1 : 1;
+      const aw = w + 2;
+      const y = baseY;
+      fillRect(leftX - 1 + shake, y, aw, h, 1);
+      fillRect(rightX - 1 + shake, y, aw, h, 1);
+      const cut = Math.max(4, Math.min(7, Math.floor(h / 3)));
+      for (let r = 0; r < cut; r++) {
+        const cutW = Math.floor(((cut - r) * aw) / (cut + 1));
+        fillRect(leftX - 1 + shake + aw - cutW, y + r, cutW, 1, 0);
+        fillRect(rightX - 1 + shake, y + r, cutW, 1, 0);
+      }
+      break;
+    }
+    case 'FACE_COMFORT': {
+      const eh = Math.min(blinkH, Math.max(10, h - 2));
+      const y = baseY + Math.floor((h - eh) / 2) + 1;
+      fillRect(leftX, y, w, eh, 1);
+      fillRect(rightX, y, w, eh, 1);
+      for (let r = 0; r < 4; r++) {
+        const cw = 4 - r;
+        fillRect(leftX, y + r, cw, 1, 0);
+        fillRect(rightX + w - cw, y + r, cw, 1, 0);
+      }
+      if (state.showProps) {
+        const hy = (Math.floor(now / 520) % 2 === 0) ? 14 : 16;
+        drawBitmap(cx - 3, hy, BMP_HEART_SM);
+      }
+      break;
+    }
+    case 'FACE_SLEEP': {
+      const eh = t < 280 ? Math.max(4, Math.floor(h * 0.45)) : (t < 560 ? 4 : 2);
+      const breathe = (Math.floor(now / 1100) % 2 === 0) ? 0 : 1;
+      const y = baseY + Math.floor((h - eh) / 2) + 3 + breathe;
+      fillRect(leftX, y, w, eh, 1);
+      fillRect(rightX, y, w, eh, 1);
+      if (state.showProps) {
+        const zp = Math.floor(now / 480) % 4;
+        if (zp >= 1) drawBitmap(W - 18, 15 - zp, BMP_Z_SM);
+        if (zp >= 2) drawBitmap(W - 11, 7 - (zp - 2), BMP_Z_BIG);
+      }
+      break;
+    }
+    case 'FACE_PARTY': {
+      const bounce = (Math.floor(now / 200) % 2 === 0) ? -2 : 1;
+      drawHappyEye(leftX, baseY + bounce, w, h);
+      drawHappyEye(rightX, baseY + bounce, w, h);
+      if (state.showProps) {
+        const ph = Math.floor(now / 220) % 3;
+        const pts = [
+          [[6,6],[13,22],[cx-4,6],[cx+6,23],[W-10,7],[W-15,21]],
+          [[9,14],[5,23],[cx+3,8],[cx-8,22],[W-7,15],[W-12,5]],
+          [[7,8],[14,12],[cx-2,23],[cx+8,6],[W-9,22],[W-14,11]],
+        ][ph];
+        pts.forEach(([px, py], i) => fillRect(px, py, i % 2 === 0 ? 3 : 2, 2, 1));
+        drawBitmap(cx - 2, ph === 1 ? 11 : 13, BMP_SPARK_SM);
+      }
+      break;
+    }
+
+    // ===== ✨ 新增 6 套趣味与委屈表情 (24..29) =====
+    // 24. TEARY (委屈 · 眼泪汪汪)
+    case 'FACE_TEARY': {
+      const quiver = (Math.floor(now / 180) % 2 === 0) ? 0 : 1;
+      const eh = Math.min(blinkH, Math.max(10, h - 2));
+      const y = baseY + Math.floor((h - eh) / 2);
+      fillRect(leftX, y, w, eh, 1);
+      fillRect(rightX, y, w, eh, 1);
+      // 外八委屈眉切角
+      for (let r = 0; r < 5; r++) {
+        const cw = 5 - r;
+        fillRect(leftX, y + r, cw, 1, 0);
+        fillRect(rightX + w - cw, y + r, cw, 1, 0);
+      }
+      // 眼眶内闪亮反光点（黑框里留白，像噙着泪水晃动）
+      if (eh >= 10) {
+        fillRect(leftX + 3, y + eh - 5 + (quiver ? 0 : -1), 3, 2, 0);
+        fillRect(rightX + w - 6, y + eh - 5 + (quiver ? 0 : -1), 3, 2, 0);
+      }
+      if (state.showProps) {
+        // 左右交替滑落的小泪珠 + 中间微抿委屈嘴
+        const dropL = Math.floor((now / 260) % 6);
+        const dropR = Math.floor(((now + 780) / 260) % 6);
+        const yL = y + eh + dropL;
+        const yR = y + eh + dropR;
+        if (yL <= H - 5) drawBitmap(leftX + 2, yL, BMP_DROP_SM);
+        if (yR <= H - 5) drawBitmap(rightX + w - 5, yR, BMP_DROP_SM);
+        // 委屈小抿嘴 ~
+        fillRect(cx - 5, 23 + quiver, 4, 2, 1);
+        fillRect(cx - 1, 22 + quiver, 2, 2, 1);
+        fillRect(cx + 1, 23 + quiver, 4, 2, 1);
+      }
+      break;
+    }
+
+    // 25. CRY (爆哭 · 瀑布眼泪)
+    case 'FACE_CRY': {
+      const shake = (Math.floor(now / 110) % 2 === 0) ? -1 : 1;
+      // 左眼 ">" 右眼 "<" 紧闭挤眼
+      drawWinkChevron(leftX + shake, baseY - 2, w, h - 2, true);
+      drawWinkChevron(rightX + shake, baseY - 2, w, h - 2, false);
+      if (state.showProps) {
+        // 两条向下滚动的像素泪瀑
+        const phase = Math.floor(now / 120) % 4;
+        for (let row = 17; row <= 27; row += 2) {
+          const on = ((row + phase) % 4) < 3;
+          if (on) {
+            fillRect(leftX + 3, row, 3, 2, 1);
+            fillRect(leftX + 8, row, 2, 2, 1);
+            fillRect(rightX + 4, row, 2, 2, 1);
+            fillRect(rightX + 8, row, 3, 2, 1);
+          }
+        }
+        // 中间张大的“呜呜”像素哭嘴
+        fillRect(cx - 5, 20, 10, 6, 1);
+        fillRect(cx - 3, 22, 6, 3, 0);
+      }
+      break;
+    }
+
+    // 26. SWEAT (汗颜 · 尴尬冷汗)
+    case 'FACE_SWEAT': {
+      const eh = Math.min(blinkH, Math.max(10, h - 2));
+      const y = baseY + Math.floor((h - eh) / 2);
+      // 略微往右瞟，呆呆尴尬感
+      fillRect(leftX + 2, y, w, eh, 1);
+      fillRect(rightX + 2, y, w, eh, 1);
+      // 眼内微斜瞳孔留白增强无语感
+      if (eh >= 10) {
+        fillRect(leftX + 2, y, 4, 3, 0);
+        fillRect(rightX + 2, y, 4, 3, 0);
+      }
+      if (state.showProps) {
+        // 右侧一颗慢慢滑落的大汗滴
+        const dy = Math.floor((now / 320) % 8);
+        drawBitmap(W - 14, 4 + dy, BMP_SWEAT_DROP);
+        // 中间一条平直无语横线 "..."
+        fillRect(cx - 8, 24, 3, 2, 1);
+        fillRect(cx - 2, 24, 3, 2, 1);
+        fillRect(cx + 4, 24, 3, 2, 1);
+      }
+      break;
+    }
+
+    // 27. DIZZY (晕乎乎 · 脑子转圈)
+    case 'FACE_DIZZY': {
+      const alt = (Math.floor(now / 180) % 2 === 0);
+      const sy = Math.max(2, baseY + Math.floor((h - 16) / 2));
+      const lx = leftX + Math.floor((w - 16) / 2);
+      const rx = rightX + Math.floor((w - 16) / 2);
+      drawBitmap(lx, sy + (alt ? 0 : 1), alt ? BMP_SWIRL_A : BMP_SWIRL_B);
+      drawBitmap(rx, sy + (alt ? 1 : 0), alt ? BMP_SWIRL_B : BMP_SWIRL_A);
+      if (state.showProps) {
+        // 波浪形晕嘴
+        const wave = alt ? 0 : 1;
+        for (let i = 0; i < 6; i++) {
+          fillRect(cx - 11 + i * 4, 24 + ((i + wave) % 2), 3, 2, 1);
+        }
+      }
+      break;
+    }
+
+    // 28. CODING (搬砖 · Clawd 敲代码)
+    case 'FACE_CODING': {
+      // 双眼专注微眯，左右快速扫读代码行
+      const eh = Math.max(8, h - 6);
+      const scanX = (Math.floor(now / 260) % 3) - 1; // -1, 0, +1
+      const y = Math.max(4, baseY - 2);
+      fillRect(leftX + scanX * 2, y, w, eh, 1);
+      fillRect(rightX + scanX * 2, y, w, eh, 1);
+      if (state.showProps) {
+        // 中间偏下：像素键盘底座 + 左右小爪子噼里啪啦交替敲击
+        const tap = Math.floor(now / 130) % 2;
+        fillRect(cx - 14, 24, 28, 3, 1); // 键盘
+        fillRect(cx - 12, 25, 4, 1, 0);
+        fillRect(cx - 5, 25, 4, 1, 0);
+        fillRect(cx + 2, 25, 4, 1, 0);
+        fillRect(cx + 9, 25, 3, 1, 0);
+        // 两只交替上下敲击的像素小爪
+        fillRect(cx - 10, tap === 0 ? 19 : 21, 5, 3, 1);
+        fillRect(cx + 5,  tap === 0 ? 21 : 19, 5, 3, 1);
+        // 两侧微弱滚动代码短横条
+        const ln = Math.floor(now / 220) % 3;
+        fillRect(6, 7 + ln * 5, 8, 2, 1);
+        fillRect(6, 10 + ln * 5, 5, 2, 1);
+        fillRect(W - 14, 17 - ln * 4, 8, 2, 1);
+      }
+      break;
+    }
+
+    // 29. COFFEE (摸鱼 · 喝咖啡充电)
+    case 'FACE_COFFEE': {
+      // 惬意半眯笑眼（上下柔和）
+      const eh = 6;
+      const bob = (Math.floor(now / 900) % 2 === 0) ? 0 : 1;
+      const y = baseY + 4 + bob;
+      fillRect(leftX, y, w, eh, 1);
+      fillRect(rightX, y, w, eh, 1);
+      // 底部微凹像满足地眯着眼
+      fillRect(leftX + 2, y + eh - 2, w - 4, 2, 0);
+      fillRect(rightX + 2, y + eh - 2, w - 4, 2, 0);
+      if (state.showProps) {
+        // 中间一只 8-bit 小咖啡杯 + 袅袅上升热气
+        drawBitmap(cx - 6, 19, BMP_CUP);
+        const st = Math.floor(now / 360) % 2;
+        fillRect(cx - 4 + st, 12, 2, 2, 1);
+        fillRect(cx - 3 - st, 15, 2, 2, 1);
+        fillRect(cx + 1 - st, 11, 2, 2, 1);
+        fillRect(cx + 2 + st, 14, 2, 2, 1);
+      }
+      break;
+    }
+  }
+
+  if (state.showBorder) {
+    fillRect(0, 0, W, 1, 1);
+    fillRect(0, H - 1, W, 1, 1);
+    fillRect(0, 0, 1, H, 1);
+    fillRect(W - 1, 0, 1, H, 1);
+  }
+}
+
+function drawToCanvases() {
+  const main = document.getElementById('oledMain');
+  const s = state.scale;
+  if (main.width !== W * s || main.height !== H * s) { main.width = W * s; main.height = H * s; }
+  const ctx = main.getContext('2d');
+  ctx.fillStyle = '#040507';
+  ctx.fillRect(0, 0, main.width, main.height);
+
+  if (state.showGrid && s >= 4) {
+    ctx.fillStyle = '#0b0e14';
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+      if (!fb[y * W + x]) ctx.fillRect(x * s + 1, y * s + 1, s - 1, s - 1);
+    }
+  }
+  ctx.fillStyle = '#f6faff';
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    if (fb[y * W + x]) {
+      if (state.showGrid && s >= 4) ctx.fillRect(x * s + 0.5, y * s + 0.5, s - 1, s - 1);
+      else ctx.fillRect(x * s, y * s, s, s);
+    }
+  }
+
+  const real = document.getElementById('oledReal');
+  const rctx = real.getContext('2d');
+  const img = rctx.createImageData(W, H);
+  for (let i = 0; i < W * H; i++) {
+    const v = fb[i] ? 250 : 4;
+    img.data[i * 4] = v; img.data[i * 4 + 1] = v;
+    img.data[i * 4 + 2] = fb[i] ? 255 : 7; img.data[i * 4 + 3] = 255;
+  }
+  rctx.putImageData(img, 0, 0);
+}
+
+function generateConfigHeader() {
+  const { margin } = eyeCenters();
+  return `// 由「小螃蟹 Clawd 表情工坊 v3 (30套)」导出 · 直接用于 crab_faces.h
+#pragma once
+#include <stdint.h>
+
+constexpr int  CRAB_EYE_W         = ${state.eyeW};   // 单眼像素宽
+constexpr int  CRAB_EYE_H         = ${state.eyeH};   // 单眼像素高
+constexpr int  CRAB_EYE_GAP       = ${state.eyeGap};   // 两眼内侧间距 (左右留白各 ${margin}px)
+constexpr int  CRAB_EYE_Y_OFFSET  = ${state.baseYOffset};    // 垂直偏移
+constexpr bool CRAB_SHOW_PROPS    = ${state.showProps ? 'true' : 'false'}; // 像素小装饰
+constexpr bool CRAB_MICRO_LIFE    = ${state.microLife ? 'true' : 'false'}; // 待机偷看与呼吸
+constexpr bool CRAB_DEBUG_BORDER  = ${state.showBorder ? 'true' : 'false'}; // 复古 1px 像素外框`;
+}
+
+function updateUI() {
+  const { margin } = eyeCenters();
+  document.getElementById('valW').textContent = `${state.eyeW} px`;
+  document.getElementById('valH').textContent = `${state.eyeH} px`;
+  document.getElementById('valGap').textContent = `${state.eyeGap} px`;
+  document.getElementById('valY').textContent = `${state.baseYOffset} px`;
+  document.getElementById('valDwell').textContent = `${(state.dwellMs / 1000).toFixed(1)} 秒`;
+  document.getElementById('statLine').textContent =
+    `${state.face} · ${state.eyeW}×${state.eyeH} · gap ${state.eyeGap}px · margin ${margin}px`;
+  document.getElementById('codeOut').textContent = generateConfigHeader();
+  document.getElementById('crabShell').classList.toggle('plain', !state.showShell);
+  document.querySelectorAll('.expr-btn').forEach(b => b.classList.toggle('active', b.dataset.face === state.face));
+}
+
+function renderTabsAndGrid() {
+  const tabEl = document.getElementById('catTabs');
+  tabEl.innerHTML = '';
+  CATEGORIES.forEach(c => {
+    const b = document.createElement('button');
+    b.textContent = c.label;
+    b.classList.toggle('active', state.cat === c.key);
+    b.onclick = () => { state.cat = c.key; renderTabsAndGrid(); };
+    tabEl.appendChild(b);
+  });
+
+  const grid = document.getElementById('exprGrid');
+  grid.innerHTML = '';
+  FACES.filter(f => state.cat === 'all' || f.cat === state.cat).forEach(f => {
+    const btn = document.createElement('button');
+    btn.className = 'expr-btn' + (state.face === f.id ? ' active' : '');
+    btn.dataset.face = f.id;
+    btn.innerHTML = `<span class="name">${f.cn}</span><span class="tag">${f.tag}</span>`;
+    btn.onclick = () => {
+      if (state.storyOn) toggleStory();
+      clearChatTimers();
+      setFace(f.id);
+      document.getElementById('storyBadge').textContent = `已定格欣赏：${f.cn}`;
+    };
+    grid.appendChild(btn);
+  });
+}
+
+function setFace(id) {
+  state.face = id;
+  state.faceStartMs = performance.now();
+  updateUI();
+}
+function stepFace(delta) {
+  if (state.storyOn) toggleStory();
+  clearChatTimers();
+  const cur = FACES.findIndex(f => f.id === state.face);
+  const next = (cur + delta + FACES.length) % FACES.length;
+  setFace(FACES[next].id);
+  document.getElementById('storyBadge').textContent = `手动浏览 ${next + 1}/${FACES.length} · ${FACES[next].cn}`;
+}
+function triggerBlink(isDouble = false) { state.blinkStartMs = performance.now(); state.blinkDoublePending = isDouble; }
+function triggerDoubleBlink() { triggerBlink(true); }
+function triggerGlance(dir) { state.glanceDir = dir; state.glanceUntilMs = performance.now() + 1200; }
+function setScale(s) {
+  state.scale = s;
+  [4,5,6].forEach(n => document.getElementById('sc'+n).classList.toggle('active', n === s));
+}
+function applyPreset(w, h, gap, borderOn) {
+  state.eyeW = w; state.eyeH = h; state.eyeGap = gap; state.showBorder = borderOn;
+  document.getElementById('rngW').value = w;
+  document.getElementById('rngH').value = h;
+  document.getElementById('rngGap').value = gap;
+  document.getElementById('chkBorder').checked = borderOn;
+  updateUI();
+}
+
+function toggleStory() {
+  state.storyOn = !state.storyOn;
+  const btn = document.getElementById('btnDemo');
+  const badge = document.getElementById('storyBadge');
+  if (state.storyOn) {
+    clearChatTimers();
+    const cur = FACES.findIndex(f => f.id === state.face);
+    state.storyIdx = cur >= 0 ? cur : 0;
+    const f = FACES[state.storyIdx];
+    setFace(f.id);
+    state.storyNextMs = performance.now() + state.dwellMs;
+    btn.textContent = '⏸ 暂停轮播';
+    btn.classList.add('active');
+    badge.textContent = `轮播 ${state.storyIdx + 1}/${FACES.length} · ${f.cn}`;
+  } else {
+    btn.textContent = '▶ 轮播全套 30 表情';
+    btn.classList.remove('active');
+    badge.textContent = '已暂停，可慢慢欣赏当前表情';
+  }
+}
+
+function clearChatTimers() {
+  state.chatTimers.forEach(t => clearTimeout(t));
+  state.chatTimers = [];
+}
+
+function appendMsg(role, text, meta = '', isCalm = false) {
+  const box = document.getElementById('chatBox');
+  const div = document.createElement('div');
+  div.className = 'msg ' + role + (isCalm ? ' calm' : '');
+  div.innerHTML = (meta ? `<span class="meta">${meta}</span>` : '') + text;
+  box.appendChild(div);
+  box.scrollTop = box.scrollHeight;
+}
+
+function analyzeDialogue(txt) {
+  if (/委屈|凶我|欺负|难过|可怜/.test(txt)) {
+    return {
+      mode: 'lively', pre: 'FACE_TALK', final: 'FACE_TEARY',
+      reply: '呜……别凶嘛，我的像素眼泪都要掉下来啦！好啦好啦，不管刚才发生啥，小螃蟹永远站在你这边～'
+    };
+  }
+  if (/哭|呜呜|崩溃|破防|爆哭/.test(txt)) {
+    return {
+      mode: 'lively', pre: 'FACE_TALK', final: 'FACE_CRY',
+      reply: '哇啊啊啊陪你一起爆哭三秒钟！！哭完擦干像素泪瀑，咱们再把那个讨厌的问题按在地上解决掉！'
+    };
+  }
+  if (/尴尬|汗|社死|接错|翻车|乌龙/.test(txt)) {
+    return {
+      mode: 'lively', pre: 'FACE_TALK', final: 'FACE_SWEAT',
+      reply: '嘶……大汗滴掉下来了！没事没事，做硬件谁还没翻过几次小车呀，断电查清楚就当积累经验值了～'
+    };
+  }
+  if (/晕|绕晕|太复杂|看不懂|蒙圈|糊涂/.test(txt)) {
+    return {
+      mode: 'lively', pre: 'FACE_TALK', final: 'FACE_DIZZY',
+      reply: '哎呀信息量太大，我俩脑子都要转成小漩涡啦！停一下深呼吸，把问题缩成唯一一个当前小目标再看。'
+    };
+  }
+  if (/代码|搬砖|写程序|干活|调BUG|调程序|学习/.test(txt)) {
+    return {
+      mode: 'calm', pre: 'FACE_FOCUS', final: 'FACE_CODING',
+      reply: '搬砖模式启动！你写设计/调硬件，我在旁边疯狂敲像素键盘陪跑，需要随时查资料或核对步骤直接喊我。'
+    };
+  }
+  if (/咖啡|喝水|摸鱼|休息|歇会儿|下午茶/.test(txt)) {
+    return {
+      mode: 'lively', pre: 'FACE_TALK', final: 'FACE_COFFEE',
+      reply: '咕嘟咕嘟～给电池和大脑都充会儿电！休息本来就是高效率的一部分，喝完这杯再继续冲！'
+    };
+  }
+  if (/冷静|理性|分析|电路|安全|检查|隐患|方案|步骤|核对/.test(txt)) {
+    return {
+      mode: 'calm', pre: 'FACE_FOCUS', final: 'FACE_CALM',
+      reply: '切回理性模式。我们先按优先级拆三件事：先确认供电和共地安全边界，再核对引脚有没有冲突，最后做单步通断验证。一步步来不会出错。'
+    };
+  }
+  if (/成功|点亮|搞定|完成|通过|太开心|耶|过啦/.test(txt)) {
+    return {
+      mode: 'lively', pre: 'FACE_TALK', final: 'FACE_PARTY',
+      reply: '哇塞太牛啦！！给你放全套像素烟花！今天这个里程碑必须记一笔，离会跑会说话的小螃蟹又近一大步！'
+    };
+  }
+  if (/累|烦|卡住|难|不想干|头疼/.test(txt)) {
+    return {
+      mode: 'lively', pre: 'FACE_TALK', final: 'FACE_COMFORT',
+      reply: '摸摸头～遇到卡壳太正常了，你从零基础走到把 OLED 点亮已经超厉害啦。先歇十分钟喝口水，回来咱们一口一口啃！'
+    };
+  }
+  if (/可爱|喜欢|真棒|夸|爱你|帅/.test(txt)) {
+    return {
+      mode: 'lively', pre: 'FACE_TALK', final: 'FACE_SHY',
+      reply: '哎呀别这么直白地夸我啦，我的像素脸都要发烫冒红晕了！那我也悄悄回你两颗大爱心！'
+    };
+  }
+  return {
+    mode: 'lively', pre: 'FACE_TALK', final: 'FACE_HAPPY',
+    reply: '收到啦！我认真听着呢～等后面把 S3 语音和串口接通，就能一边跟你聊天一边稳稳地变脸给你看啦！'
+  };
+}
+
+function sendChat() {
+  const inp = document.getElementById('chatInput');
+  const txt = inp.value.trim();
+  if (!txt) return;
+  inp.value = '';
+  if (state.storyOn) toggleStory();
+  clearChatTimers();
+  appendMsg('user', txt);
+
+  const res = analyzeDialogue(txt);
+  setFace('FACE_LISTEN');
+  document.getElementById('storyBadge').textContent = '对话流：聆听中 (1.2s)...';
+
+  state.chatTimers.push(setTimeout(() => {
+    setFace('FACE_THINK');
+    document.getElementById('storyBadge').textContent = '对话流：动脑思考 (1.6s)...';
+  }, 1200));
+
+  state.chatTimers.push(setTimeout(() => {
+    setFace(res.pre);
+    appendMsg('crab', res.reply, `UART → ${res.pre} → ${res.final} · ${res.mode === 'calm' ? '理性冷静态' : '活泼陪伴态'}`, res.mode === 'calm');
+    document.getElementById('storyBadge').textContent = `播报中：${res.pre} (2.4s)...`;
+  }, 2800));
+
+  state.chatTimers.push(setTimeout(() => {
+    setFace(res.final);
+    document.getElementById('storyBadge').textContent = `当前停留表情：${res.final}`;
+  }, 5200));
+}
+
+function quickAsk(txt) { document.getElementById('chatInput').value = txt; sendChat(); }
+
+function triggerProactiveCheckin() {
+  if (state.storyOn) toggleStory();
+  clearChatTimers();
+  const item = PROACTIVE_SCENES[state.proactiveIdx % PROACTIVE_SCENES.length];
+  state.proactiveIdx++;
+  setFace(item.faceA);
+  document.getElementById('storyBadge').textContent = '主动关心：探头打招呼 (2.8s)...';
+  appendMsg('crab', item.text, `主动关心 · UART → ${item.faceA} → ${item.faceB}`, item.mode === 'calm');
+  state.chatTimers.push(setTimeout(() => {
+    setFace(item.faceB);
+    document.getElementById('storyBadge').textContent = `当前停留表情：${item.faceB}`;
+  }, 2800));
+}
+
+function copyConfig() {
+  navigator.clipboard?.writeText(generateConfigHeader()).then(() => {
+    alert('已复制定版参数（14×16 / 间距 54 / 白框）！');
+  }).catch(() => alert('可直接框选下方代码复制或点“下载 .h”。'));
+}
+function downloadConfig() {
+  const blob = new Blob([generateConfigHeader() + '\n'], { type: 'text/plain;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = 'crab_face_config.h'; a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+document.getElementById('rngW').oninput = e => { state.eyeW = +e.target.value; updateUI(); };
+document.getElementById('rngH').oninput = e => { state.eyeH = +e.target.value; updateUI(); };
+document.getElementById('rngGap').oninput = e => { state.eyeGap = +e.target.value; updateUI(); };
+document.getElementById('rngY').oninput = e => { state.baseYOffset = +e.target.value; updateUI(); };
+document.getElementById('rngDwell').oninput = e => {
+  state.dwellMs = Math.round(+e.target.value * 1000);
+  if (state.storyOn) state.storyNextMs = performance.now() + state.dwellMs;
+  updateUI();
+};
+document.getElementById('chkProps').onchange = e => { state.showProps = e.target.checked; updateUI(); };
+document.getElementById('chkMicro').onchange = e => { state.microLife = e.target.checked; updateUI(); };
+document.getElementById('chkShell').onchange = e => { state.showShell = e.target.checked; updateUI(); };
+document.getElementById('chkGrid').onchange = e => { state.showGrid = e.target.checked; };
+document.getElementById('chkBorder').onchange = e => { state.showBorder = e.target.checked; updateUI(); };
+document.getElementById('chkAutoBlink').onchange = e => { state.autoBlink = e.target.checked; };
+document.getElementById('chatInput').addEventListener('keydown', e => { if (e.key === 'Enter') sendChat(); });
+
+window.addEventListener('keydown', e => {
+  if (document.activeElement === document.getElementById('chatInput')) return;
+  if (e.code === 'Space') { e.preventDefault(); triggerBlink(); }
+  if (e.code === 'ArrowLeft') { e.preventDefault(); stepFace(-1); }
+  if (e.code === 'ArrowRight') { e.preventDefault(); stepFace(1); }
+});
+
+function loop(now) {
+  if (state.storyOn && now >= state.storyNextMs) {
+    state.storyIdx = (state.storyIdx + 1) % FACES.length;
+    const f = FACES[state.storyIdx];
+    setFace(f.id);
+    state.storyNextMs = now + state.dwellMs;
+    document.getElementById('storyBadge').textContent = `轮播 ${state.storyIdx + 1}/${FACES.length} · ${f.cn}`;
+  }
+  renderFrame(now);
+  drawToCanvases();
+  requestAnimationFrame(loop);
+}
+
+appendMsg('crab', 'v3 来啦！已经加上你要的【委屈眼泪】还有爆哭、汗颜、晕乎乎、Clawd 敲代码、喝咖啡一共 30 套～轮播停留也放慢到 4 秒（还能自己拖到 8 秒）啦！', 'FACE_TEARY · 就绪');
+document.getElementById('storyBadge').textContent = '已定格欣赏：委屈 · 眼泪汪汪';
+renderTabsAndGrid();
+updateUI();
+requestAnimationFrame(loop);
+</script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+{
+  "target": "esp32s3",
+  "build_exit": 0,
+  "firmware_id": "A77-LOCAL-MICVOL-2",
+  "base_reference": "S76-LOCAL-MICVOL-1",
+  "det_threshold_milli": 250,
+  "flash_settings": {
+    "flash_mode": "dio",
+    "flash_size": "16MB",
+    "flash_freq": "80m"
+  },
+  "sfx_header_sha256": "c32f459280ee2a258101ceb0f4d2c2b770b358914d07463ea74d8753a359c3c2",
+  "images": [
+    {
+      "offset": "0x0",
+      "file": "bootloader/bootloader.bin",
+      "size": 16256,
+      "tool_write_size": 16256,
+      "sha256": "a66c5af93ab65d6fa23a22310661b14a972aa77dbb71626e7d266f7f2738c0d2"
+    },
+    {
+      "offset": "0x8000",
+      "file": "partition_table/partition-table.bin",
+      "size": 3072,
+      "tool_write_size": 3072,
+      "sha256": "4811619cacae08ef2e0e71b7220c6033a346ca5da7ca179082408c963ef530b5"
+    },
+    {
+      "offset": "0xd000",
+      "file": "ota_data_initial.bin",
+      "size": 8192,
+      "tool_write_size": 8192,
+      "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+      "offset": "0x20000",
+      "file": "xiaozhi.bin",
+      "size": 2221472,
+      "tool_write_size": 2221472,
+      "sha256": "686abdd8a6340507f7e144a8298656b9173c46563fb2c2bb8c765c9a7f79b6b4"
+    },
+    {
+      "offset": "0x800000",
+      "file": "generated_assets.bin",
+      "size": 3703805,
+      "tool_write_size": 3703808,
+      "sha256": "9c548d7f315dd6b9169836a56ec8fe1344aec1d877ccfaf19689dfc092abf388"
+    }
+  ],
+  "hardware_tested": false
+}

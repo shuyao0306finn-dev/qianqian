@@ -1,0 +1,37 @@
+{
+  "firmware_id": "A79-CLOUD-PREVIEW-1",
+  "target": "esp32s3",
+  "board": "esp-box-lite",
+  "local_audio_test": false,
+  "ota_url": "",
+  "no_auto_updates": true,
+  "wake_word": "ni hao qian qian",
+  "wake_word_threshold_pct": 25,
+  "uart1_tx": 9,
+  "uart1_rx": 10,
+  "crab_faces_sha256": "50AF97DB0C4669BFEA69B25E7BCD0E5B2C7A660D61D47FE6618D2C6E04E79ECB",
+  "crab_sfx_sha256": "C32F459280EE2A258101CEB0F4D2C2B770B358914D07463EA74D8753A359C3C2",
+  "hardware_tested": false,
+  "images": {
+    "bootloader.bin": {
+      "size": 16256,
+      "sha256": "F730223DD0A7BD47B93AAEE651E0974F29742301C97DB3E34A1BA8B4DD3C3B40"
+    },
+    "partition-table.bin": {
+      "size": 3072,
+      "sha256": "4811619CACAE08EF2E0E71B7220C6033A346CA5DA7CA179082408C963EF530B5"
+    },
+    "ota_data_initial.bin": {
+      "size": 8192,
+      "sha256": "7D2C7AC4888BFD75CD5F56E8D61F69595121183AFC81556C876732FD3782C62F"
+    },
+    "xiaozhi.bin": {
+      "size": 2307664,
+      "sha256": "DEDEC0C7ABFEFFD34CC8AE808BD89FE59AB6EDE5C6B2AE3015DC23286F38AAF2"
+    },
+    "generated_assets.bin": {
+      "size": 3976386,
+      "sha256": "5E4981FE35C9D3B76D79240EEE3EBBB642D233EA97F2EFC0F9B63A9C1B456678"
+    }
+  }
+}

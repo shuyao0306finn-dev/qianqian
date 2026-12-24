@@ -7,11 +7,13 @@
 | [progress/overview](https://github.com/shuyao0306finn-dev/qianqian/tree/progress/overview) | 合并浏览 |
 | [mechanical/dada](https://github.com/shuyao0306finn-dev/qianqian/tree/mechanical/dada) | 哒哒 · 结构、动作及验证 |
 | [electrical/niuniu](https://github.com/shuyao0306finn-dev/qianqian/tree/electrical/niuniu) | 牛牛 · 电源、布线及验证 |
+| [interaction/anan](https://github.com/shuyao0306finn-dev/qianqian/tree/interaction/anan) | 安安 · 表情、语音、对话与双板联动 |
 
 ## 从这里开始
 
 - [机械进度](机械设计/哒哒/状态.md) · [P1388 双前钳换脚](机械设计/哒哒/协作79_PTK7465可行性/P1388_双前钳换脚复核.md)
 - [电气进度](电气设计/牛牛/状态.md) · [P1185 电气补核](电气设计/牛牛/P1185_电气补核.md)
+- [交互与双板进度](Antigravity协作/状态.md) · [A80/A81 统一语音表情联动](Antigravity协作/统一联网联动_A80/A80_统一语音表情联动固件说明_20261223.md) · [L06 50 题评测](Antigravity协作/语言与对话评测_L06/L06_语言接管与50题评测报告_20261223.md)
 
 当前仅为离线工程记录。换脚抽检各工况采用不同时序，未完成统一轨迹验证。四膝供电、温升与实物承载仍待实测。历史接线、模型和打印件可能已废弃，请勿据此直接采购、上电或打印。
 

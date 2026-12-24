@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>小螃蟹 Clawd 8-bit 互动音效工坊 v1.1 (同源 PCM) · 声画联动试听</title>
+<style>
+  :root {
+    --bg: #0f1116;
+    --panel: #171b23;
+    --panel-2: #1f2530;
+    --border: #2c3342;
+    --text: #eef2f7;
+    --muted: #98a2b3;
+    --crab: #f07b3f;
+    --crab-dim: rgba(240, 123, 63, 0.16);
+    --calm: #5ea3f7;
+    --calm-dim: rgba(94, 163, 247, 0.15);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+    line-height: 1.5; padding-bottom: 44px;
+  }
+  header {
+    padding: 16px 26px; background: #131720; border-bottom: 1px solid var(--border);
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  header h1 { margin: 0; font-size: 18px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .badge {
+    font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px;
+    background: var(--crab-dim); color: var(--crab); border: 1px solid rgba(240,123,63,0.35);
+  }
+  .badge.blue { background: var(--calm-dim); color: var(--calm); border-color: rgba(94,163,247,0.35); }
+  .sub { font-size: 12px; color: var(--muted); }
+  main {
+    max-width: 1280px; margin: 0 auto; padding: 20px 22px;
+    display: grid; grid-template-columns: 1.3fr 0.85fr; gap: 18px;
+  }
+  @media (max-width: 960px) { main { grid-template-columns: 1fr; } }
+  .col { display: flex; flex-direction: column; gap: 16px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--border);
+    border-radius: 14px; padding: 16px 18px;
+  }
+  .card h2 {
+    margin: 0 0 11px; font-size: 14px; font-weight: 700;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+  }
+  .stage {
+    background: #080a0f; border: 1px solid #242b38; border-radius: 12px;
+    padding: 18px 14px; display: flex; flex-direction: column; align-items: center; gap: 12px;
+  }
+  .crab-shell {
+    padding: 13px 22px; border-radius: 36px;
+    background: linear-gradient(180deg, #f28444 0%, #df6b2c 100%);
+    box-shadow: inset 0 2px 4px rgba(255,255,255,0.28), 0 10px 24px rgba(0,0,0,0.45);
+  }
+  .oled-bezel {
+    background: #050608; padding: 9px 11px; border-radius: 9px; border: 2px solid #222631;
+  }
+  canvas#oledMini { display: block; background: #000; image-rendering: pixelated; }
+  canvas#waveVis {
+    width: 100%; height: 54px; background: #0b0e14; border: 1px solid #232936; border-radius: 8px;
+  }
+  .tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 11px; }
+  .tabs button { padding: 5px 10px; font-size: 12px; border-radius: 999px; }
+  .sfx-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  @media (max-width: 560px) { .sfx-grid { grid-template-columns: 1fr; } }
+  .sfx-btn {
+    text-align: left; padding: 10px 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  }
+  .sfx-btn .left { display: flex; flex-direction: column; gap: 2px; }
+  .sfx-btn .name { font-size: 13px; font-weight: 600; }
+  .sfx-btn .tag { font-size: 11px; color: var(--muted); }
+  .sfx-btn .play-ico {
+    font-size: 12px; padding: 3px 8px; border-radius: 6px;
+    background: #283040; color: #dbe3f0; font-family: ui-monospace, Consolas, monospace;
+  }
+  .sfx-btn.active { background: var(--crab-dim); border-color: var(--crab); }
+  .sfx-btn.active .play-ico { background: var(--crab); color: #16100c; font-weight: 700; }
+
+  button {
+    background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 7px 11px; font-size: 12.5px; cursor: pointer;
+    transition: all 0.14s ease; font-family: inherit;
+  }
+  button:hover { border-color: #556078; background: #262c39; }
+  button.primary { background: var(--crab); border-color: var(--crab); color: #16100c; font-weight: 700; }
+  button.primary:hover { filter: brightness(1.08); }
+  button.active { background: var(--crab-dim); border-color: var(--crab); color: #ffd3ba; font-weight: 600; }
+
+  .controls { display: flex; flex-direction: column; gap: 12px; }
+  .ctrl-row { display: flex; flex-direction: column; gap: 5px; }
+  .ctrl-head { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+  .ctrl-head strong { color: var(--text); font-family: ui-monospace, Consolas, monospace; }
+  input[type="range"] { width: 100%; accent-color: var(--crab); cursor: pointer; }
+  .preset-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .preset-row button { padding: 5px 9px; font-size: 12px; }
+
+  .export-box {
+    margin-top: 8px; background: #0b0e14; border: 1px solid var(--border);
+    border-radius: 10px; padding: 10px 12px;
+  }
+  .export-box pre {
+    margin: 6px 0 0; font-size: 11px; color: #c8d3e6;
+    font-family: ui-monospace, Consolas, monospace; white-space: pre-wrap; word-break: break-all;
+  }
+  .now-pill { font-size: 12px; color: var(--crab); font-weight: 600; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>小螃蟹 · Clawd 8-bit 互动音效工坊 <span class="badge">16 套专属提示音</span> <span class="badge blue">S3 4Ω/3W 喇叭适配</span> <span class="badge">安安</span></h1>
+    <div class="sub">纯 Web Audio 离线合成 · 点按即时声画联动（同步 14×16/间距54 定版表情），可导出 16kHz WAV 与 S3 C++ 参数</div>
+  </div>
+  <div class="sub" id="hdrStat">音色：混合芯片音 · 移调 0 半音 · 速度 1.00×</div>
+</header>
+
+<main>
+  <div class="col">
+    <section class="card">
+      <h2>
+        <span>声画联动舞台（点击下方任意音效试听）</span>
+        <span class="now-pill" id="nowPlaying">点击任意音效卡片即可发声</span>
+      </h2>
+      <div class="stage">
+        <div class="crab-shell">
+          <div class="oled-bezel">
+            <canvas id="oledMini" width="512" height="128"></canvas>
+          </div>
+        </div>
+        <canvas id="waveVis" width="600" height="54"></canvas>
+        <div class="preset-row">
+          <button class="primary" onclick="playCurrent()">🔊 再听一次当前音效</button>
+          <button onclick="playSuiteDemo()">▶ 试听“唤醒→思考→开心”连播</button>
+          <button onclick="downloadCurrentWav()">⬇ 下载当前音效 (.wav 16kHz)</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>
+        <span>16 套 Clawd 风格 8-bit 互动音效</span>
+        <span class="sub">适配小喇叭 350Hz–3500Hz 黄金频段，清脆不刺耳</span>
+      </h2>
+      <div class="tabs" id="catTabs"></div>
+      <div class="sfx-grid" id="sfxGrid"></div>
+    </section>
+  </div>
+
+  <div class="col">
+    <section class="card">
+      <h2><span>声音性格调校（挑出你最爱的音色）</span></h2>
+      <div class="controls">
+        <div class="ctrl-row">
+          <div class="ctrl-head"><span>音色波形 (TIMBRE)</span><strong id="valWave">混合芯片音 (推荐)</strong></div>
+          <div class="preset-row">
+            <button id="w_hybrid" class="active" onclick="setWave('hybrid')">混合芯片音（清脆温润）</button>
+            <button id="w_square" onclick="setWave('square')">经典方波（复古红白机）</button>
+            <button id="w_triangle" onclick="setWave('triangle')">柔和三角波（软萌治愈）</button>
+          </div>
+        </div>
+
+        <div class="ctrl-row">
+          <div class="ctrl-head"><span>整体音高移调 (PITCH)</span><strong id="valPitch">0 半音</strong></div>
+          <input type="range" id="rngPitch" min="-4" max="4" step="1" value="0" />
+          <div class="sub">往右（+2~+4）更软萌活泼，往左（-2~-4）更沉稳低沉</div>
+        </div>
+
+        <div class="ctrl-row">
+          <div class="ctrl-head"><span>整体节奏速度 (TEMPO)</span><strong id="valTempo">1.00×</strong></div>
+          <input type="range" id="rngTempo" min="0.75" max="1.35" step="0.05" value="1.00" />
+        </div>
+
+        <div class="ctrl-row">
+          <div class="ctrl-head"><span>试听音量 (GAIN)</span><strong id="valGain">45%</strong></div>
+          <input type="range" id="rngGain" min="10" max="85" step="5" value="45" />
+        </div>
+
+        <div class="ctrl-row">
+          <div class="ctrl-head"><span>一键性格预设</span></div>
+          <div class="preset-row">
+            <button onclick="applyVoicePreset('hybrid', 1, 1.05)">🦀 活泼小螃蟹 (推荐)</button>
+            <button onclick="applyVoicePreset('square', 0, 1.10)">👾 纯正 8-bit Clawd</button>
+            <button onclick="applyVoicePreset('triangle', 2, 0.95)">☁️ 治愈软萌风</button>
+            <button onclick="applyVoicePreset('triangle', -2, 0.90)">🧠 冷静军师风</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>
+        <span>导出给 ESP32-S3（crab_sfx.h 参数）</span>
+        <button onclick="copyConfig()">复制配置</button>
+      </h2>
+      <div class="sub">确定音色与移调后，点点可直接用同构头文件 <code>Antigravity协作/音效系统/crab_sfx.h</code> 在 S3 上 16kHz 实时合成，占用极小 Flash。</div>
+      <div class="export-box"><pre id="codeOut"></pre></div>
+    </section>
+  </div>
+</main>
+
+<script>
+// 16 套 8-bit 音效音符表：[频率Hz (0=休止), 时长ms, 相对力度 0..1]
+// 与 crab_sfx.h 逐音符 1:1 同构！
+const SFX_LIST = [
+  // 语音核心 (0..4)
+  { id: 'SFX_BOOT',     cat: 'core',   face: 'WAKE',     cn: '开机 · 元气启动',   tag: '0 · 上行复古和弦',
+    notes: [[523,90,0.8],[659,90,0.85],[784,90,0.9],[1047,180,1.0]] },
+  { id: 'SFX_WAKE',     cat: 'core',   face: 'WAKE',     cn: '唤醒 · 叮咚我在！', tag: '1 · 清脆二连音',
+    notes: [[784,75,0.85],[0,20,0],[1047,140,1.0]] },
+  { id: 'SFX_LISTEN',   cat: 'core',   face: 'LISTEN',   cn: '聆听 · 开始收音',   tag: '2 · 轻柔短上升',
+    notes: [[659,60,0.7],[880,95,0.85]] },
+  { id: 'SFX_THINK',    cat: 'core',   face: 'THINK',    cn: '思考 · Clawd 嘀嗒', tag: '3 · 克制三连点',
+    notes: [[587,55,0.55],[0,65,0],[740,55,0.55],[0,65,0],[880,70,0.6]] },
+  { id: 'SFX_ERROR',    cat: 'core',   face: 'ERROR',    cn: '断网 · 故障提示',   tag: '4 · 低沉双下行',
+    notes: [[392,130,0.85],[0,35,0],[294,220,0.9]] },
+
+  // 可爱活泼 (5..9)
+  { id: 'SFX_HAPPY',    cat: 'lively', face: 'HAPPY',    cn: '开心 · 雀跃跳音',   tag: '5 · 明快五音阶',
+    notes: [[523,65,0.8],[659,65,0.85],[784,65,0.9],[1047,110,1.0],[0,25,0],[784,70,0.8],[1047,140,0.95]] },
+  { id: 'SFX_WINK',     cat: 'lively', face: 'WINK',     cn: '放电 · 俏皮 Wink',  tag: '6 · 俏皮上挑叮',
+    notes: [[880,60,0.8],[1175,115,0.95]] },
+  { id: 'SFX_LAUGH',    cat: 'lively', face: 'LAUGH',    cn: '大笑 · 乐疯啦',     tag: '7 · 连续弹跳笑声',
+    notes: [[784,55,0.85],[988,55,0.9],[0,25,0],[880,55,0.85],[1047,55,0.95],[0,25,0],[988,55,0.85],[1319,110,1.0]] },
+  { id: 'SFX_LOVE',     cat: 'lively', face: 'LOVE',     cn: '喜欢 · 甜暖心动',   tag: '8 · 温暖大三和弦',
+    notes: [[659,95,0.75],[831,95,0.85],[988,95,0.9],[1319,200,0.95]] },
+  { id: 'SFX_PARTY',    cat: 'lively', face: 'PARTY',    cn: '庆祝 · 里程碑烟花', tag: '9 · 经典通关号角',
+    notes: [[523,80,0.85],[659,80,0.9],[784,80,0.95],[1047,150,1.0],[0,40,0],[784,80,0.9],[1047,260,1.0]] },
+
+  // 理性冷静 (10..13)
+  { id: 'SFX_CALM',     cat: 'calm',   face: 'CALM',     cn: '冷静 · 切入理性态', tag: '10 · 沉稳双拍',
+    notes: [[440,95,0.7],[0,30,0],[587,130,0.75]] },
+  { id: 'SFX_SURE',     cat: 'calm',   face: 'SURE',     cn: '确认 · 收到没问题', tag: '11 · 干脆对勾音',
+    notes: [[698,65,0.8],[0,20,0],[932,120,0.9]] },
+  { id: 'SFX_SERIOUS',  cat: 'calm',   face: 'SERIOUS',  cn: '认真 · 冷静提醒',   tag: '12 · 克制警醒双音',
+    notes: [[587,90,0.8],[0,60,0],[587,110,0.85]] },
+  { id: 'SFX_CHECKIN',  cat: 'calm',   face: 'CHECKIN',  cn: '主动关心 · 轻敲门', tag: '13 · 礼貌三连轻音',
+    notes: [[587,80,0.65],[0,30,0],[740,80,0.7],[0,30,0],[880,140,0.75]] },
+
+  // 情绪趣味 (14..15)
+  { id: 'SFX_TEARY',    cat: 'mood',   face: 'TEARY',    cn: '委屈 · 眼泪汪汪',   tag: '14 · 软萌下行滑音',
+    notes: [[740,100,0.75],[659,100,0.7],[587,120,0.65],[494,210,0.6]] },
+  { id: 'SFX_SURPRISE', cat: 'mood',   face: 'SURPRISE', cn: '惊讶 · 哇塞瞪眼',   tag: '15 · 瞬间高挑三音',
+    notes: [[523,50,0.8],[784,50,0.9],[1319,130,1.0]] },
+];
+
+const CATEGORIES = [
+  { key: 'all',    label: '全部 (16)' },
+  { key: 'core',   label: '语音核心 (5)' },
+  { key: 'lively', label: '可爱活泼 (5)' },
+  { key: 'calm',   label: '理性冷静 (4)' },
+  { key: 'mood',   label: '委屈与惊讶 (2)' },
+];
+
+const st = {
+  cat: 'all',
+  curIdx: 1, // 默认选中唤醒“叮咚”
+  wave: 'hybrid',
+  pitch: 1,
+  tempo: 1.05,
+  gain: 0.45,
+  curFace: 'WAKE',
+  playingUntil: 0,
+};
+
+let audioCtx = null;
+let analyser = null;
+function ensureAudio() {
+  if (!audioCtx) {
+    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    analyser = audioCtx.createAnalyser();
+    analyser.fftSize = 256;
+    analyser.connect(audioCtx.destination);
+  }
+  if (audioCtx.state === 'suspended') audioCtx.resume();
+}
+
+function pitchFreq(hz) {
+  return hz <= 0 ? 0 : hz * Math.pow(2, st.pitch / 12);
+}
+
+// 统一 16kHz 16-bit 单声道 PCM 合成器：网页即时试听、WAV 导出与 ESP32-S3 crab_sfx.h v1.1 逐公式一致
+const SFX_SAMPLE_RATE = 16000;
+const SFX_BASE_PEAK   = 0.45;
+const SFX_HYBRID_TRI  = 0.78;
+const SFX_HYBRID_SQ   = 0.24;
+const SFX_SQUARE_GAIN = 0.65;
+const SFX_EXP_DECAY_K = 9.21034037; // -ln(0.0001)
+
+function renderSfxPcm(sfx) {
+  const sr = SFX_SAMPLE_RATE;
+  let totalSamples = 0;
+  const segs = sfx.notes.map(([hz, ms, vel]) => {
+    const n = Math.max(1, Math.round((ms / 1000 / st.tempo) * sr));
+    totalSamples += n;
+    return { f: pitchFreq(hz), n, vel };
+  });
+
+  const pcm = new Int16Array(totalSamples);
+  let pos = 0;
+  for (const seg of segs) {
+    const atk = Math.max(1, Math.min(Math.round(sr * 0.008), Math.floor(seg.n / 5)));
+    const rel = Math.max(1, Math.min(Math.round(sr * 0.025), Math.floor(seg.n * 0.35)));
+    for (let i = 0; i < seg.n; i++) {
+      let s = 0;
+      if (seg.f > 0) {
+        const ph = (i * seg.f / sr) % 1;
+        const tri = 4 * Math.abs(ph - 0.5) - 1;
+        const sq = ph < 0.5 ? 1 : -1;
+        const raw = st.wave === 'hybrid'
+          ? (tri * SFX_HYBRID_TRI + sq * SFX_HYBRID_SQ)
+          : (st.wave === 'square' ? sq * SFX_SQUARE_GAIN : tri);
+        let env = 1;
+        if (i < atk) {
+          env = i / atk;
+        } else if (i >= seg.n - rel) {
+          const u = (i - (seg.n - rel)) / rel;
+          env = Math.exp(-SFX_EXP_DECAY_K * u);
+        }
+        s = raw * env * seg.vel * st.gain * SFX_BASE_PEAK;
+      }
+      pcm[pos++] = Math.max(-32767, Math.min(32767, Math.round(s * 32767)));
+    }
+  }
+  return { pcm, sampleRate: sr, durationMs: (totalSamples / sr) * 1000 };
+}
+
+let activeSource = null;
+function playSfx(idx) {
+  ensureAudio();
+  const sfx = SFX_LIST[idx];
+  st.curIdx = idx;
+  st.curFace = sfx.face;
+  document.getElementById('nowPlaying').textContent = `正在试听：${sfx.cn}（联动 FACE_${sfx.face} · 与 S3 同源 PCM）`;
+  renderGrid();
+
+  if (activeSource) {
+    try { activeSource.stop(); } catch (_) {}
+    activeSource = null;
+  }
+
+  const { pcm, sampleRate, durationMs } = renderSfxPcm(sfx);
+  const audioBuf = audioCtx.createBuffer(1, pcm.length, sampleRate);
+  const ch = audioBuf.getChannelData(0);
+  for (let i = 0; i < pcm.length; i++) ch[i] = pcm[i] / 32767;
+
+  const src = audioCtx.createBufferSource();
+  src.buffer = audioBuf;
+  src.connect(analyser);
+  src.start();
+  activeSource = src;
+  st.playingUntil = performance.now() + durationMs + 120;
+}
+
+function playCurrent() { playSfx(st.curIdx); }
+
+function playSuiteDemo() {
+  playSfx(1); // WAKE
+  setTimeout(() => playSfx(3), 550);  // THINK
+  setTimeout(() => playSfx(5), 1350); // HAPPY
+}
+
+// 离线生成 16kHz 16-bit 单声道 WAV（与试听及 ESP32-S3 crab_sfx.h v1.1 逐样本同源）
+function downloadCurrentWav() {
+  const sfx = SFX_LIST[st.curIdx];
+  const { pcm, sampleRate: sr } = renderSfxPcm(sfx);
+
+  const buf = new ArrayBuffer(44 + pcm.byteLength);
+  const dv = new DataView(buf);
+  const wr = (o, str) => { for (let i = 0; i < str.length; i++) dv.setUint8(o + i, str.charCodeAt(i)); };
+  wr(0, 'RIFF'); dv.setUint32(4, 36 + pcm.byteLength, true); wr(8, 'WAVE');
+  wr(12, 'fmt '); dv.setUint32(16, 16, true); dv.setUint16(20, 1, true); dv.setUint16(22, 1, true);
+  dv.setUint32(24, sr, true); dv.setUint32(28, sr * 2, true); dv.setUint16(32, 2, true); dv.setUint16(34, 16, true);
+  wr(36, 'data'); dv.setUint32(40, pcm.byteLength, true);
+  new Int16Array(buf, 44).set(pcm);
+
+  const blob = new Blob([buf], { type: 'audio/wav' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `${sfx.id.toLowerCase()}_16k_v1_1.wav`;
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+// 迷你 128×32 OLED 联动渲染（沿用鲨鱼定版 14×16 / 间距 54 / 白框）
+const oled = document.getElementById('oledMini');
+const octx = oled.getContext('2d');
+const fb = new Uint8Array(128 * 32);
+function px(x,y,on=1){ x=Math.round(x); y=Math.round(y); if(x>=0&&x<128&&y>=0&&y<32) fb[y*128+x]=on?1:0; }
+function rect(x,y,w,h,on=1){ for(let dy=0;dy<h;dy++) for(let dx=0;dx<w;dx++) px(x+dx,y+dy,on); }
+function drawMiniFace(now) {
+  fb.fill(0);
+  const lx = 17, rx = 95, y0 = 5, w = 16, h = 22, cx = 64;
+  const active = now < st.playingUntil;
+  const bob = active && (Math.floor(now / 120) % 2 === 0) ? -1 : 0;
+  const f = st.curFace;
+  if (f === 'HAPPY' || f === 'LAUGH' || f === 'PARTY') {
+    const topY = 11 + bob;
+    const t1 = Math.floor((w * 3) / 10);
+    const t2 = Math.floor((w * 6) / 10);
+    for (let i = 0; i < w; i++) {
+      const d2 = Math.abs(2 * i - (w - 1));
+      const dy = d2 <= t1 ? 0 : (d2 <= t2 ? 2 : 4);
+      rect(lx + i, topY + dy, 1, 6, 1);
+      rect(rx + i, topY + dy, 1, 6, 1);
+    }
+    if (active) { rect(cx - 6, 22, 12, 3, 1); rect(7, 7, 3, 3, 1); rect(118, 7, 3, 3, 1); }
+  } else if (f === 'ERROR') {
+    for (let i = 0; i <= 12; i++) {
+      rect(lx + i, 8 + i, 4, 4, 1); rect(lx + 12 - i, 8 + i, 4, 4, 1);
+      rect(rx + i, 8 + i, 4, 4, 1); rect(rx + 12 - i, 8 + i, 4, 4, 1);
+    }
+  } else if (f === 'TEARY') {
+    rect(lx, 9, w, 14, 1); rect(rx, 9, w, 14, 1);
+    for (let r = 0; r < 5; r++) { rect(lx, 9 + r, 5 - r, 1, 0); rect(rx + w - (5 - r), 9 + r, 5 - r, 1, 0); }
+    const d = Math.floor((now / 240) % 5);
+    rect(lx + 2, 23 + d, 3, 3, 1); rect(rx + 9, 23 + ((d + 2) % 5), 3, 3, 1);
+  } else if (f === 'CALM' || f === 'SERIOUS') {
+    rect(lx, 10, w, 12, 1); rect(rx, 10, w, 12, 1);
+    if (f === 'SERIOUS') { rect(lx - 1, 6, w + 2, 2, 1); rect(rx - 1, 6, w + 2, 2, 1); }
+    else rect(cx - 12, 24, 24, 2, 1);
+  } else if (f === 'WINK') {
+    rect(lx, y0 + bob, w, h, 1);
+    for (let i = 0; i <= 5; i++) { rect(rx + i * 2, 15 - i, 2, 2, 1); rect(rx + i * 2, 15 + i, 2, 2, 1); }
+  } else {
+    const eh = f === 'SURPRISE' ? 20 : (f === 'THINK' ? 14 : h);
+    const dx = f === 'THINK' ? (Math.floor(now / 500) % 2 ? 4 : -4) : 0;
+    rect(lx + dx, Math.floor((32 - eh) / 2) + bob, w, eh, 1);
+    rect(rx + dx, Math.floor((32 - eh) / 2) + bob, w, eh, 1);
+    if (f === 'SURPRISE') { rect(lx + 3, 10, 8, 12, 0); rect(rx + 3, 10, 8, 12, 0); }
+    if (active) {
+      const bh = 4 + (Math.floor(now / 90) % 3) * 3;
+      rect(cx - 8, 27 - bh, 3, bh, 1); rect(cx - 2, 27 - (12 - bh), 3, 12 - bh, 1); rect(cx + 4, 27 - bh, 3, bh, 1);
+    }
+  }
+  // v1.1 迷你屏预览同步 v3.1 无白框风格
+
+  octx.fillStyle = '#040507'; octx.fillRect(0, 0, 512, 128);
+  octx.fillStyle = '#f6faff';
+  for (let y = 0; y < 32; y++) for (let x = 0; x < 128; x++) {
+    if (fb[y * 128 + x]) octx.fillRect(x * 4 + 0.5, y * 4 + 0.5, 3, 3);
+  }
+}
+
+function drawWave() {
+  const cv = document.getElementById('waveVis');
+  const ctx = cv.getContext('2d');
+  ctx.fillStyle = '#0b0e14'; ctx.fillRect(0, 0, cv.width, cv.height);
+  ctx.strokeStyle = '#f07b3f'; ctx.lineWidth = 2; ctx.beginPath();
+  if (analyser) {
+    const arr = new Uint8Array(analyser.frequencyBinCount);
+    analyser.getByteTimeDomainData(arr);
+    for (let i = 0; i < arr.length; i++) {
+      const x = (i / (arr.length - 1)) * cv.width;
+      const y = (arr[i] / 255) * cv.height;
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+  } else {
+    ctx.moveTo(0, cv.height / 2); ctx.lineTo(cv.width, cv.height / 2);
+  }
+  ctx.stroke();
+}
+
+function updateUI() {
+  const wNames = { hybrid: '混合芯片音 (推荐)', square: '经典方波 (红白机)', triangle: '柔和三角波 (软萌)' };
+  document.getElementById('valWave').textContent = wNames[st.wave];
+  document.getElementById('valPitch').textContent = `${st.pitch > 0 ? '+' : ''}${st.pitch} 半音`;
+  document.getElementById('valTempo').textContent = `${st.tempo.toFixed(2)}×`;
+  document.getElementById('valGain').textContent = `${Math.round(st.gain * 100)}%`;
+  document.getElementById('hdrStat').textContent =
+    `音色：${wNames[st.wave]} · 移调 ${st.pitch > 0 ? '+' : ''}${st.pitch} 半音 · 速度 ${st.tempo.toFixed(2)}×`;
+  ['hybrid','square','triangle'].forEach(k => document.getElementById('w_' + k).classList.toggle('active', st.wave === k));
+
+  const waveEnum = st.wave === 'hybrid' ? 'SFX_WAVE_HYBRID' : (st.wave === 'square' ? 'SFX_WAVE_SQUARE' : 'SFX_WAVE_TRIANGLE');
+  document.getElementById('codeOut').textContent =
+`// 由「小螃蟹 Clawd 8-bit 音效工坊 v1.1」导出
+// 用法：在 #include "crab_sfx.h" 之前定义以下宏（与头文件 #ifndef 机制一致，无重定义冲突）
+#define CRAB_SFX_WAVE       ${waveEnum}
+#define CRAB_SFX_PITCH_SEMI ${st.pitch}
+#define CRAB_SFX_TEMPO      ${st.tempo.toFixed(2)}f
+#define CRAB_SFX_GAIN       ${st.gain.toFixed(2)}f
+#include "crab_sfx.h"`;
+}
+
+function setWave(w) { st.wave = w; updateUI(); playCurrent(); }
+function applyVoicePreset(w, p, t) {
+  st.wave = w; st.pitch = p; st.tempo = t;
+  document.getElementById('rngPitch').value = p;
+  document.getElementById('rngTempo').value = t;
+  updateUI(); playCurrent();
+}
+function copyConfig() {
+  navigator.clipboard?.writeText(document.getElementById('codeOut').textContent).then(() => {
+    alert('已复制 S3 音效配置！定版后发给安安或点点即可写入 S3。');
+  }).catch(() => alert('可直接框选下方代码复制。'));
+}
+
+function renderTabs() {
+  const el = document.getElementById('catTabs'); el.innerHTML = '';
+  CATEGORIES.forEach(c => {
+    const b = document.createElement('button');
+    b.textContent = c.label;
+    b.classList.toggle('active', st.cat === c.key);
+    b.onclick = () => { st.cat = c.key; renderTabs(); renderGrid(); };
+    el.appendChild(b);
+  });
+}
+
+function renderGrid() {
+  const el = document.getElementById('sfxGrid'); el.innerHTML = '';
+  SFX_LIST.forEach((s, i) => {
+    if (st.cat !== 'all' && s.cat !== st.cat) return;
+    const b = document.createElement('button');
+    b.className = 'sfx-btn' + (st.curIdx === i ? ' active' : '');
+    b.innerHTML = `<div class="left"><span class="name">${s.cn}</span><span class="tag">${s.tag}</span></div><span class="play-ico">▶ 试听</span>`;
+    b.onclick = () => playSfx(i);
+    el.appendChild(b);
+  });
+}
+
+document.getElementById('rngPitch').oninput = e => { st.pitch = +e.target.value; updateUI(); };
+document.getElementById('rngTempo').oninput = e => { st.tempo = +e.target.value; updateUI(); };
+document.getElementById('rngGain').oninput  = e => { st.gain = +e.target.value / 100; updateUI(); };
+
+function tick(now) {
+  drawMiniFace(now);
+  drawWave();
+  requestAnimationFrame(tick);
+}
+
+renderTabs();
+renderGrid();
+updateUI();
+requestAnimationFrame(tick);
+</script>
+</body>
+</html>
