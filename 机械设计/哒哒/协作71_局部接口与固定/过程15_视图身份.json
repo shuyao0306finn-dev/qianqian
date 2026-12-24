@@ -1,0 +1,24 @@
+{
+  "source_checkpoint": "过程15_边夹让位与壳内柱连通.blend",
+  "source_sha256": "29b312a1ba5b22e9130ba69ddda95e958e7cad581442b01e1906fabcd24b8a55",
+  "images": [
+    {
+      "name": "过程15_下层可拆固定.png",
+      "sha256": "ea7d182ffd2ca134bea052431bb2f3dde6dfed0c84f134455d7e10df0451ca0f"
+    },
+    {
+      "name": "过程15_双板边夹布局.png",
+      "sha256": "5dbb41fa8ca41ad6516fd8a16af3854752c4ddefb7a2e2b70146cdb6e1cbe968"
+    },
+    {
+      "name": "过程15_承托与限位_移去电池示意.png",
+      "sha256": "e15542027319d1ee2a24232b53958c43eaf990b726eefc83e5163bb8401871b2"
+    },
+    {
+      "name": "过程15_整机外观.png",
+      "sha256": "2c92870cfdfb33e17ee56245a9192232fb32919524e1f62cdf7dafb6254006fa"
+    }
+  ],
+  "current_equivalence": "跨日模型身份核对.json",
+  "scope": "Rendered from process15 geometry; battery-out view is illustration, not maintenance proof."
+}
