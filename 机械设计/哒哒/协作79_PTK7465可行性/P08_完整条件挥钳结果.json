@@ -1,0 +1,1837 @@
+{
+  "source_model_sha256": "fdcf47c68912f3b6cc2b22a3df3039383879bf579cd324df8ab32b2a0ae24b1c",
+  "output_model_sha256": "cea8835e0343522164421e0787c55ff0996241232985b3ece6b3d3c7a80d61f3",
+  "scope": "Right-side conditional design axes only; no real horn/shaft closure, no left-side/PTK rear assembly, no loaded/thermal/power/STOP/wiring or gait acceptance.",
+  "cad_fps": 20,
+  "cad_frame_range": [
+    1,
+    181
+  ],
+  "unique_sample_count": 61,
+  "cycles_in_cad": 3,
+  "per_cycle_s": 3,
+  "conditional_hip_mm": [
+    58.39999771118164,
+    -24.44999885559082,
+    67.25
+  ],
+  "conditional_knee_mm": [
+    88.41413879394531,
+    -47.15170669555664,
+    31.62657928466797
+  ],
+  "conditional_knee_axis": [
+    -0.6369248032569885,
+    0.6039302945137024,
+    0.47916069626808167
+  ],
+  "poses": [
+    {
+      "time_s": 0.0,
+      "phase": "lift",
+      "knee_design_deg": 0.0,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 2.9350921977311373e-06,
+      "minimum_original_contact_z_mm": 2.9350921977311373e-06,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 40
+        }
+      }
+    },
+    {
+      "time_s": 0.05,
+      "phase": "lift",
+      "knee_design_deg": 0.35001064540000004,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 0.11154376715421677,
+      "minimum_original_contact_z_mm": 0.11154379695653915,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 0.1,
+      "phase": "lift",
+      "knee_design_deg": 1.3517652512,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 0.434757262468338,
+      "minimum_original_contact_z_mm": 0.43475738167762756,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 40
+        }
+      }
+    },
+    {
+      "time_s": 0.15,
+      "phase": "lift",
+      "knee_design_deg": 2.9328478217999994,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 0.9566473364830017,
+      "minimum_original_contact_z_mm": 0.9566475749015808,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 0.2,
+      "phase": "lift",
+      "knee_design_deg": 5.020842361600001,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 1.6672930717468262,
+      "minimum_original_contact_z_mm": 1.6672935485839844,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 0.25,
+      "phase": "lift",
+      "knee_design_deg": 7.543332874999999,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 2.5571138858795166,
+      "minimum_original_contact_z_mm": 2.557114839553833,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 40
+        }
+      }
+    },
+    {
+      "time_s": 0.3,
+      "phase": "lift",
+      "knee_design_deg": 10.427903366399997,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 3.6145365238189697,
+      "minimum_original_contact_z_mm": 3.614537477493286,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 0.35,
+      "phase": "lift",
+      "knee_design_deg": 13.602137840199996,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 4.8236823081970215,
+      "minimum_original_contact_z_mm": 4.823683261871338,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 0.4,
+      "phase": "lift",
+      "knee_design_deg": 16.993620300800004,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 6.163872241973877,
+      "minimum_original_contact_z_mm": 6.16387414932251,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 37
+        }
+      }
+    },
+    {
+      "time_s": 0.45,
+      "phase": "lift",
+      "knee_design_deg": 20.5299347526,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 7.527265548706055,
+      "minimum_original_contact_z_mm": 7.609954357147217,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 40
+        }
+      }
+    },
+    {
+      "time_s": 0.5,
+      "phase": "lift",
+      "knee_design_deg": 24.1386652,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 8.27674674987793,
+      "minimum_original_contact_z_mm": 9.131199836730957,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 0.55,
+      "phase": "lift",
+      "knee_design_deg": 27.7473956474,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 8.974696159362793,
+      "minimum_original_contact_z_mm": 10.691991806030273,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 36
+        }
+      }
+    },
+    {
+      "time_s": 0.6,
+      "phase": "lift",
+      "knee_design_deg": 31.283710099199993,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 9.60023307800293,
+      "minimum_original_contact_z_mm": 12.252426147460938,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 33
+        }
+      }
+    },
+    {
+      "time_s": 0.65,
+      "phase": "lift",
+      "knee_design_deg": 34.675192559799996,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.131587982177734,
+      "minimum_original_contact_z_mm": 13.773483276367188,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 38
+        }
+      }
+    },
+    {
+      "time_s": 0.7,
+      "phase": "lift",
+      "knee_design_deg": 37.849427033599994,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.509060859680176,
+      "minimum_original_contact_z_mm": 15.2138671875,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 36
+        }
+      }
+    },
+    {
+      "time_s": 0.75,
+      "phase": "lift",
+      "knee_design_deg": 40.733997525,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.57084846496582,
+      "minimum_original_contact_z_mm": 16.531967163085938,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 36
+        }
+      }
+    },
+    {
+      "time_s": 0.8,
+      "phase": "lift",
+      "knee_design_deg": 43.2564880384,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.552200317382812,
+      "minimum_original_contact_z_mm": 17.689861297607422,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 0.85,
+      "phase": "lift",
+      "knee_design_deg": 45.3444825782,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.48953628540039,
+      "minimum_original_contact_z_mm": 18.65035629272461,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 0.9,
+      "phase": "lift",
+      "knee_design_deg": 46.9255651488,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.41714859008789,
+      "minimum_original_contact_z_mm": 19.3780517578125,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 0.95,
+      "phase": "lift",
+      "knee_design_deg": 47.927319754599985,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.360601425170898,
+      "minimum_original_contact_z_mm": 19.83899688720703,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.0,
+      "phase": "lift",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.05,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": -1.5600000000000027,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.1,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": -5.280000000000008,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.15,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": -9.719999999999992,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.2,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": -13.439999999999996,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.25,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": -15.0,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.3,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": -14.159999999999998,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.35,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": -11.879999999999995,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.4,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": -8.520000000000007,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.45,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": -4.440000000000005,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.5,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": 0.0,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.55,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": 4.440000000000005,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.6,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": 8.520000000000003,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.65,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": 11.879999999999992,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.7,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": 14.160000000000007,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.75,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": 15.0,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.8,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": 13.439999999999998,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.85,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": 9.719999999999992,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.9,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": 5.280000000000008,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 1.95,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": 1.5600000000000047,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 2.0,
+      "phase": "swing",
+      "knee_design_deg": 48.2773304,
+      "hip_design_deg": 0.0,
+      "minimum_all_claw_z_mm": 10.338226318359375,
+      "minimum_original_contact_z_mm": 19.999998092651367,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 2.05,
+      "phase": "lower",
+      "knee_design_deg": 47.9273197546,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.360601425170898,
+      "minimum_original_contact_z_mm": 19.83899688720703,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 2.1,
+      "phase": "lower",
+      "knee_design_deg": 46.9255651488,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.41714859008789,
+      "minimum_original_contact_z_mm": 19.3780517578125,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 2.15,
+      "phase": "lower",
+      "knee_design_deg": 45.3444825782,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.48953628540039,
+      "minimum_original_contact_z_mm": 18.65035629272461,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 2.2,
+      "phase": "lower",
+      "knee_design_deg": 43.256488038399986,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.552200317382812,
+      "minimum_original_contact_z_mm": 17.689861297607422,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 2.25,
+      "phase": "lower",
+      "knee_design_deg": 40.733997525,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.57084846496582,
+      "minimum_original_contact_z_mm": 16.531967163085938,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 36
+        }
+      }
+    },
+    {
+      "time_s": 2.3,
+      "phase": "lower",
+      "knee_design_deg": 37.84942703360001,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.509060859680176,
+      "minimum_original_contact_z_mm": 15.2138671875,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 36
+        }
+      }
+    },
+    {
+      "time_s": 2.35,
+      "phase": "lower",
+      "knee_design_deg": 34.67519255979999,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 10.131587982177734,
+      "minimum_original_contact_z_mm": 13.773483276367188,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 38
+        }
+      }
+    },
+    {
+      "time_s": 2.4,
+      "phase": "lower",
+      "knee_design_deg": 31.283710099200004,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 9.60023307800293,
+      "minimum_original_contact_z_mm": 12.252426147460938,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 33
+        }
+      }
+    },
+    {
+      "time_s": 2.45,
+      "phase": "lower",
+      "knee_design_deg": 27.747395647399987,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 8.974696159362793,
+      "minimum_original_contact_z_mm": 10.691991806030273,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 36
+        }
+      }
+    },
+    {
+      "time_s": 2.5,
+      "phase": "lower",
+      "knee_design_deg": 24.1386652,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 8.27674674987793,
+      "minimum_original_contact_z_mm": 9.131199836730957,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 2.55,
+      "phase": "lower",
+      "knee_design_deg": 20.529934752600017,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 7.527265548706055,
+      "minimum_original_contact_z_mm": 7.609954357147217,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 40
+        }
+      }
+    },
+    {
+      "time_s": 2.6,
+      "phase": "lower",
+      "knee_design_deg": 16.993620300799993,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 6.163872241973877,
+      "minimum_original_contact_z_mm": 6.16387414932251,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 37
+        }
+      }
+    },
+    {
+      "time_s": 2.65,
+      "phase": "lower",
+      "knee_design_deg": 13.602137840200006,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 4.8236823081970215,
+      "minimum_original_contact_z_mm": 4.823683261871338,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 2.7,
+      "phase": "lower",
+      "knee_design_deg": 10.427903366399992,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 3.6145365238189697,
+      "minimum_original_contact_z_mm": 3.614537477493286,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 2.75,
+      "phase": "lower",
+      "knee_design_deg": 7.543332874999999,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 2.5571138858795166,
+      "minimum_original_contact_z_mm": 2.557114839553833,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 40
+        }
+      }
+    },
+    {
+      "time_s": 2.8,
+      "phase": "lower",
+      "knee_design_deg": 5.020842361600015,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 1.6672930717468262,
+      "minimum_original_contact_z_mm": 1.6672935485839844,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 2.85,
+      "phase": "lower",
+      "knee_design_deg": 2.932847821799993,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 0.9566473364830017,
+      "minimum_original_contact_z_mm": 0.9566475749015808,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 2.9,
+      "phase": "lower",
+      "knee_design_deg": 1.3517652511999905,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 0.434757262468338,
+      "minimum_original_contact_z_mm": 0.43475738167762756,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 40
+        }
+      }
+    },
+    {
+      "time_s": 2.95,
+      "phase": "lower",
+      "knee_design_deg": 0.35001064539999893,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 0.11154376715421677,
+      "minimum_original_contact_z_mm": 0.11154379695653915,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 39
+        }
+      }
+    },
+    {
+      "time_s": 3.0,
+      "phase": "lower",
+      "knee_design_deg": 0.0,
+      "hip_design_deg": 0,
+      "minimum_all_claw_z_mm": 2.9350921977311373e-06,
+      "minimum_original_contact_z_mm": 2.9350921977311373e-06,
+      "surface_crossing_triangle_pairs": {
+        "PTK79_ClawRootReprofile_SkinCandidate": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 0
+        },
+        "PTK79_BODY_DrawingRebuild_23p9_12_26p6": {
+          "01_LowerBelly_Black": 0,
+          "S71_UpperShell_InternalSeat_CandidateA": 0,
+          "03_Upper_Deck_Tray_Printable": 0,
+          "05c_FrontClaw_Mirrored_Planted": 0,
+          "06a_RearLeg_Right_Teardrop_Orange": 0,
+          "06b_RearLeg_Left_Teardrop_Orange": 0,
+          "A67_P_UpperLink": 40
+        }
+      }
+    }
+  ],
+  "selected_exact_checks": [
+    {
+      "time_s": 0.0,
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 3.3581309872929106
+    },
+    {
+      "time_s": 0.0,
+      "a": "PTK79_ClawRootReprofile_SkinCandidate",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 0.0
+    },
+    {
+      "time_s": 0.5,
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 3.2220697491601586
+    },
+    {
+      "time_s": 0.5,
+      "a": "PTK79_ClawRootReprofile_SkinCandidate",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 0.0
+    },
+    {
+      "time_s": 1.0,
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 3.4387147996790848
+    },
+    {
+      "time_s": 1.0,
+      "a": "PTK79_ClawRootReprofile_SkinCandidate",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 0.0
+    },
+    {
+      "time_s": 1.25,
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 3.4385294106547297
+    },
+    {
+      "time_s": 1.25,
+      "a": "PTK79_ClawRootReprofile_SkinCandidate",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 0.0
+    },
+    {
+      "time_s": 1.5,
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 3.4387147996790848
+    },
+    {
+      "time_s": 1.5,
+      "a": "PTK79_ClawRootReprofile_SkinCandidate",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 0.0
+    },
+    {
+      "time_s": 1.75,
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 3.438600264004261
+    },
+    {
+      "time_s": 1.75,
+      "a": "PTK79_ClawRootReprofile_SkinCandidate",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 0.0
+    },
+    {
+      "time_s": 2.0,
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 3.4387147996790848
+    },
+    {
+      "time_s": 2.0,
+      "a": "PTK79_ClawRootReprofile_SkinCandidate",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "minimum_held_whole_claw_z_mm": 10.338226318359375,
+  "minimum_held_original_contact_z_mm": 19.999998092651367,
+  "peak_ideal_knee_speed_deg_s": 72.4159956,
+  "peak_ideal_knee_acceleration_deg_s2": 289.6639824,
+  "peak_ideal_hip_speed_deg_s": 90,
+  "peak_ideal_hip_acceleration_deg_s2": 1440,
+  "continuous_sweep_verified": false,
+  "left_claw_completed": false,
+  "real_actuation_verified": false,
+  "wiring_checked": false,
+  "full_gait_verified": false,
+  "STOP_verified": false,
+  "sampling_note": "20Hz discrete mesh review, not continuous collision proof; no contact forces or heat in repeated geometry."
+}

@@ -1,0 +1,3988 @@
+{
+  "dimensions": {
+    "thigh_plan_mm": 35.0,
+    "foot_outward_mm": 14.0,
+    "pad_diameter_mm": 14.0
+  },
+  "parts": {
+    "B01_upper_orange": {
+      "count": 1,
+      "source_confidence": "协作62外皮，更新63四口避让",
+      "installation_and_service": "Z44分件，机内搭接与晚定卡扣候选",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        27.028526326262647,
+        51.56211176087028
+      ],
+      "center_XYZ_mm": [
+        0.14697899824035018,
+        11.936374638093248,
+        77.00278222516047
+      ],
+      "bounds_mm": [
+        -77.77839154613027,
+        -42.00000010792624,
+        43.99999989077849,
+        77.7783915461667,
+        65.78257646379224,
+        91.40000010000037
+      ],
+      "solid_mm3": 41582.348194250226,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "B02_belly_black": {
+      "count": 1,
+      "source_confidence": "协作62外皮，更新63四口避让",
+      "installation_and_service": "包覆框架；四根出入口、底部声孔、设备维护口",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        15.260354442914648,
+        29.112060783406402
+      ],
+      "center_XYZ_mm": [
+        -0.16263531587259783,
+        6.063452642647382,
+        34.1979383533819
+      ],
+      "bounds_mm": [
+        -74.99988052081561,
+        -42.0000001,
+        30.699999899999998,
+        74.9998805208206,
+        60.00000008305467,
+        44.0000001
+      ],
+      "solid_mm3": 23477.46837371484,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E01_OLED17009": {
+      "count": 1,
+      "source_confidence": "17009真实厂家Brep、P2/P3R",
+      "installation_and_service": "58mm两座，玻璃不承力",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        8.0,
+        14.0
+      ],
+      "center_XYZ_mm": [
+        0.3864611613998406,
+        -36.69019422933873,
+        61.73325449734675
+      ],
+      "bounds_mm": [
+        -32.616198520000005,
+        -39.40000066,
+        46.01225444999982,
+        32.61619852000018,
+        -31.39857267384,
+        76.78774555000014
+      ],
+      "solid_mm3": 7035.979526476734,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "B03_internal_frame": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "独立耳座落座面，沿侧梁、尾桥和前后横梁传力",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        18.56099810254027,
+        35.408673303307594
+      ],
+      "center_XYZ_mm": [
+        -0.040143802449379574,
+        2.3402828817348484,
+        42.95792750898754
+      ],
+      "bounds_mm": [
+        -50.0000001,
+        -35.0000001,
+        35.0,
+        50.0000001,
+        40.0000001,
+        56.1000001
+      ],
+      "solid_mm3": 28555.3816962158,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "B04_removable_tray": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "两纵梁+四桥梁；两侧均可抓取，拆上壳后整体抬走",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        4.279629899999994,
+        8.164217039999988
+      ],
+      "center_XYZ_mm": [
+        -1.028814197227662,
+        1.0007356646657664,
+        61.70000000000005
+      ],
+      "bounds_mm": [
+        -42.75,
+        -28.0,
+        60.3,
+        42.75,
+        34.0,
+        63.099999999999994
+      ],
+      "solid_mm3": 6584.045999999991,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "B05_battery_forks": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "底梁承接、电池宽面支撑，尾端应力释放，高边不压芯",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.1544,
+        2.2022399999999998
+      ],
+      "center_XYZ_mm": [
+        0.0,
+        3.9999999999999996,
+        38.5
+      ],
+      "bounds_mm": [
+        -25.0,
+        -14.5,
+        37.0,
+        25.0,
+        22.5,
+        40.0
+      ],
+      "solid_mm3": 1776.0,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "B06_battery_band_allowance": {
+      "count": 1,
+      "source_confidence": "已有库存/材料需提提确认",
+      "installation_and_service": "候选复用原绑带或现有料打印卡扣；紧固件可用性未确认",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.8,
+        3.0
+      ],
+      "center_XYZ_mm": [
+        7.474479797607909e-16,
+        4.0000000000000036,
+        62.324999999999996
+      ],
+      "bounds_mm": [
+        -23.0,
+        -15.5,
+        62.0,
+        23.0,
+        23.5,
+        62.65
+      ],
+      "solid_mm3": 304.1999999999993,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E02_battery_2S": {
+      "count": 1,
+      "source_confidence": "亚博当前已购，67×37×22mm及约115g为归档标称",
+      "installation_and_service": "双叉托住宽面，开盖取电池到机外充电",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        105.0,
+        125.0
+      ],
+      "center_XYZ_mm": [
+        3.109715597230166e-17,
+        4.0,
+        50.999999999999986
+      ],
+      "bounds_mm": [
+        -33.5,
+        -14.5,
+        40.0,
+        33.5,
+        22.5,
+        62.0
+      ],
+      "solid_mm3": 54538.000000000015,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E03_S2_PCB": {
+      "count": 1,
+      "source_confidence": "沿现有S2安装包络+照片，精确板外廓未到",
+      "installation_and_service": "边夹支撑，板孔未冻结",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        3.0,
+        6.0
+      ],
+      "center_XYZ_mm": [
+        2.103437250086385e-16,
+        -18.000000000000004,
+        63.94999999999999
+      ],
+      "bounds_mm": [
+        -17.2,
+        -31.2,
+        63.1,
+        17.2,
+        -4.800000000000001,
+        64.8
+      ],
+      "solid_mm3": 1543.871999999996,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E04_S2_headers_components": {
+      "count": 1,
+      "source_confidence": "归档S2板照、8针7线与USB/按键；方向暂定",
+      "installation_and_service": "随板带焊排与USB，开盖向上接近",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        2.0,
+        5.0
+      ],
+      "center_XYZ_mm": [
+        -7.992415185899923e-17,
+        -17.45807094459945,
+        67.85583897967321
+      ],
+      "bounds_mm": [
+        -13.5,
+        -28.0,
+        64.8,
+        13.5,
+        -4.2,
+        72.6
+      ],
+      "solid_mm3": 1505.3999999999992,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E05_S3_PCB": {
+      "count": 1,
+      "source_confidence": "亚博S3/N16R8官方标称包络及既有归档装配",
+      "installation_and_service": "承托台四角，保留麦克风开口方向",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        11.0,
+        20.0
+      ],
+      "center_XYZ_mm": [
+        -2.8422901546630057e-17,
+        26.3,
+        63.949999999999996
+      ],
+      "bounds_mm": [
+        -31.55,
+        12.3,
+        63.1,
+        31.55,
+        40.3,
+        64.8
+      ],
+      "solid_mm3": 3003.559999999992,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E06_S3_connector_and_module": {
+      "count": 1,
+      "source_confidence": "归档S3板照片与右COM/H4标识，接头外廓区间",
+      "installation_and_service": "保留双端USB和随附H4，开盖检查",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        5.0,
+        11.0
+      ],
+      "center_XYZ_mm": [
+        -6.246503127855486,
+        27.64696000562311,
+        68.83117663597379
+      ],
+      "bounds_mm": [
+        -29.0,
+        13.399999999999999,
+        64.8,
+        30.5,
+        39.0,
+        76.8
+      ],
+      "solid_mm3": 4268.099999999999,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E07_speaker": {
+      "count": 1,
+      "source_confidence": "原配标称35×25×6.2及既有H4实播",
+      "installation_and_service": "两侧固定边不压振膜，朝九个底孔",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        6.0,
+        13.0
+      ],
+      "center_XYZ_mm": [
+        -4.820964416204962e-16,
+        -27.1,
+        42.5
+      ],
+      "bounds_mm": [
+        -17.5,
+        -39.6,
+        39.4,
+        17.5,
+        -14.600000000000001,
+        45.6
+      ],
+      "solid_mm3": 5425.000000000002,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E08_NKK_switch_body": {
+      "count": 1,
+      "source_confidence": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "installation_and_service": "25×15.4名义孔卡接；含背部壳，不将开孔当本体",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        6.0,
+        12.0
+      ],
+      "center_XYZ_mm": [
+        -24.0,
+        47.29999999999998,
+        54.0
+      ],
+      "bounds_mm": [
+        -36.3,
+        38.8,
+        46.5,
+        -11.7,
+        55.8,
+        61.5
+      ],
+      "solid_mm3": 6273.0,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E09_NKK_terminal_sleeves": {
+      "count": 1,
+      "source_confidence": "协作52原厂密封JWMW图，端片位置与热缩暂定",
+      "installation_and_service": "端片绝缘，尾线松开后可拔开关",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.25,
+        1.5
+      ],
+      "center_XYZ_mm": [
+        -23.999999999999996,
+        36.89999999999999,
+        52.94999999999999
+      ],
+      "bounds_mm": [
+        -30.6,
+        33.4,
+        49.4,
+        -17.4,
+        40.4,
+        56.5
+      ],
+      "solid_mm3": 188.1600000000003,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E10_fuse_holder": {
+      "count": 1,
+      "source_confidence": "XF-C506-53厂家归档，机械外廓45×22.5×18.5",
+      "installation_and_service": "靠近T端固定，翻盖检修正面",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        5.0,
+        12.0
+      ],
+      "center_XYZ_mm": [
+        15.0,
+        34.0,
+        50.75
+      ],
+      "bounds_mm": [
+        -7.5,
+        22.75,
+        41.5,
+        37.5,
+        45.25,
+        60.0
+      ],
+      "solid_mm3": 18731.25,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E11_MINI297_fuse_in_holder": {
+      "count": 1,
+      "source_confidence": "已购MINI，候选插入位置，余片机外",
+      "installation_and_service": "保险片包在座模型内部，标准查换片通道",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.0,
+        3.0
+      ],
+      "center_XYZ_mm": [
+        15.000000000000002,
+        34.0,
+        53.50000000000001
+      ],
+      "bounds_mm": [
+        9.55,
+        31.95,
+        49.0,
+        20.45,
+        36.05,
+        58.0
+      ],
+      "solid_mm3": 402.2099999999997,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E12_AM1015_mated_battery_half": {
+      "count": 1,
+      "source_confidence": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "installation_and_service": "电池原端位置待物证，端接成品机侧和电池侧各一",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.0,
+        3.8
+      ],
+      "center_XYZ_mm": [
+        -32.0,
+        27.5,
+        48.49999999999999
+      ],
+      "bounds_mm": [
+        -39.0,
+        23.5,
+        45.0,
+        -25.0,
+        31.5,
+        52.0
+      ],
+      "solid_mm3": 784.0000000000002,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E13_AM1015_mated_robot_half": {
+      "count": 1,
+      "source_confidence": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "installation_and_service": "机器侧实配端，插拔方向暂定X，另一端保留机外",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.0,
+        3.8
+      ],
+      "center_XYZ_mm": [
+        -18.0,
+        27.5,
+        48.49999999999999
+      ],
+      "bounds_mm": [
+        -25.0,
+        23.5,
+        45.0,
+        -11.0,
+        31.5,
+        52.0
+      ],
+      "solid_mm3": 784.0000000000002,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E14_battery_DC_tail_socket": {
+      "count": 1,
+      "source_confidence": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "installation_and_service": "成品DC尾端不用作机内充电；取出后可接原充电器",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.8,
+        3.0
+      ],
+      "center_XYZ_mm": [
+        -27.0,
+        34.70000000000001,
+        45.50000000000001
+      ],
+      "bounds_mm": [
+        -33.0,
+        31.700000000000003,
+        42.0,
+        -21.0,
+        37.7,
+        49.0
+      ],
+      "solid_mm3": 503.99999999999994,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E15_distribution_piece": {
+      "count": 1,
+      "source_confidence": "沿牛牛49端接流向，按所需分电局部的候选包络",
+      "installation_and_service": "固定与隔离来自已有材料/尺寸待复核",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.8,
+        6.0
+      ],
+      "center_XYZ_mm": [
+        -4.625929269271491e-17,
+        4.0,
+        65.85
+      ],
+      "bounds_mm": [
+        -9.0,
+        -2.0,
+        63.1,
+        9.0,
+        10.0,
+        68.6
+      ],
+      "solid_mm3": 1187.9999999999986,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E16_DFR0753_motor": {
+      "count": 1,
+      "source_confidence": "DFR0753厂页型号，归档同板号渠道25×20×7.7mm对版候选",
+      "installation_and_service": "绝缘托鞋，散热/端接与模块本体分列",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        5.0,
+        9.0
+      ],
+      "center_XYZ_mm": [
+        -34.0,
+        -5.8,
+        66.59367816091952
+      ],
+      "bounds_mm": [
+        -46.5,
+        -15.8,
+        63.1,
+        -21.5,
+        4.199999999999999,
+        70.8
+      ],
+      "solid_mm3": 2609.9999999999973,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "E16_DFR0753_logic": {
+      "count": 1,
+      "source_confidence": "DFR0753厂页型号，归档同板号渠道25×20×7.7mm对版候选",
+      "installation_and_service": "绝缘托鞋，散热/端接与模块本体分列",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        5.0,
+        9.0
+      ],
+      "center_XYZ_mm": [
+        34.0,
+        -5.8,
+        66.59367816091952
+      ],
+      "bounds_mm": [
+        21.5,
+        -15.8,
+        63.1,
+        46.5,
+        4.199999999999999,
+        70.8
+      ],
+      "solid_mm3": 2609.9999999999973,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "B07_electronics_edge_shoes": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "边缘承托、导向与可拆卡扣候选",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.977599999999999,
+        1.864959999999998
+      ],
+      "center_XYZ_mm": [
+        6.954248052120137e-15,
+        -0.5000000000000013,
+        64.95000000000002
+      ],
+      "bounds_mm": [
+        -51.5,
+        -21.0,
+        62.6,
+        51.5,
+        31.0,
+        67.3
+      ],
+      "solid_mm3": 1503.9999999999984,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "B08_OLED_M2x4_pair": {
+      "count": 2,
+      "source_confidence": "已购M2×4及P2原座",
+      "installation_and_service": "从板背固定，孔攻牙待验",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.15,
+        0.45
+      ],
+      "center_XYZ_mm": [
+        -0.022400000000008406,
+        -35.925106685633,
+        49.64826999999999
+      ],
+      "bounds_mm": [
+        -30.82242,
+        -39.3,
+        47.84827,
+        30.777620000000002,
+        -34.0,
+        51.448269999999994
+      ],
+      "solid_mm3": 53.00495125136696,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "B09_cover_and_tray_posts": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "四隔柱托住可拆架，候选螺丝/卡扣轴向留空；库存与拉拔需核",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.1996973282177825,
+        2.2886533646000773
+      ],
+      "center_XYZ_mm": [
+        -8.315447384459665e-15,
+        2.5000000000000004,
+        49.782215105068786
+      ],
+      "bounds_mm": [
+        -46.9,
+        -19.9,
+        40.0,
+        46.9,
+        24.9,
+        60.0
+      ],
+      "solid_mm3": 1845.6881972581268,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "B10_cover_locator_tabs": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "盖在环腰定位，导向搭接，卡合量待实物",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.45208800000000043,
+        0.8624448000000008
+      ],
+      "center_XYZ_mm": [
+        2.6152941734901293e-15,
+        2.000000000000004,
+        44.499999999999986
+      ],
+      "bounds_mm": [
+        -49.5,
+        -27.3,
+        42.4,
+        49.5,
+        31.3,
+        46.6
+      ],
+      "solid_mm3": 695.5200000000007,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W01_H7_plug_1": {
+      "count": 1,
+      "source_confidence": "现有七只母头，尺寸为待实配工程区间",
+      "installation_and_service": "沿−X套入，PCB孔定位",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.22
+      ],
+      "center_XYZ_mm": [
+        32.70000000000001,
+        -33.6,
+        55.3
+      ],
+      "bounds_mm": [
+        29.200000000000003,
+        -35.050000000000004,
+        54.199999999999996,
+        36.2,
+        -32.15,
+        56.4
+      ],
+      "solid_mm3": 44.66000000000014,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W02_H7_wire_1": {
+      "count": 1,
+      "source_confidence": "原有七线，整束转弯半径和端接方向待核",
+      "installation_and_service": "保留拆屏直拔动作；保持原线序",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.12,
+        0.45
+      ],
+      "center_XYZ_mm": [
+        26.46803409587739,
+        -25.48079628154203,
+        61.285005683517575
+      ],
+      "bounds_mm": [
+        7.763810553695864,
+        -33.9856840634983,
+        54.839999999999996,
+        40.46,
+        -18.595637426423895,
+        69.45155891591845
+      ],
+      "solid_mm3": 30.70320122339376,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W01_H7_plug_2": {
+      "count": 1,
+      "source_confidence": "现有七只母头，尺寸为待实配工程区间",
+      "installation_and_service": "沿−X套入，PCB孔定位",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.22
+      ],
+      "center_XYZ_mm": [
+        32.70000000000001,
+        -33.6,
+        57.75
+      ],
+      "bounds_mm": [
+        29.200000000000003,
+        -35.050000000000004,
+        56.65,
+        36.2,
+        -32.15,
+        58.85
+      ],
+      "solid_mm3": 44.66000000000014,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W02_H7_wire_2": {
+      "count": 1,
+      "source_confidence": "原有七线，整束转弯半径和端接方向待核",
+      "installation_and_service": "保留拆屏直拔动作；保持原线序",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.12,
+        0.45
+      ],
+      "center_XYZ_mm": [
+        26.465501767166312,
+        -25.493208049572527,
+        62.73305167407376
+      ],
+      "bounds_mm": [
+        7.765557873074053,
+        -33.9856840634983,
+        57.29,
+        40.46,
+        -18.595951387658552,
+        69.75274894587109
+      ],
+      "solid_mm3": 30.06059045680716,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W01_H7_plug_3": {
+      "count": 1,
+      "source_confidence": "现有七只母头，尺寸为待实配工程区间",
+      "installation_and_service": "沿−X套入，PCB孔定位",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.22
+      ],
+      "center_XYZ_mm": [
+        32.70000000000001,
+        -33.60000000000001,
+        60.2
+      ],
+      "bounds_mm": [
+        29.200000000000003,
+        -35.050000000000004,
+        59.099999999999994,
+        36.2,
+        -32.15,
+        61.3
+      ],
+      "solid_mm3": 44.66000000000014,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W02_H7_wire_3": {
+      "count": 1,
+      "source_confidence": "原有七线，整束转弯半径和端接方向待核",
+      "installation_and_service": "保留拆屏直拔动作；保持原线序",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.12,
+        0.45
+      ],
+      "center_XYZ_mm": [
+        26.463962006471398,
+        -25.50431705876907,
+        64.18213269494801
+      ],
+      "bounds_mm": [
+        7.7671972587018026,
+        -33.9856840634983,
+        59.739999999999995,
+        40.46,
+        -18.59624405506194,
+        70.05385462493095
+      ],
+      "solid_mm3": 29.515990694381834,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W01_H7_plug_4": {
+      "count": 1,
+      "source_confidence": "现有七只母头，尺寸为待实配工程区间",
+      "installation_and_service": "沿−X套入，PCB孔定位",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.22
+      ],
+      "center_XYZ_mm": [
+        32.7,
+        -33.6,
+        62.64999999999999
+      ],
+      "bounds_mm": [
+        29.200000000000003,
+        -35.050000000000004,
+        61.55,
+        36.2,
+        -32.15,
+        63.75
+      ],
+      "solid_mm3": 44.660000000000146,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W02_H7_wire_4": {
+      "count": 1,
+      "source_confidence": "原有七线，整束转弯半径和端接方向待核",
+      "installation_and_service": "保留拆屏直拔动作；保持原线序",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.12,
+        0.45
+      ],
+      "center_XYZ_mm": [
+        26.46368455794753,
+        -25.513741605533887,
+        65.63211370041552
+      ],
+      "bounds_mm": [
+        7.768722557689682,
+        -33.9856840634983,
+        62.19,
+        40.46,
+        -18.59651469984033,
+        70.35487400149213
+      ],
+      "solid_mm3": 29.08042973018257,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W01_H7_plug_5": {
+      "count": 1,
+      "source_confidence": "现有七只母头，尺寸为待实配工程区间",
+      "installation_and_service": "沿−X套入，PCB孔定位",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.22
+      ],
+      "center_XYZ_mm": [
+        32.699999999999996,
+        -33.6,
+        65.1
+      ],
+      "bounds_mm": [
+        29.200000000000003,
+        -35.050000000000004,
+        63.99999999999999,
+        36.2,
+        -32.15,
+        66.19999999999999
+      ],
+      "solid_mm3": 44.660000000000004,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W02_H7_wire_5": {
+      "count": 1,
+      "source_confidence": "原有七线，整束转弯半径和端接方向待核",
+      "installation_and_service": "保留拆屏直拔动作；保持原线序",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.12,
+        0.45
+      ],
+      "center_XYZ_mm": [
+        26.464911220192796,
+        -25.521115606600073,
+        67.08283397006932
+      ],
+      "bounds_mm": [
+        7.770127860660301,
+        -33.9856840634983,
+        64.64,
+        40.46,
+        -18.596762637510366,
+        70.65580525342277
+      ],
+      "solid_mm3": 28.763904137200285,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W01_H7_plug_6": {
+      "count": 1,
+      "source_confidence": "现有七只母头，尺寸为待实配工程区间",
+      "installation_and_service": "沿−X套入，PCB孔定位",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.22
+      ],
+      "center_XYZ_mm": [
+        32.70000000000001,
+        -33.6,
+        67.55000000000001
+      ],
+      "bounds_mm": [
+        29.200000000000003,
+        -35.050000000000004,
+        66.45,
+        36.2,
+        -32.15,
+        68.65
+      ],
+      "solid_mm3": 44.66000000000014,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W02_H7_wire_6": {
+      "count": 1,
+      "source_confidence": "原有七线，整束转弯半径和端接方向待核",
+      "installation_and_service": "保留拆屏直拔动作；保持原线序",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.12,
+        0.45
+      ],
+      "center_XYZ_mm": [
+        26.467820726692047,
+        -25.5261308894263,
+        68.53411352752758
+      ],
+      "bounds_mm": [
+        7.771407560939087,
+        -33.9856840634983,
+        67.09,
+        40.46,
+        -18.596987232075932,
+        70.95664669679563
+      ],
+      "solid_mm3": 28.574382810411535,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W01_H7_plug_7": {
+      "count": 1,
+      "source_confidence": "现有七只母头，尺寸为待实配工程区间",
+      "installation_and_service": "沿−X套入，PCB孔定位",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.22
+      ],
+      "center_XYZ_mm": [
+        32.70000000000001,
+        -33.6,
+        70.00000000000003
+      ],
+      "bounds_mm": [
+        29.200000000000003,
+        -35.050000000000004,
+        68.9,
+        36.2,
+        -32.15,
+        71.10000000000001
+      ],
+      "solid_mm3": 44.66000000000014,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W02_H7_wire_7": {
+      "count": 1,
+      "source_confidence": "原有七线，整束转弯半径和端接方向待核",
+      "installation_and_service": "保留拆屏直拔动作；保持原线序",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.12,
+        0.45
+      ],
+      "center_XYZ_mm": [
+        26.472496153689786,
+        -25.52857986056535,
+        69.98576289815512
+      ],
+      "bounds_mm": [
+        7.77255641395391,
+        -33.9856840634983,
+        69.24000000000001,
+        40.46,
+        -18.59718789999359,
+        71.25739679410215
+      ],
+      "solid_mm3": 28.516859256645276,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W03_battery_T_lead": {
+      "count": 1,
+      "source_confidence": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "installation_and_service": "机械布线中心径，插头/余长和最小弯曲实物复核",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.45,
+        3.4
+      ],
+      "center_XYZ_mm": [
+        -32.92429428333648,
+        22.40399566707827,
+        47.324402526830966
+      ],
+      "bounds_mm": [
+        -40.45,
+        15.761621468407231,
+        44.569728810443394,
+        -26.55,
+        27.5,
+        49.45
+      ],
+      "solid_mm3": 162.97932017022313,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W04_battery_DC_lead": {
+      "count": 1,
+      "source_confidence": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "installation_and_service": "机械布线中心径，插头/余长和最小弯曲实物复核",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.45,
+        3.4
+      ],
+      "center_XYZ_mm": [
+        -32.27851676267071,
+        25.688473254965277,
+        44.795941395427484
+      ],
+      "bounds_mm": [
+        -35.0,
+        16.2893309454813,
+        43.00506332367382,
+        -26.2893309454813,
+        35.32980195842122,
+        46.0
+      ],
+      "solid_mm3": 76.59185039946203,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W05_T_to_fuse": {
+      "count": 1,
+      "source_confidence": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "installation_and_service": "机械布线中心径，插头/余长和最小弯曲实物复核",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.45,
+        3.4
+      ],
+      "center_XYZ_mm": [
+        1.8817329344241758,
+        27.637415540169943,
+        47.466108631958704
+      ],
+      "bounds_mm": [
+        -11.144599439677373,
+        25.57,
+        45.57,
+        15.210841997301502,
+        30.41751067782191,
+        49.426887917965104
+      ],
+      "solid_mm3": 180.7081027748271,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W06_fuse_to_NKK": {
+      "count": 1,
+      "source_confidence": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "installation_and_service": "机械布线中心径，插头/余长和最小弯曲实物复核",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.45,
+        3.4
+      ],
+      "center_XYZ_mm": [
+        4.169487462506535,
+        41.66037964473827,
+        52.96684175569636
+      ],
+      "bounds_mm": [
+        -24.37314876389987,
+        28.881405537799413,
+        49.82298356988202,
+        23.18,
+        46.18,
+        55.18
+      ],
+      "solid_mm3": 281.4199909419662,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W07_NKK_to_distribution": {
+      "count": 1,
+      "source_confidence": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "installation_and_service": "机械布线中心径，插头/余长和最小弯曲实物复核",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.45,
+        3.4
+      ],
+      "center_XYZ_mm": [
+        -19.009557989481408,
+        18.473364263356796,
+        57.24396262648815
+      ],
+      "bounds_mm": [
+        -30.14,
+        2.9437870287162884,
+        49.913607354778286,
+        0.6066533759768182,
+        40.671477201886304,
+        66.05621297128371
+      ],
+      "solid_mm3": 245.3963119445026,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W08_distribution_to_DFR_M": {
+      "count": 1,
+      "source_confidence": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "installation_and_service": "机械布线中心径，插头/余长和最小弯曲实物复核",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.45,
+        3.4
+      ],
+      "center_XYZ_mm": [
+        -17.18915186425578,
+        3.3494468461265994,
+        65.46830567703668
+      ],
+      "bounds_mm": [
+        -33.6021354615815,
+        -6.860193516544991,
+        63.95,
+        0.35315321684806406,
+        10.05,
+        67.05
+      ],
+      "solid_mm3": 145.31790734091433,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W09_distribution_to_DFR_L": {
+      "count": 1,
+      "source_confidence": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "installation_and_service": "机械布线中心径，插头/余长和最小弯曲实物复核",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.45,
+        3.4
+      ],
+      "center_XYZ_mm": [
+        18.087964046582318,
+        3.3872416310498905,
+        65.33013952656553
+      ],
+      "bounds_mm": [
+        0.6165942097463837,
+        -6.8503794219584115,
+        63.95,
+        34.62071109065693,
+        10.05,
+        67.04730423175224
+      ],
+      "solid_mm3": 144.79319063401167,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W10_logic_spur_S2_S3": {
+      "count": 1,
+      "source_confidence": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "installation_and_service": "机械布线中心径，插头/余长和最小弯曲实物复核",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.45,
+        3.4
+      ],
+      "center_XYZ_mm": [
+        12.014365556688661,
+        4.945570062846504,
+        66.09139552835106
+      ],
+      "bounds_mm": [
+        -0.78,
+        -6.710085852420832,
+        64.22,
+        33.322766296554924,
+        23.0,
+        67.78
+      ],
+      "solid_mm3": 101.52435758149691,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W11_speaker_H4": {
+      "count": 1,
+      "source_confidence": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "installation_and_service": "机械布线中心径，插头/余长和最小弯曲实物复核",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.45,
+        3.4
+      ],
+      "center_XYZ_mm": [
+        19.61500164103395,
+        -9.599664737860552,
+        59.23064737902956
+      ],
+      "bounds_mm": [
+        6.499572100905854,
+        -27.707711921888816,
+        43.388677046541964,
+        25.75,
+        16.18190171877725,
+        66.75
+      ],
+      "solid_mm3": 109.0358580079222,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "W12_signal_UART_route": {
+      "count": 1,
+      "source_confidence": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "installation_and_service": "机械布线中心径，插头/余长和最小弯曲实物复核",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.45,
+        3.4
+      ],
+      "center_XYZ_mm": [
+        8.580491633688425,
+        8.058390070479197,
+        68.2365847277186
+      ],
+      "bounds_mm": [
+        4.42,
+        -10.221085124960121,
+        66.4225494628914,
+        17.384114383548862,
+        24.437957780549517,
+        69.58
+      ],
+      "solid_mm3": 42.83683096871558,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_HIP_01_housing": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "G02穿槽，外壳不靠压紧固定",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        12.1,
+        14.8
+      ],
+      "center_XYZ_mm": [
+        -58.814346380145054,
+        -18.407123079386636,
+        51.12531010974063
+      ],
+      "bounds_mm": [
+        -70.94106430574377,
+        -30.837241337082904,
+        37.75,
+        -47.10732407401442,
+        -5.4587238945990215,
+        67.15
+      ],
+      "solid_mm3": 7410.624962530569,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_KNEE_01_housing": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "G02穿槽，外壳不靠压紧固定",
+      "motion_group": "FL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        12.1,
+        14.8
+      ],
+      "center_XYZ_mm": [
+        -71.13654162383644,
+        -58.8060297279836,
+        42.53345147037737
+      ],
+      "bounds_mm": [
+        -85.61208041425876,
+        -73.0614785620939,
+        30.83999999999999,
+        -57.95139576162313,
+        -42.79684648673661,
+        53.559999999999995
+      ],
+      "solid_mm3": 7410.624962530565,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_HIP_02_split_ears": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "实测2.63厚，螺钉轴向锁止，耳槽内端未实测",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.35,
+        0.85
+      ],
+      "center_XYZ_mm": [
+        -59.02419418987908,
+        -18.14798261584096,
+        56.36499999999999
+      ],
+      "bounds_mm": [
+        -73.72348449938164,
+        -34.38391972972566,
+        55.05,
+        -44.32490388037654,
+        -1.9120455019562606,
+        57.68
+      ],
+      "solid_mm3": 258.1576698812114,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_KNEE_02_split_ears": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "实测2.63厚，螺钉轴向锁止，耳槽内端未实测",
+      "motion_group": "FL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.35,
+        0.85
+      ],
+      "center_XYZ_mm": [
+        -74.43398531455436,
+        -54.73402589048161,
+        42.199999999999974
+      ],
+      "bounds_mm": [
+        -79.76898820523533,
+        -59.4060310978866,
+        26.004999999999995,
+        -69.0989824238734,
+        -50.062020683076646,
+        58.394999999999996
+      ],
+      "solid_mm3": 258.1576698812107,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_HIP_03_output_shaft": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "输出轴样机定位未测，假设长向偏置5.6±1.5、窄向0±0.5",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.28,
+        0.7
+      ],
+      "center_XYZ_mm": [
+        -55.5,
+        -22.500000000000004,
+        67.96974386339383
+      ],
+      "bounds_mm": [
+        -58.0,
+        -25.0,
+        66.5,
+        -53.0,
+        -20.0,
+        69.5
+      ],
+      "solid_mm3": 55.193855932755724,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_KNEE_03_output_shaft": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "输出轴样机定位未测，假设长向偏置5.6±1.5、窄向0±0.5",
+      "motion_group": "FL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.28,
+        0.7
+      ],
+      "center_XYZ_mm": [
+        -81.73708726069854,
+        -45.715446063302565,
+        47.800000000000004
+      ],
+      "bounds_mm": [
+        -84.64297355463641,
+        -48.43095254873982,
+        45.3,
+        -78.86928257420203,
+        -42.95291270911972,
+        50.3
+      ],
+      "solid_mm3": 55.193855932755724,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_HIP_04_G02_mount": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "两独立耳承力面，槽23.12×12.67；圆槽位置取27.5名义候选",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_XYZ_mm": [
+        -59.024194189879104,
+        -18.147982615840977,
+        53.150000000000034
+      ],
+      "bounds_mm": [
+        -79.35608597894235,
+        -39.869434766731274,
+        51.25,
+        -38.692302400815834,
+        3.573469535049348,
+        55.05
+      ],
+      "solid_mm3": 1892.7594799999972,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_KNEE_04_G02_mount": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "两独立耳承力面，槽23.12×12.67；圆槽位置取27.5名义候选",
+      "motion_group": "FL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_XYZ_mm": [
+        -72.4107202573291,
+        -57.23255015656578,
+        42.199999999999996
+      ],
+      "bounds_mm": [
+        -81.57217510525778,
+        -65.15966149159486,
+        22.549999999999997,
+        -63.24926540940049,
+        -49.3054388215367,
+        61.849999999999994
+      ],
+      "solid_mm3": 1892.7594800000038,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_HIP_05_supplied_horn": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "通过共用平座、臂侧防转贴合和原配中心螺钉传力",
+      "motion_group": "FL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.32,
+        0.94
+      ],
+      "center_XYZ_mm": [
+        -58.466897759496135,
+        -24.902546433762005,
+        69.42281525031447
+      ],
+      "bounds_mm": [
+        -70.07761418045921,
+        -35.06718642292219,
+        66.35,
+        -49.1894857817022,
+        -16.2929636809872,
+        71.5
+      ],
+      "solid_mm3": 574.4858582434418,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_KNEE_05_supplied_horn": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "通过共用平座、臂侧防转贴合和原配中心螺钉传力",
+      "motion_group": "FL_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.32,
+        0.94
+      ],
+      "center_XYZ_mm": [
+        -85.61843247363494,
+        -46.9887439370105,
+        47.80000000000001
+      ],
+      "bounds_mm": [
+        -96.74280049906082,
+        -55.733394677116806,
+        42.72,
+        -76.76984793498558,
+        -39.774974177297196,
+        52.879999999999995
+      ],
+      "solid_mm3": 574.485858243442,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_HIP_06_supplied_center_screw": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "可由外侧工具直达；名义头径与长度为占位",
+      "motion_group": "FL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.28
+      ],
+      "center_XYZ_mm": [
+        -55.500000000000014,
+        -22.5,
+        71.67550804638635
+      ],
+      "bounds_mm": [
+        -57.5,
+        -24.5,
+        67.5,
+        -53.5,
+        -20.5,
+        73.1
+      ],
+      "solid_mm3": 22.58277330365258,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_KNEE_06_supplied_center_screw": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "可由外侧工具直达；名义头径与长度为占位",
+      "motion_group": "FL_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.28
+      ],
+      "center_XYZ_mm": [
+        -84.06920022547793,
+        -42.835526394378014,
+        47.8
+      ],
+      "bounds_mm": [
+        -86.51995398168735,
+        -46.50844347557214,
+        45.8,
+        -80.91300861510356,
+        -40.469847443399544,
+        49.8
+      ],
+      "solid_mm3": 22.582773303652615,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_HIP_07_mount_fasteners_pair": {
+      "count": 2,
+      "source_confidence": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "installation_and_service": "随附安装螺钉候选两件，已有实物与夹持长度待确认",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.18,
+        0.68
+      ],
+      "center_XYZ_mm": [
+        -59.024194189879076,
+        -18.14798261584097,
+        56.79980080936326
+      ],
+      "bounds_mm": [
+        -70.02734956681435,
+        -31.183739585874314,
+        51.85,
+        -48.02103881294382,
+        -5.112225645807612,
+        59.0
+      ],
+      "solid_mm3": 77.53805669029455,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_KNEE_07_mount_fasteners_pair": {
+      "count": 2,
+      "source_confidence": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "installation_and_service": "随附安装螺钉候选两件，已有实物与夹持长度待确认",
+      "motion_group": "FL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.18,
+        0.68
+      ],
+      "center_XYZ_mm": [
+        -74.70761432993163,
+        -54.396122197446736,
+        42.19999999999999
+      ],
+      "bounds_mm": [
+        -77.91853755439458,
+        -58.84698748186769,
+        26.099999999999994,
+        -70.84654362596567,
+        -51.20734336307539,
+        58.3
+      ],
+      "solid_mm3": 77.53805669029471,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_HIP_08_servo_exit": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "已保留线根方向候选与固定、插合空间",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.03,
+        0.12
+      ],
+      "center_XYZ_mm": [
+        -70.8013525109112,
+        -7.459873126102711,
+        43.296856096149455
+      ],
+      "bounds_mm": [
+        -75.57782857910155,
+        -11.940744138268332,
+        41.349999999999994,
+        -66.26306724905938,
+        -3.858040622863568,
+        46.64423216236012
+      ],
+      "solid_mm3": 70.86151396050982,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_KNEE_08_servo_exit": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "已保留线根方向候选与固定、插合空间",
+      "motion_group": "FL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.03,
+        0.12
+      ],
+      "center_XYZ_mm": [
+        -68.09554516609691,
+        -66.41681743964675,
+        26.482172994392215
+      ],
+      "bounds_mm": [
+        -71.75500568030456,
+        -67.9623662358908,
+        21.319610196051446,
+        -66.03861409377228,
+        -64.36555919647653,
+        31.5
+      ],
+      "solid_mm3": 70.86151396050987,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_femur_load_beam": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "连续上腿承力肋、髋舵盘槽、膝耳座承托；孔位待实物",
+      "motion_group": "FL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        3.0620105928545587,
+        5.841374054061005
+      ],
+      "center_XYZ_mm": [
+        -70.90132758201133,
+        -36.63975399407409,
+        64.38481987802466
+      ],
+      "bounds_mm": [
+        -88.555740725244,
+        -56.479691279504856,
+        49.999999999999986,
+        -47.002071656796296,
+        -14.120332113122004,
+        79.1
+      ],
+      "solid_mm3": 4710.785527468553,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_shin_load_beam": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "共接口承力芯，原配舵盘臂进防转槽，中心螺钉通道",
+      "motion_group": "FL_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        4.621224803012567,
+        8.815875008823976
+      ],
+      "center_XYZ_mm": [
+        -91.11388729039056,
+        -43.372386030982405,
+        30.22471209211609
+      ],
+      "bounds_mm": [
+        -106.78277614370054,
+        -57.516401732238066,
+        3.2,
+        -77.17519338949303,
+        -30.865330386173227,
+        56.0
+      ],
+      "solid_mm3": 7109.5766200193375,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_heel_rocker": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "隐藏宽底，平面与侧向球冠过渡，足芯机械限位候选",
+      "motion_group": "FL_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.5805706933626191,
+        2.305773717376056
+      ],
+      "center_XYZ_mm": [
+        -93.58015211139158,
+        -53.336699161442034,
+        2.4338928920639757
+      ],
+      "bounds_mm": [
+        -109.12410517895083,
+        -68.88065222900129,
+        -7.105427357601002e-15,
+        -78.03619904383233,
+        -37.792746093882776,
+        4.0
+      ],
+      "solid_mm3": 1859.4949333677873,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_claw_armor": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "空心外甲贴合承力芯，候选两处固定面，打印后局部试扣；甲不作单独承载",
+      "motion_group": "FL_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        4.344404916558426,
+        5.130535330030904
+      ],
+      "center_XYZ_mm": [
+        -104.86306694405717,
+        -57.46295077799597,
+        24.24300324691968
+      ],
+      "bounds_mm": [
+        -128.71320444000955,
+        -75.49970587839394,
+        3.9999998999999966,
+        -81.64227870951993,
+        -34.25831128257398,
+        46.08416132056877
+      ],
+      "solid_mm3": 4137.528491960406,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_servo_main_bundle": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "髋膝两路预弯；分电机内余长和随动另验",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.0,
+        4.3
+      ],
+      "center_XYZ_mm": [
+        -39.3558062352353,
+        -12.214754052200451,
+        51.84872886603966
+      ],
+      "bounds_mm": [
+        -55.5,
+        -24.15,
+        41.35,
+        -23.465683244249497,
+        2.249759046544016,
+        66.23651705148156
+      ],
+      "solid_mm3": 472.74546683162094,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_HIP_01_housing": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "G02穿槽，外壳不靠压紧固定",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        12.1,
+        14.8
+      ],
+      "center_XYZ_mm": [
+        52.18565361985495,
+        -26.59287692061336,
+        51.125310109740646
+      ],
+      "bounds_mm": [
+        40.05893569425624,
+        -39.54127610540098,
+        37.75,
+        63.892675925985586,
+        -14.162758662917096,
+        67.15
+      ],
+      "solid_mm3": 7410.624962530568,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_KNEE_01_housing": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "G02穿槽，外壳不靠压紧固定",
+      "motion_group": "FR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        12.1,
+        14.8
+      ],
+      "center_XYZ_mm": [
+        71.13654162383646,
+        -58.8060297279836,
+        53.0665485296226
+      ],
+      "bounds_mm": [
+        57.95139576162313,
+        -73.0614785620939,
+        42.03999999999999,
+        85.61208041425876,
+        -42.79684648673661,
+        64.75999999999999
+      ],
+      "solid_mm3": 7410.624962530564,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_HIP_02_split_ears": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "实测2.63厚，螺钉轴向锁止，耳槽内端未实测",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.35,
+        0.85
+      ],
+      "center_XYZ_mm": [
+        51.97580581012092,
+        -26.852017384159048,
+        56.36500000000001
+      ],
+      "bounds_mm": [
+        37.27651550061836,
+        -43.08795449804374,
+        55.05,
+        66.67509611962346,
+        -10.616080270274338,
+        57.68
+      ],
+      "solid_mm3": 258.15766988121135,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_KNEE_02_split_ears": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "实测2.63厚，螺钉轴向锁止，耳槽内端未实测",
+      "motion_group": "FR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.35,
+        0.85
+      ],
+      "center_XYZ_mm": [
+        74.43398531455435,
+        -54.73402589048162,
+        53.40000000000001
+      ],
+      "bounds_mm": [
+        69.0989824238734,
+        -59.4060310978866,
+        37.205,
+        79.76898820523533,
+        -50.062020683076646,
+        69.595
+      ],
+      "solid_mm3": 258.15766988121084,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_HIP_03_output_shaft": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "输出轴样机定位未测，假设长向偏置5.6±1.5、窄向0±0.5",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.28,
+        0.7
+      ],
+      "center_XYZ_mm": [
+        55.5,
+        -22.5,
+        67.96974386339382
+      ],
+      "bounds_mm": [
+        53.0,
+        -25.0,
+        66.5,
+        58.0,
+        -20.0,
+        69.5
+      ],
+      "solid_mm3": 55.19385593275573,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_KNEE_03_output_shaft": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "输出轴样机定位未测，假设长向偏置5.6±1.5、窄向0±0.5",
+      "motion_group": "FR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.28,
+        0.7
+      ],
+      "center_XYZ_mm": [
+        81.73708726069854,
+        -45.715446063302565,
+        47.8
+      ],
+      "bounds_mm": [
+        78.86928257420203,
+        -48.43095254873982,
+        45.3,
+        84.64297355463641,
+        -42.95291270911972,
+        50.3
+      ],
+      "solid_mm3": 55.193855932755724,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_HIP_04_G02_mount": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "两独立耳承力面，槽23.12×12.67；圆槽位置取27.5名义候选",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_XYZ_mm": [
+        51.97580581012091,
+        -26.852017384159044,
+        53.15000000000001
+      ],
+      "bounds_mm": [
+        31.643914021057654,
+        -48.573469535049355,
+        51.25,
+        72.30769759918417,
+        -5.130565233268726,
+        55.05
+      ],
+      "solid_mm3": 1892.759479999998,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_KNEE_04_G02_mount": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "两独立耳承力面，槽23.12×12.67；圆槽位置取27.5名义候选",
+      "motion_group": "FR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_XYZ_mm": [
+        72.41072025732907,
+        -57.23255015656576,
+        53.399999999999984
+      ],
+      "bounds_mm": [
+        63.24926540940049,
+        -65.15966149159486,
+        33.75,
+        81.57217510525778,
+        -49.305438821536704,
+        73.05
+      ],
+      "solid_mm3": 1892.759479999999,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_HIP_05_supplied_horn": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "通过共用平座、臂侧防转贴合和原配中心螺钉传力",
+      "motion_group": "FR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.32,
+        0.94
+      ],
+      "center_XYZ_mm": [
+        58.466897759496135,
+        -24.902546433762016,
+        69.42281525031449
+      ],
+      "bounds_mm": [
+        49.1894857817022,
+        -35.06718642292219,
+        66.35,
+        70.07761418045921,
+        -16.2929636809872,
+        71.5
+      ],
+      "solid_mm3": 574.485858243442,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_KNEE_05_supplied_horn": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "通过共用平座、臂侧防转贴合和原配中心螺钉传力",
+      "motion_group": "FR_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.32,
+        0.94
+      ],
+      "center_XYZ_mm": [
+        85.61843247363491,
+        -46.988743937010504,
+        47.79999999999999
+      ],
+      "bounds_mm": [
+        76.76984793498558,
+        -55.733394677116806,
+        42.72,
+        96.74280049906082,
+        -39.774974177297196,
+        52.879999999999995
+      ],
+      "solid_mm3": 574.4858582434421,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_HIP_06_supplied_center_screw": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "可由外侧工具直达；名义头径与长度为占位",
+      "motion_group": "FR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.28
+      ],
+      "center_XYZ_mm": [
+        55.5,
+        -22.5,
+        71.67550804638635
+      ],
+      "bounds_mm": [
+        53.5,
+        -24.5,
+        67.5,
+        57.5,
+        -20.5,
+        73.1
+      ],
+      "solid_mm3": 22.58277330365258,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_KNEE_06_supplied_center_screw": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "可由外侧工具直达；名义头径与长度为占位",
+      "motion_group": "FR_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.28
+      ],
+      "center_XYZ_mm": [
+        84.06920022547793,
+        -42.835526394378014,
+        47.800000000000004
+      ],
+      "bounds_mm": [
+        80.91300861510356,
+        -46.50844347557214,
+        45.8,
+        86.51995398168735,
+        -40.469847443399544,
+        49.8
+      ],
+      "solid_mm3": 22.582773303652615,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_HIP_07_mount_fasteners_pair": {
+      "count": 2,
+      "source_confidence": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "installation_and_service": "随附安装螺钉候选两件，已有实物与夹持长度待确认",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.18,
+        0.68
+      ],
+      "center_XYZ_mm": [
+        51.97580581012092,
+        -26.852017384159033,
+        56.79980080936327
+      ],
+      "bounds_mm": [
+        40.97265043318564,
+        -39.88777435419239,
+        51.85,
+        62.97896118705618,
+        -13.816260414125688,
+        59.0
+      ],
+      "solid_mm3": 77.53805669029458,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_KNEE_07_mount_fasteners_pair": {
+      "count": 2,
+      "source_confidence": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "installation_and_service": "随附安装螺钉候选两件，已有实物与夹持长度待确认",
+      "motion_group": "FR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.18,
+        0.68
+      ],
+      "center_XYZ_mm": [
+        74.70761432993163,
+        -54.39612219744673,
+        53.400000000000006
+      ],
+      "bounds_mm": [
+        70.84654362596567,
+        -58.84698748186769,
+        37.29999999999999,
+        77.91853755439458,
+        -51.20734336307539,
+        69.5
+      ],
+      "solid_mm3": 77.53805669029457,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_HIP_08_servo_exit": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "已保留线根方向候选与固定、插合空间",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.03,
+        0.12
+      ],
+      "center_XYZ_mm": [
+        43.96986605590745,
+        -40.593999454995576,
+        43.29685609614945
+      ],
+      "bounds_mm": [
+        41.170656474150704,
+        -45.66980655200885,
+        41.349999999999994,
+        47.845516596768505,
+        -35.57653742593102,
+        46.64423216236012
+      ],
+      "solid_mm3": 70.86151396050981,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_KNEE_08_servo_exit": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "已保留线根方向候选与固定、插合空间",
+      "motion_group": "FR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.03,
+        0.12
+      ],
+      "center_XYZ_mm": [
+        68.09554516609691,
+        -66.41681743964674,
+        69.11782700560777
+      ],
+      "bounds_mm": [
+        66.03861409377228,
+        -67.9623662358908,
+        64.1,
+        71.75500568030456,
+        -64.36555919647653,
+        74.28038980394854
+      ],
+      "solid_mm3": 70.86151396050988,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_femur_load_beam": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "连续上腿承力肋、髋舵盘槽、膝耳座承托；孔位待实物",
+      "motion_group": "FR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        2.9176946272507567,
+        5.566063596601443
+      ],
+      "center_XYZ_mm": [
+        70.68232471768135,
+        -35.9277161553661,
+        64.8070046540652
+      ],
+      "bounds_mm": [
+        47.002071656796296,
+        -52.1808788789275,
+        49.999999999999986,
+        88.555740725244,
+        -14.120332113122004,
+        79.1
+      ],
+      "solid_mm3": 4488.760965001163,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_shin_load_beam": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "共接口承力芯，原配舵盘臂进防转槽，中心螺钉通道",
+      "motion_group": "FR_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        4.621224803012569,
+        8.815875008823978
+      ],
+      "center_XYZ_mm": [
+        91.11388729039064,
+        -43.37238603098243,
+        30.224712092116118
+      ],
+      "bounds_mm": [
+        77.17519338949303,
+        -57.516401732238066,
+        3.2,
+        106.78277614370054,
+        -30.865330386173227,
+        56.0
+      ],
+      "solid_mm3": 7109.576620019335,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_heel_rocker": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "隐藏宽底，平面与侧向球冠过渡，足芯机械限位候选",
+      "motion_group": "FR_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.5805706933626191,
+        2.305773717376056
+      ],
+      "center_XYZ_mm": [
+        93.58015211139158,
+        -53.33669916144203,
+        2.4338928920639757
+      ],
+      "bounds_mm": [
+        78.03619904383233,
+        -68.88065222900127,
+        -7.105427357601002e-15,
+        109.12410517895084,
+        -37.792746093882776,
+        4.0
+      ],
+      "solid_mm3": 1859.4949333677873,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_claw_armor": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "空心外甲贴合承力芯，候选两处固定面，打印后局部试扣；甲不作单独承载",
+      "motion_group": "FR_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        4.34440491655845,
+        5.130535330030931
+      ],
+      "center_XYZ_mm": [
+        104.86306694405708,
+        -57.46295077799601,
+        24.243003246919724
+      ],
+      "bounds_mm": [
+        81.64227870951993,
+        -75.49970587839394,
+        3.9999998999999966,
+        128.71320444000955,
+        -34.25831128257398,
+        46.08416132056877
+      ],
+      "solid_mm3": 4137.52849196043,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_servo_main_bundle": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "髋膝两路预弯；分电机内余长和随动另验",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.0,
+        4.3
+      ],
+      "center_XYZ_mm": [
+        39.35580623523531,
+        -12.21475405220045,
+        51.84872886603965
+      ],
+      "bounds_mm": [
+        23.465683244249497,
+        -24.15,
+        41.35,
+        55.5,
+        2.249759046544016,
+        66.23651705148156
+      ],
+      "solid_mm3": 472.7454668316209,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_HIP_01_housing": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "G02穿槽，外壳不靠压紧固定",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        12.1,
+        14.8
+      ],
+      "center_XYZ_mm": [
+        52.185653619854946,
+        26.592876920613357,
+        51.125310109740624
+      ],
+      "bounds_mm": [
+        40.058935694256235,
+        14.162758662917096,
+        37.75,
+        63.89267592598558,
+        39.54127610540098,
+        67.15
+      ],
+      "solid_mm3": 7410.624962530569,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_KNEE_01_housing": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "G02穿槽，外壳不靠压紧固定",
+      "motion_group": "RR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        12.1,
+        14.8
+      ],
+      "center_XYZ_mm": [
+        71.13654162383644,
+        58.8060297279836,
+        42.53345147037737
+      ],
+      "bounds_mm": [
+        57.95139576162313,
+        42.79684648673661,
+        30.83999999999999,
+        85.61208041425876,
+        73.0614785620939,
+        53.559999999999995
+      ],
+      "solid_mm3": 7410.624962530565,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_HIP_02_split_ears": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "实测2.63厚，螺钉轴向锁止，耳槽内端未实测",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.35,
+        0.85
+      ],
+      "center_XYZ_mm": [
+        51.9758058101209,
+        26.852017384159037,
+        56.36499999999999
+      ],
+      "bounds_mm": [
+        37.27651550061836,
+        10.616080270274335,
+        55.05,
+        66.67509611962346,
+        43.08795449804374,
+        57.68
+      ],
+      "solid_mm3": 258.15766988121146,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_KNEE_02_split_ears": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "实测2.63厚，螺钉轴向锁止，耳槽内端未实测",
+      "motion_group": "RR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.35,
+        0.85
+      ],
+      "center_XYZ_mm": [
+        74.43398531455436,
+        54.73402589048161,
+        42.199999999999974
+      ],
+      "bounds_mm": [
+        69.0989824238734,
+        50.062020683076646,
+        26.004999999999995,
+        79.76898820523533,
+        59.4060310978866,
+        58.394999999999996
+      ],
+      "solid_mm3": 258.1576698812107,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_HIP_03_output_shaft": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "输出轴样机定位未测，假设长向偏置5.6±1.5、窄向0±0.5",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.28,
+        0.7
+      ],
+      "center_XYZ_mm": [
+        55.50000000000001,
+        22.5,
+        67.96974386339383
+      ],
+      "bounds_mm": [
+        53.0,
+        20.0,
+        66.5,
+        58.0,
+        25.0,
+        69.5
+      ],
+      "solid_mm3": 55.193855932755724,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_KNEE_03_output_shaft": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "输出轴样机定位未测，假设长向偏置5.6±1.5、窄向0±0.5",
+      "motion_group": "RR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.28,
+        0.7
+      ],
+      "center_XYZ_mm": [
+        81.73708726069854,
+        45.715446063302565,
+        47.800000000000004
+      ],
+      "bounds_mm": [
+        78.86928257420203,
+        42.95291270911972,
+        45.3,
+        84.64297355463641,
+        48.43095254873982,
+        50.3
+      ],
+      "solid_mm3": 55.193855932755724,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_HIP_04_G02_mount": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "两独立耳承力面，槽23.12×12.67；圆槽位置取27.5名义候选",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_XYZ_mm": [
+        51.9758058101209,
+        26.852017384159033,
+        53.149999999999984
+      ],
+      "bounds_mm": [
+        31.643914021057654,
+        5.130565233268726,
+        51.25,
+        72.30769759918417,
+        48.573469535049355,
+        55.05
+      ],
+      "solid_mm3": 1892.7594799999981,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_KNEE_04_G02_mount": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "两独立耳承力面，槽23.12×12.67；圆槽位置取27.5名义候选",
+      "motion_group": "RR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_XYZ_mm": [
+        72.4107202573291,
+        57.23255015656578,
+        42.199999999999996
+      ],
+      "bounds_mm": [
+        63.24926540940049,
+        49.3054388215367,
+        22.549999999999997,
+        81.57217510525778,
+        65.15966149159486,
+        61.849999999999994
+      ],
+      "solid_mm3": 1892.7594800000038,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_HIP_05_supplied_horn": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "通过共用平座、臂侧防转贴合和原配中心螺钉传力",
+      "motion_group": "RR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.32,
+        0.94
+      ],
+      "center_XYZ_mm": [
+        58.466897759496135,
+        24.902546433762005,
+        69.42281525031447
+      ],
+      "bounds_mm": [
+        49.1894857817022,
+        16.2929636809872,
+        66.35,
+        70.07761418045921,
+        35.06718642292219,
+        71.5
+      ],
+      "solid_mm3": 574.4858582434418,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_KNEE_05_supplied_horn": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "通过共用平座、臂侧防转贴合和原配中心螺钉传力",
+      "motion_group": "RR_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.32,
+        0.94
+      ],
+      "center_XYZ_mm": [
+        85.61843247363494,
+        46.9887439370105,
+        47.80000000000001
+      ],
+      "bounds_mm": [
+        76.76984793498558,
+        39.774974177297196,
+        42.72,
+        96.74280049906082,
+        55.733394677116806,
+        52.879999999999995
+      ],
+      "solid_mm3": 574.485858243442,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_HIP_06_supplied_center_screw": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "可由外侧工具直达；名义头径与长度为占位",
+      "motion_group": "RR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.28
+      ],
+      "center_XYZ_mm": [
+        55.500000000000014,
+        22.5,
+        71.67550804638635
+      ],
+      "bounds_mm": [
+        53.5,
+        20.5,
+        67.5,
+        57.5,
+        24.5,
+        73.1
+      ],
+      "solid_mm3": 22.58277330365258,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_KNEE_06_supplied_center_screw": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "可由外侧工具直达；名义头径与长度为占位",
+      "motion_group": "RR_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.28
+      ],
+      "center_XYZ_mm": [
+        84.06920022547793,
+        42.835526394378014,
+        47.8
+      ],
+      "bounds_mm": [
+        80.91300861510356,
+        40.469847443399544,
+        45.8,
+        86.51995398168735,
+        46.50844347557214,
+        49.8
+      ],
+      "solid_mm3": 22.582773303652615,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_HIP_07_mount_fasteners_pair": {
+      "count": 2,
+      "source_confidence": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "installation_and_service": "随附安装螺钉候选两件，已有实物与夹持长度待确认",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.18,
+        0.68
+      ],
+      "center_XYZ_mm": [
+        51.9758058101209,
+        26.852017384159037,
+        56.799800809363255
+      ],
+      "bounds_mm": [
+        40.97265043318564,
+        13.816260414125688,
+        51.85,
+        62.97896118705618,
+        39.887774354192395,
+        59.0
+      ],
+      "solid_mm3": 77.53805669029461,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_KNEE_07_mount_fasteners_pair": {
+      "count": 2,
+      "source_confidence": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "installation_and_service": "随附安装螺钉候选两件，已有实物与夹持长度待确认",
+      "motion_group": "RR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.18,
+        0.68
+      ],
+      "center_XYZ_mm": [
+        74.70761432993163,
+        54.396122197446736,
+        42.19999999999999
+      ],
+      "bounds_mm": [
+        70.84654362596567,
+        51.20734336307539,
+        26.099999999999994,
+        77.91853755439458,
+        58.84698748186769,
+        58.3
+      ],
+      "solid_mm3": 77.53805669029471,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_HIP_08_servo_exit": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "已保留线根方向候选与固定、插合空间",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.03,
+        0.12
+      ],
+      "center_XYZ_mm": [
+        40.19864748908882,
+        37.540126873897286,
+        43.296856096149455
+      ],
+      "bounds_mm": [
+        35.422171420898444,
+        33.05925586173167,
+        41.349999999999994,
+        44.736932750940625,
+        41.14195937713643,
+        46.64423216236012
+      ],
+      "solid_mm3": 70.86151396050981,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_KNEE_08_servo_exit": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "已保留线根方向候选与固定、插合空间",
+      "motion_group": "RR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.03,
+        0.12
+      ],
+      "center_XYZ_mm": [
+        68.09554516609691,
+        66.41681743964675,
+        26.482172994392215
+      ],
+      "bounds_mm": [
+        66.03861409377228,
+        64.36555919647653,
+        21.319610196051446,
+        71.75500568030456,
+        67.9623662358908,
+        31.5
+      ],
+      "solid_mm3": 70.86151396050987,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_femur_load_beam": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "连续上腿承力肋、髋舵盘槽、膝耳座承托；孔位待实物",
+      "motion_group": "RR_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        3.0620105928545587,
+        5.841374054061005
+      ],
+      "center_XYZ_mm": [
+        70.90132758201133,
+        36.63975399407409,
+        64.38481987802466
+      ],
+      "bounds_mm": [
+        47.002071656796296,
+        14.120332113122004,
+        49.999999999999986,
+        88.555740725244,
+        56.479691279504856,
+        79.1
+      ],
+      "solid_mm3": 4710.785527468553,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_shin_load_beam": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "共接口承力芯，原配舵盘臂进防转槽，中心螺钉通道",
+      "motion_group": "RR_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        4.621224803012567,
+        8.815875008823976
+      ],
+      "center_XYZ_mm": [
+        91.11388729039056,
+        43.372386030982405,
+        30.22471209211609
+      ],
+      "bounds_mm": [
+        77.17519338949303,
+        30.865330386173227,
+        3.2,
+        106.78277614370054,
+        57.516401732238066,
+        56.0
+      ],
+      "solid_mm3": 7109.5766200193375,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_heel_rocker": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "隐藏宽底，平面与侧向球冠过渡，足芯机械限位候选",
+      "motion_group": "RR_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.5805706933626191,
+        2.305773717376056
+      ],
+      "center_XYZ_mm": [
+        93.58015211139158,
+        53.336699161442034,
+        2.4338928920639757
+      ],
+      "bounds_mm": [
+        78.03619904383233,
+        37.792746093882776,
+        -7.105427357601002e-15,
+        109.12410517895083,
+        68.88065222900129,
+        4.0
+      ],
+      "solid_mm3": 1859.4949333677873,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_standard_armor": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "空心外甲贴合承力芯，候选两处固定面，打印后局部试扣；甲不作单独承载",
+      "motion_group": "RR_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.137803783608707,
+        1.34369208730933
+      ],
+      "center_XYZ_mm": [
+        93.39875022266398,
+        48.3168448001356,
+        25.093909078733326
+      ],
+      "bounds_mm": [
+        82.51378446537674,
+        35.01754919990836,
+        3.9999998999999984,
+        105.34972235475013,
+        56.52682465450904,
+        43.51355137996853
+      ],
+      "solid_mm3": 1083.6226510559175,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_servo_main_bundle": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "髋膝两路预弯；分电机内余长和随动另验",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.0,
+        4.3
+      ],
+      "center_XYZ_mm": [
+        39.621785053909655,
+        12.640673895694114,
+        51.65464211811329
+      ],
+      "bounds_mm": [
+        23.49055704498045,
+        -0.37219077897260555,
+        41.35,
+        55.5,
+        24.15,
+        66.13299357087514
+      ],
+      "solid_mm3": 462.3723839694589,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_HIP_01_housing": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "G02穿槽，外壳不靠压紧固定",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        12.1,
+        14.8
+      ],
+      "center_XYZ_mm": [
+        -58.814346380145054,
+        18.407123079386643,
+        51.125310109740646
+      ],
+      "bounds_mm": [
+        -70.94106430574377,
+        5.45872389459902,
+        37.75,
+        -47.107324074014414,
+        30.837241337082908,
+        67.15
+      ],
+      "solid_mm3": 7410.624962530571,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_KNEE_01_housing": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "G02穿槽，外壳不靠压紧固定",
+      "motion_group": "RL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        12.1,
+        14.8
+      ],
+      "center_XYZ_mm": [
+        -71.13654162383646,
+        58.8060297279836,
+        53.0665485296226
+      ],
+      "bounds_mm": [
+        -85.61208041425876,
+        42.79684648673661,
+        42.03999999999999,
+        -57.95139576162313,
+        73.0614785620939,
+        64.75999999999999
+      ],
+      "solid_mm3": 7410.624962530564,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_HIP_02_split_ears": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "实测2.63厚，螺钉轴向锁止，耳槽内端未实测",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.35,
+        0.85
+      ],
+      "center_XYZ_mm": [
+        -59.024194189879076,
+        18.147982615840956,
+        56.36499999999999
+      ],
+      "bounds_mm": [
+        -73.72348449938164,
+        1.9120455019562606,
+        55.05,
+        -44.32490388037653,
+        34.38391972972566,
+        57.68
+      ],
+      "solid_mm3": 258.1576698812114,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_KNEE_02_split_ears": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "实测2.63厚，螺钉轴向锁止，耳槽内端未实测",
+      "motion_group": "RL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.35,
+        0.85
+      ],
+      "center_XYZ_mm": [
+        -74.43398531455435,
+        54.73402589048162,
+        53.40000000000001
+      ],
+      "bounds_mm": [
+        -79.76898820523533,
+        50.062020683076646,
+        37.205,
+        -69.0989824238734,
+        59.4060310978866,
+        69.595
+      ],
+      "solid_mm3": 258.15766988121084,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_HIP_03_output_shaft": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "输出轴样机定位未测，假设长向偏置5.6±1.5、窄向0±0.5",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.28,
+        0.7
+      ],
+      "center_XYZ_mm": [
+        -55.500000000000014,
+        22.5,
+        67.9697438633938
+      ],
+      "bounds_mm": [
+        -58.0,
+        20.0,
+        66.5,
+        -53.0,
+        25.0,
+        69.5
+      ],
+      "solid_mm3": 55.19385593275575,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_KNEE_03_output_shaft": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "输出轴样机定位未测，假设长向偏置5.6±1.5、窄向0±0.5",
+      "motion_group": "RL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.28,
+        0.7
+      ],
+      "center_XYZ_mm": [
+        -81.73708726069854,
+        45.715446063302565,
+        47.8
+      ],
+      "bounds_mm": [
+        -84.64297355463641,
+        42.95291270911972,
+        45.3,
+        -78.86928257420203,
+        48.43095254873982,
+        50.3
+      ],
+      "solid_mm3": 55.193855932755724,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_HIP_04_G02_mount": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "两独立耳承力面，槽23.12×12.67；圆槽位置取27.5名义候选",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_XYZ_mm": [
+        -59.02419418987908,
+        18.147982615840974,
+        53.15
+      ],
+      "bounds_mm": [
+        -79.35608597894235,
+        -3.5734695350493535,
+        51.25,
+        -38.692302400815834,
+        39.869434766731274,
+        55.05
+      ],
+      "solid_mm3": 1892.7594799999974,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_KNEE_04_G02_mount": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "两独立耳承力面，槽23.12×12.67；圆槽位置取27.5名义候选",
+      "motion_group": "RL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_XYZ_mm": [
+        -72.41072025732907,
+        57.23255015656576,
+        53.399999999999984
+      ],
+      "bounds_mm": [
+        -81.57217510525778,
+        49.305438821536704,
+        33.75,
+        -63.24926540940049,
+        65.15966149159486,
+        73.05
+      ],
+      "solid_mm3": 1892.759479999999,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_HIP_05_supplied_horn": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "通过共用平座、臂侧防转贴合和原配中心螺钉传力",
+      "motion_group": "RL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.32,
+        0.94
+      ],
+      "center_XYZ_mm": [
+        -58.466897759496135,
+        24.902546433762016,
+        69.42281525031449
+      ],
+      "bounds_mm": [
+        -70.07761418045921,
+        16.2929636809872,
+        66.35,
+        -49.1894857817022,
+        35.06718642292219,
+        71.5
+      ],
+      "solid_mm3": 574.485858243442,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_KNEE_05_supplied_horn": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "通过共用平座、臂侧防转贴合和原配中心螺钉传力",
+      "motion_group": "RL_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.32,
+        0.94
+      ],
+      "center_XYZ_mm": [
+        -85.61843247363491,
+        46.988743937010504,
+        47.79999999999999
+      ],
+      "bounds_mm": [
+        -96.74280049906082,
+        39.774974177297196,
+        42.72,
+        -76.76984793498558,
+        55.733394677116806,
+        52.879999999999995
+      ],
+      "solid_mm3": 574.4858582434421,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_HIP_06_supplied_center_screw": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "可由外侧工具直达；名义头径与长度为占位",
+      "motion_group": "RL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.28
+      ],
+      "center_XYZ_mm": [
+        -55.5,
+        22.5,
+        71.67550804638635
+      ],
+      "bounds_mm": [
+        -57.5,
+        20.5,
+        67.5,
+        -53.5,
+        24.5,
+        73.1
+      ],
+      "solid_mm3": 22.58277330365258,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_KNEE_06_supplied_center_screw": {
+      "count": 1,
+      "source_confidence": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "installation_and_service": "可由外侧工具直达；名义头径与长度为占位",
+      "motion_group": "RL_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.08,
+        0.28
+      ],
+      "center_XYZ_mm": [
+        -84.06920022547793,
+        42.835526394378014,
+        47.800000000000004
+      ],
+      "bounds_mm": [
+        -86.51995398168735,
+        40.469847443399544,
+        45.8,
+        -80.91300861510356,
+        46.50844347557214,
+        49.8
+      ],
+      "solid_mm3": 22.582773303652615,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_HIP_07_mount_fasteners_pair": {
+      "count": 2,
+      "source_confidence": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "installation_and_service": "随附安装螺钉候选两件，已有实物与夹持长度待确认",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.18,
+        0.68
+      ],
+      "center_XYZ_mm": [
+        -59.024194189879104,
+        18.14798261584097,
+        56.799800809363276
+      ],
+      "bounds_mm": [
+        -70.02734956681435,
+        5.112225645807614,
+        51.85,
+        -48.02103881294382,
+        31.183739585874314,
+        59.0
+      ],
+      "solid_mm3": 77.53805669029458,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_KNEE_07_mount_fasteners_pair": {
+      "count": 2,
+      "source_confidence": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "installation_and_service": "随附安装螺钉候选两件，已有实物与夹持长度待确认",
+      "motion_group": "RL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.18,
+        0.68
+      ],
+      "center_XYZ_mm": [
+        -74.70761432993163,
+        54.39612219744673,
+        53.400000000000006
+      ],
+      "bounds_mm": [
+        -77.91853755439458,
+        51.20734336307539,
+        37.29999999999999,
+        -70.84654362596567,
+        58.84698748186769,
+        69.5
+      ],
+      "solid_mm3": 77.53805669029457,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_HIP_08_servo_exit": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "已保留线根方向候选与固定、插合空间",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.03,
+        0.12
+      ],
+      "center_XYZ_mm": [
+        -67.03013394409257,
+        4.406000545004429,
+        43.29685609614945
+      ],
+      "bounds_mm": [
+        -69.8293435258493,
+        -0.6698065520088465,
+        41.349999999999994,
+        -63.154483403231495,
+        9.423462574068983,
+        46.64423216236012
+      ],
+      "solid_mm3": 70.86151396050985,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_KNEE_08_servo_exit": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "已保留线根方向候选与固定、插合空间",
+      "motion_group": "RL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        0.03,
+        0.12
+      ],
+      "center_XYZ_mm": [
+        -68.09554516609691,
+        66.41681743964674,
+        69.11782700560777
+      ],
+      "bounds_mm": [
+        -71.75500568030456,
+        64.36555919647653,
+        64.1,
+        -66.03861409377228,
+        67.9623662358908,
+        74.28038980394854
+      ],
+      "solid_mm3": 70.86151396050988,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_femur_load_beam": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "连续上腿承力肋、髋舵盘槽、膝耳座承托；孔位待实物",
+      "motion_group": "RL_yaw",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        2.9176946272507567,
+        5.566063596601443
+      ],
+      "center_XYZ_mm": [
+        -70.68232471768135,
+        35.9277161553661,
+        64.8070046540652
+      ],
+      "bounds_mm": [
+        -88.555740725244,
+        14.120332113122004,
+        49.999999999999986,
+        -47.002071656796296,
+        52.1808788789275,
+        79.1
+      ],
+      "solid_mm3": 4488.760965001163,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_shin_load_beam": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "共接口承力芯，原配舵盘臂进防转槽，中心螺钉通道",
+      "motion_group": "RL_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        4.621224803012569,
+        8.815875008823978
+      ],
+      "center_XYZ_mm": [
+        -91.11388729039064,
+        43.37238603098243,
+        30.224712092116118
+      ],
+      "bounds_mm": [
+        -106.78277614370054,
+        30.865330386173227,
+        3.2,
+        -77.17519338949303,
+        57.516401732238066,
+        56.0
+      ],
+      "solid_mm3": 7109.576620019335,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_heel_rocker": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "隐藏宽底，平面与侧向球冠过渡，足芯机械限位候选",
+      "motion_group": "RL_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.5805706933626191,
+        2.305773717376056
+      ],
+      "center_XYZ_mm": [
+        -93.58015211139158,
+        53.33669916144203,
+        2.4338928920639757
+      ],
+      "bounds_mm": [
+        -109.12410517895084,
+        37.792746093882776,
+        -7.105427357601002e-15,
+        -78.03619904383233,
+        68.88065222900127,
+        4.0
+      ],
+      "solid_mm3": 1859.4949333677873,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_standard_armor": {
+      "count": 1,
+      "source_confidence": "协作63参数化Brep",
+      "installation_and_service": "空心外甲贴合承力芯，候选两处固定面，打印后局部试扣；甲不作单独承载",
+      "motion_group": "RL_pitch",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.1378037836091655,
+        1.3436920873098717
+      ],
+      "center_XYZ_mm": [
+        -93.39875022266241,
+        48.31684480013272,
+        25.09390907873927
+      ],
+      "bounds_mm": [
+        -105.34972235475013,
+        35.01754919990836,
+        3.9999998999999984,
+        -82.51378446537676,
+        56.52682465450904,
+        43.51355137996853
+      ],
+      "solid_mm3": 1083.6226510563517,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_servo_main_bundle": {
+      "count": 1,
+      "source_confidence": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "installation_and_service": "髋膝两路预弯；分电机内余长和随动另验",
+      "motion_group": "body",
+      "virtual_service_volume": false,
+      "mass_bounds_g": [
+        1.0,
+        4.3
+      ],
+      "center_XYZ_mm": [
+        -39.62178505390965,
+        12.64067389569411,
+        51.65464211811327
+      ],
+      "bounds_mm": [
+        -55.5,
+        -0.37219077897260555,
+        41.35,
+        -23.49055704498045,
+        24.15,
+        66.13299357087514
+      ],
+      "solid_mm3": 462.372383969459,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "S01_H7_straight_unplug": {
+      "count": 1,
+      "source_confidence": "P3R与七线照片",
+      "installation_and_service": "已插母头沿+X直拔",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        40.499999999999986,
+        -32.849999999999994,
+        63.04999999999998
+      ],
+      "bounds_mm": [
+        32.0,
+        -36.0,
+        53.8,
+        49.0,
+        -29.7,
+        72.3
+      ],
+      "solid_mm3": 1981.3500000000004,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "S02_S2_USB_and_buttons": {
+      "count": 1,
+      "source_confidence": "S2原板照片+线材包络",
+      "installation_and_service": "掀上壳后操作",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        2.6764305057927887e-17,
+        -7.9,
+        74.0
+      ],
+      "bounds_mm": [
+        -9.5,
+        -15.9,
+        67.0,
+        9.5,
+        0.09999999999999964,
+        81.0
+      ],
+      "solid_mm3": 4255.999999999999,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "S03_S3_right_USB": {
+      "count": 1,
+      "source_confidence": "归档右COM接口",
+      "installation_and_service": "开盖后操作",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        24.000000000000004,
+        38.0,
+        71.5
+      ],
+      "bounds_mm": [
+        16.0,
+        29.5,
+        65.0,
+        32.0,
+        46.5,
+        78.0
+      ],
+      "solid_mm3": 3535.999999999999,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "S04_microphone_and_air": {
+      "count": 1,
+      "source_confidence": "原配板麦克风、不得覆孔",
+      "installation_and_service": "同牛牛核声路",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        19.0,
+        30.0,
+        73.5
+      ],
+      "bounds_mm": [
+        12.0,
+        24.0,
+        67.0,
+        26.0,
+        36.0,
+        80.0
+      ],
+      "solid_mm3": 2184.0,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "S05_battery_vertical_lift": {
+      "count": 1,
+      "source_confidence": "协作62/63",
+      "installation_and_service": "断电去上壳、托盘与电池接头后直上31mm",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        4.567710026861684e-16,
+        4.0,
+        66.49999999999999
+      ],
+      "bounds_mm": [
+        -33.5,
+        -14.5,
+        40.0,
+        33.5,
+        22.5,
+        93.0
+      ],
+      "solid_mm3": 131387.00000000003,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "S06_switch_finger_access": {
+      "count": 1,
+      "source_confidence": "归档面板名义，戴手套未验",
+      "installation_and_service": "手指从背面拨开关",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        -24.0,
+        63.0,
+        55.00000000000001
+      ],
+      "bounds_mm": [
+        -41.0,
+        56.0,
+        45.0,
+        -7.0,
+        70.0,
+        65.0
+      ],
+      "solid_mm3": 9520.0,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "S07_fuse_extract": {
+      "count": 1,
+      "source_confidence": "协作36保险座图",
+      "installation_and_service": "开盖向上拔片",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        15.000000000000002,
+        34.00000000000001,
+        70.99999999999999
+      ],
+      "bounds_mm": [
+        4.0,
+        27.0,
+        60.0,
+        26.0,
+        41.0,
+        82.0
+      ],
+      "solid_mm3": 6775.999999999999,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "S08_speaker_air": {
+      "count": 1,
+      "source_confidence": "九声孔",
+      "installation_and_service": "下沉音腔，保留振膜/隔腔",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        1.3484851730887925e-17,
+        -26.000000000000004,
+        35.7
+      ],
+      "bounds_mm": [
+        -11.5,
+        -36.5,
+        32.0,
+        11.5,
+        -15.5,
+        39.4
+      ],
+      "solid_mm3": 3574.199999999999,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "S09_DFR0753_motor_heat_and_termination": {
+      "count": 1,
+      "source_confidence": "牛牛49服务区",
+      "installation_and_service": "端接和自然对流预留，非本体",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        -34.000000000000014,
+        -5.8,
+        71.3
+      ],
+      "bounds_mm": [
+        -49.0,
+        -24.8,
+        62.8,
+        -19.0,
+        13.2,
+        79.8
+      ],
+      "solid_mm3": 19380.0,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "S09_DFR0753_logic_heat_and_termination": {
+      "count": 1,
+      "source_confidence": "牛牛49服务区",
+      "installation_and_service": "端接和自然对流预留，非本体",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        34.000000000000014,
+        -5.8,
+        71.3
+      ],
+      "bounds_mm": [
+        19.0,
+        -24.8,
+        62.8,
+        49.0,
+        13.2,
+        79.8
+      ],
+      "solid_mm3": 19380.0,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_root_wire_slack": {
+      "count": 1,
+      "source_confidence": "候选活动区",
+      "installation_and_service": "线根压弯及维护拔插预留",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        -51.0,
+        -19.35,
+        44.5
+      ],
+      "bounds_mm": [
+        -55.0,
+        -24.85,
+        37.0,
+        -47.0,
+        -13.850000000000001,
+        52.0
+      ],
+      "solid_mm3": 1320.0,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FL_KNEE_center_tool": {
+      "count": 1,
+      "source_confidence": "候选原配中心螺钉",
+      "installation_and_service": "无刷机/硬件动作",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        -75.46292415392084,
+        -53.46339224349948,
+        47.8
+      ],
+      "bounds_mm": [
+        -85.0315465353649,
+        -64.28853197340416,
+        44.8,
+        -65.89430177247681,
+        -42.6382525135948,
+        50.8
+      ],
+      "solid_mm3": 650.3096792930871,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_root_wire_slack": {
+      "count": 1,
+      "source_confidence": "候选活动区",
+      "installation_and_service": "线根压弯及维护拔插预留",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        51.0,
+        -19.35,
+        44.5
+      ],
+      "bounds_mm": [
+        47.0,
+        -24.85,
+        37.0,
+        55.0,
+        -13.850000000000001,
+        52.0
+      ],
+      "solid_mm3": 1320.0,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "FR_KNEE_center_tool": {
+      "count": 1,
+      "source_confidence": "候选原配中心螺钉",
+      "installation_and_service": "无刷机/硬件动作",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        89.93729314806711,
+        -35.58903512998915,
+        47.79999999999999
+      ],
+      "bounds_mm": [
+        80.36867076662307,
+        -46.414174859893826,
+        44.8,
+        99.50591552951116,
+        -24.76389540008447,
+        50.8
+      ],
+      "solid_mm3": 650.3096792930871,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_root_wire_slack": {
+      "count": 1,
+      "source_confidence": "候选活动区",
+      "installation_and_service": "线根压弯及维护拔插预留",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        51.0,
+        19.35,
+        44.5
+      ],
+      "bounds_mm": [
+        47.0,
+        13.850000000000001,
+        37.0,
+        55.0,
+        24.85,
+        52.0
+      ],
+      "solid_mm3": 1320.0,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RR_KNEE_center_tool": {
+      "count": 1,
+      "source_confidence": "候选原配中心螺钉",
+      "installation_and_service": "无刷机/硬件动作",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        75.46292415392084,
+        53.46339224349948,
+        47.8
+      ],
+      "bounds_mm": [
+        65.89430177247681,
+        42.6382525135948,
+        44.8,
+        85.0315465353649,
+        64.28853197340416,
+        50.8
+      ],
+      "solid_mm3": 650.3096792930871,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_root_wire_slack": {
+      "count": 1,
+      "source_confidence": "候选活动区",
+      "installation_and_service": "线根压弯及维护拔插预留",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        -51.0,
+        19.35,
+        44.5
+      ],
+      "bounds_mm": [
+        -55.0,
+        13.850000000000001,
+        37.0,
+        -47.0,
+        24.85,
+        52.0
+      ],
+      "solid_mm3": 1320.0,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    },
+    "RL_KNEE_center_tool": {
+      "count": 1,
+      "source_confidence": "候选原配中心螺钉",
+      "installation_and_service": "无刷机/硬件动作",
+      "motion_group": "service",
+      "virtual_service_volume": true,
+      "mass_bounds_g": [
+        0.0,
+        0.0
+      ],
+      "center_XYZ_mm": [
+        -89.93729314806711,
+        35.58903512998915,
+        47.79999999999999
+      ],
+      "bounds_mm": [
+        -99.50591552951116,
+        24.76389540008447,
+        44.8,
+        -80.36867076662307,
+        46.414174859893826,
+        50.8
+      ],
+      "solid_mm3": 650.3096792930871,
+      "reference_axes": "X右 Y后 Z上；±脚轴按机构.py"
+    }
+  },
+  "reference_62_sha256": "5df8921b2bfb91b54d6f182cf214d50d71badcc040e7ee3a1ed1d28ec560943d"
+}

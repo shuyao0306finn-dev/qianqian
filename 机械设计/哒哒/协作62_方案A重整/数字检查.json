@@ -1,0 +1,574 @@
+{
+  "source_SHA256": "b2bed6b08eb91342df6f1e3ad4d6c540d8572a48873ecbf8a223eeb57cd76951",
+  "maximum_Z_mm": 91.4,
+  "waist_Z_mm": 44,
+  "lowest_belly_Z_mm": 30.7,
+  "portals": [
+    "FL",
+    "RL",
+    "FR",
+    "RR"
+  ],
+  "same_coordinate_as_V3": true,
+  "reference_candidate_standing_knee_Z_mm": 47.15,
+  "structural_and_shell_stats": {
+    "upper_orange": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -77.77849,
+        -42.0,
+        44.0,
+        77.77849,
+        65.78258,
+        91.4
+      ],
+      "volume_mm3": 47919.88851
+    },
+    "belly_black": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -75.0,
+        -52.0,
+        30.7,
+        75.0,
+        60.0,
+        44.0
+      ],
+      "volume_mm3": 26342.02688
+    },
+    "internal_chassis": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -64.1,
+        -37.85,
+        35.2,
+        64.1,
+        40.5,
+        55.3
+      ],
+      "volume_mm3": 28513.67321
+    },
+    "removable_tray": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -51.0,
+        -30.5,
+        61.2,
+        51.0,
+        38.5,
+        62.8
+      ],
+      "volume_mm3": 5771.072
+    },
+    "battery_support_forks": {
+      "solid_count": 4,
+      "bounds_mm": [
+        -27.0,
+        -14.5,
+        37.3,
+        27.0,
+        24.5,
+        41.5
+      ],
+      "volume_mm3": 1766.4
+    },
+    "OLED17009": {
+      "solid_count": 162,
+      "bounds_mm": [
+        -32.6162,
+        -39.4,
+        46.01225,
+        32.6162,
+        -31.39857,
+        76.78775
+      ],
+      "volume_mm3": 7035.97953
+    },
+    "S2_service": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -17.2,
+        -31.2,
+        62.8,
+        17.2,
+        -4.8,
+        74.8
+      ],
+      "volume_mm3": 10897.92
+    },
+    "S3_service": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -31.55,
+        12.65,
+        62.8,
+        31.55,
+        40.65,
+        81.4
+      ],
+      "volume_mm3": 32862.48
+    },
+    "speaker": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -17.5,
+        -39.6,
+        39.4,
+        17.5,
+        -14.6,
+        45.6
+      ],
+      "volume_mm3": 5425.0
+    },
+    "battery_67x37x22": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -33.5,
+        -14.5,
+        40.0,
+        33.5,
+        22.5,
+        62.0
+      ],
+      "volume_mm3": 54538.0
+    },
+    "XF_C506_53": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -7.5,
+        22.75,
+        41.5,
+        37.5,
+        45.25,
+        60.0
+      ],
+      "volume_mm3": 18731.25
+    },
+    "JWMW21RA1A": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -36.3,
+        38.8,
+        46.5,
+        -11.7,
+        55.8,
+        61.5
+      ],
+      "volume_mm3": 6273.0
+    },
+    "regulator_L_38x30x17": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -49.0,
+        -25.7,
+        62.8,
+        -19.0,
+        12.3,
+        79.8
+      ],
+      "volume_mm3": 19380.0
+    },
+    "regulator_R_38x30x17": {
+      "solid_count": 1,
+      "bounds_mm": [
+        19.0,
+        -25.7,
+        62.8,
+        49.0,
+        12.3,
+        79.8
+      ],
+      "volume_mm3": 19380.0
+    },
+    "FR_hip_MG90S_envelope": {
+      "solid_count": 1,
+      "bounds_mm": [
+        51.265,
+        -35.545,
+        38.0,
+        63.535,
+        -3.155,
+        69.75
+      ],
+      "volume_mm3": 9163.13907
+    },
+    "FR_knee_MG90S_envelope": {
+      "solid_count": 1,
+      "bounds_mm": [
+        66.50129,
+        -67.48078,
+        24.43,
+        95.0578,
+        -38.92427,
+        53.23
+      ],
+      "volume_mm3": 8110.20968
+    },
+    "FR_thigh_Sesame_reference": {
+      "solid_count": 1,
+      "bounds_mm": [
+        51.05,
+        -48.20446,
+        40.71,
+        97.27233,
+        -11.44331,
+        71.19
+      ],
+      "volume_mm3": 5211.87299
+    },
+    "FR_load_carrier": {
+      "solid_count": 1,
+      "bounds_mm": [
+        89.08274,
+        -49.14197,
+        0.0,
+        109.16458,
+        -29.06013,
+        50.0
+      ],
+      "volume_mm3": 3605.74301
+    },
+    "FR_horn_mount_concept": {
+      "solid_count": 1,
+      "bounds_mm": [
+        87.38569,
+        -46.59638,
+        39.85,
+        99.90148,
+        -34.08059,
+        54.45
+      ],
+      "volume_mm3": 518.98796
+    },
+    "FR_front_claw": {
+      "solid_count": 1,
+      "bounds_mm": [
+        88.23298,
+        -72.59599,
+        -0.0,
+        132.6186,
+        -28.21038,
+        42.48416
+      ],
+      "volume_mm3": 4469.32474
+    },
+    "FL_hip_MG90S_envelope": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -63.535,
+        -35.545,
+        38.0,
+        -51.265,
+        -3.155,
+        69.75
+      ],
+      "volume_mm3": 9163.13907
+    },
+    "FL_knee_MG90S_envelope": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -94.935,
+        -67.60357,
+        24.43,
+        -66.37849,
+        -39.04706,
+        53.23
+      ],
+      "volume_mm3": 8110.20968
+    },
+    "FL_thigh_Sesame_reference": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -97.27233,
+        -48.20446,
+        40.71,
+        -51.05,
+        -11.44331,
+        71.19
+      ],
+      "volume_mm3": 5207.53032
+    },
+    "FL_load_carrier": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -109.04178,
+        -49.26476,
+        0.0,
+        -88.95994,
+        -29.18292,
+        50.0
+      ],
+      "volume_mm3": 3605.74301
+    },
+    "FL_horn_mount_concept": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -99.77868,
+        -46.71917,
+        39.85,
+        -87.26289,
+        -34.20338,
+        54.45
+      ],
+      "volume_mm3": 518.98796
+    },
+    "FL_front_claw": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -132.4958,
+        -72.71878,
+        -0.0,
+        -88.11018,
+        -28.33317,
+        42.48416
+      ],
+      "volume_mm3": 4469.32474
+    },
+    "RR_hip_MG90S_envelope": {
+      "solid_count": 1,
+      "bounds_mm": [
+        51.265,
+        2.555,
+        38.0,
+        63.535,
+        34.945,
+        69.75
+      ],
+      "volume_mm3": 9163.13907
+    },
+    "RR_knee_MG90S_envelope": {
+      "solid_count": 1,
+      "bounds_mm": [
+        66.72322,
+        38.10915,
+        24.43,
+        95.27973,
+        66.66566,
+        53.23
+      ],
+      "volume_mm3": 8110.20968
+    },
+    "RR_thigh_Sesame_reference": {
+      "solid_count": 1,
+      "bounds_mm": [
+        51.05,
+        10.85013,
+        40.71,
+        97.27233,
+        47.61128,
+        71.19
+      ],
+      "volume_mm3": 5209.06356
+    },
+    "RR_load_carrier": {
+      "solid_count": 1,
+      "bounds_mm": [
+        89.30467,
+        28.24501,
+        0.0,
+        109.38651,
+        48.32685,
+        50.0
+      ],
+      "volume_mm3": 3605.74301
+    },
+    "RR_horn_mount_concept": {
+      "solid_count": 1,
+      "bounds_mm": [
+        87.60762,
+        33.26547,
+        39.85,
+        100.12341,
+        45.78126,
+        54.45
+      ],
+      "volume_mm3": 518.98796
+    },
+    "RR_standard_shin": {
+      "solid_count": 1,
+      "bounds_mm": [
+        89.27478,
+        28.21512,
+        -0.0,
+        111.55574,
+        50.49609,
+        39.91563
+      ],
+      "volume_mm3": 1906.7059
+    },
+    "RL_hip_MG90S_envelope": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -63.535,
+        2.555,
+        38.0,
+        -51.265,
+        34.945,
+        69.75
+      ],
+      "volume_mm3": 9163.13907
+    },
+    "RL_knee_MG90S_envelope": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -95.27973,
+        38.10915,
+        24.43,
+        -66.72322,
+        66.66566,
+        53.23
+      ],
+      "volume_mm3": 8110.20968
+    },
+    "RL_thigh_Sesame_reference": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -97.27233,
+        10.85013,
+        40.71,
+        -51.05,
+        47.61128,
+        71.19
+      ],
+      "volume_mm3": 5190.6754
+    },
+    "RL_load_carrier": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -109.38651,
+        28.24501,
+        0.0,
+        -89.30467,
+        48.32685,
+        50.0
+      ],
+      "volume_mm3": 3605.74301
+    },
+    "RL_horn_mount_concept": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -100.12341,
+        33.26547,
+        39.85,
+        -87.60762,
+        45.78126,
+        54.45
+      ],
+      "volume_mm3": 518.98796
+    },
+    "RL_standard_shin": {
+      "solid_count": 1,
+      "bounds_mm": [
+        -111.55574,
+        28.21512,
+        -0.0,
+        -89.27478,
+        50.49609,
+        39.91563
+      ],
+      "volume_mm3": 1906.7059
+    }
+  },
+  "mass": {
+    "claw": {
+      "shell_g_at_1p24gcm3": 5.541962672369018,
+      "carrier_g_at_1p24gcm3": 4.471121336096689,
+      "horn_mount_proxy_g_at_1p24gcm3": 0.6435450763276716,
+      "modeled_plastic_subtotal_g": 10.65662908479338,
+      "shell_center_local_xyz_mm": [
+        19.12855996808215,
+        -2.1560868181668877,
+        20.023369505201703
+      ],
+      "shell_center_to_reference_knee_axis_mm": 33.192708362738884,
+      "nominal_contact_z_mm": -0.0,
+      "shell_solid_count": 1
+    },
+    "standard": {
+      "shell_g_at_1p24gcm3": 2.3643153194319644,
+      "carrier_g_at_1p24gcm3": 4.471121336096689,
+      "horn_mount_proxy_g_at_1p24gcm3": 0.6435450763276716,
+      "modeled_plastic_subtotal_g": 7.478981731856325,
+      "shell_center_local_xyz_mm": [
+        4.3246433700453215,
+        -1.7326299548136264,
+        18.804100275876586
+      ],
+      "shell_center_to_reference_knee_axis_mm": 28.673900527276313,
+      "nominal_contact_z_mm": -0.0,
+      "shell_solid_count": 1
+    }
+  },
+  "external_hardware_contacts": [
+    {
+      "a": "upper_orange",
+      "b": "regulator_L_38x30x17",
+      "overlap_mm3": 0.2585
+    },
+    {
+      "a": "upper_orange",
+      "b": "regulator_R_38x30x17",
+      "overlap_mm3": 0.2585
+    },
+    {
+      "a": "upper_orange",
+      "b": "S3_service",
+      "overlap_mm3": 0.0449
+    }
+  ],
+  "external_chassis_contacts": [],
+  "external_leg_contacts": [],
+  "chassis_hardware_contacts": [],
+  "hardware_overlap": [],
+  "service_overlaps_shell_chassis_and_hardware": [
+    {
+      "a": "s3_USB_cable_entry_basis",
+      "b": "upper_orange",
+      "overlap_mm3": 1239.3515
+    },
+    {
+      "a": "s2_USB_cable_entry_basis",
+      "b": "upper_orange",
+      "overlap_mm3": 671.6
+    },
+    {
+      "a": "switch_wires",
+      "b": "JWMW21RA1A",
+      "overlap_mm3": 467.5
+    },
+    {
+      "a": "H7_connector_test_box",
+      "b": "OLED17009",
+      "overlap_mm3": 156.8762
+    },
+    {
+      "a": "below_speaker_air_route",
+      "b": "belly_black",
+      "overlap_mm3": 61.3634
+    },
+    {
+      "a": "H7_connector_test_box",
+      "b": "internal_chassis",
+      "overlap_mm3": 21.96
+    }
+  ],
+  "role": "Preproduction review only. Servo axes, actual mass, tool access and collision deficiencies are explicit.",
+  "exports": {
+    "assembly": {
+      "components": 38,
+      "SHA256": "5df8921b2bfb91b54d6f182cf214d50d71badcc040e7ee3a1ed1d28ec560943d"
+    },
+    "cross_section_source": {
+      "components": 20,
+      "SHA256": "3441e383bd294fed1a1c8b345709175a37a8f0bbc2f20af88a57878194a5bbe6"
+    },
+    "claw": {
+      "components": 3,
+      "SHA256": "58a9a343a366ddbfed7df3e70532ec221fc5c4d4b49e6a3c03a74a32f97b735f"
+    },
+    "standard": {
+      "components": 3,
+      "SHA256": "731d8b135a43f0ddf1b967fd34bbfd2c8a4fce0aa9ff7d2b09db44cfc1d50231"
+    }
+  }
+}

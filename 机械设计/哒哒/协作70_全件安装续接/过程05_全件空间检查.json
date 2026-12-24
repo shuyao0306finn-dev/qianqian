@@ -1,0 +1,573 @@
+{
+  "sha256": "27728486096baa93017fd2e2731ab5f98f280feda10f75fb976cfa83965c9f7e",
+  "scope": "Saved frame1 solid intersections; estimated envelopes remain estimated; no motion or mounting pass",
+  "parts": {
+    "E10_fuse_holder.002": {
+      "location": [
+        -14.999999,
+        -3.0,
+        -11.749999
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -22.5,
+          19.75,
+          29.75
+        ],
+        [
+          22.5,
+          42.25,
+          48.25
+        ]
+      ]
+    },
+    "E11_MINI297_fuse_in_holder": {
+      "location": [
+        -14.999999,
+        -3.0,
+        -11.749999
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -5.44999885559082,
+          28.950000762939453,
+          37.25
+        ],
+        [
+          5.4500017166137695,
+          33.04999923706055,
+          46.25
+        ]
+      ]
+    },
+    "E12_AM1015_mated_battery_half": {
+      "location": [
+        -16.5,
+        20.999998,
+        -5.5
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        90.000003
+      ],
+      "bounds": [
+        [
+          -48.0,
+          -18.000003814697266,
+          39.5
+        ],
+        [
+          -40.0,
+          -4.000002861022949,
+          46.5
+        ]
+      ]
+    },
+    "E13_AM1015_mated_robot_half": {
+      "location": [
+        -16.5,
+        20.999998,
+        -5.5
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        90.000003
+      ],
+      "bounds": [
+        [
+          -48.0,
+          -4.000003337860107,
+          39.5
+        ],
+        [
+          -40.0,
+          9.99999713897705,
+          46.5
+        ]
+      ]
+    },
+    "E14_battery_DC_tail_socket": {
+      "location": [
+        71.0,
+        -38.699997,
+        -2.5
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          38.0,
+          -6.999996185302734,
+          39.5
+        ],
+        [
+          50.0,
+          -0.9999961853027344,
+          46.5
+        ]
+      ]
+    },
+    "E15_distribution_piece": {
+      "location": [
+        -40.0,
+        -10.999999,
+        -6.3
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -49.0,
+          -12.999999046325684,
+          56.79999923706055
+        ],
+        [
+          -31.0,
+          -0.9999990463256836,
+          62.29999923706055
+        ]
+      ]
+    },
+    "E16_DFR0753_logic": {
+      "location": [
+        2.0,
+        33.799999,
+        -29.599998
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          23.5,
+          18.0,
+          33.5
+        ],
+        [
+          48.5,
+          38.0,
+          41.20000457763672
+        ]
+      ]
+    },
+    "E16_DFR0753_motor": {
+      "location": [
+        -2.0,
+        33.799999,
+        -29.599998
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -48.5,
+          18.0,
+          33.5
+        ],
+        [
+          -23.5,
+          38.0,
+          41.20000457763672
+        ]
+      ]
+    },
+    "E01_OLED17009": {
+      "location": [
+        0.0,
+        -2.05,
+        -3.388268
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -32.6161994934082,
+          -50.25,
+          39.113990783691406
+        ],
+        [
+          32.6161994934082,
+          -42.248573303222656,
+          69.88947296142578
+        ]
+      ]
+    },
+    "E02_battery_2S": {
+      "location": [
+        0.0,
+        -6.5,
+        -11.999999
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -33.5,
+          -21.0,
+          28.0
+        ],
+        [
+          33.5,
+          16.0,
+          50.0
+        ]
+      ]
+    },
+    "E03_S2_PCB": {
+      "location": [
+        28.699999,
+        6.7,
+        -6.3
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          11.499998092651367,
+          -24.5,
+          56.79999923706055
+        ],
+        [
+          45.900001525878906,
+          1.8999996185302734,
+          58.500003814697266
+        ]
+      ]
+    },
+    "E04_S2_headers_components": {
+      "location": [
+        28.699999,
+        6.7,
+        -6.3
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          15.19999885559082,
+          -21.299999237060547,
+          58.500003814697266
+        ],
+        [
+          42.19999694824219,
+          2.5,
+          66.29999542236328
+        ]
+      ]
+    },
+    "E05_S3_PCB": {
+      "location": [
+        0.0,
+        -6.3,
+        -6.3
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -31.549999237060547,
+          6.000000476837158,
+          56.79999923706055
+        ],
+        [
+          31.549999237060547,
+          34.0,
+          58.500003814697266
+        ]
+      ]
+    },
+    "E06_S3_connector_and_module": {
+      "location": [
+        0.0,
+        -6.3,
+        -6.3
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -29.0,
+          7.099999904632568,
+          58.500003814697266
+        ],
+        [
+          30.5,
+          32.70000076293945,
+          70.5
+        ]
+      ]
+    },
+    "E07_speaker": {
+      "location": [
+        0.0,
+        -6.9,
+        -8.5
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -17.5,
+          -46.5,
+          30.900001525878906
+        ],
+        [
+          17.5,
+          -21.5,
+          37.099998474121094
+        ]
+      ]
+    },
+    "E08_NKK_switch_body": {
+      "location": [
+        0.0,
+        -4.8,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -12.299999237060547,
+          41.0,
+          51.599998474121094
+        ],
+        [
+          12.300000190734863,
+          58.0,
+          66.5999984741211
+        ]
+      ]
+    },
+    "E09_NKK_terminal_sleeves": {
+      "location": [
+        0.0,
+        -4.8,
+        0.0
+      ],
+      "rotation_deg": [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      "bounds": [
+        [
+          -6.600000381469727,
+          35.60000228881836,
+          54.5
+        ],
+        [
+          6.600000381469727,
+          42.60000228881836,
+          61.599998474121094
+        ]
+      ]
+    }
+  },
+  "tested_pairs": 323,
+  "aabb_narrow_pairs": [
+    {
+      "a": "E10_fuse_holder.002",
+      "b": "01_LowerBelly_Black",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E10_fuse_holder.002",
+      "b": "02_UpperShell_Orange",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E11_MINI297_fuse_in_holder",
+      "b": "01_LowerBelly_Black",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E12_AM1015_mated_battery_half",
+      "b": "01_LowerBelly_Black",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E13_AM1015_mated_robot_half",
+      "b": "01_LowerBelly_Black",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E14_battery_DC_tail_socket",
+      "b": "01_LowerBelly_Black",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E15_distribution_piece",
+      "b": "02_UpperShell_Orange",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E16_DFR0753_logic",
+      "b": "01_LowerBelly_Black",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E16_DFR0753_motor",
+      "b": "01_LowerBelly_Black",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E01_OLED17009",
+      "b": "01_LowerBelly_Black",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E01_OLED17009",
+      "b": "02_UpperShell_Orange",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E02_battery_2S",
+      "b": "01_LowerBelly_Black",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E02_battery_2S",
+      "b": "02_UpperShell_Orange",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E03_S2_PCB",
+      "b": "02_UpperShell_Orange",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E04_S2_headers_components",
+      "b": "02_UpperShell_Orange",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E05_S3_PCB",
+      "b": "02_UpperShell_Orange",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E06_S3_connector_and_module",
+      "b": "02_UpperShell_Orange",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E07_speaker",
+      "b": "01_LowerBelly_Black",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E08_NKK_switch_body",
+      "b": "01_LowerBelly_Black",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E08_NKK_switch_body",
+      "b": "02_UpperShell_Orange",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E08_NKK_switch_body",
+      "b": "03_Upper_Deck_Tray_Printable",
+      "volume_mm3": 152.94433683742784,
+      "intentional": false
+    },
+    {
+      "a": "E09_NKK_terminal_sleeves",
+      "b": "02_UpperShell_Orange",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E09_NKK_terminal_sleeves",
+      "b": "03_Upper_Deck_Tray_Printable",
+      "volume_mm3": 9.600002288818303,
+      "intentional": false
+    },
+    {
+      "a": "E10_fuse_holder.002",
+      "b": "E11_MINI297_fuse_in_holder",
+      "volume_mm3": 402.2098714256208,
+      "intentional": true
+    },
+    {
+      "a": "E12_AM1015_mated_battery_half",
+      "b": "E13_AM1015_mated_robot_half",
+      "volume_mm3": 0.0,
+      "intentional": false
+    },
+    {
+      "a": "E08_NKK_switch_body",
+      "b": "E09_NKK_terminal_sleeves",
+      "volume_mm3": 43.00804052730628,
+      "intentional": true
+    }
+  ]
+}

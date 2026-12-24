@@ -1,0 +1,157 @@
+{
+  "battery_tests": [
+    {
+      "center_bottom": [
+        0,
+        -11,
+        35.5
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 1337.86959
+      }
+    },
+    {
+      "center_bottom": [
+        0,
+        -11,
+        37
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 446.54281
+      }
+    },
+    {
+      "center_bottom": [
+        0,
+        -11,
+        38
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 177.09018
+      }
+    },
+    {
+      "center_bottom": [
+        0,
+        -8,
+        35.5
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 935.19665
+      }
+    },
+    {
+      "center_bottom": [
+        0,
+        -8,
+        37
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 216.82526
+      }
+    },
+    {
+      "center_bottom": [
+        0,
+        -8,
+        38
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 62.17769
+      }
+    },
+    {
+      "center_bottom": [
+        0,
+        -5,
+        35.5
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 651.42212
+      }
+    },
+    {
+      "center_bottom": [
+        0,
+        -5,
+        37
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 92.80271
+      }
+    },
+    {
+      "center_bottom": [
+        0,
+        -5,
+        38
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 14.88933
+      }
+    },
+    {
+      "center_bottom": [
+        0,
+        -2,
+        35.5
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 504.59052
+      }
+    },
+    {
+      "center_bottom": [
+        0,
+        -2,
+        37
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 36.75516
+      }
+    },
+    {
+      "center_bottom": [
+        0,
+        -2,
+        38
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 1.3423
+      }
+    },
+    {
+      "center_bottom": [
+        0,
+        1,
+        35.5
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 484.97245
+      }
+    },
+    {
+      "center_bottom": [
+        0,
+        1,
+        37
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 29.38002
+      }
+    },
+    {
+      "center_bottom": [
+        0,
+        1,
+        38
+      ],
+      "overlaps_mm3": {
+        "03_screen_shell": 0.31447
+      }
+    }
+  ],
+  "regulator_single_candidates": 4,
+  "pair_configurations": 0,
+  "scope": "Only closed component envelopes against checked CAD in current neutral. Leads, strains, clearances and extraction omitted."
+}

@@ -1,0 +1,55 @@
+{
+  "scope": "12 existing parts, neutral and ±5° hip only, 144 pairs vs 4 clipped fixed solids. SG90-derived references; no knee motion or service wiring. Values over 0.05 mm3 logged.",
+  "hips": [
+    {
+      "leg": "FL",
+      "reference_axis_XY_mm": [
+        -57.4,
+        -24.497
+      ],
+      "reference_solids": [
+        "05_leg_reference_30",
+        "05_leg_reference_31",
+        "07_knee_SG90_REFERENCE_29"
+      ]
+    },
+    {
+      "leg": "FR",
+      "reference_axis_XY_mm": [
+        57.4,
+        -24.497
+      ],
+      "reference_solids": [
+        "05_leg_reference_26",
+        "05_leg_reference_27",
+        "07_knee_SG90_REFERENCE_28"
+      ]
+    },
+    {
+      "leg": "RL",
+      "reference_axis_XY_mm": [
+        -57.4,
+        23.903
+      ],
+      "reference_solids": [
+        "05_leg_reference_8",
+        "05_leg_reference_9",
+        "07_knee_SG90_REFERENCE_10"
+      ]
+    },
+    {
+      "leg": "RR",
+      "reference_axis_XY_mm": [
+        57.4,
+        23.903
+      ],
+      "reference_solids": [
+        "05_leg_reference_12",
+        "05_leg_reference_13",
+        "07_knee_SG90_REFERENCE_14"
+      ]
+    }
+  ],
+  "hits": [],
+  "clip_bbox_violations": []
+}

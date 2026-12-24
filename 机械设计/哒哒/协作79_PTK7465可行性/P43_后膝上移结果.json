@@ -1,0 +1,1236 @@
+{
+  "source_model_sha256": "4fe9ca873d8a5f66763a0bd5c4ac8f0b5a7fa9c1fad138a11c3f2b1cd6100072",
+  "scope": "30 rear+X upper-fixed motor positions,12 exact checks. Static packaging search only; knee axes change and old gait is invalid. Not whole leg or procurement acceptance.",
+  "trials": [
+    {
+      "q_mm": [
+        41.0,
+        29.0,
+        44.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          29.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          44.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 44,
+        "S71_UpperShell_InternalSeat_CandidateA": 0
+      },
+      "rank": 44,
+      "exact_hits": [
+        {
+          "fixed": "01_LowerBelly_Black",
+          "mm3": 57.08456448308107
+        }
+      ]
+    },
+    {
+      "q_mm": [
+        41.0,
+        29.0,
+        46.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          29.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          46.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 79,
+        "S71_UpperShell_InternalSeat_CandidateA": 0
+      },
+      "rank": 79
+    },
+    {
+      "q_mm": [
+        41.0,
+        29.0,
+        48.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          29.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          48.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 74,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 30
+      },
+      "rank": 104
+    },
+    {
+      "q_mm": [
+        41.0,
+        29.0,
+        50.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          29.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          50.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 0,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 53
+      },
+      "rank": 53
+    },
+    {
+      "q_mm": [
+        41.0,
+        29.0,
+        52.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          29.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          52.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 0,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 53
+      },
+      "rank": 53
+    },
+    {
+      "q_mm": [
+        41.0,
+        31.0,
+        44.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          31.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          44.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 26,
+        "S71_UpperShell_InternalSeat_CandidateA": 0
+      },
+      "rank": 26,
+      "exact_hits": [
+        {
+          "fixed": "01_LowerBelly_Black",
+          "mm3": 53.48462597109219
+        }
+      ]
+    },
+    {
+      "q_mm": [
+        41.0,
+        31.0,
+        46.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          31.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          46.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 63,
+        "S71_UpperShell_InternalSeat_CandidateA": 0
+      },
+      "rank": 63
+    },
+    {
+      "q_mm": [
+        41.0,
+        31.0,
+        48.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          31.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          48.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 66,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 30
+      },
+      "rank": 96
+    },
+    {
+      "q_mm": [
+        41.0,
+        31.0,
+        50.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          31.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          50.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 0,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 51
+      },
+      "rank": 51,
+      "exact_hits": [
+        {
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "mm3": 1090.3684327940998
+        }
+      ]
+    },
+    {
+      "q_mm": [
+        41.0,
+        31.0,
+        52.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          31.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          52.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 0,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 51
+      },
+      "rank": 51,
+      "exact_hits": [
+        {
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "mm3": 1159.1214558149493
+        }
+      ]
+    },
+    {
+      "q_mm": [
+        41.0,
+        33.0,
+        44.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          33.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          44.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 26,
+        "S71_UpperShell_InternalSeat_CandidateA": 0
+      },
+      "rank": 26,
+      "exact_hits": [
+        {
+          "fixed": "01_LowerBelly_Black",
+          "mm3": 53.48461425351975
+        }
+      ]
+    },
+    {
+      "q_mm": [
+        41.0,
+        33.0,
+        46.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          33.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          46.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 63,
+        "S71_UpperShell_InternalSeat_CandidateA": 0
+      },
+      "rank": 63
+    },
+    {
+      "q_mm": [
+        41.0,
+        33.0,
+        48.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          33.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          48.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 66,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 28
+      },
+      "rank": 94
+    },
+    {
+      "q_mm": [
+        41.0,
+        33.0,
+        50.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          33.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          50.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 0,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 58
+      },
+      "rank": 58
+    },
+    {
+      "q_mm": [
+        41.0,
+        33.0,
+        52.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          14.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          33.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          52.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 0,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 56
+      },
+      "rank": 56
+    },
+    {
+      "q_mm": [
+        43.0,
+        29.0,
+        44.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          29.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          44.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 52,
+        "S71_UpperShell_InternalSeat_CandidateA": 0
+      },
+      "rank": 52,
+      "exact_hits": [
+        {
+          "fixed": "01_LowerBelly_Black",
+          "mm3": 93.39729737749474
+        }
+      ]
+    },
+    {
+      "q_mm": [
+        43.0,
+        29.0,
+        46.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          29.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          46.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 109,
+        "S71_UpperShell_InternalSeat_CandidateA": 0
+      },
+      "rank": 109
+    },
+    {
+      "q_mm": [
+        43.0,
+        29.0,
+        48.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          29.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          48.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 108,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 30
+      },
+      "rank": 138
+    },
+    {
+      "q_mm": [
+        43.0,
+        29.0,
+        50.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          29.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          50.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 0,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 52
+      },
+      "rank": 52,
+      "exact_hits": [
+        {
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "mm3": 1163.0565561513154
+        }
+      ]
+    },
+    {
+      "q_mm": [
+        43.0,
+        29.0,
+        52.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          29.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          52.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 0,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 51
+      },
+      "rank": 51,
+      "exact_hits": [
+        {
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "mm3": 1241.6588598071987
+        }
+      ]
+    },
+    {
+      "q_mm": [
+        43.0,
+        31.0,
+        44.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          31.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          44.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 34,
+        "S71_UpperShell_InternalSeat_CandidateA": 0
+      },
+      "rank": 34,
+      "exact_hits": [
+        {
+          "fixed": "01_LowerBelly_Black",
+          "mm3": 89.79728555212276
+        }
+      ]
+    },
+    {
+      "q_mm": [
+        43.0,
+        31.0,
+        46.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          31.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          46.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 93,
+        "S71_UpperShell_InternalSeat_CandidateA": 0
+      },
+      "rank": 93
+    },
+    {
+      "q_mm": [
+        43.0,
+        31.0,
+        48.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          31.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          48.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 100,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 30
+      },
+      "rank": 130
+    },
+    {
+      "q_mm": [
+        43.0,
+        31.0,
+        50.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          31.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          50.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 0,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 52
+      },
+      "rank": 52,
+      "exact_hits": [
+        {
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "mm3": 1053.0562558736183
+        }
+      ]
+    },
+    {
+      "q_mm": [
+        43.0,
+        31.0,
+        52.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          31.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          52.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 0,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 51
+      },
+      "rank": 51,
+      "exact_hits": [
+        {
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "mm3": 1119.258800505813
+        }
+      ]
+    },
+    {
+      "q_mm": [
+        43.0,
+        33.0,
+        44.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          33.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          44.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 33,
+        "S71_UpperShell_InternalSeat_CandidateA": 0
+      },
+      "rank": 33,
+      "exact_hits": [
+        {
+          "fixed": "01_LowerBelly_Black",
+          "mm3": 89.79724427639957
+        }
+      ]
+    },
+    {
+      "q_mm": [
+        43.0,
+        33.0,
+        46.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          33.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          46.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 92,
+        "S71_UpperShell_InternalSeat_CandidateA": 0
+      },
+      "rank": 92
+    },
+    {
+      "q_mm": [
+        43.0,
+        33.0,
+        48.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          33.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          48.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 99,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 30
+      },
+      "rank": 129
+    },
+    {
+      "q_mm": [
+        43.0,
+        33.0,
+        50.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          33.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          50.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 0,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 58
+      },
+      "rank": 58
+    },
+    {
+      "q_mm": [
+        43.0,
+        33.0,
+        52.0
+      ],
+      "matrix": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          16.399999618530273
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          33.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          52.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "surface_crossings": {
+        "01_LowerBelly_Black": 0,
+        "S71_UpperShell_InternalSeat_CandidateA": 0,
+        "03_Upper_Deck_Tray_Printable": 57
+      },
+      "rank": 57
+    }
+  ]
+}

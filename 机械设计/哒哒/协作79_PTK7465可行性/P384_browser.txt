@@ -1,0 +1,9 @@
+0pose'+i)}
+expect(match('不要挥手')===-1&&match('停下')===-2,'reject')
+window.requestAnimationFrame=()=>{};
+$('#word').value='你好';$('form').requestSubmit();expect(active.i===0,'hello');tick(active.start+1500);choose(3);expect(next===3,'queue');tick(active.start+10000);expect(active.i===3,'transition');tick(active.start+1300);choose(2);stop();tick(active.start+10000);expect(active===null&&next===null,'stop')
+document.body.innerHTML='<pre>'+JSON.stringify({ok,fail})+'</pre>'}).catch(e=>document.body.innerText='ERROR '+e)
+</script>
+</body></html>
+WaitForGetOffsetInRange.
+[14824:17680:1213/215125.989:ERROR:gpu\ipc\client\command_buffer_proxy_impl.cc:476] GPU state invalid after WaitForGetOffsetInRange.

@@ -1,0 +1,1107 @@
+{
+  "reference": "P316 neutral body frame in mm. Only successive rear placement and single waving. Physical CG uncertainty disk and support margin both consume available radius. No dynamics or ground errors.",
+  "sampled": 148,
+  "neutral_estimate": [
+    -0.41908018944738484,
+    1.8891251205018023,
+    46.07294944104097
+  ],
+  "nominal_reference_radius": 6.617067371946813,
+  "largest_disk": [
+    0.05583390633001412,
+    2.2140694135253467,
+    7.186879722930655
+  ],
+  "0": [
+    [
+      -11.240360983122862,
+      3.9265379741349564
+    ],
+    [
+      0.0558337642947721,
+      -8.443998737602552
+    ],
+    [
+      9.980685815038585,
+      2.424771040700135
+    ],
+    [
+      -1.5703131276601574,
+      14.043202826074413
+    ]
+  ],
+  "3": [
+    [
+      -7.135040866319358,
+      3.87974405330692
+    ],
+    [
+      0.05583382358416369,
+      -3.99502982674602
+    ],
+    [
+      5.837781401162531,
+      2.336818423445729
+    ],
+    [
+      -1.528072822927294,
+      9.74567329981922
+    ]
+  ],
+  "5": [
+    [
+      -4.398160788450355,
+      3.848548106088229
+    ],
+    [
+      0.055833863110424646,
+      -1.0290505528416638
+    ],
+    [
+      3.075845125245163,
+      2.278183345276126
+    ],
+    [
+      -1.499912619772052,
+      6.880653615649092
+    ]
+  ],
+  "samples": [
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.555188622516578,
+      "nominal": 9.555188622516578,
+      "full": -13.76031064758168
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.554772718344125,
+      "nominal": 9.554899839787991,
+      "full": -13.760640776894633
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.552343295253406,
+      "nominal": 9.553212971813346,
+      "full": -13.762569162876165
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.547257819073801,
+      "nominal": 9.549681875506588,
+      "full": -13.766605825329744
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.540279607943006,
+      "nominal": 9.544836560204445,
+      "full": -13.772144870616756
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.53306644153388,
+      "nominal": 9.539828103893225,
+      "full": -13.777870414693023
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.527347870009965,
+      "nominal": 9.535857418341887,
+      "full": -13.782409604759685
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.52415317969097,
+      "nominal": 9.533639187681034,
+      "full": -13.784945431495679
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.523440697537426,
+      "nominal": 9.53314447626913,
+      "full": -13.785510973414763
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.524279804043099,
+      "nominal": 9.533727109198383,
+      "full": -13.784844921779403
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.525455164627251,
+      "nominal": 9.53454321987735,
+      "full": -13.783911964122755
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.526141519250144,
+      "nominal": 9.535019789659298,
+      "full": -13.783367161268856
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.52626606977771,
+      "nominal": 9.535106271218226,
+      "full": -13.783268297677633
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.525650505619161,
+      "nominal": 9.534723935333506,
+      "full": -13.783717192816948
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.52170275016123,
+      "nominal": 9.532340498299508,
+      "full": -13.786515149437317
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.511925223151334,
+      "nominal": 9.526710550842735,
+      "full": -13.793121473990958
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.495548549392504,
+      "nominal": 9.517311053174588,
+      "full": -13.804142381703855
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.472734814790345,
+      "nominal": 9.50422353562905,
+      "full": -13.819469203510149
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.444451332699492,
+      "nominal": 9.488008930882717,
+      "full": -13.838428283738427
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.412274979508663,
+      "nominal": 9.469577223271973,
+      "full": -13.859938960222443
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.378166573100643,
+      "nominal": 9.450056038489365,
+      "full": -13.882672966536287
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.344250251606288,
+      "nominal": 9.43066270267643,
+      "full": -13.905208098479871
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.312603479785178,
+      "nominal": 9.412583476846716,
+      "full": -13.926170474947025
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.285060650529797,
+      "nominal": 9.396861840028452,
+      "full": -13.94436272313511
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.263029489627522,
+      "nominal": 9.384295192338417,
+      "full": -13.958879310296858
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.247315481993757,
+      "nominal": 9.37533675575993,
+      "full": -13.969214129207685
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.237946580054095,
+      "nominal": 9.369997568455918,
+      "full": -13.975368164294895
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.233989957715961,
+      "nominal": 9.367743193160948,
+      "full": -13.977965360032023
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.233355797115617,
+      "nominal": 9.367381890164234,
+      "full": -13.97838153764247
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.233221680614005,
+      "nominal": 9.367287852211518,
+      "full": -13.978489039517232
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.232482611236403,
+      "nominal": 9.36676964177247,
+      "full": -13.979081444946207
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.231216978302037,
+      "nominal": 9.365882222785201,
+      "full": -13.980095920507136
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.230313425091781,
+      "nominal": 9.365248681848476,
+      "full": -13.980820168924602
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.231080628697919,
+      "nominal": 9.365786619056573,
+      "full": -13.980205212338412
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.234520683892327,
+      "nominal": 9.368198669354788,
+      "full": -13.977447815759813
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.240678464369035,
+      "nominal": 9.372516296658947,
+      "full": -13.972512010414064
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.24844563054045,
+      "nominal": 9.37796237075407,
+      "full": -13.966286192450074
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.255959795937152,
+      "nominal": 9.383231049266966,
+      "full": -13.960263168752789
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.261435856838478,
+      "nominal": 9.387070677872797,
+      "full": -13.955873799762998
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.264051869249117,
+      "nominal": 9.38890493725488,
+      "full": -13.953776919549451
+    },
+    {
+      "leg": 2,
+      "phase": "spread_rear_2",
+      "slack_at_nominal_reference": 9.264499716510029,
+      "nominal": 9.389218952600038,
+      "full": -13.953417944929804
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.046988054248665,
+      "nominal": 8.112930340714806,
+      "full": -15.467567718300248
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.046724919244436,
+      "nominal": 8.112635675299053,
+      "full": -15.467908605248077
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.045187867441285,
+      "nominal": 8.110914444746955,
+      "full": -15.46989982986436
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.04197037911208,
+      "nominal": 8.107311417703954,
+      "full": -15.47406803158053
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.037555391654333,
+      "nominal": 8.102367400017743,
+      "full": -15.47978757316556
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.032991751986735,
+      "nominal": 8.097256917723955,
+      "full": -15.485699691174442
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.029373714964585,
+      "nominal": 8.09320534584565,
+      "full": -15.490386796948211
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.027352491364603,
+      "nominal": 8.090941927133425,
+      "full": -15.493005257938965
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.026901715587886,
+      "nominal": 8.090437136704475,
+      "full": -15.493589230334155
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.027432601851505,
+      "nominal": 8.09103163693847,
+      "full": -15.49290147615801
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.028176230297085,
+      "nominal": 8.09186437139629,
+      "full": -15.491938118083038
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.028610473998608,
+      "nominal": 8.092350648777824,
+      "full": -15.49137556271167
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.028689274786515,
+      "nominal": 8.092438891947895,
+      "full": -15.491273477623619
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.028276611977017,
+      "nominal": 8.092061056607069,
+      "full": -15.49172056433186
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.025704008856462,
+      "nominal": 8.089705719651802,
+      "full": -15.494507185402554
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.019626464065698,
+      "nominal": 8.084142451125944,
+      "full": -15.501086308703112
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 8.009477268578735,
+      "nominal": 8.074855232443582,
+      "full": -15.512060463383534
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.991600458943435,
+      "nominal": 8.061926054594906,
+      "full": -15.527319374297353
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.963727282323,
+      "nominal": 8.045910901167431,
+      "full": -15.546189719977537
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.932024908720051,
+      "nominal": 8.027710390336487,
+      "full": -15.567593255807914
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.898427437746679,
+      "nominal": 8.008439350173683,
+      "full": -15.59020638169904
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.865027986977586,
+      "nominal": 7.98930000490785,
+      "full": -15.612613734660066
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.833871558441392,
+      "nominal": 7.97146257914481,
+      "full": -15.633449951026886
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.806761920315375,
+      "nominal": 7.955955223008626,
+      "full": -15.651526864775125
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.785081637440901,
+      "nominal": 7.943562583718915,
+      "full": -15.66594743560185
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.769615625973306,
+      "nominal": 7.93472969403824,
+      "full": -15.67621170241221
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.760382491484186,
+      "nominal": 7.929465932254267,
+      "full": -15.68232284721638
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.7564834227606285,
+      "nominal": 7.927243539447607,
+      "full": -15.68490174340457
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.7558584987714,
+      "nominal": 7.926887369701943,
+      "full": -15.685314977677354
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.755722403979621,
+      "nominal": 7.926791726526534,
+      "full": -15.685425623543491
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.754972432974131,
+      "nominal": 7.9262646702924755,
+      "full": -15.68603535438178
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.753688131621943,
+      "nominal": 7.92536210335439,
+      "full": -15.687079498934509
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.7527712517603975,
+      "nominal": 7.924717748781517,
+      "full": -15.687824927654422
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.753549774883083,
+      "nominal": 7.925264870553113,
+      "full": -15.68719198377693
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.757040577605809,
+      "nominal": 7.927718097842447,
+      "full": -15.684353940632786
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.763289195268869,
+      "nominal": 7.93210943146661,
+      "full": -15.679273777722528
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.771170938672884,
+      "nominal": 7.937648474930845,
+      "full": -15.67286587397992
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.778784875488205,
+      "nominal": 7.943007094191724,
+      "full": -15.666666695974065
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.784332183114826,
+      "nominal": 7.946912268350777,
+      "full": -15.662148952022267
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.786982231325642,
+      "nominal": 7.948777839991957,
+      "full": -15.659990744819382
+    },
+    {
+      "leg": 3,
+      "phase": "spread_rear_3",
+      "slack_at_nominal_reference": 7.787435905330471,
+      "nominal": 7.949097215826062,
+      "full": -15.659621271350563
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.621317897106813,
+      "nominal": 7.75021617095112,
+      "full": -16.339173719421648
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.6160571169086415,
+      "nominal": 7.746275727028826,
+      "full": -16.34388788817717
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.588340279336619,
+      "nominal": 7.726789796050724,
+      "full": -16.367199974023528
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.542831227409903,
+      "nominal": 7.6947953001989315,
+      "full": -16.405476740719767
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.50041684058652,
+      "nominal": 7.664976464916178,
+      "full": -16.44115064558636
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.4774765868955635,
+      "nominal": 7.648848643735981,
+      "full": -16.460445240865894
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.473102058657696,
+      "nominal": 7.645773193476429,
+      "full": -16.46412457035482
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.46646323488021,
+      "nominal": 7.647349730288951,
+      "full": -16.46228231521018
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.432411774871637,
+      "nominal": 7.66084646084429,
+      "full": -16.444869606238814
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.397588816878007,
+      "nominal": 7.701690658576197,
+      "full": -16.387958241090924
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.390984840354451,
+      "nominal": 7.750052875963577,
+      "full": -16.31843695667833
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.391596256349169,
+      "nominal": 7.758321028303369,
+      "full": -16.306444105645266
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.390984840354451,
+      "nominal": 7.750052875963577,
+      "full": -16.31843695667833
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.397588816878007,
+      "nominal": 7.701690658576197,
+      "full": -16.387958241090924
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.432411774871637,
+      "nominal": 7.66084646084429,
+      "full": -16.444869606238814
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.46646323488021,
+      "nominal": 7.647349730288951,
+      "full": -16.46228231521018
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.473102058657696,
+      "nominal": 7.645773193476429,
+      "full": -16.46412457035482
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.463451705129598,
+      "nominal": 7.64444341490819,
+      "full": -16.46559074925975
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.411796400419601,
+      "nominal": 7.641569075176237,
+      "full": -16.46681421677659
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.348263790577773,
+      "nominal": 7.654734498498073,
+      "full": -16.441411269577642
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.320765686066971,
+      "nominal": 7.68139112022422,
+      "full": -16.396598773559813
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.3184633887561406,
+      "nominal": 7.686504694400835,
+      "full": -16.38819696907186
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.320765686066971,
+      "nominal": 7.6813911202242195,
+      "full": -16.396598773559813
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.348263790577773,
+      "nominal": 7.654734498498073,
+      "full": -16.441411269577642
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.411796400419601,
+      "nominal": 7.641569075176237,
+      "full": -16.46681421677659
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.463451705129599,
+      "nominal": 7.64444341490819,
+      "full": -16.46559074925975
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.473102058657696,
+      "nominal": 7.645773193476429,
+      "full": -16.46412457035482
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.4774765868955635,
+      "nominal": 7.648848643735981,
+      "full": -16.460445240865894
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.50041684058652,
+      "nominal": 7.664976464916178,
+      "full": -16.44115064558636
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.542831227409903,
+      "nominal": 7.6947953001989315,
+      "full": -16.405476740719767
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.588340279336619,
+      "nominal": 7.726789796050724,
+      "full": -16.367199974023528
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.6160571169086415,
+      "nominal": 7.746275727028826,
+      "full": -16.34388788817717
+    },
+    {
+      "leg": 0,
+      "phase": "wave0",
+      "slack_at_nominal_reference": 7.621317897106813,
+      "nominal": 7.75021617095112,
+      "full": -16.339173719421648
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 7.002385114824333,
+      "nominal": 7.131283403031807,
+      "full": -16.78616489472516
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.99719886374641,
+      "nominal": 7.12739160391581,
+      "full": -16.790759737478986
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.969822504466597,
+      "nominal": 7.108143815745483,
+      "full": -16.813484816410494
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.924860041802756,
+      "nominal": 7.076531578774,
+      "full": -16.850810191559955
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.882939396412131,
+      "nominal": 7.047057984634069,
+      "full": -16.885610416525626
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.860258050930516,
+      "nominal": 7.031111169764129,
+      "full": -16.904439227912697
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.855932056579342,
+      "nominal": 7.028069646892284,
+      "full": -16.908030431607635
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.851848172674731,
+      "nominal": 7.031539380729692,
+      "full": -16.903607575895922
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.832630975923893,
+      "nominal": 7.056185946554319,
+      "full": -16.871049487189104
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.826186227811713,
+      "nominal": 7.117777412479372,
+      "full": -16.786155081938354
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.844732272212522,
+      "nominal": 7.18412759927282,
+      "full": -16.69253974575842
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.849218629469879,
+      "nominal": 7.195140408802738,
+      "full": -16.676881801426664
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.844732272212522,
+      "nominal": 7.18412759927282,
+      "full": -16.69253974575842
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.826186227811713,
+      "nominal": 7.117777412479372,
+      "full": -16.786155081938354
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.832630975923893,
+      "nominal": 7.056185946554319,
+      "full": -16.871049487189104
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.851848172674731,
+      "nominal": 7.031539380729692,
+      "full": -16.903607575895922
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.855932056579342,
+      "nominal": 7.028069646892284,
+      "full": -16.908030431607635
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.842558568642016,
+      "nominal": 7.02487262835501,
+      "full": -16.912044655110634
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.770850526759644,
+      "nominal": 7.011965846584826,
+      "full": -16.92701204067194
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.6750217549700075,
+      "nominal": 7.010065395477023,
+      "full": -16.922467972075104
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.622895906873438,
+      "nominal": 7.026625448558108,
+      "full": -16.89185813136868
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.617067371946813,
+      "nominal": 7.030402019516091,
+      "full": -16.88535694171884
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.622895906873438,
+      "nominal": 7.026625448558108,
+      "full": -16.89185813136868
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.6750217549700075,
+      "nominal": 7.010065395477023,
+      "full": -16.922467972075104
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.770850526759644,
+      "nominal": 7.011965846584826,
+      "full": -16.92701204067194
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.842558568642015,
+      "nominal": 7.02487262835501,
+      "full": -16.912044655110634
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.855932056579342,
+      "nominal": 7.028069646892284,
+      "full": -16.908030431607635
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.860258050930516,
+      "nominal": 7.031111169764129,
+      "full": -16.904439227912697
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.88293939641213,
+      "nominal": 7.047057984634069,
+      "full": -16.885610416525626
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.924860041802756,
+      "nominal": 7.076531578774,
+      "full": -16.850810191559955
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.969822504466597,
+      "nominal": 7.108143815745483,
+      "full": -16.813484816410494
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 6.99719886374641,
+      "nominal": 7.12739160391581,
+      "full": -16.790759737478986
+    },
+    {
+      "leg": 1,
+      "phase": "wave1",
+      "slack_at_nominal_reference": 7.002385114824333,
+      "nominal": 7.131283403031807,
+      "full": -16.78616489472516
+    }
+  ]
+}

@@ -1,0 +1,2799 @@
+{
+  "source_SHA256": "b2bed6b08eb91342df6f1e3ad4d6c540d8572a48873ecbf8a223eeb57cd76951",
+  "power_screening": {
+    "test_box_mm": [
+      68.6,
+      38.6,
+      23.6
+    ],
+    "test_count": 24,
+    "clear_except_tray_count": 3,
+    "poses": [
+      {
+        "center_XY_body_bottom_Z_mm": [
+          -7,
+          -5,
+          36
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 1353.858409
+        },
+        "existing_tray_overlap_mm3": 0.0
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          -7,
+          -5,
+          39
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 102.568857
+        },
+        "existing_tray_overlap_mm3": 4712.904
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          -7,
+          2,
+          36
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 1179.283025
+        },
+        "existing_tray_overlap_mm3": 0.0
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          -7,
+          2,
+          39
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 63.127988
+        },
+        "existing_tray_overlap_mm3": 4712.904
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          -7,
+          9,
+          36
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 1787.446292
+        },
+        "existing_tray_overlap_mm3": 0.0
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          -7,
+          9,
+          39
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 218.680762
+        },
+        "existing_tray_overlap_mm3": 4705.848
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          0,
+          -5,
+          36
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 1106.759378
+        },
+        "existing_tray_overlap_mm3": 0.0
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          0,
+          -5,
+          39
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 21.267629
+        },
+        "existing_tray_overlap_mm3": 4766.328
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          0,
+          2,
+          36
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 922.488576
+        },
+        "existing_tray_overlap_mm3": 0.0
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          0,
+          2,
+          39
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 2.661933
+        },
+        "existing_tray_overlap_mm3": 4766.328
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          0,
+          9,
+          36
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 1566.75177
+        },
+        "existing_tray_overlap_mm3": 0.0
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          0,
+          9,
+          39
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 113.786914
+        },
+        "existing_tray_overlap_mm3": 4766.328
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          7,
+          -5,
+          36
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 1354.948415
+        },
+        "existing_tray_overlap_mm3": 0.0
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          7,
+          -5,
+          39
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 102.568861
+        },
+        "existing_tray_overlap_mm3": 4712.904
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          7,
+          2,
+          36
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 1180.090163
+        },
+        "existing_tray_overlap_mm3": 0.0
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          7,
+          2,
+          39
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 63.12799
+        },
+        "existing_tray_overlap_mm3": 4712.904
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          7,
+          9,
+          36
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 1790.845327
+        },
+        "existing_tray_overlap_mm3": 0.0
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          7,
+          9,
+          39
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 218.685526
+        },
+        "existing_tray_overlap_mm3": 4705.848
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          0,
+          2,
+          39.5
+        ],
+        "other_static_clashes_mm3": {
+          "03_screen_shell": 0.082296
+        },
+        "existing_tray_overlap_mm3": 6090.308
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          0,
+          2,
+          40
+        ],
+        "other_static_clashes_mm3": {},
+        "existing_tray_overlap_mm3": 7414.288
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          0,
+          2,
+          40.5
+        ],
+        "other_static_clashes_mm3": {},
+        "existing_tray_overlap_mm3": 7943.88
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          0,
+          2,
+          41
+        ],
+        "other_static_clashes_mm3": {},
+        "existing_tray_overlap_mm3": 7943.88
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          0,
+          2,
+          41.5
+        ],
+        "other_static_clashes_mm3": {
+          "11_S3_conservative": 251.769
+        },
+        "existing_tray_overlap_mm3": 7943.88
+      },
+      {
+        "center_XY_body_bottom_Z_mm": [
+          0,
+          2,
+          42
+        ],
+        "other_static_clashes_mm3": {
+          "11_S3_conservative": 671.384
+        },
+        "existing_tray_overlap_mm3": 7943.88
+      }
+    ],
+    "split_trial": {
+      "pose": {
+        "center_XY_body_bottom_Z_mm": [
+          0,
+          2,
+          40
+        ],
+        "other_static_clashes_mm3": {},
+        "existing_tray_overlap_mm3": 7414.288
+      },
+      "tray_pieces_after_cut": 1,
+      "remaining_tray_volume_mm3": 9922.897789489469,
+      "source_tray_volume_mm3": 17337.185789489464,
+      "boundary": "Only screened placement and slotting. No fasteners, electronics support, extraction or tail routing.",
+      "file_sha256": "ff14b277fd6b6359eed949545847d62d744774f0976115b50792f3231f2194f6"
+    }
+  },
+  "reference_intervals": {
+    "angle_samples_deg": [
+      -5,
+      -2.5,
+      0,
+      2.5,
+      5
+    ],
+    "ranges_checked": 192,
+    "certified_clear_in_reference_model": 188,
+    "not_certified": 4,
+    "entries": [
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665689,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665689,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665689,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665689,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 2.3831342969058844,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 1.3711160365724533,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 1.827138986937806,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 0.815120726604375,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 1.293316683596613,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 0.2812984232631819,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 0.7826835479771479,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": -0.22933471235628322,
+        "clear_in_reference_CAD": false
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665689,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665689,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665689,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665689,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665689,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665689,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665689,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_12",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334311,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665689,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "05_leg_reference_13",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1091396703949274,
+        "guaranteed_gap_lower_bound_mm": 1.8908603296050726,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 1.987990871418231,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 1.987990871418231,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 1.987990871418231,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 1.987990871418231,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 0.7813174617632883,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": -0.23069166681848063,
+        "clear_in_reference_CAD": false
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 1.2922076434250116,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 0.28019851484324265,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 1.826288909575636,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 0.8142797809938671,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 2.3825446061698643,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 1.3705354775880954,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 1.987990871418231,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 1.987990871418231,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 1.987990871418231,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 1.987990871418231,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 1.987990871418231,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 1.987990871418231,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 1.987990871418231,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_26",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.012009128581769,
+        "guaranteed_gap_lower_bound_mm": 1.987990871418231,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "05_leg_reference_27",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.110089064331528,
+        "guaranteed_gap_lower_bound_mm": 1.889910935668472,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 1.9879908714182124,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 1.9879908714182124,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 1.9879908714182124,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 1.9879908714182124,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 2.3825446061698643,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 1.3705354775880767,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 1.826288909575636,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 0.8142797809938485,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 1.2922076434250116,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 0.280198514843224,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 0.7813174617632883,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": -0.23069166681849929,
+        "clear_in_reference_CAD": false
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 1.9879908714182124,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 1.9879908714182124,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 1.9879908714182124,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 1.9879908714182124,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 1.9879908714182124,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 1.9879908714182124,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 1.9879908714182124,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_30",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120091285817876,
+        "guaranteed_gap_lower_bound_mm": 1.9879908714182124,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "05_leg_reference_31",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.1106400358077284,
+        "guaranteed_gap_lower_bound_mm": 1.8893599641922716,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665502,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665502,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665502,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665502,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 0.7826835479771479,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": -0.22933471235630187,
+        "clear_in_reference_CAD": false
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 1.293316683596613,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 0.28129842326316323,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 1.827138986937806,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 0.8151207266043563,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 2.3831342969058844,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 1.3711160365724346,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665502,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665502,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665502,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665502,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665502,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665502,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665502,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_8",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.0120182603334498,
+        "guaranteed_gap_lower_bound_mm": 1.9879817396665502,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "05_leg_reference_9",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.109139670394938,
+        "guaranteed_gap_lower_bound_mm": 1.890860329605062,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RL",
+        "moving": "07_knee_SG90_REFERENCE_10",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217501546288,
+        "guaranteed_gap_lower_bound_mm": 1.7688782498453712,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "RR",
+        "moving": "07_knee_SG90_REFERENCE_14",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2311217484923695,
+        "guaranteed_gap_lower_bound_mm": 1.7688782515076305,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FR",
+        "moving": "07_knee_SG90_REFERENCE_28",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.231680782050229,
+        "guaranteed_gap_lower_bound_mm": 1.768319217949771,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "01_internal_bottom_service",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "02_frame_ear_support_measured",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "03_screen_shell",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -5,
+          -2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          -2.5,
+          0
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          0,
+          2.5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      },
+      {
+        "leg": "FL",
+        "moving": "07_knee_SG90_REFERENCE_29",
+        "obstacle": "04_service_lid",
+        "angle_deg": [
+          2.5,
+          5
+        ],
+        "endpoint_gap_lower_bound_mm": 3,
+        "maximum_motion_from_nearest_endpoint_mm": 1.2320138696741327,
+        "guaranteed_gap_lower_bound_mm": 1.7679861303258673,
+        "clear_in_reference_CAD": true
+      }
+    ],
+    "boundary": "SG90-based Sesame reference axes; only isolated hip motion vs four fixed solids. True MG90S/knee axes, actual leg pair coordination, loads and cables are not modeled."
+  }
+}

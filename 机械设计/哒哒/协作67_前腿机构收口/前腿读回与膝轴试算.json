@@ -1,0 +1,274 @@
+{
+  "revised_model_sha256": "5e2930f1992a4802f9ab3f980773bf529865a97b4c698f4bff4358c75f141749",
+  "reference_model_sha256": "5f33360ff854413d11243373cdc1f50f56002084d350f2302b72be6eb2cc01fb",
+  "exactly_mirrored_link_world_vertices_1e_5mm": true,
+  "G02_confirmed_body_slot_mm": [
+    23.12,
+    12.67
+  ],
+  "CAD_axisial_screw_clearance_bore_nominal_diameter_mm": 2.8,
+  "claw_only_motion_evidence_scope": "Sampled rotation of the saved claw about its own modeled knee. Hip stays fixed. No continuity, physical accuracy or lift command is proved. A negative Z penetrates the notional floor in that sample.",
+  "sides": {
+    "+X": {
+      "revised_link_name": "04b_Femur_FrontLeft_Black",
+      "claw_name": "05a_FrontClaw_Left_Planted_Orange",
+      "link_static_clearances": {
+        "05a_FrontClaw_Left_Planted_Orange": {
+          "intersect_mm3": 0.0,
+          "distance_mm": 1.8999769687652588
+        },
+        "HW_KneeServo_05a_FrontClaw_Left_Planted_Orange": {
+          "intersect_mm3": 0.0,
+          "distance_mm": 0.2999986410140991
+        },
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "intersect_mm3": 0.0,
+          "distance_mm": 2.8649978637695312
+        },
+        "01_LowerBelly_Black": {
+          "intersect_mm3": 0.0,
+          "distance_mm": 0.2273273976127398
+        },
+        "02_UpperShell_Orange": {
+          "intersect_mm3": 0.0,
+          "distance_mm": 3.421034812927246
+        }
+      },
+      "link_mesh": {
+        "solid_signed_volume_mm3": 5595.228237664771,
+        "nonmanifold_edges": 0,
+        "zero_area_faces": 0
+      },
+      "derived_knee_output_axis_on_original_proxy": {
+        "point_at_output_tip_mm": [
+          88.41414,
+          -47.15171,
+          31.62658
+        ],
+        "unit_direction": [
+          -0.63692,
+          0.60393,
+          0.47916
+        ],
+        "axis_ray_to_link_first_surface": [
+          [
+            null,
+            null
+          ],
+          [
+            null,
+            null
+          ]
+        ]
+      },
+      "legacy_hip_bore_origin": [
+        75.0,
+        -33.5,
+        44.5
+      ],
+      "hip_placement_examples_not_calibrated": {
+        "-1": {
+          "hip_axis_point_mm": [
+            58.40001,
+            -24.45,
+            67.25
+          ],
+          "offset_to_legacy_shoulder_axis_in_XY_mm": 18.90667,
+          "axis_point_to_knee_tip_distance_mm": 51.81934
+        },
+        "1": {
+          "hip_axis_point_mm": [
+            58.40001,
+            -13.25,
+            67.25
+          ],
+          "offset_to_legacy_shoulder_axis_in_XY_mm": 26.18439,
+          "axis_point_to_knee_tip_distance_mm": 57.61252
+        }
+      },
+      "hypothetical_claw_only_knee_rotation_samples": [
+        {
+          "delta_degrees": -15,
+          "claw_minimum_Z_mm": -8.50087,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": -10,
+          "claw_minimum_Z_mm": -5.85775,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": -5,
+          "claw_minimum_Z_mm": -3.01692,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": -2,
+          "claw_minimum_Z_mm": -1.22646,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": 0,
+          "claw_minimum_Z_mm": 0.0,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": 2,
+          "claw_minimum_Z_mm": 0.64701,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": 5,
+          "claw_minimum_Z_mm": 1.66007,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": 10,
+          "claw_minimum_Z_mm": 3.45508,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": 15,
+          "claw_minimum_Z_mm": 5.37021,
+          "overlap_gt_0p001_mm3": {}
+        }
+      ]
+    },
+    "-X": {
+      "revised_link_name": "04f_Femur_Revised_MinusX",
+      "claw_name": "05c_FrontClaw_Mirrored_Planted",
+      "link_static_clearances": {
+        "05c_FrontClaw_Mirrored_Planted": {
+          "intersect_mm3": 0.0,
+          "distance_mm": 1.8999769687652588
+        },
+        "HW_KneeServo_Mirrored_Stand_Proxy": {
+          "intersect_mm3": 0.0,
+          "distance_mm": 0.29999592900276184
+        },
+        "HW_11_MG90S_Hip_FR_NegX": {
+          "intersect_mm3": 0.0,
+          "distance_mm": 2.8649978637695312
+        },
+        "01_LowerBelly_Black": {
+          "intersect_mm3": 0.0,
+          "distance_mm": 0.23502365376907602
+        },
+        "02_UpperShell_Orange": {
+          "intersect_mm3": 0.0,
+          "distance_mm": 3.421128988265991
+        }
+      },
+      "link_mesh": {
+        "solid_signed_volume_mm3": 5595.226299693487,
+        "nonmanifold_edges": 0,
+        "zero_area_faces": 0
+      },
+      "derived_knee_output_axis_on_original_proxy": {
+        "point_at_output_tip_mm": [
+          -88.41414,
+          -47.15171,
+          31.62658
+        ],
+        "unit_direction": [
+          0.63692,
+          0.60393,
+          0.47916
+        ],
+        "axis_ray_to_link_first_surface": [
+          [
+            null,
+            null
+          ],
+          [
+            null,
+            null
+          ]
+        ]
+      },
+      "legacy_hip_bore_origin": [
+        -75.0,
+        -33.5,
+        44.5
+      ],
+      "hip_placement_examples_not_calibrated": {
+        "-1": {
+          "hip_axis_point_mm": [
+            -58.39998,
+            -24.45,
+            67.25
+          ],
+          "offset_to_legacy_shoulder_axis_in_XY_mm": 18.9067,
+          "axis_point_to_knee_tip_distance_mm": 51.81936
+        },
+        "1": {
+          "hip_axis_point_mm": [
+            -58.39998,
+            -13.25,
+            67.25
+          ],
+          "offset_to_legacy_shoulder_axis_in_XY_mm": 26.18441,
+          "axis_point_to_knee_tip_distance_mm": 57.61253
+        }
+      },
+      "hypothetical_claw_only_knee_rotation_samples": [
+        {
+          "delta_degrees": -15,
+          "claw_minimum_Z_mm": 5.37021,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": -10,
+          "claw_minimum_Z_mm": 3.45508,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": -5,
+          "claw_minimum_Z_mm": 1.66007,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": -2,
+          "claw_minimum_Z_mm": 0.64701,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": 0,
+          "claw_minimum_Z_mm": 0.0,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": 2,
+          "claw_minimum_Z_mm": -1.22646,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": 5,
+          "claw_minimum_Z_mm": -3.01692,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": 10,
+          "claw_minimum_Z_mm": -5.85775,
+          "overlap_gt_0p001_mm3": {}
+        },
+        {
+          "delta_degrees": 15,
+          "claw_minimum_Z_mm": -8.50087,
+          "overlap_gt_0p001_mm3": {}
+        }
+      ]
+    }
+  },
+  "unmodified_shape_face_world_transform_vs_previous": {
+    "02_UpperShell_Orange": true,
+    "01_LowerBelly_Black": true,
+    "03_Upper_Deck_Tray_Printable": true,
+    "Visual_OLED_Screen_Glass": true,
+    "Visual_OLED_Eyes_Preview": true,
+    "05a_FrontClaw_Left_Planted_Orange": true,
+    "05c_FrontClaw_Mirrored_Planted": true,
+    "06a_RearLeg_Right_Teardrop_Orange": true,
+    "06b_RearLeg_Left_Teardrop_Orange": true
+  }
+}

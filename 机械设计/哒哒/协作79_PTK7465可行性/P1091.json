@@ -1,0 +1,122 @@
+{
+ "A82_Post0_-1": [
+  {
+   "verts": 336,
+   "minedge": 0.08971130847930908,
+   "short": 0,
+   "zero": 0,
+   "open": 0,
+   "winding": 0,
+   "vol": 271.50407513653306,
+   "selfhits": 0
+  },
+  [
+   "P300_Joined"
+  ]
+ ],
+ "A82_Post0_1": [
+  {
+   "verts": 336,
+   "minedge": 0.08971094340085983,
+   "short": 0,
+   "zero": 0,
+   "open": 0,
+   "winding": 0,
+   "vol": 288.85928728873824,
+   "selfhits": 0
+  },
+  [
+   "P300_Joined"
+  ]
+ ],
+ "A82_Post1_-1": [
+  {
+   "verts": 336,
+   "minedge": 0.08971057832241058,
+   "short": 0,
+   "zero": 0,
+   "open": 0,
+   "winding": 0,
+   "vol": 286.84814265620594,
+   "selfhits": 0
+  },
+  [
+   "P300_Joined"
+  ]
+ ],
+ "A82_Post1_1": [
+  {
+   "verts": 336,
+   "minedge": 0.0897110104560852,
+   "short": 0,
+   "zero": 0,
+   "open": 0,
+   "winding": 0,
+   "vol": 288.85928591447913,
+   "selfhits": 0
+  },
+  [
+   "P300_Joined"
+  ]
+ ],
+ "A82_Post2_-1": [
+  {
+   "verts": 336,
+   "minedge": 0.08971094340085983,
+   "short": 0,
+   "zero": 0,
+   "open": 0,
+   "winding": 0,
+   "vol": 288.85926571594354,
+   "selfhits": 0
+  },
+  [
+   "P300_Joined"
+  ]
+ ],
+ "A82_Post2_1": [
+  {
+   "verts": 402,
+   "minedge": 0.0534139908850193,
+   "short": 0,
+   "zero": 0,
+   "open": 0,
+   "winding": 0,
+   "vol": 263.9373958694881,
+   "selfhits": 0
+  },
+  [
+   "P300_Joined"
+  ]
+ ],
+ "A82_Post3_-1": [
+  {
+   "verts": 336,
+   "minedge": 0.08971094340085983,
+   "short": 0,
+   "zero": 0,
+   "open": 0,
+   "winding": 0,
+   "vol": 288.8592657159436,
+   "selfhits": 0
+  },
+  [
+   "P300_Joined"
+  ]
+ ],
+ "A82_Post3_1": [
+  {
+   "verts": 402,
+   "minedge": 0.0534139908850193,
+   "short": 0,
+   "zero": 0,
+   "open": 0,
+   "winding": 0,
+   "vol": 263.9373958694893,
+   "selfhits": 0
+  },
+  [
+   "P300_Joined"
+  ]
+ ]
+}

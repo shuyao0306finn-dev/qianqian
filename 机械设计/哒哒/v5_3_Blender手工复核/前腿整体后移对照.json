@@ -1,0 +1,37 @@
+{
+  "test": "Both existing front rigid assemblies translated in world Y independently of original saved scene. Rigid assemblies include all existing visible femur, claw, knee and hip meshes. No component scaling. Results list only Boolean overlap >0.001 mm³. No positive clearance, actual flange fit, or motion is established.",
+  "Y_backwards_mm": {
+    "0": {
+      "01_LowerBelly_Black | HW_11_MG90S_Hip_FL_PosX": 10.6476,
+      "01_LowerBelly_Black | HW_11_MG90S_Hip_FR_NegX": 10.6476,
+      "02_UpperShell_Orange | HW_11_MG90S_Hip_FL_PosX": 12.5979,
+      "02_UpperShell_Orange | HW_11_MG90S_Hip_FR_NegX": 12.5979,
+      "04b_Femur_FrontLeft_Black | 05a_FrontClaw_Left_Planted_Orange": 10.6162,
+      "04e_Femur_Mirrored_Planted | 05c_FrontClaw_Mirrored_Planted": 10.6162
+    },
+    "2": {
+      "01_LowerBelly_Black | 04b_Femur_FrontLeft_Black": 1.3744,
+      "01_LowerBelly_Black | 04e_Femur_Mirrored_Planted": 1.361,
+      "04b_Femur_FrontLeft_Black | 05a_FrontClaw_Left_Planted_Orange": 10.6162,
+      "04e_Femur_Mirrored_Planted | 05c_FrontClaw_Mirrored_Planted": 10.6162
+    },
+    "3": {
+      "01_LowerBelly_Black | 04b_Femur_FrontLeft_Black": 7.1727,
+      "01_LowerBelly_Black | 04e_Femur_Mirrored_Planted": 7.1446,
+      "04b_Femur_FrontLeft_Black | 05a_FrontClaw_Left_Planted_Orange": 10.6162,
+      "04e_Femur_Mirrored_Planted | 05c_FrontClaw_Mirrored_Planted": 10.6162
+    },
+    "4": {
+      "01_LowerBelly_Black | 04b_Femur_FrontLeft_Black": 18.6894,
+      "01_LowerBelly_Black | 04e_Femur_Mirrored_Planted": 18.5858,
+      "04b_Femur_FrontLeft_Black | 05a_FrontClaw_Left_Planted_Orange": 10.6162,
+      "04e_Femur_Mirrored_Planted | 05c_FrontClaw_Mirrored_Planted": 10.6162
+    },
+    "5": {
+      "01_LowerBelly_Black | 04b_Femur_FrontLeft_Black": 41.5968,
+      "01_LowerBelly_Black | 04e_Femur_Mirrored_Planted": 41.4342,
+      "04b_Femur_FrontLeft_Black | 05a_FrontClaw_Left_Planted_Orange": 10.6162,
+      "04e_Femur_Mirrored_Planted | 05c_FrontClaw_Mirrored_Planted": 10.6162
+    }
+  }
+}

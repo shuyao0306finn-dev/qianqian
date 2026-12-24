@@ -1,0 +1,37 @@
+{
+  "current": "Crab_67_FrontJoint.blend",
+  "current_sha256": "0c1cc29932c8dc4b241c322e46980ebfb88554d339c5600c4437c4966d6e6f66",
+  "latest_step": "04",
+  "checkpoints": [
+    {
+      "step": "01",
+      "model": "过程01_膝端让位_待连接.blend",
+      "sha256": "f5e2508f213bf5ce4691a3dcfbab341d7f09b6635da2a4cc99d74b642fdcae96",
+      "image": "过程01_整机外观.png"
+    },
+    {
+      "step": "02",
+      "model": "过程02_隐藏髋端连接候选.blend",
+      "sha256": "1878addf0b3068ed9db5f51edff5489b933ac4a3d9fdfb34080922507273ae5e",
+      "image": "过程02_整机外观.png"
+    },
+    {
+      "step": "03",
+      "model": "过程03_首条前腿关节链.blend",
+      "sha256": "4cc35eb307951b4083f25bb6bd2f8ad55b8bbe4f6393ab0c3125f193454e51b4",
+      "image": "过程03_关节链站姿.png"
+    },
+    {
+      "step": "04",
+      "model": "过程04_根部内侧避让.blend",
+      "sha256": "0c1cc29932c8dc4b241c322e46980ebfb88554d339c5600c4437c4966d6e6f66",
+      "image": "过程04_关节链站姿.png"
+    }
+  ],
+  "reports": [
+    "过程04_关节链与姿态复核.json",
+    "过程04_连续间隙与地面.json",
+    "过程04_主体保持与零件映射.json",
+    "过程04_质量支撑与载荷尺度.json"
+  ]
+}

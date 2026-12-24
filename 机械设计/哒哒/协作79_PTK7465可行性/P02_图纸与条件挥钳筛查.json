@@ -1,0 +1,1328 @@
+{
+  "model_sha256": "5c724e40e14f86445091223e91f5dca34f0e21c691fa6e44a9f183b8290114c0",
+  "scope": "Seller-drawing reconstruction and inherited CONDITIONAL axes. Surface-crossing warnings only; zero warning is NOT clearance/containment/continuous collision acceptance. Not real8axis or hardware motion.",
+  "parts": [
+    {
+      "name": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "volume_mm3": 6954.511028280107,
+      "nonmanifold_edges": 0,
+      "bbox_mm": [
+        [
+          77.04143524169922,
+          111.77735137939453
+        ],
+        [
+          -77.96589660644531,
+          -42.37220764160156
+        ],
+        [
+          13.61452865600586,
+          36.89293670654297
+        ]
+      ]
+    },
+    {
+      "name": "PTK79_SHAFT_ENVELOPE_25T_NOT_TEETH",
+      "volume_mm3": 62.73099681470404,
+      "nonmanifold_edges": 0,
+      "bbox_mm": [
+        [
+          84.44918060302734,
+          90.34095001220703
+        ],
+        [
+          -49.14317321777344,
+          -43.22767639160156
+        ],
+        [
+          29.432262420654297,
+          35.35421371459961
+        ]
+      ]
+    },
+    {
+      "name": "PTK79_EarCradle_27p8_M1p6_PROPOSAL",
+      "volume_mm3": 919.7577113093962,
+      "nonmanifold_edges": 0,
+      "bbox_mm": [
+        [
+          75.71519470214844,
+          108.20762634277344
+        ],
+        [
+          -75.03482055664062,
+          -41.636749267578125
+        ],
+        [
+          17.402114868164062,
+          34.638694763183594
+        ]
+      ]
+    }
+  ],
+  "user_wave_target": {
+    "minimum_lift_mm": 20,
+    "hip_swing_design_deg": [
+      -15,
+      15
+    ],
+    "cycle_s": 3,
+    "cycles": 3
+  },
+  "legs": [
+    {
+      "foot": "A67_P_DistalClaw",
+      "mesh": "B75_ClawSkin_1p2_working",
+      "conditional_hip_mm": [
+        58.4,
+        -24.45,
+        67.25
+      ],
+      "conditional_knee_mm": [
+        88.41413879394531,
+        -47.15170669555664,
+        31.62657928466797
+      ],
+      "conditional_axis": [
+        -0.6369248032569885,
+        0.6039302945137024,
+        0.47916069626808167
+      ],
+      "sign": 1,
+      "lift_samples_deg_allmesh_contact_mm": [
+        [
+          0,
+          -7.62939453125e-06,
+          -7.62939453125e-06
+        ],
+        [
+          5,
+          1.6600744724273682,
+          1.6600744724273682
+        ],
+        [
+          10,
+          3.4550795555114746,
+          3.4550795555114746
+        ],
+        [
+          15,
+          5.37021541595459,
+          5.37021541595459
+        ],
+        [
+          20,
+          6.17556619644165,
+          7.390292167663574
+        ],
+        [
+          25,
+          6.773909091949463,
+          9.5004301071167
+        ],
+        [
+          30,
+          6.862272262573242,
+          11.682649612426758
+        ],
+        [
+          35,
+          6.635290145874023,
+          13.920219421386719
+        ],
+        [
+          40,
+          6.353761672973633,
+          16.195838928222656
+        ],
+        [
+          45,
+          6.04622745513916,
+          18.491825103759766
+        ],
+        [
+          50,
+          5.728292465209961,
+          20.791759490966797
+        ],
+        [
+          55,
+          5.4119768142700195,
+          23.07813262939453
+        ],
+        [
+          60,
+          5.108935356140137,
+          25.33119773864746
+        ],
+        [
+          65,
+          4.825955390930176,
+          27.528671264648438
+        ],
+        [
+          70,
+          4.572758197784424,
+          29.658933639526367
+        ],
+        [
+          75,
+          4.357227325439453,
+          31.70394515991211
+        ],
+        [
+          80,
+          4.175077438354492,
+          33.650272369384766
+        ],
+        [
+          85,
+          4.046060085296631,
+          35.476112365722656
+        ],
+        [
+          90,
+          3.9608287811279297,
+          37.16541290283203
+        ]
+      ],
+      "can_raise_original_contact_patch20mm_within_relaxed90deg": true,
+      "poses": [
+        {
+          "phase": "lift",
+          "knee_design_deg": 0.0,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": -7.62939453125e-06,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": 4.827733039855957,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 1.600559949874878,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": 9.655466079711914,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 3.327340602874756,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": 14.483199119567871,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 5.167177200317383,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": 19.310932159423828,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.083435535430908,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": 24.138665199279785,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.679664611816406,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": 28.966398239135742,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.896429061889648,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": 33.7941312789917,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.696414947509766,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": 38.621864318847656,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.43505859375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": 43.44959735870361,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.144203186035156,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": -3,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": -6,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": -9,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": -12,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": -15,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": -12,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": -9,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": -6,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": -3,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": 3,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": 6,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": 9,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": 12,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": 15,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": 12,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": 9,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": 6,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": 3,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": 48.27733039855957,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 5.838226318359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": 43.44959735870361,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.144203186035156,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": 38.621864318847656,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.43505859375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": 33.7941312789917,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.696414947509766,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": 28.966398239135742,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.896429061889648,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": 24.138665199279785,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.679664611816406,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": 19.310932159423828,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.083435535430908,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": 14.483199119567873,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 5.167177200317383,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": 9.655466079711912,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 3.327340602874756,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": 4.827733039855956,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 1.600559949874878,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": 0.0,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": -7.62939453125e-06,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        }
+      ],
+      "fixed_body_full_revolution_axis_studies": [
+        {
+          "axis_case": "old_axis",
+          "axis": [
+            -0.6369248101091933,
+            0.6039303010109436,
+            0.47916070142301864
+          ],
+          "best_sample_knee_deg": 26.75,
+          "maximum_minimum_allmesh_z_mm": 6.953295167735064,
+          "sampling_upper_error_mm": 0.10945511670489176,
+          "upper_bound_on_minimum_z_mm": 7.0627502844399555,
+          "scope": "Frozen knee/body and same claw mesh, unconstrained full360deg, NOT physical travel/fit/new axis acceptance."
+        },
+        {
+          "axis_case": "horizontal_projection",
+          "axis": [
+            -0.7256523626912963,
+            0.6880615150700838,
+            0.0
+          ],
+          "best_sample_knee_deg": 172.25,
+          "maximum_minimum_allmesh_z_mm": 25.86063786735594,
+          "sampling_upper_error_mm": 0.11598306516797406,
+          "upper_bound_on_minimum_z_mm": 25.976620932523915,
+          "scope": "Frozen knee/body and same claw mesh, unconstrained full360deg, NOT physical travel/fit/new axis acceptance."
+        },
+        {
+          "axis_case": "horizontal_tangent_contact",
+          "axis": [
+            0.9233181767901038,
+            -0.3840358634411618,
+            0.0
+          ],
+          "best_sample_knee_deg": -166.5,
+          "maximum_minimum_allmesh_z_mm": 26.697921352805025,
+          "sampling_upper_error_mm": 0.11836427693390077,
+          "upper_bound_on_minimum_z_mm": 26.816285629738925,
+          "scope": "Frozen knee/body and same claw mesh, unconstrained full360deg, NOT physical travel/fit/new axis acceptance."
+        }
+      ],
+      "required_knee_design_deg": 48.27733039855957,
+      "max_surface_crossing_pairs": 0,
+      "one_s_lift_cubic_peak_speed_deg_s": 72.41599559783936,
+      "one_s_lift_cubic_peak_acceleration_deg_s2": 289.6639823913574
+    },
+    {
+      "foot": "05c_FrontClaw_Mirrored_Planted",
+      "mesh": "05c_FrontClaw_Mirrored_Planted",
+      "conditional_hip_mm": [
+        -57.4,
+        -19.35,
+        67.25
+      ],
+      "conditional_knee_mm": [
+        -93.0,
+        -51.5,
+        28.17660903930664
+      ],
+      "conditional_axis": [
+        0.6369267106056213,
+        0.6039273738861084,
+        0.47916191816329956
+      ],
+      "sign": -1,
+      "lift_samples_deg_allmesh_contact_mm": [
+        [
+          0,
+          0.0,
+          0.0
+        ],
+        [
+          5,
+          1.6600759029388428,
+          1.6600759029388428
+        ],
+        [
+          10,
+          3.455077648162842,
+          3.455077648162842
+        ],
+        [
+          15,
+          5.37021541595459,
+          5.37021541595459
+        ],
+        [
+          20,
+          6.175579071044922,
+          7.390290260314941
+        ],
+        [
+          25,
+          6.773922443389893,
+          9.500431060791016
+        ],
+        [
+          30,
+          6.862296104431152,
+          11.68265151977539
+        ],
+        [
+          35,
+          6.635315895080566,
+          13.920221328735352
+        ],
+        [
+          40,
+          6.353778839111328,
+          16.19583511352539
+        ],
+        [
+          45,
+          6.046236038208008,
+          18.4918155670166
+        ],
+        [
+          50,
+          5.728316307067871,
+          20.79175567626953
+        ],
+        [
+          55,
+          5.412005424499512,
+          23.078125
+        ],
+        [
+          60,
+          5.108949661254883,
+          25.331188201904297
+        ],
+        [
+          65,
+          4.825966835021973,
+          27.528661727905273
+        ],
+        [
+          70,
+          4.572765350341797,
+          29.658920288085938
+        ],
+        [
+          75,
+          4.357236862182617,
+          31.70393180847168
+        ],
+        [
+          80,
+          4.175088882446289,
+          33.6502571105957
+        ],
+        [
+          85,
+          4.046078205108643,
+          35.476112365722656
+        ],
+        [
+          90,
+          3.960836410522461,
+          37.16539001464844
+        ]
+      ],
+      "can_raise_original_contact_patch20mm_within_relaxed90deg": true,
+      "poses": [
+        {
+          "phase": "lift",
+          "knee_design_deg": -0.0,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 0.0,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": -4.827733993530273,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 1.6005616188049316,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": -9.655467987060547,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 3.3273396492004395,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": -14.48320198059082,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 5.167177677154541,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": -19.310935974121094,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.083449363708496,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": -24.138669967651367,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.679675102233887,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": -28.96640396118164,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.896439552307129,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": -33.794137954711914,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.696439743041992,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": -38.62187194824219,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.435070037841797,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": -43.44960594177246,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.144224166870117,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lift",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": -3,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": -6,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": -9,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": -12,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": -15,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": -12,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": -9,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": -6,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": -3,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": 3,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": 6,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": 9,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": 12,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": 15,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": 12,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": 9,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": 6,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": 3,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "swing",
+          "knee_design_deg": -48.277339935302734,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 5.8382568359375,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": -43.44960594177246,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.144224166870117,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": -38.62187194824219,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.435070037841797,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": -33.794137954711914,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.696439743041992,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": -28.96640396118164,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.896439552307129,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": -24.138669967651367,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.679675102233887,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": -19.310935974121094,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 6.083449363708496,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": -14.483201980590822,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 5.167177677154541,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": -9.655467987060545,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 3.3273396492004395,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": -4.8277339935302725,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 1.6005616188049316,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        },
+        {
+          "phase": "lower",
+          "knee_design_deg": -0.0,
+          "hip_design_yaw_deg": 0,
+          "minimum_z_mm": 0.0,
+          "surface_crossing_pairs": {
+            "01_LowerBelly_Black": 0,
+            "S71_UpperShell_InternalSeat_CandidateA": 0,
+            "03_Upper_Deck_Tray_Printable": 0
+          }
+        }
+      ],
+      "fixed_body_full_revolution_axis_studies": [
+        {
+          "axis_case": "old_axis",
+          "axis": [
+            0.636926694227115,
+            0.6039273583561766,
+            0.479161905841699
+          ],
+          "best_sample_knee_deg": -26.75,
+          "maximum_minimum_allmesh_z_mm": 6.953310449951216,
+          "sampling_upper_error_mm": 0.10945515667759541,
+          "upper_bound_on_minimum_z_mm": 7.062765606628811,
+          "scope": "Frozen knee/body and same claw mesh, unconstrained full360deg, NOT physical travel/fit/new axis acceptance."
+        },
+        {
+          "axis_case": "horizontal_projection",
+          "axis": [
+            0.7256550528672618,
+            0.6880586779106934,
+            0.0
+          ],
+          "best_sample_knee_deg": -172.25,
+          "maximum_minimum_allmesh_z_mm": 18.992216282709368,
+          "sampling_upper_error_mm": 0.11286451368840929,
+          "upper_bound_on_minimum_z_mm": 19.10508079639778,
+          "scope": "Frozen knee/body and same claw mesh, unconstrained full360deg, NOT physical travel/fit/new axis acceptance."
+        },
+        {
+          "axis_case": "horizontal_tangent_contact",
+          "axis": [
+            0.8318112306121301,
+            0.5550586244961281,
+            0.0
+          ],
+          "best_sample_knee_deg": -172.0,
+          "maximum_minimum_allmesh_z_mm": 19.183601120885037,
+          "sampling_upper_error_mm": 0.11335831700540111,
+          "upper_bound_on_minimum_z_mm": 19.296959437890436,
+          "scope": "Frozen knee/body and same claw mesh, unconstrained full360deg, NOT physical travel/fit/new axis acceptance."
+        }
+      ],
+      "required_knee_design_deg": -48.277339935302734,
+      "max_surface_crossing_pairs": 0,
+      "one_s_lift_cubic_peak_speed_deg_s": 72.4160099029541,
+      "one_s_lift_cubic_peak_acceleration_deg_s2": 289.6640396118164
+    }
+  ]
+}

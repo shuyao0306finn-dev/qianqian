@@ -1,0 +1,37 @@
+{
+  "design_only": true,
+  "parts": [
+    {
+      "name": "P06_Bearing688AZZ1_Envelope_0",
+      "volume_mm3": 752.7716253258875,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "P06_Bearing688AZZ1_Envelope_1",
+      "volume_mm3": 752.7716253258875,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "P06_FixedBearingHousing_PROPOSAL",
+      "volume_mm3": 1425.4828396978037,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "P06_RotorHollowJournal_PROPOSAL",
+      "volume_mm3": 249.68885565637896,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "P06_JournalShoulder_PROPOSAL",
+      "volume_mm3": 53.823172861299376,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "P06_DrivePlate_OEMHornInterface_OPEN",
+      "volume_mm3": 664.8803861942947,
+      "nonmanifold_edges": 0
+    }
+  ],
+  "bearing_source": "https://www.nsk.com/am-en/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/extra-small-ball-bearings-and-miniature-ball-bearings-metric-series/688azz1-esm-md.html",
+  "model_sha256": "278eeff487e10a966712faee6aae40d58dec3c498d9778cfac54081f4b265987"
+}

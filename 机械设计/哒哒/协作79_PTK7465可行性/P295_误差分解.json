@@ -1,0 +1,294 @@
+[
+  [
+    {
+      "angles": [
+        0,
+        0
+      ],
+      "nominal": 6.1128398312865,
+      "mass_only": 2.0995121638053726,
+      "position_only": -11.030297969024174,
+      "full": -18.03997759017858,
+      "position_contribution_mm": [
+        [
+          "E02_battery_2S",
+          8.958318941706965
+        ],
+        [
+          "Unrouted_complete_harness_budget",
+          3.0847406290933557
+        ],
+        [
+          "Other_fixed_screws_and_small_parts_budget",
+          0.7651505852108808
+        ],
+        [
+          "P20_PTK_0_BODY",
+          0.7108084857284853
+        ],
+        [
+          "P20_PTK_1_BODY",
+          0.699720723429974
+        ],
+        [
+          "E01_OLED17009",
+          0.6949326914921578
+        ]
+      ]
+    },
+    {
+      "angles": [
+        -15,
+        48.2773304
+      ],
+      "nominal": 6.056693050618987,
+      "mass_only": 2.028792832854024,
+      "position_only": -11.062021144262674,
+      "full": -18.077125417162797,
+      "position_contribution_mm": [
+        [
+          "E02_battery_2S",
+          8.958318941706965
+        ],
+        [
+          "Unrouted_complete_harness_budget",
+          3.0847406290933557
+        ],
+        [
+          "Other_fixed_screws_and_small_parts_budget",
+          0.7651505852108808
+        ],
+        [
+          "P20_PTK_1_BODY",
+          0.699720723429974
+        ],
+        [
+          "E01_OLED17009",
+          0.6949326914921578
+        ],
+        [
+          "E05_S3_PCB",
+          0.6945012364650721
+        ]
+      ]
+    },
+    {
+      "angles": [
+        0,
+        48.2773304
+      ],
+      "nominal": 6.007282221675208,
+      "mass_only": 1.9616314382389075,
+      "position_only": -11.135855578635468,
+      "full": -18.16626812739198,
+      "position_contribution_mm": [
+        [
+          "E02_battery_2S",
+          8.958318941706965
+        ],
+        [
+          "Unrouted_complete_harness_budget",
+          3.0847406290933557
+        ],
+        [
+          "Other_fixed_screws_and_small_parts_budget",
+          0.7651505852108808
+        ],
+        [
+          "P20_PTK_0_BODY",
+          0.7108084857284853
+        ],
+        [
+          "P20_PTK_1_BODY",
+          0.699720723429974
+        ],
+        [
+          "E01_OLED17009",
+          0.6949326914921578
+        ]
+      ]
+    },
+    {
+      "angles": [
+        15,
+        48.2773304
+      ],
+      "nominal": 6.111429960698283,
+      "mass_only": 2.097047038603617,
+      "position_only": -11.01330756491105,
+      "full": -18.02142194506067,
+      "position_contribution_mm": [
+        [
+          "E02_battery_2S",
+          8.958318941706965
+        ],
+        [
+          "Unrouted_complete_harness_budget",
+          3.0847406290933557
+        ],
+        [
+          "Other_fixed_screws_and_small_parts_budget",
+          0.7651505852108808
+        ],
+        [
+          "P20_PTK_1_BODY",
+          0.699720723429974
+        ],
+        [
+          "E01_OLED17009",
+          0.6949326914921578
+        ],
+        [
+          "E05_S3_PCB",
+          0.6945012364650721
+        ]
+      ]
+    }
+  ],
+  [
+    {
+      "angles": [
+        0,
+        0
+      ],
+      "nominal": 5.48535008263287,
+      "mass_only": 1.4271386762926022,
+      "position_only": -11.52346731522454,
+      "full": -18.491159361072057,
+      "position_contribution_mm": [
+        [
+          "E02_battery_2S",
+          8.840588587071556
+        ],
+        [
+          "Unrouted_complete_harness_budget",
+          3.0442009168743516
+        ],
+        [
+          "Other_fixed_screws_and_small_parts_budget",
+          0.7550949624535297
+        ],
+        [
+          "P20_PTK_1_BODY",
+          0.7480687266159202
+        ],
+        [
+          "E01_OLED17009",
+          0.7042351160277419
+        ],
+        [
+          "E05_S3_PCB",
+          0.685374091826077
+        ]
+      ]
+    },
+    {
+      "angles": [
+        -15,
+        48.2773304
+      ],
+      "nominal": 5.373755033208798,
+      "mass_only": 1.2870638653603064,
+      "position_only": -11.622864285126951,
+      "full": -18.60600366637439,
+      "position_contribution_mm": [
+        [
+          "E02_battery_2S",
+          8.840588587071556
+        ],
+        [
+          "Unrouted_complete_harness_budget",
+          3.0442009168743516
+        ],
+        [
+          "Other_fixed_screws_and_small_parts_budget",
+          0.7550949624535297
+        ],
+        [
+          "P20_PTK_1_BODY",
+          0.734452146822626
+        ],
+        [
+          "E01_OLED17009",
+          0.7042351160277419
+        ],
+        [
+          "E05_S3_PCB",
+          0.685374091826077
+        ]
+      ]
+    },
+    {
+      "angles": [
+        0,
+        48.2773304
+      ],
+      "nominal": 5.381049179379472,
+      "mass_only": 1.292858121971678,
+      "position_only": -11.627768218477936,
+      "full": -18.614306404743854,
+      "position_contribution_mm": [
+        [
+          "E02_battery_2S",
+          8.840588587071556
+        ],
+        [
+          "Unrouted_complete_harness_budget",
+          3.0442009168743516
+        ],
+        [
+          "Other_fixed_screws_and_small_parts_budget",
+          0.7550949624535297
+        ],
+        [
+          "P20_PTK_1_BODY",
+          0.7480687266159202
+        ],
+        [
+          "E01_OLED17009",
+          0.7042351160277419
+        ],
+        [
+          "E05_S3_PCB",
+          0.685374091826077
+        ]
+      ]
+    },
+    {
+      "angles": [
+        15,
+        48.2773304
+      ],
+      "nominal": 5.557573508126719,
+      "mass_only": 1.5196332534992663,
+      "position_only": -11.41777310061214,
+      "full": -18.368970655035444,
+      "position_contribution_mm": [
+        [
+          "E02_battery_2S",
+          8.840588587071556
+        ],
+        [
+          "Unrouted_complete_harness_budget",
+          3.0442009168743516
+        ],
+        [
+          "Other_fixed_screws_and_small_parts_budget",
+          0.7550949624535297
+        ],
+        [
+          "P20_PTK_1_BODY",
+          0.7107056589323617
+        ],
+        [
+          "E01_OLED17009",
+          0.7042351160277419
+        ],
+        [
+          "E05_S3_PCB",
+          0.685374091826077
+        ]
+      ]
+    }
+  ]
+]

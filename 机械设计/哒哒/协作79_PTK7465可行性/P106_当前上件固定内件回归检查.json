@@ -1,0 +1,97 @@
+{
+  "scope": "P104 current upper only,18 sampled hip poses vs visible fixed shell,tray,E,C71,F71,MG. Excludes wires,front moving parts,lower and continuous clearance/strength/OEM locking.",
+  "fixed_objects": 63,
+  "exact_pairs": 280,
+  "rows": [
+    {
+      "leg": 2,
+      "hip_deg": -5,
+      "hits": []
+    },
+    {
+      "leg": 2,
+      "hip_deg": -3.75,
+      "hits": []
+    },
+    {
+      "leg": 2,
+      "hip_deg": -2.5,
+      "hits": []
+    },
+    {
+      "leg": 2,
+      "hip_deg": -1.25,
+      "hits": []
+    },
+    {
+      "leg": 2,
+      "hip_deg": 0,
+      "hits": []
+    },
+    {
+      "leg": 2,
+      "hip_deg": 1.25,
+      "hits": []
+    },
+    {
+      "leg": 2,
+      "hip_deg": 2.5,
+      "hits": []
+    },
+    {
+      "leg": 2,
+      "hip_deg": 3.75,
+      "hits": []
+    },
+    {
+      "leg": 2,
+      "hip_deg": 5,
+      "hits": []
+    },
+    {
+      "leg": 3,
+      "hip_deg": -5,
+      "hits": []
+    },
+    {
+      "leg": 3,
+      "hip_deg": -3.75,
+      "hits": []
+    },
+    {
+      "leg": 3,
+      "hip_deg": -2.5,
+      "hits": []
+    },
+    {
+      "leg": 3,
+      "hip_deg": -1.25,
+      "hits": []
+    },
+    {
+      "leg": 3,
+      "hip_deg": 0,
+      "hits": []
+    },
+    {
+      "leg": 3,
+      "hip_deg": 1.25,
+      "hits": []
+    },
+    {
+      "leg": 3,
+      "hip_deg": 2.5,
+      "hits": []
+    },
+    {
+      "leg": 3,
+      "hip_deg": 3.75,
+      "hits": []
+    },
+    {
+      "leg": 3,
+      "hip_deg": 5,
+      "hits": []
+    }
+  ]
+}

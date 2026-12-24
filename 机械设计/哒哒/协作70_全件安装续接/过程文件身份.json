@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-06",
+  "current_model_sha256": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c",
+  "scope": "CAD edited through Blender UI; analysis/renderer do not save CAD. Current reports bound to identical model and checkpoint. Historical stages are not approved for printing.",
+  "stages": [
+    {
+      "stage": "05",
+      "model": "过程05_全件初排.blend",
+      "sha256": "27728486096baa93017fd2e2731ab5f98f280feda10f75fb976cfa83965c9f7e",
+      "image": "过程05_内部初排.png"
+    },
+    {
+      "stage": "06",
+      "model": "过程06_托盘首轮避让.blend",
+      "sha256": "af0dc54e969f4ce06a2202a5aa47357bb8f2dc01ebb9323c7c9576f13c3c86d3",
+      "image": "过程06_内部首避.png"
+    },
+    {
+      "stage": "07",
+      "model": "过程07_开关完整包络复核.blend",
+      "sha256": "5e1dd2ca39625b82465f225bc137bcd3afb37d6e2c74987a2b8ac10d14e8a556",
+      "image": "过程07_补全开关包络.png"
+    },
+    {
+      "stage": "08",
+      "model": "过程08_全件与托盘二次避让.blend",
+      "sha256": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c",
+      "image": "过程08_开壳布局.png"
+    }
+  ],
+  "current_report_identities": {
+    "过程08_主体与首腿保持.json": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c",
+    "过程08_全件空间检查.json": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c",
+    "过程08_关键距离.json": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c",
+    "过程08_开关局部试排.json": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c",
+    "过程08_维护与声光通路.json": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c",
+    "过程08_质量与支撑更新.json": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c"
+  },
+  "outputs": {
+    "Crab70_Assembly.blend": {
+      "bytes": 13526212,
+      "sha256": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c"
+    },
+    "交接提提_协作70.md": {
+      "bytes": 7193,
+      "sha256": "3b02de15f4ddb7f984682cf0cf0bfd7a1cffb3356e70022e38fd3687e3e48803"
+    },
+    "全件安装与真实接口清单.md": {
+      "bytes": 9979,
+      "sha256": "40181d742bfa8c003aa4399d81b3b67b3ddeffca8ea9dfab7b9e39e1f308f879"
+    },
+    "内部初排_位置试算.json": {
+      "bytes": 2717,
+      "sha256": "7cc2e312568fc1fb9b34a9bb79984bbfc4f57fe1371630f75f9894b63cbffab0"
+    },
+    "复核70_主体保持.py": {
+      "bytes": 2996,
+      "sha256": "21b0a85117e8bcc3a9508853f4bd970e27a83d77604a899e0cbe248c14c47dba"
+    },
+    "复核70_保护参考.py": {
+      "bytes": 2280,
+      "sha256": "84d461caf63c0aed6533ac091054358b48f3f9af8d0a5a1733a919ac30d88005"
+    },
+    "复核70_全件空间.py": {
+      "bytes": 2767,
+      "sha256": "e1047a0b690afe4d25a4d6d1b76b3683c7adf10c9ca08b4db5f8a82fd1c72d5f"
+    },
+    "复核70_关键距离.py": {
+      "bytes": 3940,
+      "sha256": "bf6d1d1fd320b1030db48d3caaaff2f897168b48d9c6556390283285017f0dcb"
+    },
+    "复核70_开关局部试排.py": {
+      "bytes": 2295,
+      "sha256": "831a2f881df137b8fbe62842fa57de279f7c5a14da594e866b4ce86126498942"
+    },
+    "复核70_维护与声光.py": {
+      "bytes": 5228,
+      "sha256": "c03e599dcaf54ee5714a5fc57936686450599ba98cbb9f54f2a10a9425141131"
+    },
+    "复核70_质量与支撑.py": {
+      "bytes": 7808,
+      "sha256": "6554e32bf8833dce5eff7652f8dd25e93c18269e5242cf315793aa8d87968b45"
+    },
+    "渲染70_视图.py": {
+      "bytes": 4009,
+      "sha256": "7f6cb8355c4b7bc4b2fec8b5729c4592ec8a11a7ad85d9a315051c9f5a155843"
+    },
+    "过程04_保护参考快照.json": {
+      "bytes": 30644,
+      "sha256": "a1520f2476ca6a95af012f531cd168025ce0b6d702275f62f8a2ddb2f734db42"
+    },
+    "过程05_全件初排.blend": {
+      "bytes": 13496968,
+      "sha256": "27728486096baa93017fd2e2731ab5f98f280feda10f75fb976cfa83965c9f7e"
+    },
+    "过程05_全件空间检查.json": {
+      "bytes": 10989,
+      "sha256": "78ffdd2a7607abce67442788053cf22f65dfbf9bb8af3a8f4124d513583cedd3"
+    },
+    "过程05_内部初排.png": {
+      "bytes": 751820,
+      "sha256": "81d44bca3c8b1045bd8b1bb0a96d0568893c13a9bfbd1d7c29042f9e9f704eb1"
+    },
+    "过程06_下层布局.png": {
+      "bytes": 790081,
+      "sha256": "bf3a6b9e7eb84ba7c4ec3764405da6a8cafa65d82b6c0b480bdf95e19ffb9be9"
+    },
+    "过程06_全件空间检查.json": {
+      "bytes": 10960,
+      "sha256": "a2c2fd0d50a3178d1cb909bb5f200a2c3dfa3af969a953e24ea66d5c392e5f60"
+    },
+    "过程06_内部首避.png": {
+      "bytes": 752460,
+      "sha256": "0efea1d681c6e3c7e7ed6bedbb4bad39d667efca68d94600bb6486d59137f9db"
+    },
+    "过程06_外观保持.png": {
+      "bytes": 794468,
+      "sha256": "730fb65d164c373d904b9b94da687e9dee1d1bd10658a560b538b350530f2b0e"
+    },
+    "过程06_开壳布局.png": {
+      "bytes": 816111,
+      "sha256": "d0e824a507745e22557ebdfb0ce4bc25a103d45ab650103216346f84db5099f2"
+    },
+    "过程06_托盘首轮避让.blend": {
+      "bytes": 13511748,
+      "sha256": "af0dc54e969f4ce06a2202a5aa47357bb8f2dc01ebb9323c7c9576f13c3c86d3"
+    },
+    "过程07_全件空间检查.json": {
+      "bytes": 12405,
+      "sha256": "3abf0805925490f92f4568f374bbaee267b462c4c3b0537ca1d302aaf8683169"
+    },
+    "过程07_开关完整包络复核.blend": {
+      "bytes": 13524072,
+      "sha256": "5e1dd2ca39625b82465f225bc137bcd3afb37d6e2c74987a2b8ac10d14e8a556"
+    },
+    "过程07_补全开关包络.png": {
+      "bytes": 752314,
+      "sha256": "6c969898e8d933f126ca2c26b3a1db695f7fa883fcc6016b6aca484f22d8cd95"
+    },
+    "过程08_下层布局.png": {
+      "bytes": 982476,
+      "sha256": "e23d3472b40e65654c9d1e44be0496c57954b9b81f4218e3545033ed740909f9"
+    },
+    "过程08_主体与首腿保持.json": {
+      "bytes": 2062,
+      "sha256": "1e0e47339f85485c8d57ac0eb5dfca942c229bab9168a282235fc42fd6ffc3be"
+    },
+    "过程08_全件与托盘二次避让.blend": {
+      "bytes": 13526212,
+      "sha256": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c"
+    },
+    "过程08_全件空间检查.json": {
+      "bytes": 12131,
+      "sha256": "f4c0fc17ed4040a0be094cdc083987a667cc4ec8fe9ca61c2750635b9159b32e"
+    },
+    "过程08_关键距离.json": {
+      "bytes": 2164,
+      "sha256": "9bc7580a27fa34a24c1e20a32c69726109d0ff78d0d73861fcd833892ee1310e"
+    },
+    "过程08_后开关待解.png": {
+      "bytes": 856670,
+      "sha256": "1985b88b70d3e524cf9c2c151052dd05536fe2bbf11c72f08b0ee72cf3324595"
+    },
+    "过程08_外观保持.png": {
+      "bytes": 908796,
+      "sha256": "52e481fecf101b5dd7d10b30fad0b36c8fb9a976ad7855dc50bd444a3a4f147b"
+    },
+    "过程08_开关局部试排.json": {
+      "bytes": 21623,
+      "sha256": "25c45ed308bb976645a368406b8070a0822d5b0e7d1f1260969b91013d066492"
+    },
+    "过程08_开壳布局.png": {
+      "bytes": 988286,
+      "sha256": "45b2b3b6f8e1fd2658e4b5a1892765f4d9618c673f81449ae0ad2092a42e04cc"
+    },
+    "过程08_托盘缺口核对.png": {
+      "bytes": 823466,
+      "sha256": "6ae919ba63c095b436b5f5728c5a088e13a15fc89e29f6a484d8dc8f193f8784"
+    },
+    "过程08_维护与声光通路.json": {
+      "bytes": 5553,
+      "sha256": "abdab5ef9c09a35ffc88a257e6158b9a5215d55d8fdfea7f669af9cec44183d0"
+    },
+    "过程08_质量与支撑更新.json": {
+      "bytes": 22202,
+      "sha256": "104e913744784bc837bf5b1d1ca09faf484761d4e6693753dc9c135ddd8de837"
+    }
+  },
+  "verification": {
+    "syntax_files": 8,
+    "broken_markdown_links": 0,
+    "current_reports": 6,
+    "no_final_STL_or_ZIP": true
+  }
+}

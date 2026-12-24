@@ -1,0 +1,53 @@
+{
+  "scope": "Raw binary STL exact float32 vertices and directed edge incidence, no repair or tolerance welding. Not self-intersection, strength or print approval.",
+  "files": [
+    {
+      "file": "P99_NOT_FOR_PRINT_Upper_2.stl",
+      "sha256": "9ae3e7debc333e70d31f277fd527c4d77dae184e82c56ecaf45754869ffcac6c",
+      "triangles": 2982,
+      "unique_exact_float32_vertices": 1487,
+      "non_two_incident_edges": 0,
+      "orientation_unbalanced_edges": 0,
+      "zero_area_triangles": 0,
+      "area_below_1e_8_mm2": 3,
+      "bbox_mm": [
+        [
+          -57.600006103515625,
+          -30.799999237060547
+        ],
+        [
+          3.5000009536743164,
+          53.099998474121094
+        ],
+        [
+          34.5,
+          74.0
+        ]
+      ]
+    },
+    {
+      "file": "P99_NOT_FOR_PRINT_Upper_3.stl",
+      "sha256": "d35b0525ebbf79380670e2c370a6dff652351a5f0b4b34e64ed5a43eec604cae",
+      "triangles": 2982,
+      "unique_exact_float32_vertices": 1487,
+      "non_two_incident_edges": 0,
+      "orientation_unbalanced_edges": 0,
+      "zero_area_triangles": 0,
+      "area_below_1e_8_mm2": 3,
+      "bbox_mm": [
+        [
+          30.799999237060547,
+          57.600006103515625
+        ],
+        [
+          3.5000009536743164,
+          53.099998474121094
+        ],
+        [
+          34.5,
+          74.0
+        ]
+      ]
+    }
+  ]
+}

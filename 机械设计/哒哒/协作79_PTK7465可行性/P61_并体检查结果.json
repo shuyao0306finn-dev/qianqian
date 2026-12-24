@@ -1,0 +1,39 @@
+{
+  "model": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\协作79_PTK7465可行性\\P61_后髋耳座并体_未验承载.blend",
+  "union": [
+    {
+      "leg": 2,
+      "source_parts": [
+        "P56_HipUpper_2_1",
+        "P56_HipUpper_2_2",
+        "P56_HipUpper_2_3",
+        "P58_EarLeg_2_-8.25",
+        "P58_EarLeg_2_19.55",
+        "P58_EarPad_2_-8.25",
+        "P58_EarPad_2_19.55",
+        "P58_EarTie_2",
+        "P58_HipUpper_2_0"
+      ],
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 1270.4159389763086
+    },
+    {
+      "leg": 3,
+      "source_parts": [
+        "P56_HipUpper_3_1",
+        "P56_HipUpper_3_2",
+        "P56_HipUpper_3_3",
+        "P58_EarLeg_3_-8.25",
+        "P58_EarLeg_3_19.55",
+        "P58_EarPad_3_-8.25",
+        "P58_EarPad_3_19.55",
+        "P58_EarTie_3",
+        "P58_HipUpper_3_0"
+      ],
+      "components": 1,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 1270.4159656040479
+    }
+  ]
+}

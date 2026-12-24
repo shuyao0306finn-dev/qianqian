@@ -1,0 +1,84 @@
+{
+  "sha256": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c",
+  "scope": "Frame1 mesh distances. Component estimates remain estimates, no tolerance or manufacturing pass.",
+  "pairs": [
+    {
+      "a": "E01_OLED17009",
+      "b": "01_LowerBelly_Black",
+      "distance_mm": 0.4266560884969508,
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "E01_OLED17009",
+      "b": "02_UpperShell_Orange",
+      "distance_mm": 0.2442905306816101,
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "E02_battery_2S",
+      "b": "03_Upper_Deck_Tray_Printable",
+      "distance_mm": 3.5,
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "E02_battery_2S",
+      "b": "E10_fuse_holder.002",
+      "distance_mm": 3.75,
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "E16_DFR0753_motor",
+      "b": "01_LowerBelly_Black",
+      "distance_mm": 0.7000007629394531,
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "E16_DFR0753_logic",
+      "b": "01_LowerBelly_Black",
+      "distance_mm": 0.7000007629394531,
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "E16_DFR0753_motor",
+      "b": "E10_fuse_holder.002",
+      "distance_mm": 1.0,
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "E16_DFR0753_logic",
+      "b": "E10_fuse_holder.002",
+      "distance_mm": 1.0,
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "E03_S2_PCB",
+      "b": "E05_S3_PCB",
+      "distance_mm": 0.600001335144043,
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "E07_speaker",
+      "b": "E02_battery_2S",
+      "distance_mm": 0.5,
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "E09_NKK_terminal_sleeves",
+      "b": "03_Upper_Deck_Tray_Printable",
+      "distance_mm": 1.0000019073486328,
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "E05_S3_PCB",
+      "b": "E09_NKK_terminal_sleeves",
+      "distance_mm": 1.5132765769958496,
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "E14_battery_DC_tail_socket",
+      "b": "HW_11_MG90S_Hip_FL_PosX",
+      "distance_mm": 2.2649993896484375,
+      "intersection_mm3": 0.0
+    }
+  ]
+}

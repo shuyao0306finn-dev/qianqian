@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="650" viewBox="0 0 960 650" font-family="Microsoft YaHei,sans-serif">
+<rect width="960" height="650" fill="#f7f6f1"/>
+<text x="54" y="54" font-size="29" fill="#193145">好盈 3A 机内布局  /  局部俯视</text>
+<text x="54" y="91" fill="#4c6371" font-size="18">上方为机身后侧 · 位置按毫米等比例投影 · 仅显示本次调整的部件</text>
+<g transform="translate(504 300) scale(9 -9)" stroke-width=".22">
+<g stroke="#bf6948" stroke-dasharray=".7 .45" fill="none"><rect x="-34.25" y="-18" width="30" height="16"/><rect x="13" y="-16" width="16" height="30"/></g>
+<g fill="#c9dedb" stroke="#508080" fill-opacity=".88"><rect x="-34" y="3" width="30" height="16"/><rect x="-1" y="3" width="30" height="16"/></g>
+<rect x="-19.5" y="-15.5" width="43" height="17" fill="#225f96" fill-opacity=".9"/>
+<path d="M-29.5 -7h10 M23.5 -7h5" stroke-width="6" stroke="#ee953f"/>
+<rect x="1.5" y="-32" width="9" height="16" fill="#218468"/><rect x="-38" y="-16.5" width="16" height="5" fill="#845a99"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#203e4c">
+<text x="333" y="207">卷线 5</text><text x="630" y="207">卷线 6</text>
+<text x="522" y="370" fill="white">43 × 17 × 7 mm</text>
+<text x="234" y="432" fill="white">插头假设</text><text x="558" y="520" fill="white">磁环</text>
+</g>
+<g font-size="17" fill="#435765"><text x="54" y="530">虚线为旧卷线位置</text><text x="54" y="560">橙色仅表示两端短出线空间</text><text x="54" y="619">磁环与插头按假设尺寸试排。尚未连成完整线束，也未设计最终固定件。</text></g>
+</svg>

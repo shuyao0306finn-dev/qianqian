@@ -1,0 +1,19 @@
+{
+  "shell_valid": true,
+  "shell_solids": 1,
+  "pairs": [
+    {
+      "part": "wall",
+      "oled_overlap_mm3": 0.0
+    },
+    {
+      "part": "09_rear_retainer_0",
+      "oled_overlap_mm3": 0.0
+    },
+    {
+      "part": "09_rear_retainer_1",
+      "oled_overlap_mm3": 0.0
+    }
+  ],
+  "fasteners": "4 x M2.5x18 proposed; hex nut AF5, thickness2; through hole2.8; nut recessAF5.1 depth2.4"
+}

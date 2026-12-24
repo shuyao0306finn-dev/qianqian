@@ -1,0 +1,29 @@
+[
+  {
+    "gap_each_side_mm": 0.2,
+    "slot_mm": [
+      12.67,
+      23.119999999999997
+    ],
+    "valid": true,
+    "solids": 1
+  },
+  {
+    "gap_each_side_mm": 0.3,
+    "slot_mm": [
+      12.87,
+      23.32
+    ],
+    "valid": true,
+    "solids": 1
+  },
+  {
+    "gap_each_side_mm": 0.4,
+    "slot_mm": [
+      13.07,
+      23.52
+    ],
+    "valid": true,
+    "solids": 1
+  }
+]

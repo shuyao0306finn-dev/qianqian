@@ -1,0 +1,69 @@
+{
+  "active_area_used_mm": [
+    55.02,
+    13.1
+  ],
+  "actual_device_registration_confirmed": false,
+  "model_center_XZ": [
+    -0.02241846,
+    67.09826709
+  ],
+  "tested_plane_Y": -39.40000066,
+  "rays": [
+    {
+      "horizontal_deg": -30,
+      "vertical_deg": -30,
+      "points_checked": 9,
+      "blocked": []
+    },
+    {
+      "horizontal_deg": -30,
+      "vertical_deg": 0,
+      "points_checked": 9,
+      "blocked": []
+    },
+    {
+      "horizontal_deg": -30,
+      "vertical_deg": 30,
+      "points_checked": 9,
+      "blocked": []
+    },
+    {
+      "horizontal_deg": 0,
+      "vertical_deg": -30,
+      "points_checked": 9,
+      "blocked": []
+    },
+    {
+      "horizontal_deg": 0,
+      "vertical_deg": 0,
+      "points_checked": 9,
+      "blocked": []
+    },
+    {
+      "horizontal_deg": 0,
+      "vertical_deg": 30,
+      "points_checked": 9,
+      "blocked": []
+    },
+    {
+      "horizontal_deg": 30,
+      "vertical_deg": -30,
+      "points_checked": 9,
+      "blocked": []
+    },
+    {
+      "horizontal_deg": 30,
+      "vertical_deg": 0,
+      "points_checked": 9,
+      "blocked": []
+    },
+    {
+      "horizontal_deg": 30,
+      "vertical_deg": 30,
+      "points_checked": 9,
+      "blocked": []
+    }
+  ],
+  "blocked_count": 0
+}

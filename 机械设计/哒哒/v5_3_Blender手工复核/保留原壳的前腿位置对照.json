@@ -1,0 +1,1108 @@
+{
+  "scope": "Transient mirror-symmetric position search in X/Y. Z, dimensions and outer shells are fixed. Zero means no positive intersection above reported threshold, with no assembly clearance or axis guarantee.",
+  "samples": [
+    {
+      "X_out_Y_back_mm": [
+        -1.0,
+        0.0
+      ],
+      "sum_mm3": 218.9018,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 46.3309,
+          "01_LowerBelly_Black": 172.5412
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0297
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        -1.0,
+        0.5
+      ],
+      "sum_mm3": 196.8832,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 34.4176,
+          "01_LowerBelly_Black": 162.4656
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        -1.0,
+        1.0
+      ],
+      "sum_mm3": 175.8299,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 23.0562,
+          "01_LowerBelly_Black": 152.7737
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        -1.0,
+        1.5
+      ],
+      "sum_mm3": 157.088,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 12.9304,
+          "01_LowerBelly_Black": 144.1499
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0077
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        -1.0,
+        1.75
+      ],
+      "sum_mm3": 149.0971,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 8.5362,
+          "01_LowerBelly_Black": 140.4139
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.147
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        -1.0,
+        2.0
+      ],
+      "sum_mm3": 142.4406,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 4.714,
+          "01_LowerBelly_Black": 137.1746
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.552
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        -1.0,
+        2.5
+      ],
+      "sum_mm3": 135.6939,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0019,
+          "01_LowerBelly_Black": 133.2104
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 2.4816
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        -0.5,
+        0.0
+      ],
+      "sum_mm3": 60.2957,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 28.1407,
+          "01_LowerBelly_Black": 32.155
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        -0.5,
+        0.5
+      ],
+      "sum_mm3": 44.7134,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 19.7275,
+          "01_LowerBelly_Black": 24.9859
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        -0.5,
+        1.0
+      ],
+      "sum_mm3": 30.1602,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 11.8661,
+          "01_LowerBelly_Black": 18.2941
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        -0.5,
+        1.5
+      ],
+      "sum_mm3": 17.9963,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 5.2402,
+          "01_LowerBelly_Black": 12.6709
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0852
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        -0.5,
+        1.75
+      ],
+      "sum_mm3": 13.4205,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 2.5961,
+          "01_LowerBelly_Black": 10.4345
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.3899
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        -0.5,
+        2.0
+      ],
+      "sum_mm3": 10.1947,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.5325,
+          "01_LowerBelly_Black": 8.703
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.9592
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        -0.5,
+        2.5
+      ],
+      "sum_mm3": 11.3171,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 8.2608
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 3.0563
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.0,
+        0.0
+      ],
+      "sum_mm3": 23.2455,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 12.5979,
+          "01_LowerBelly_Black": 10.6476
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.0,
+        0.5
+      ],
+      "sum_mm3": 14.1632,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 7.6847,
+          "01_LowerBelly_Black": 6.4785
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.0,
+        1.0
+      ],
+      "sum_mm3": 6.1105,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 3.3232,
+          "01_LowerBelly_Black": 2.7873
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.0,
+        1.5
+      ],
+      "sum_mm3": 0.8338,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.3219,
+          "01_LowerBelly_Black": 0.2669
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.245
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.0,
+        1.75
+      ],
+      "sum_mm3": 0.6763,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.6763
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.0,
+        2.0
+      ],
+      "sum_mm3": 1.3744,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 1.3744
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.0,
+        2.5
+      ],
+      "sum_mm3": 3.6798,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 3.6798
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.5,
+        0.0
+      ],
+      "sum_mm3": 2.8136,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 1.5355,
+          "01_LowerBelly_Black": 1.2781
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.5,
+        0.5
+      ],
+      "sum_mm3": 0.4839,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.265,
+          "01_LowerBelly_Black": 0.2189
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.5,
+        1.0
+      ],
+      "sum_mm3": 0.0085,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0085
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.5,
+        1.5
+      ],
+      "sum_mm3": 0.414,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.414
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.5,
+        1.75
+      ],
+      "sum_mm3": 0.9478,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.9478
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.5,
+        2.0
+      ],
+      "sum_mm3": 1.7639,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 1.7639
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.5,
+        2.5
+      ],
+      "sum_mm3": 4.3356,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 4.3356
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.75,
+        0.0
+      ],
+      "sum_mm3": 0.0018,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0018,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.75,
+        0.5
+      ],
+      "sum_mm3": 0.0,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.75,
+        1.0
+      ],
+      "sum_mm3": 0.0155,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0155
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.75,
+        1.5
+      ],
+      "sum_mm3": 0.4859,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.4859
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.75,
+        1.75
+      ],
+      "sum_mm3": 1.0654,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 1.0654
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.75,
+        2.0
+      ],
+      "sum_mm3": 1.9288,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 1.9288
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        0.75,
+        2.5
+      ],
+      "sum_mm3": 4.6213,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 4.6213
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.0,
+        0.0
+      ],
+      "sum_mm3": 0.1128,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.1128,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.0,
+        0.5
+      ],
+      "sum_mm3": 0.0,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.0,
+        1.0
+      ],
+      "sum_mm3": 0.023,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.023
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.0,
+        1.5
+      ],
+      "sum_mm3": 0.5467,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.5467
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.0,
+        1.75
+      ],
+      "sum_mm3": 1.1607,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 1.1607
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.0,
+        2.0
+      ],
+      "sum_mm3": 2.0624,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 2.0624
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.0,
+        2.5
+      ],
+      "sum_mm3": 4.8604,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 4.8604
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.25,
+        0.0
+      ],
+      "sum_mm3": 0.5017,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.5017,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.25,
+        0.5
+      ],
+      "sum_mm3": 0.0,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.25,
+        1.0
+      ],
+      "sum_mm3": 0.0323,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0323
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.25,
+        1.5
+      ],
+      "sum_mm3": 0.5967,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.5967
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.25,
+        1.75
+      ],
+      "sum_mm3": 1.2305,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 1.2305
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.25,
+        2.0
+      ],
+      "sum_mm3": 2.1598,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 2.1598
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.25,
+        2.5
+      ],
+      "sum_mm3": 5.0474,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 5.0474
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.5,
+        0.0
+      ],
+      "sum_mm3": 1.2659,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 1.2659,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.5,
+        0.5
+      ],
+      "sum_mm3": 0.067,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.067,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.5,
+        1.0
+      ],
+      "sum_mm3": 0.0434,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0434
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.5,
+        1.5
+      ],
+      "sum_mm3": 0.6373,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.6373
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.5,
+        1.75
+      ],
+      "sum_mm3": 1.2807,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 1.2807
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.5,
+        2.0
+      ],
+      "sum_mm3": 2.2234,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 2.2234
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.5,
+        2.5
+      ],
+      "sum_mm3": 5.1765,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 5.1765
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        2.0,
+        0.0
+      ],
+      "sum_mm3": 4.8462,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 4.8462,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        2.0,
+        0.5
+      ],
+      "sum_mm3": 1.0546,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 1.0546,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        2.0,
+        1.0
+      ],
+      "sum_mm3": 0.0991,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.036,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0631
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        2.0,
+        1.5
+      ],
+      "sum_mm3": 0.6772,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.6772
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        2.0,
+        1.75
+      ],
+      "sum_mm3": 1.3292,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 1.3292
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        2.0,
+        2.0
+      ],
+      "sum_mm3": 2.2834,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 2.2834
+        }
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        2.0,
+        2.5
+      ],
+      "sum_mm3": 5.2694,
+      "pair_volumes_mm3": {
+        "HW_11_MG90S_Hip_FL_PosX": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 0.0
+        },
+        "04b_Femur_FrontLeft_Black": {
+          "02_UpperShell_Orange": 0.0,
+          "01_LowerBelly_Black": 5.2694
+        }
+      }
+    }
+  ],
+  "full_stance_checks": [
+    {
+      "X_out_Y_back_mm": [
+        0.75,
+        0.5
+      ],
+      "all_new_limb_pairs_gt_0p001_mm3": {
+        "04b_Femur_FrontLeft_Black | 05a_FrontClaw_Left_Planted_Orange": 10.6162,
+        "04e_Femur_Mirrored_Planted | 05c_FrontClaw_Mirrored_Planted": 10.6162
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.0,
+        0.5
+      ],
+      "all_new_limb_pairs_gt_0p001_mm3": {
+        "04b_Femur_FrontLeft_Black | 05a_FrontClaw_Left_Planted_Orange": 10.6162,
+        "04e_Femur_Mirrored_Planted | 05c_FrontClaw_Mirrored_Planted": 10.6162
+      }
+    },
+    {
+      "X_out_Y_back_mm": [
+        1.25,
+        0.5
+      ],
+      "all_new_limb_pairs_gt_0p001_mm3": {
+        "04b_Femur_FrontLeft_Black | 05a_FrontClaw_Left_Planted_Orange": 10.6162,
+        "04e_Femur_Mirrored_Planted | 05c_FrontClaw_Mirrored_Planted": 10.6162
+      }
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-07",
+  "role": "哒哒",
+  "status": "Current whole assembly NOT accepted; four units remain conditional, eight required not established. No printing/procurement/deployment approval.",
+  "scope": "P05 through P10 separate studies, not one passed final assembly. P06/P06b/P06c rejected packaging alternatives; P07 rear-stance proposal; P08 right-only conditional geometry sequence.",
+  "primary_report": "续修裁决_四只是否够与承力移重挥钳.md",
+  "identity_checks": [
+    {
+      "report": "P08_完整条件挥钳结果.json",
+      "model": "P08_单侧三循环条件动作_未验承力.blend",
+      "sha256": "cea8835e0343522164421e0787c55ff0996241232985b3ece6b3d3c7a80d61f3",
+      "matches": true
+    },
+    {
+      "report": "P08b_重读动作文件结果.json",
+      "model": "P08_单侧三循环条件动作_未验承力.blend",
+      "sha256": "cea8835e0343522164421e0787c55ff0996241232985b3ece6b3d3c7a80d61f3",
+      "matches": true
+    },
+    {
+      "report": "P06_支承候选几何.json",
+      "model": "P06_髋支承空间提案_非闭合机构.blend",
+      "sha256": "278eeff487e10a966712faee6aae40d58dec3c498d9778cfac54081f4b265987",
+      "matches": true
+    },
+    {
+      "report": "P06c_髋支承局部布置结果.json",
+      "model": "P06c_髋支承局部空间候选_未验连接.blend",
+      "sha256": "3c73a4f72da31a182b68f6afd052cac5d46cb604fcbd702e9eb99ef94a7331a8",
+      "matches": true
+    },
+    {
+      "report": "P07_后足布置空间结果.json",
+      "model": "P07_后足布置候选_未验机构.blend",
+      "sha256": "bc273621efcda84d9a9812c7c5ed2e48c4885f0c4e6137cb857b4f79ea047d4c",
+      "matches": true
+    }
+  ],
+  "local_report_links_valid": true,
+  "files": [
+    {
+      "file": "P05_Working_LoadTransfer.blend",
+      "bytes": 52468124,
+      "sha256": "26e645cb41d82f940599c93d79515e2720eb28039aa75acfae49741695b49fca"
+    },
+    {
+      "file": "P05_后足与IK.log",
+      "bytes": 877,
+      "sha256": "1164a253f3d8786b11cac93503e4b99f5d06df5b087e4f2c4fae1c26eca8062e"
+    },
+    {
+      "file": "P05_后足布局与点接触移重.py",
+      "bytes": 7106,
+      "sha256": "f6f8c1fdde261fcc1685def6d95ea1827c885be74069da8d0932daf11bddbdf2"
+    },
+    {
+      "file": "P05_后足布局与移重结果.json",
+      "bytes": 19565,
+      "sha256": "4fcddd51a3bba0189e27163d420ed9616b3517c854fa160900fa7a37996d8283"
+    },
+    {
+      "file": "P06_支承候选几何.json",
+      "bytes": 1153,
+      "sha256": "b50743f15b86dd63a9fe5b5855cb7732c15504dbb3183773375522fe253e51da"
+    },
+    {
+      "file": "P06_构建.log",
+      "bytes": 1567,
+      "sha256": "3994dbe33df483a90c97b45fd7d9b51f3342033fa41721200463a0076f5d1280"
+    },
+    {
+      "file": "P06_构建髋支承空间候选.py",
+      "bytes": 3777,
+      "sha256": "c07d76d1780c2d666f9389b90c71fb96cd51e861a89315213fb36ec0c9674ce4"
+    },
+    {
+      "file": "P06_髋支承内部位置.png",
+      "bytes": 1018148,
+      "sha256": "655c738ee1cb002e7cf201da7e982cacc96e4baf31ca8c959ee57fefa1ec2ac8"
+    },
+    {
+      "file": "P06_髋支承空间提案_非闭合机构.blend",
+      "bytes": 52608472,
+      "sha256": "278eeff487e10a966712faee6aae40d58dec3c498d9778cfac54081f4b265987"
+    },
+    {
+      "file": "P06_髋支承高度筛查.py",
+      "bytes": 2474,
+      "sha256": "fab5b62d964302fe2583fda3fe7bea06722b291412a3943f95ec98ec4f866c82"
+    },
+    {
+      "file": "P06_髋支承高度结果.json",
+      "bytes": 7703,
+      "sha256": "f2d1640a73447600e05b9149570217e623558da2a021301c8d2361f1d108ca18"
+    },
+    {
+      "file": "P06_高度筛查.log",
+      "bytes": 610,
+      "sha256": "1594d301a4649d6460e04495c17eaf1d81760f88e5d4bb83cc2cff9c286fe5bc"
+    },
+    {
+      "file": "P06b_髋轴高度空间候选_未验传力.blend",
+      "bytes": 52608472,
+      "sha256": "adf0e76625e97d1dca4fc3672d207de8aa11d1f65dd39b9faefd305c816b861f"
+    },
+    {
+      "file": "P06c_布置筛查.log",
+      "bytes": 602,
+      "sha256": "a738fd947dbca5ad0d4adc1cc7a42a2752d06911606909ed636ae1737727b6af"
+    },
+    {
+      "file": "P06c_髋支承局部布置筛查.py",
+      "bytes": 2686,
+      "sha256": "ba95b08cd9b00adfdd58ffea7f8d4efcc3554a8180321ce27df775ad7cd2c8c0"
+    },
+    {
+      "file": "P06c_髋支承局部布置结果.json",
+      "bytes": 6406,
+      "sha256": "5b354099a927a727798b238b89a47139f30a75209c8c4c7f5f513bb2bba74c5a"
+    },
+    {
+      "file": "P06c_髋支承局部空间候选_未验连接.blend",
+      "bytes": 52608472,
+      "sha256": "3c73a4f72da31a182b68f6afd052cac5d46cb604fcbd702e9eb99ef94a7331a8"
+    },
+    {
+      "file": "P07_后足33度布置候选.png",
+      "bytes": 992742,
+      "sha256": "ab15dba557eef29fa9dae0d0e2263b332593d40ad5c1be2e6eef17ec7bb400a4"
+    },
+    {
+      "file": "P07_后足原始布置.png",
+      "bytes": 990162,
+      "sha256": "d05386796f3f4e62d59c0b8ad097758223a0c7c7e8e29f658eb29e20890a591b"
+    },
+    {
+      "file": "P07_后足布局空间筛查.py",
+      "bytes": 2621,
+      "sha256": "8ac424300dd577adc9f41a95dd6f5704a6571faf513b8ec634a8e458a3e0e33a"
+    },
+    {
+      "file": "P07_后足布置候选_未验机构.blend",
+      "bytes": 52474716,
+      "sha256": "bc273621efcda84d9a9812c7c5ed2e48c4885f0c4e6137cb857b4f79ea047d4c"
+    },
+    {
+      "file": "P07_后足布置空间结果.json",
+      "bytes": 1305,
+      "sha256": "98544ee7abf7ab12f78694ddb267756efb4e9f506b0e8bd17bf01a45abde14cf"
+    },
+    {
+      "file": "P07_空间筛查.log",
+      "bytes": 1184,
+      "sha256": "9867501890cbe08baf54df434ae5b2572b479d5e08ebe5ca4f94f9be3139d85a"
+    },
+    {
+      "file": "P08_单侧三循环条件动作_未验承力.blend",
+      "bytes": 52650976,
+      "sha256": "cea8835e0343522164421e0787c55ff0996241232985b3ece6b3d3c7a80d61f3"
+    },
+    {
+      "file": "P08_完整条件挥钳核对.py",
+      "bytes": 6020,
+      "sha256": "c9abc08856263138809c9bc63270564da0e9ae02602d35c13d28daba528919d1"
+    },
+    {
+      "file": "P08_完整条件挥钳结果.json",
+      "bytes": 68990,
+      "sha256": "fc29c38daf89b17b49bbdefd67294a47df00ba84f67fba77600da6d5c56b98c6"
+    },
+    {
+      "file": "P08_核对.log",
+      "bytes": 1124,
+      "sha256": "b4c9eb58b8162bb0ddd5fa32c69c3f1190ab586b303ed327364195045129dc2f"
+    },
+    {
+      "file": "P08_过程_正15度.png",
+      "bytes": 1196630,
+      "sha256": "9244e32ac73322e7077032a05016087fae0f2bfa846301aa6d2fb2bd0e47bf78"
+    },
+    {
+      "file": "P08_过程_站姿.png",
+      "bytes": 1199397,
+      "sha256": "aa6670da2cb04f7a0ed61906b6e5aaef78e45c2abdf5d638664b020be6d94620"
+    },
+    {
+      "file": "P08_过程_负15度.png",
+      "bytes": 1196327,
+      "sha256": "c7575a08de80d01700bbe2f4f9a574c519047e15f7f55c251e81c4b6b00cbebf"
+    },
+    {
+      "file": "P08b_重读.log",
+      "bytes": 464,
+      "sha256": "8f75e5452ef160f41877bc6db53f9ac003ae5007714c3ccb29c21131b6b61a3a"
+    },
+    {
+      "file": "P08b_重读动作文件.py",
+      "bytes": 1295,
+      "sha256": "3acc80a0ff8b5853bed4507fe6484937f7024d55934dc3a54a02e32d07577c2f"
+    },
+    {
+      "file": "P08b_重读动作文件结果.json",
+      "bytes": 31680,
+      "sha256": "d01682c226ea00f87dd9faaf895d0d259fc987f2b7ca062fac27072a31cc97e7"
+    },
+    {
+      "file": "P09_增重核算.log",
+      "bytes": 161,
+      "sha256": "92697fd8b67ee6e70433711425767cef8db0b8c2289ab001f2aff12e78df7458"
+    },
+    {
+      "file": "P09_支承增重与工作点.json",
+      "bytes": 105213,
+      "sha256": "de2193b4439f21b23e01874b5aa28d7897813a6006f2e6ff1540521c46562108"
+    },
+    {
+      "file": "P09_支承增重与选型门槛.py",
+      "bytes": 4299,
+      "sha256": "bf34e23b5d45decc628c556df516aa1bb58df32e7fb53e70255dc9f6427301ad"
+    },
+    {
+      "file": "P10_绘制续修核对图.py",
+      "bytes": 2500,
+      "sha256": "0d551e53a077abe82b203af8ae662a8b9325a905f0efe0f111521c5e2be9d408"
+    },
+    {
+      "file": "P10_续修核对图.png",
+      "bytes": 209731,
+      "sha256": "29305894659ad615f358d4ed0334b3bacbc6823d0b293a86c7ffa16d026fbc0d"
+    },
+    {
+      "file": "续修裁决_四只是否够与承力移重挥钳.md",
+      "bytes": 12370,
+      "sha256": "ac1526391f0c87529b5170e5c693e2a54119009bd9d9597157866ba1f6f4248c"
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "model_sha256": "0c1cc29932c8dc4b241c322e46980ebfb88554d339c5600c4437c4966d6e6f66",
+  "protected_geometry_and_world_transform_equal": {
+    "02_UpperShell_Orange": true,
+    "01_LowerBelly_Black": true,
+    "03_Upper_Deck_Tray_Printable": true,
+    "Visual_OLED_Screen_Glass": true,
+    "Visual_OLED_Eyes_Preview": true,
+    "06a_RearLeg_Right_Teardrop_Orange": true,
+    "06b_RearLeg_Left_Teardrop_Orange": true
+  },
+  "parented_front_claw_world_vertex_maximum_drift_mm": 2.9793738082529655e-05,
+  "standing_max_Z_mm": 90.4611587524414,
+  "inventory": [
+    {
+      "object": "StudioFloor",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 4
+    },
+    {
+      "object": "KeyLight",
+      "type": "LIGHT",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": null
+    },
+    {
+      "object": "FillLight",
+      "type": "LIGHT",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": null
+    },
+    {
+      "object": "RimLight",
+      "type": "LIGHT",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": null
+    },
+    {
+      "object": "TopSoft",
+      "type": "LIGHT",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": null
+    },
+    {
+      "object": "Cam",
+      "type": "CAMERA",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": null
+    },
+    {
+      "object": "Toolbar7KneeFace",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": false,
+      "visible_in_render": false,
+      "mesh_vertex_count": 8
+    },
+    {
+      "object": "JointPocket",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": false,
+      "visible_in_render": false,
+      "mesh_vertex_count": 64
+    },
+    {
+      "object": "JointScrewBore",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": false,
+      "visible_in_render": false,
+      "mesh_vertex_count": 64
+    },
+    {
+      "object": "C67_HipHiddenBridge_PosX",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": false,
+      "visible_in_render": false,
+      "mesh_vertex_count": 48
+    },
+    {
+      "object": "A67_P_HipAxis_Conditional",
+      "type": "EMPTY",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": null
+    },
+    {
+      "object": "A67_P_KneeAxis_Model",
+      "type": "EMPTY",
+      "parent": "A67_P_HipAxis_Conditional",
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": null
+    },
+    {
+      "object": "Cut67_InnerRoot_Pos",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": false,
+      "visible_in_render": false,
+      "mesh_vertex_count": 8
+    },
+    {
+      "object": "Cut67_InnerRoot_Neg",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": false,
+      "visible_in_render": false,
+      "mesh_vertex_count": 8
+    },
+    {
+      "object": "03_Upper_Deck_Tray_Printable",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 250
+    },
+    {
+      "object": "02_UpperShell_Orange",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 5026
+    },
+    {
+      "object": "01_LowerBelly_Black",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 3106
+    },
+    {
+      "object": "05b_FrontClaw_Right_Waving_Orange",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": false,
+      "visible_in_render": false,
+      "mesh_vertex_count": 20912
+    },
+    {
+      "object": "04a_Femur_FrontRight_Black",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": false,
+      "visible_in_render": false,
+      "mesh_vertex_count": 792
+    },
+    {
+      "object": "A67_P_DistalClaw",
+      "type": "MESH",
+      "parent": "A67_P_KneeAxis_Model",
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 20507
+    },
+    {
+      "object": "A67_P_UpperLink",
+      "type": "MESH",
+      "parent": "A67_P_HipAxis_Conditional",
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 1035
+    },
+    {
+      "object": "06a_RearLeg_Right_Teardrop_Orange",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 380
+    },
+    {
+      "object": "04c_Femur_RearRight_Black",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 793
+    },
+    {
+      "object": "06b_RearLeg_Left_Teardrop_Orange",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 380
+    },
+    {
+      "object": "04d_Femur_RearLeft_Black",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 793
+    },
+    {
+      "object": "05c_FrontClaw_Mirrored_Planted",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 20507
+    },
+    {
+      "object": "04e_Femur_Mirrored_Planted",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": false,
+      "visible_in_render": false,
+      "mesh_vertex_count": 800
+    },
+    {
+      "object": "04f_Femur_Revised_MinusX",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 937
+    },
+    {
+      "object": "Visual_OLED_Screen_Glass",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 296
+    },
+    {
+      "object": "Visual_OLED_Eyes_Preview",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 144
+    },
+    {
+      "object": "HW_01_OLED_17009",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 56
+    },
+    {
+      "object": "HW_01b_OLED_H7_BendZone",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 56
+    },
+    {
+      "object": "HW_02_Battery_2S",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 56
+    },
+    {
+      "object": "HW_03_DFR0753_Power",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 56
+    },
+    {
+      "object": "HW_04_DFR0753_Logic",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 56
+    },
+    {
+      "object": "HW_05_Fuse_TPlug",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 56
+    },
+    {
+      "object": "HW_06_Switch_DPST",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 56
+    },
+    {
+      "object": "HW_08_ESP32_S3",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 56
+    },
+    {
+      "object": "HW_09_ESP32_S2",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 56
+    },
+    {
+      "object": "HW_10_Speaker",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 56
+    },
+    {
+      "object": "HW_11_MG90S_Hip_FR_NegX",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 56
+    },
+    {
+      "object": "HW_11_MG90S_Hip_FL_PosX",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 56
+    },
+    {
+      "object": "HW_11_MG90S_Hip_RR_NegX",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 56
+    },
+    {
+      "object": "HW_11_MG90S_Hip_RL_PosX",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 56
+    },
+    {
+      "object": "HW_KneeServo_05b_FrontClaw_Right_Waving_Orange",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": false,
+      "visible_in_render": false,
+      "mesh_vertex_count": 208
+    },
+    {
+      "object": "A67_P_DistalServo",
+      "type": "MESH",
+      "parent": "A67_P_KneeAxis_Model",
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 208
+    },
+    {
+      "object": "HW_KneeServo_06a_RearLeg_Right_Teardrop_Orange",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 208
+    },
+    {
+      "object": "HW_KneeServo_06b_RearLeg_Left",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 208
+    },
+    {
+      "object": "HW_KneeServo_Mirrored_Stand_Proxy",
+      "type": "MESH",
+      "parent": null,
+      "visible_in_viewport": true,
+      "visible_in_render": true,
+      "mesh_vertex_count": 208
+    }
+  ],
+  "remaining_scope": "Only first +X front leg has the new hip-to-knee rigid hierarchy and hidden bridge. Other legs retain static reference parts. Real horn, shaft offset, ear fasteners and wiring/board mounting remain to be closed before full 8-axis integration."
+}

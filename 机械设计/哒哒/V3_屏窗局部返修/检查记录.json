@@ -1,0 +1,141 @@
+{
+  "units": "mm",
+  "glass_reference_center_xz": [
+    -0.02241846,
+    67.09826709000001
+  ],
+  "window_center_xz": [
+    -0.02241846,
+    67.09826709000001
+  ],
+  "window_size": [
+    57.4,
+    16
+  ],
+  "glass_front_y": -41.40000066,
+  "front_plane_y": -42,
+  "active_area": "Unconfirmed placement; no pixel clipping pass",
+  "parts": {
+    "01_internal_bottom_service": {
+      "valid": true,
+      "solids": 1
+    },
+    "02_frame_ear_support_measured": {
+      "valid": true,
+      "solids": 1
+    },
+    "03_V3_continuous_shell": {
+      "valid": true,
+      "solids": 1
+    },
+    "04_V3_curved_service_lid": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_12": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_13": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_26": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_27": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_30": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_31": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_8": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_9": {
+      "valid": true,
+      "solids": 1
+    },
+    "06_MG90S_hip_envelope_-57.4_-19.35": {
+      "valid": true,
+      "solids": 1
+    },
+    "06_MG90S_hip_envelope_-57.4_18.75": {
+      "valid": true,
+      "solids": 1
+    },
+    "06_MG90S_hip_envelope_57.4_-19.35": {
+      "valid": true,
+      "solids": 1
+    },
+    "06_MG90S_hip_envelope_57.4_18.75": {
+      "valid": true,
+      "solids": 1
+    },
+    "07_knee_SG90_REFERENCE_10": {
+      "valid": true,
+      "solids": 13
+    },
+    "07_knee_SG90_REFERENCE_14": {
+      "valid": true,
+      "solids": 13
+    },
+    "07_knee_SG90_REFERENCE_28": {
+      "valid": true,
+      "solids": 13
+    },
+    "07_knee_SG90_REFERENCE_29": {
+      "valid": true,
+      "solids": 13
+    },
+    "08_OLED17009_exact": {
+      "valid": true,
+      "solids": 162
+    },
+    "09_internal_PCB_edge_carrier": {
+      "valid": true,
+      "solids": 1
+    },
+    "11_S3_conservative": {
+      "valid": true,
+      "solids": 1
+    },
+    "12_S2_headers_budget": {
+      "valid": true,
+      "solids": 1
+    },
+    "13_speaker": {
+      "valid": true,
+      "solids": 1
+    },
+    "14_battery_UNSELECTED": {
+      "valid": true,
+      "solids": 1
+    },
+    "15_power_reg_service_52x32x18": {
+      "valid": true,
+      "solids": 1
+    },
+    "16_logic_reg_service_30x30x18": {
+      "valid": true,
+      "solids": 1
+    },
+    "17_electronics_shelf_strap_slots": {
+      "valid": true,
+      "solids": 1
+    }
+  },
+  "assembly_reread": {
+    "valid": true,
+    "solids": 238
+  },
+  "invalid_parts": 0
+}

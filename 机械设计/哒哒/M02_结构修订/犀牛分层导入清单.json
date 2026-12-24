@@ -1,0 +1,135 @@
+[
+  {
+    "id": "M02",
+    "name": "哒哒结构草案",
+    "status": "DRAFT NOT FOR PRINTING; joints and mounts unverified",
+    "groups": [
+      {
+        "name": "01_底盖_无固定孔",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M02_结构修订\\01_底盖_无固定孔.step",
+        "color": [
+          0.13,
+          0.15,
+          0.18
+        ]
+      },
+      {
+        "name": "02_内框_接口待设计",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M02_结构修订\\02_内框_接口待设计.step",
+        "color": [
+          0.13,
+          0.15,
+          0.18
+        ]
+      },
+      {
+        "name": "03_圆润蟹壳_开窗待定",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M02_结构修订\\03_圆润蟹壳_开窗待定.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "04_可拆顶部_固定待设计",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M02_结构修订\\04_可拆顶部_固定待设计.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "05_Sesame腿部_左右各移20mm",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M02_结构修订\\05_Sesame腿部_左右各移20mm.step",
+        "color": [
+          0.13,
+          0.15,
+          0.18
+        ]
+      },
+      {
+        "name": "06_S3_厂家标称保守包络",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M02_结构修订\\06_S3_厂家标称保守包络.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "07_S2_含接线空间暂估",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M02_结构修订\\07_S2_含接线空间暂估.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "08_喇叭_标称外形",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M02_结构修订\\08_喇叭_标称外形.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "10_电池_未选型空间预算",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M02_结构修订\\10_电池_未选型空间预算.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "11_稳压_未选型空间预算",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M02_结构修订\\11_稳压_未选型空间预算.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "09_17009_真实STEP",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M02_结构修订\\09_17009_真实STEP.step",
+        "color": [
+          0.1,
+          0.2,
+          0.3
+        ]
+      },
+      {
+        "name": "12_承力闭环横梁_连接孔待测",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M02_结构修订\\12_承力闭环横梁_连接孔待测.step",
+        "color": [
+          0.13,
+          0.15,
+          0.18
+        ]
+      },
+      {
+        "name": "13_屏托架_固定待孔位确认",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M02_结构修订\\13_屏托架_固定待孔位确认.step",
+        "color": [
+          0.13,
+          0.15,
+          0.18
+        ]
+      },
+      {
+        "name": "14_可拆前脸_紧固待定",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M02_结构修订\\14_可拆前脸_紧固待定.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      }
+    ]
+  }
+]

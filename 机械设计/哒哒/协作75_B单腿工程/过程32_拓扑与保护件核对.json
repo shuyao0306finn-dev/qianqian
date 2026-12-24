@@ -1,0 +1,55 @@
+{
+  "model_sha256": "a57029ce56e98c757e0140a2c86843eeb3943922b6738f3bd9406958a303d699",
+  "parts": [
+    {
+      "name": "B75_ClawSkin_1p2_working",
+      "volume_mm3": 7117.122149481387,
+      "solid_PLA_mass_g": 8.82523146535692,
+      "nonmanifold_edges": 0,
+      "components": [
+        40034
+      ],
+      "minimum_z_mm": -7.62939453125e-06
+    },
+    {
+      "name": "B75_LoadCore_EarCradle_Ribs",
+      "volume_mm3": 1534.7071346459256,
+      "solid_PLA_mass_g": 1.9030368469609478,
+      "nonmanifold_edges": 0,
+      "components": [
+        948
+      ],
+      "minimum_z_mm": 1.1444091796875e-05
+    }
+  ],
+  "scope": "Topology/components/volume and preserved geometry only; NOT thickness/self-intersection/strength/fit/motion acceptance.",
+  "OEM_registered_world_points_mm": {
+    "ear_left": [
+      99.93389892578125,
+      -45.947689056396484,
+      27.515377044677734
+    ],
+    "ear_right": [
+      80.39293670654297,
+      -66.55622100830078,
+      27.515382766723633
+    ],
+    "shaft_base": [
+      88.47782897949219,
+      -47.212100982666016,
+      31.578662872314453
+    ],
+    "shaft_tip": [
+      86.56705474853516,
+      -45.40031051635742,
+      33.016143798828125
+    ]
+  },
+  "baseline_sha256": "4508a73682a5a8a830150c23949b565c280a90d8dd1b8f4be9a6ab53cc09a4fe",
+  "protected_geometry_and_world_matrix_equal": {
+    "01_LowerBelly_Black": true,
+    "S71_UpperShell_InternalSeat_CandidateA": true,
+    "03_Upper_Deck_Tray_Printable": true,
+    "E01_OLED17009": true
+  }
+}

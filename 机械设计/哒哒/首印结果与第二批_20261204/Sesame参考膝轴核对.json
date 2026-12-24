@@ -1,0 +1,78 @@
+{
+  "source_SHA256": "b2bed6b08eb91342df6f1e3ad4d6c540d8572a48873ecbf8a223eeb57cd76951",
+  "reference_knee_axes": {
+    "RL": {
+      "source_part": "07_knee_SG90_REFERENCE_10",
+      "shaft_line_point_XYZ_mm": [
+        -81.66792,
+        51.72096,
+        47.06
+      ],
+      "shaft_line_direction": [
+        0.70710678,
+        0.70710678,
+        -0.0
+      ],
+      "concentric_cylinder_radii_mm": [
+        0.8,
+        2.5,
+        6.1
+      ]
+    },
+    "RR": {
+      "source_part": "07_knee_SG90_REFERENCE_14",
+      "shaft_line_point_XYZ_mm": [
+        81.66792,
+        51.72096,
+        47.06
+      ],
+      "shaft_line_direction": [
+        -0.70710678,
+        0.70710678,
+        -0.0
+      ],
+      "concentric_cylinder_radii_mm": [
+        0.8,
+        2.5,
+        6.1
+      ]
+    },
+    "FR": {
+      "source_part": "07_knee_SG90_REFERENCE_28",
+      "shaft_line_point_XYZ_mm": [
+        81.44599,
+        -52.53608,
+        47.24775
+      ],
+      "shaft_line_direction": [
+        0.70710678,
+        0.70710678,
+        -0.0
+      ],
+      "concentric_cylinder_radii_mm": [
+        0.8,
+        2.5,
+        6.1
+      ]
+    },
+    "FL": {
+      "source_part": "07_knee_SG90_REFERENCE_29",
+      "shaft_line_point_XYZ_mm": [
+        -81.32319,
+        -52.65887,
+        47.24775
+      ],
+      "shaft_line_direction": [
+        -0.70710678,
+        0.70710678,
+        -0.0
+      ],
+      "concentric_cylinder_radii_mm": [
+        0.8,
+        2.5,
+        6.1
+      ]
+    }
+  },
+  "scope": "SG90 CAD axis lines only. Direction sign gives a consistent coordinate representation. MG90S shaft origin, horn indexing, positive PWM direction and actual knee range need separate evidence."
+}

@@ -1,0 +1,76 @@
+{
+  "source_model_sha256": "150bf147b8b74a9dfc42b42c61ddab2e9d8e8e10fa96845a09fcb14aa880156a",
+  "scope": "Original front design axis retained. New two-sided clevis, passive printed journal and integrated ear-to-foot core. OEM horn seat/thread, tolerances, side-bearing pressure/friction and strength unverified. Not printing/load approval.",
+  "topology": {
+    "P16c_UpperFork_Integrated": {
+      "components": [
+        1302
+      ],
+      "nonmanifold_edges": 0,
+      "volume_mm3": 6466.406648382251,
+      "min_z_mm": 11.178485870361328
+    },
+    "P16c_LowerCore_Integrated": {
+      "components": [
+        997
+      ],
+      "nonmanifold_edges": 0,
+      "volume_mm3": 3504.742922395304,
+      "min_z_mm": -1.121664047241211
+    },
+    "P16c_ClawSkinAndCore_UnionCandidate": {
+      "components": [
+        41012
+      ],
+      "nonmanifold_edges": 49,
+      "volume_mm3": 10336.58244141831,
+      "min_z_mm": -1.1216399669647217
+    },
+    "P16_HornClampCap_PENDING": {
+      "components": [
+        264
+      ],
+      "nonmanifold_edges": 0,
+      "volume_mm3": 373.9334977051954,
+      "min_z_mm": 29.507427215576172
+    }
+  },
+  "pairs": [
+    {
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "P16c_UpperFork_Integrated",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "P16c_LowerCore_Integrated",
+      "intersection_mm3": 4.877534637289508
+    },
+    {
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "P16c_ClawSkinAndCore_UnionCandidate",
+      "intersection_mm3": 4.995674612819314
+    },
+    {
+      "a": "P16c_UpperFork_Integrated",
+      "b": "P16c_ClawSkinAndCore_UnionCandidate",
+      "intersection_mm3": 328.6690505601184
+    },
+    {
+      "a": "P16c_UpperFork_Integrated",
+      "b": "01_LowerBelly_Black",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "P16c_UpperFork_Integrated",
+      "b": "S71_UpperShell_InternalSeat_CandidateA",
+      "intersection_mm3": 94.96388793282745
+    },
+    {
+      "a": "P16c_LowerCore_Integrated",
+      "b": "01_LowerBelly_Black",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "model_sha256": "25e71f40239fcd062e40d2ab07ac9e74f2e0184ea4292a10fd5f15d9b94ba4b5"
+}

@@ -1,0 +1,210 @@
+{
+  "compact": {
+    "mass_interval_g": [
+      410.9066532219814,
+      693.89146013459
+    ],
+    "source": "\u5df2\u5f52\u6863\u7ea6115g\u7535\u6c60\u4e0e\u7ea614g\u8235\u673a\uff1bCAD\u5851\u6599\u6309\u6709\u6548\u5bc6\u5ea6\u533a\u95f4\uff0c\u5176\u4f59\u96f6\u4ef6\u4e3a\u53f0\u8d26\u5de5\u7a0b\u4e0a/\u4e0b\u754c",
+    "candidate": {
+      "thigh_plan_mm": 35.0,
+      "foot_outward_mm": 14.0,
+      "pad_diameter_mm": 14.0
+    },
+    "axis_to_axis_mm": 41.18118502423164,
+    "knee_to_sole_mm": 49.80803148087665,
+    "left_right_span_mm": 187.16030422278314,
+    "front_back_span_mm": 106.67339832288407,
+    "pad_neutral_contact_area_mm2": 153.93804002589985,
+    "net_model_body_displacement_mm": [
+      0.028729395849093745,
+      -4.779275590788669,
+      -0.2000326886877258
+    ],
+    "all_phase": {
+      "stand": {
+        "frame_count": 1,
+        "minimum_nominal_mm": 50.28352315975208,
+        "minimum_mass_interval_mm": 44.754522784293876,
+        "minimum_after_reserves_mm": 41.82242786930017,
+        "frames_without_nominal_static_equilibrium": 0,
+        "maximum_drive_knee_Nm": 0.07586719059787979,
+        "maximum_drive_hip_Nm": 0.004080081785591392,
+        "maximum_hip_mount_bending_Nm": 0.4366457010489781,
+        "maximum_knee_mount_bending_Nm": 0.2557536723279314,
+        "maximum_ground_reaction_N": 5.134787798753415,
+        "maximum_height_residual_mm": 0.0,
+        "max_single_increment_slip_residual_mm": 0.0,
+        "maximum_swing_clearance_mm": 0.0,
+        "lowest_swing_contact_Z_mm": 0.0,
+        "maximum_body_envelope_Z_mm": 91.4
+      },
+      "crawl": {
+        "frame_count": 84,
+        "minimum_nominal_mm": 4.321634009223903,
+        "minimum_mass_interval_mm": -0.8274919182912291,
+        "minimum_after_reserves_mm": -3.7589332329168816,
+        "frames_without_nominal_static_equilibrium": 0,
+        "maximum_drive_knee_Nm": 0.08582554061759226,
+        "maximum_drive_hip_Nm": 0.009309866001992993,
+        "maximum_hip_mount_bending_Nm": 0.39995265240239286,
+        "maximum_knee_mount_bending_Nm": 0.23376431054986882,
+        "maximum_ground_reaction_N": 4.7897263426214955,
+        "maximum_height_residual_mm": 0.013408201740761516,
+        "max_single_increment_slip_residual_mm": 0.01358221323060998,
+        "maximum_swing_clearance_mm": 5.770733326044683,
+        "lowest_swing_contact_Z_mm": -0.0011197117967223225,
+        "maximum_body_envelope_Z_mm": 91.84497124995258
+      },
+      "left_wave": {
+        "frame_count": 25,
+        "minimum_nominal_mm": 10.922960956598208,
+        "minimum_mass_interval_mm": 5.162482066546826,
+        "minimum_after_reserves_mm": 2.2261268521608115,
+        "frames_without_nominal_static_equilibrium": 0,
+        "maximum_drive_knee_Nm": 0.08213022948713876,
+        "maximum_drive_hip_Nm": 0.0061170025083477735,
+        "maximum_hip_mount_bending_Nm": 0.40388000414867314,
+        "maximum_knee_mount_bending_Nm": 0.23828590716790604,
+        "maximum_ground_reaction_N": 4.76584095089452,
+        "maximum_height_residual_mm": 0.020541454932964706,
+        "max_single_increment_slip_residual_mm": 0.015173676169971912,
+        "maximum_swing_clearance_mm": 6.696768805665666,
+        "lowest_swing_contact_Z_mm": -0.00022336965017472066,
+        "maximum_body_envelope_Z_mm": 91.84988672072167
+      },
+      "right_wave": {
+        "frame_count": 25,
+        "minimum_nominal_mm": 11.700275810527742,
+        "minimum_mass_interval_mm": 5.505337113221806,
+        "minimum_after_reserves_mm": 2.568888915075954,
+        "frames_without_nominal_static_equilibrium": 0,
+        "maximum_drive_knee_Nm": 0.08228764248066857,
+        "maximum_drive_hip_Nm": 0.006120169252770303,
+        "maximum_hip_mount_bending_Nm": 0.39645220843325873,
+        "maximum_knee_mount_bending_Nm": 0.23390398746675367,
+        "maximum_ground_reaction_N": 4.678247736839549,
+        "maximum_height_residual_mm": 0.02053669536912671,
+        "max_single_increment_slip_residual_mm": 0.015177948121999447,
+        "maximum_swing_clearance_mm": 6.696720546569296,
+        "lowest_swing_contact_Z_mm": -0.00022315488979030018,
+        "maximum_body_envelope_Z_mm": 91.84988108194665
+      }
+    },
+    "beam_screen": {
+      "assumed_uniform_rect_section_mm": [
+        11.2,
+        8.0
+      ],
+      "beam_max_nominal_stress_MPa": 3.6549584351197946,
+      "beam_deflection_estimate_mm_E1GPa": 0.25014453966543454,
+      "single_full_robot_GRF_with_1p3_factor_N": 8.84617589378754,
+      "scope": "Equivalent gross-section beam only. Hole/ear root, interlayer fatigue, screw strength and side-load rating remain open."
+    },
+    "stall_reference_Nm_at_4p8V_catalog_only": 0.19613,
+    "clearance_reservation_mm": 1.6
+  },
+  "splayed": {
+    "mass_interval_g": [
+      413.88707772538004,
+      698.9177865838318
+    ],
+    "source": "\u5df2\u5f52\u6863\u7ea6115g\u7535\u6c60\u4e0e\u7ea614g\u8235\u673a\uff1bCAD\u5851\u6599\u6309\u6709\u6548\u5bc6\u5ea6\u533a\u95f4\uff0c\u5176\u4f59\u96f6\u4ef6\u4e3a\u53f0\u8d26\u5de5\u7a0b\u4e0a/\u4e0b\u754c",
+    "candidate": {
+      "thigh_plan_mm": 41.0,
+      "foot_outward_mm": 19.0,
+      "pad_diameter_mm": 18.0
+    },
+    "axis_to_axis_mm": 46.38846839463446,
+    "knee_to_sole_mm": 51.43772934335263,
+    "left_right_span_mm": 204.25751537483652,
+    "front_back_span_mm": 120.51844692598048,
+    "pad_neutral_contact_area_mm2": 254.46900494077323,
+    "net_model_body_displacement_mm": [
+      0.005069529828543036,
+      -4.78928998388433,
+      -0.41648481261879833
+    ],
+    "all_phase": {
+      "stand": {
+        "frame_count": 1,
+        "minimum_nominal_mm": 57.290424566715245,
+        "minimum_mass_interval_mm": 51.50626552273682,
+        "minimum_after_reserves_mm": 48.575437744005214,
+        "frames_without_nominal_static_equilibrium": 0,
+        "maximum_drive_knee_Nm": 0.10095187973997063,
+        "maximum_drive_hip_Nm": 0.005032208063403594,
+        "maximum_hip_mount_bending_Nm": 0.46847085410263123,
+        "maximum_knee_mount_bending_Nm": 0.26244852629105314,
+        "maximum_ground_reaction_N": 5.102257227164515,
+        "maximum_height_residual_mm": 0.0,
+        "max_single_increment_slip_residual_mm": 0.0,
+        "maximum_swing_clearance_mm": 0.0,
+        "lowest_swing_contact_Z_mm": 0.0,
+        "maximum_body_envelope_Z_mm": 91.4
+      },
+      "crawl": {
+        "frame_count": 84,
+        "minimum_nominal_mm": 7.330116380153435,
+        "minimum_mass_interval_mm": 1.3030708561599345,
+        "minimum_after_reserves_mm": -1.6286431044085932,
+        "frames_without_nominal_static_equilibrium": 0,
+        "maximum_drive_knee_Nm": 0.10680409637616664,
+        "maximum_drive_hip_Nm": 0.011768873678860363,
+        "maximum_hip_mount_bending_Nm": 0.42495432846126024,
+        "maximum_knee_mount_bending_Nm": 0.2360540692439745,
+        "maximum_ground_reaction_N": 4.822106296795019,
+        "maximum_height_residual_mm": 0.011456697495986684,
+        "max_single_increment_slip_residual_mm": 0.015810616060303342,
+        "maximum_swing_clearance_mm": 6.827841894024128,
+        "lowest_swing_contact_Z_mm": 0.0,
+        "maximum_body_envelope_Z_mm": 91.8386154307078
+      },
+      "left_wave": {
+        "frame_count": 25,
+        "minimum_nominal_mm": 11.376648232642427,
+        "minimum_mass_interval_mm": 5.369436656654875,
+        "minimum_after_reserves_mm": 2.433465535860865,
+        "frames_without_nominal_static_equilibrium": 0,
+        "maximum_drive_knee_Nm": 0.11334099663528065,
+        "maximum_drive_hip_Nm": 0.007221423987020551,
+        "maximum_hip_mount_bending_Nm": 0.4439442914252228,
+        "maximum_knee_mount_bending_Nm": 0.25124250681819604,
+        "maximum_ground_reaction_N": 4.751868765398916,
+        "maximum_height_residual_mm": 0.017374871384011517,
+        "max_single_increment_slip_residual_mm": 0.01776746868341653,
+        "maximum_swing_clearance_mm": 7.93432787659046,
+        "lowest_swing_contact_Z_mm": -0.0008092951945914972,
+        "maximum_body_envelope_Z_mm": 91.84522548469299
+      },
+      "right_wave": {
+        "frame_count": 25,
+        "minimum_nominal_mm": 12.172345042167255,
+        "minimum_mass_interval_mm": 5.731680836475707,
+        "minimum_after_reserves_mm": 2.7956287728346694,
+        "frames_without_nominal_static_equilibrium": 0,
+        "maximum_drive_knee_Nm": 0.11352424943886345,
+        "maximum_drive_hip_Nm": 0.007223970823074608,
+        "maximum_hip_mount_bending_Nm": 0.4366102470002844,
+        "maximum_knee_mount_bending_Nm": 0.24709194532091702,
+        "maximum_ground_reaction_N": 4.6733313078489775,
+        "maximum_height_residual_mm": 0.017375859927520484,
+        "max_single_increment_slip_residual_mm": 0.017767366231065455,
+        "maximum_swing_clearance_mm": 7.934348516858324,
+        "lowest_swing_contact_Z_mm": -0.000809248838714971,
+        "maximum_body_envelope_Z_mm": 91.8452266945685
+      }
+    },
+    "beam_screen": {
+      "assumed_uniform_rect_section_mm": [
+        11.2,
+        8.0
+      ],
+      "beam_max_nominal_stress_MPa": 3.9213520153680075,
+      "beam_deflection_estimate_mm_E1GPa": 0.35527484466603576,
+      "single_full_robot_GRF_with_1p3_factor_N": 8.910254745343035,
+      "scope": "Equivalent gross-section beam only. Hole/ear root, interlayer fatigue, screw strength and side-load rating remain open."
+    },
+    "stall_reference_Nm_at_4p8V_catalog_only": 0.19613,
+    "clearance_reservation_mm": 1.6
+  }
+}

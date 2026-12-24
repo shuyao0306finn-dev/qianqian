@@ -1,0 +1,384 @@
+{
+  "source_sha256": "4cc35eb307951b4083f25bb6bd2f8ad55b8bbe4f6393ab0c3125f193454e51b4",
+  "scene_unit_m_per_unit": 0.0010000000474974513,
+  "rig": {
+    "A67_P_HipAxis_Conditional": {
+      "type": "EMPTY",
+      "parent": null,
+      "rotation_mode": "XYZ",
+      "origin_XYZ_mm": [
+        58.399998,
+        -24.449999,
+        67.25
+      ]
+    },
+    "A67_P_KneeAxis_Model": {
+      "type": "EMPTY",
+      "parent": "A67_P_HipAxis_Conditional",
+      "rotation_mode": "QUATERNION",
+      "origin_XYZ_mm": [
+        88.414139,
+        -47.151707,
+        31.626579
+      ]
+    },
+    "A67_P_UpperLink": {
+      "type": "MESH",
+      "parent": "A67_P_HipAxis_Conditional",
+      "rotation_mode": "XYZ",
+      "origin_XYZ_mm": [
+        1.0,
+        0.5,
+        0.0
+      ]
+    },
+    "A67_P_DistalClaw": {
+      "type": "MESH",
+      "parent": "A67_P_KneeAxis_Model",
+      "rotation_mode": "XYZ",
+      "origin_XYZ_mm": [
+        0.999974,
+        0.500025,
+        -2.3e-05
+      ]
+    },
+    "A67_P_DistalServo": {
+      "type": "MESH",
+      "parent": "A67_P_KneeAxis_Model",
+      "rotation_mode": "XYZ",
+      "origin_XYZ_mm": [
+        0.999974,
+        0.500025,
+        -2.3e-05
+      ]
+    }
+  },
+  "fixed_hip_knee_distance_mm": 51.8193431,
+  "maximum_fixed_distance_drift_mm": 6.5e-06,
+  "maximum_transported_axis_unit_vector_drift": 3.264680847556389e-07,
+  "static_gaps": {
+    "A67_P_UpperLink | 01_LowerBelly_Black": {
+      "mesh_distance_mm": 0.227327,
+      "intersect_mm3": 0.0
+    },
+    "A67_P_UpperLink | 02_UpperShell_Orange": {
+      "mesh_distance_mm": 1.689587,
+      "intersect_mm3": 0.0
+    },
+    "A67_P_UpperLink | 03_Upper_Deck_Tray_Printable": {
+      "mesh_distance_mm": 15.984343,
+      "intersect_mm3": 0.0
+    },
+    "A67_P_UpperLink | HW_11_MG90S_Hip_FL_PosX": {
+      "mesh_distance_mm": 1.074338,
+      "intersect_mm3": 0.0
+    },
+    "A67_P_UpperLink | A67_P_DistalServo": {
+      "mesh_distance_mm": 0.299993,
+      "intersect_mm3": 0.0
+    },
+    "A67_P_UpperLink | A67_P_DistalClaw": {
+      "mesh_distance_mm": 1.899972,
+      "intersect_mm3": 0.0
+    }
+  },
+  "sampled_animation": [
+    {
+      "frame": 1,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 3e-06,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 5,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 0.093538,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 9,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 0.349317,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 13,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 0.731621,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 17,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 1.203941,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 21,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 1.726732,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 25,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 2.256254,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 29,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 2.744675,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 33,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 3.140979,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 37,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 3.392642,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 40,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 3.455074,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 41,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 3.448234,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 45,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 3.29603,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 49,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 2.979846,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 53,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 2.548368,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 57,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 2.049931,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 61,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 1.530757,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 65,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 1.033818,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 69,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 0.598205,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 73,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 0.259475,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 77,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 0.050944,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 80,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 81,
+      "hip_z_deg": 0.00369,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 85,
+      "hip_z_deg": 0.08594,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 89,
+      "hip_z_deg": 0.25819,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 93,
+      "hip_z_deg": 0.49644,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 97,
+      "hip_z_deg": 0.77669,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 101,
+      "hip_z_deg": 1.07494,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 105,
+      "hip_z_deg": 1.36719,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {
+        "01_LowerBelly_Black | A67_P_UpperLink": 0.006743
+      }
+    },
+    {
+      "frame": 109,
+      "hip_z_deg": 1.62944,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {
+        "01_LowerBelly_Black | A67_P_UpperLink": 0.025126
+      }
+    },
+    {
+      "frame": 113,
+      "hip_z_deg": 1.83769,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {
+        "01_LowerBelly_Black | A67_P_UpperLink": 0.049982
+      }
+    },
+    {
+      "frame": 117,
+      "hip_z_deg": 1.96794,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {
+        "01_LowerBelly_Black | A67_P_UpperLink": 0.070818
+      }
+    },
+    {
+      "frame": 120,
+      "hip_z_deg": 2.0,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {
+        "01_LowerBelly_Black | A67_P_UpperLink": 0.076621
+      }
+    },
+    {
+      "frame": 121,
+      "hip_z_deg": 1.99631,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {
+        "01_LowerBelly_Black | A67_P_UpperLink": 0.07594
+      }
+    },
+    {
+      "frame": 125,
+      "hip_z_deg": 1.91406,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {
+        "01_LowerBelly_Black | A67_P_UpperLink": 0.061676
+      }
+    },
+    {
+      "frame": 129,
+      "hip_z_deg": 1.74181,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {
+        "01_LowerBelly_Black | A67_P_UpperLink": 0.037308
+      }
+    },
+    {
+      "frame": 133,
+      "hip_z_deg": 1.50356,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {
+        "01_LowerBelly_Black | A67_P_UpperLink": 0.014651
+      }
+    },
+    {
+      "frame": 137,
+      "hip_z_deg": 1.22331,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {
+        "01_LowerBelly_Black | A67_P_UpperLink": 0.00186
+      }
+    },
+    {
+      "frame": 141,
+      "hip_z_deg": 0.92506,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 145,
+      "hip_z_deg": 0.63281,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 149,
+      "hip_z_deg": 0.37056,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 153,
+      "hip_z_deg": 0.16231,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 157,
+      "hip_z_deg": 0.03206,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {}
+    },
+    {
+      "frame": 160,
+      "hip_z_deg": 0.0,
+      "min_foot_Z_mm": 1.2e-05,
+      "overlaps_above_0p0005_mm3": {}
+    }
+  ],
+  "mesh_topology": {
+    "A67_P_UpperLink": {
+      "volume_mm3": 6442.53117,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0
+    },
+    "04f_Femur_Revised_MinusX": {
+      "volume_mm3": 5595.2263,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0
+    }
+  },
+  "scope": "First +X leg only. Hip origin is conditional on unmeasured output-axis offset. Native saved keyframes and children are evaluated in one file. Intersections are static samples. No physical friction, load, calibration or full machine movement has been validated."
+}

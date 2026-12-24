@@ -1,0 +1,58 @@
+{
+  "source_SHA256": "b2bed6b08eb91342df6f1e3ad4d6c540d8572a48873ecbf8a223eeb57cd76951",
+  "refinements": [
+    {
+      "leg": "RR",
+      "moving": "05_leg_reference_12",
+      "obstacle": "02_frame_ear_support_measured",
+      "angle_deg": [
+        2.5,
+        5
+      ],
+      "midpoint_deg": 3.75,
+      "midpoint_gap_lower_bound_mm": 1.03503966194395,
+      "continuous_gap_lower_bound_mm": 0.27666689138923195,
+      "clear_in_reference_CAD": true
+    },
+    {
+      "leg": "FR",
+      "moving": "05_leg_reference_26",
+      "obstacle": "02_frame_ear_support_measured",
+      "angle_deg": [
+        -5,
+        -2.5
+      ],
+      "midpoint_deg": -3.75,
+      "midpoint_gap_lower_bound_mm": 1.0338018284775035,
+      "continuous_gap_lower_bound_mm": 0.2753053711191167,
+      "clear_in_reference_CAD": true
+    },
+    {
+      "leg": "FL",
+      "moving": "05_leg_reference_30",
+      "obstacle": "02_frame_ear_support_measured",
+      "angle_deg": [
+        2.5,
+        5
+      ],
+      "midpoint_deg": 3.75,
+      "midpoint_gap_lower_bound_mm": 1.0338018284775035,
+      "continuous_gap_lower_bound_mm": 0.27530537111910736,
+      "clear_in_reference_CAD": true
+    },
+    {
+      "leg": "RL",
+      "moving": "05_leg_reference_8",
+      "obstacle": "02_frame_ear_support_measured",
+      "angle_deg": [
+        -5,
+        -2.5
+      ],
+      "midpoint_deg": -3.75,
+      "midpoint_gap_lower_bound_mm": 1.03503966194395,
+      "continuous_gap_lower_bound_mm": 0.2766668913892226,
+      "clear_in_reference_CAD": true
+    }
+  ],
+  "scope": "Original isolated hip range only. A reference-model result is not a validated MG90S command range."
+}

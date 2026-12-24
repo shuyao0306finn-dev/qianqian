@@ -1,0 +1,5 @@
+﻿joint,original_entity,axis_line_x,axis_line_y,axis_direction_basis,physical_axis_verified,PWM_sign,zero,limit
+FL_HIP,2,-57.4,-24.497,parallel Z; basis +Z only,False,unknown,unknown,unknown
+FR_HIP,0,57.4,-24.497,parallel Z; basis +Z only,False,unknown,unknown,unknown
+RL_HIP,4,-57.4,23.903,parallel Z; basis +Z only,False,unknown,unknown,unknown
+RR_HIP,6,57.4,23.903,parallel Z; basis +Z only,False,unknown,unknown,unknown

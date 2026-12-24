@@ -1,0 +1,106 @@
+{
+  "model_sha256": "073ce5d0d410bb19aebdc2642eab358240896cb65f6c0211ae53d0a18b2ec2bb",
+  "source_file": "Antigravity协作/外观方案/Blender外观/build_engineering_crab_v5.py",
+  "source_sha256": "0c18c1fb12d4c2efb545c148a866a8dc0a12cf147b231d69860e397e9a44075a",
+  "scope": "Read-only reconstruction of the existing modeled cylinder and archived build formula. It demonstrates a modeling-axis mismatch, NOT actual shaft/horn calibration. No material removed.",
+  "records": [
+    {
+      "side": "RR",
+      "servo": "HW_KneeServo_06a_RearLeg_Right_Teardrop_Orange",
+      "arm": "04c_Femur_RearRight_Black",
+      "archived_shaft_datum": [
+        -82.00000762939453,
+        39.000003814697266,
+        40.583641052246094
+      ],
+      "archived_shaft_axis": [
+        0.8609927892684937,
+        -0.34088578820228577,
+        -0.37747621536254883
+      ],
+      "shaft_mesh_center": [
+        -77.52284240722656,
+        37.22739791870117,
+        38.620765686035156
+      ],
+      "gear_mesh_center": [
+        -80.3641128540039,
+        38.352317810058594,
+        39.8664436340332
+      ],
+      "shaft_fit_eigenvalues": [
+        2.8799993726892685,
+        2.880000736452465,
+        3.9999991310605987
+      ],
+      "archived_black_hub_center": [
+        -79.5,
+        37.5,
+        40.583641052246094
+      ],
+      "archived_black_hub_axis": [
+        -0.09962164610624313,
+        0.04764506220817566,
+        0.9938841462135315
+      ],
+      "axis_angle_deg": 61.4984403359286,
+      "hub_center_to_shaft_line_mm": 1.18495585181291,
+      "case_arm_overlap_mm3": 1002.4152237384212,
+      "belly_arm_overlap_mm3": 440.14084028354125
+    },
+    {
+      "side": "RL",
+      "servo": "HW_KneeServo_06b_RearLeg_Left",
+      "arm": "04d_Femur_RearLeft_Black",
+      "archived_shaft_datum": [
+        82.00000762939453,
+        39.000003814697266,
+        40.583641052246094
+      ],
+      "archived_shaft_axis": [
+        -0.8609927892684937,
+        -0.34088578820228577,
+        -0.37747621536254883
+      ],
+      "shaft_mesh_center": [
+        77.52284240722656,
+        37.22739791870117,
+        38.620765686035156
+      ],
+      "gear_mesh_center": [
+        80.3641128540039,
+        38.352317810058594,
+        39.8664436340332
+      ],
+      "shaft_fit_eigenvalues": [
+        2.8799993726892685,
+        2.880000736452465,
+        3.9999991310605987
+      ],
+      "archived_black_hub_center": [
+        79.5,
+        37.5,
+        40.583641052246094
+      ],
+      "archived_black_hub_axis": [
+        0.09962158650159836,
+        0.04764510691165924,
+        0.9938840270042419
+      ],
+      "axis_angle_deg": 61.49844665079262,
+      "hub_center_to_shaft_line_mm": 1.18495585181291,
+      "case_arm_overlap_mm3": 1002.4151306117523,
+      "belly_arm_overlap_mm3": 440.0509431182382
+    }
+  ],
+  "source_vs_measured": {
+    "source_body_height_assumed_mm": 22.5,
+    "source_ear_upper_from_bottom_mm": 18.509999999999998,
+    "measured_ear_upper_from_bottom_mm": 19.93,
+    "difference_mm": 1.4200000000000017,
+    "source_tip_from_bottom_mm": 29.7,
+    "measured_tip_from_bottom_mm": 31.75,
+    "difference_tip_mm": 2.0500000000000007,
+    "note": "Do not shift physical ears or shaft solely from these differences: source datum/body-height assumptions need reconciliation; preserve measured holes/slots and original pending axis question."
+  }
+}

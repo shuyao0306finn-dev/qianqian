@@ -1,0 +1,314 @@
+{
+  "source_SHA256": "cc0bef2d647b5fc88372e18c75495ff128930785d240e91fa05cc51598efdf63",
+  "units": "millimetres, scene length scale approximately 0.001 m per unit",
+  "comparison_to_Anan_v5_3_world_coordinates_and_face_contours_1e_5_mm": {
+    "03_Upper_Deck_Tray_Printable": true,
+    "02_UpperShell_Orange": true,
+    "01_LowerBelly_Black": true,
+    "05b_FrontClaw_Right_Waving_Orange": true,
+    "04a_Femur_FrontRight_Black": true,
+    "05a_FrontClaw_Left_Planted_Orange": true,
+    "04b_Femur_FrontLeft_Black": true,
+    "06a_RearLeg_Right_Teardrop_Orange": true,
+    "04c_Femur_RearRight_Black": true,
+    "06b_RearLeg_Left_Teardrop_Orange": true,
+    "04d_Femur_RearLeft_Black": true,
+    "Visual_OLED_Screen_Glass": true,
+    "Visual_OLED_Eyes_Preview": true,
+    "HW_01_OLED_17009": true,
+    "HW_01b_OLED_H7_BendZone": true,
+    "HW_02_Battery_2S": true,
+    "HW_03_DFR0753_Power": true,
+    "HW_04_DFR0753_Logic": true,
+    "HW_05_Fuse_TPlug": true,
+    "HW_06_Switch_DPST": true,
+    "HW_08_ESP32_S3": true,
+    "HW_09_ESP32_S2": true,
+    "HW_10_Speaker": true,
+    "HW_11_MG90S_Hip_FR_NegX": true,
+    "HW_11_MG90S_Hip_FL_PosX": true,
+    "HW_11_MG90S_Hip_RR_NegX": true,
+    "HW_11_MG90S_Hip_RL_PosX": true,
+    "HW_KneeServo_05b_FrontClaw_Right_Waving_Orange": true,
+    "HW_KneeServo_05a_FrontClaw_Left_Planted_Orange": true,
+    "HW_KneeServo_06a_RearLeg_Right_Teardrop_Orange": true,
+    "HW_KneeServo_06b_RearLeg_Left": true
+  },
+  "mirror_match_across_X0": {
+    "05c_FrontClaw_Mirrored_Planted": true,
+    "04e_Femur_Mirrored_Planted": true,
+    "HW_KneeServo_Mirrored_Stand_Proxy": true
+  },
+  "visibility_viewport_hidden_render_hidden": {
+    "05b_FrontClaw_Right_Waving_Orange": [
+      true,
+      true
+    ],
+    "04a_Femur_FrontRight_Black": [
+      true,
+      true
+    ],
+    "05a_FrontClaw_Left_Planted_Orange": [
+      false,
+      false
+    ],
+    "04b_Femur_FrontLeft_Black": [
+      false,
+      false
+    ],
+    "06a_RearLeg_Right_Teardrop_Orange": [
+      false,
+      false
+    ],
+    "04c_Femur_RearRight_Black": [
+      false,
+      false
+    ],
+    "06b_RearLeg_Left_Teardrop_Orange": [
+      false,
+      false
+    ],
+    "04d_Femur_RearLeft_Black": [
+      false,
+      false
+    ],
+    "05c_FrontClaw_Mirrored_Planted": [
+      false,
+      false
+    ],
+    "04e_Femur_Mirrored_Planted": [
+      false,
+      false
+    ],
+    "HW_KneeServo_05b_FrontClaw_Right_Waving_Orange": [
+      true,
+      true
+    ],
+    "HW_KneeServo_05a_FrontClaw_Left_Planted_Orange": [
+      false,
+      false
+    ],
+    "HW_KneeServo_06a_RearLeg_Right_Teardrop_Orange": [
+      false,
+      false
+    ],
+    "HW_KneeServo_06b_RearLeg_Left": [
+      false,
+      false
+    ],
+    "HW_KneeServo_Mirrored_Stand_Proxy": [
+      false,
+      false
+    ]
+  },
+  "standing_Z_max_mm": 90.4612,
+  "contact_geometry": {
+    "05a_FrontClaw_Left_Planted_Orange": {
+      "minimum_Z_mm": 0.0,
+      "bottom_band_triangle_projection_sum_mm2": 171.1555,
+      "bottom_band_definition": "whole triangles within 0.002 mm of Z=0",
+      "support_point_xy_mm": [
+        74.4267,
+        -77.074
+      ],
+      "support_point_definition": "midpoint of bounding rectangle of clipped near-zero contour",
+      "clipped_convex_hulls_by_Z_mm": {
+        "0.002": {
+          "area_mm2": 171.4426,
+          "range_X_mm": [
+            65.7692,
+            83.0843
+          ],
+          "range_Y_mm": [
+            -84.7453,
+            -69.4028
+          ]
+        },
+        "0.25": {
+          "area_mm2": 196.3733,
+          "range_X_mm": [
+            65.272,
+            83.7576
+          ],
+          "range_Y_mm": [
+            -85.2153,
+            -68.9035
+          ]
+        },
+        "0.8": {
+          "area_mm2": 249.8016,
+          "range_X_mm": [
+            64.326,
+            85.2016
+          ],
+          "range_Y_mm": [
+            -86.068,
+            -67.9411
+          ]
+        }
+      }
+    },
+    "05c_FrontClaw_Mirrored_Planted": {
+      "minimum_Z_mm": 0.0,
+      "bottom_band_triangle_projection_sum_mm2": 171.1689,
+      "bottom_band_definition": "whole triangles within 0.002 mm of Z=0",
+      "support_point_xy_mm": [
+        -74.4269,
+        -77.074
+      ],
+      "support_point_definition": "midpoint of bounding rectangle of clipped near-zero contour",
+      "clipped_convex_hulls_by_Z_mm": {
+        "0.002": {
+          "area_mm2": 171.4428,
+          "range_X_mm": [
+            -83.0843,
+            -65.7694
+          ],
+          "range_Y_mm": [
+            -84.7453,
+            -69.4028
+          ]
+        },
+        "0.25": {
+          "area_mm2": 196.3733,
+          "range_X_mm": [
+            -83.7576,
+            -65.272
+          ],
+          "range_Y_mm": [
+            -85.2153,
+            -68.9035
+          ]
+        },
+        "0.8": {
+          "area_mm2": 249.8016,
+          "range_X_mm": [
+            -85.2016,
+            -64.326
+          ],
+          "range_Y_mm": [
+            -86.068,
+            -67.9411
+          ]
+        }
+      }
+    },
+    "06a_RearLeg_Right_Teardrop_Orange": {
+      "minimum_Z_mm": 0.0,
+      "bottom_band_triangle_projection_sum_mm2": 0,
+      "bottom_band_definition": "whole triangles within 0.002 mm of Z=0",
+      "support_point_xy_mm": [
+        -106.2164,
+        49.2243
+      ],
+      "support_point_definition": "midpoint of bounding rectangle of clipped near-zero contour",
+      "clipped_convex_hulls_by_Z_mm": {
+        "0.002": {
+          "area_mm2": 0.0011,
+          "range_X_mm": [
+            -106.2762,
+            -106.1565
+          ],
+          "range_Y_mm": [
+            49.0972,
+            49.3515
+          ]
+        },
+        "0.25": {
+          "area_mm2": 3.4045,
+          "range_X_mm": [
+            -107.5651,
+            -105.3593
+          ],
+          "range_Y_mm": [
+            47.6898,
+            51.9296
+          ]
+        },
+        "0.8": {
+          "area_mm2": 14.5839,
+          "range_X_mm": [
+            -108.2763,
+            -104.6047
+          ],
+          "range_Y_mm": [
+            46.8229,
+            52.651
+          ]
+        }
+      }
+    },
+    "06b_RearLeg_Left_Teardrop_Orange": {
+      "minimum_Z_mm": 0.0,
+      "bottom_band_triangle_projection_sum_mm2": 0,
+      "bottom_band_definition": "whole triangles within 0.002 mm of Z=0",
+      "support_point_xy_mm": [
+        106.2164,
+        49.2243
+      ],
+      "support_point_definition": "midpoint of bounding rectangle of clipped near-zero contour",
+      "clipped_convex_hulls_by_Z_mm": {
+        "0.002": {
+          "area_mm2": 0.0011,
+          "range_X_mm": [
+            106.1565,
+            106.2762
+          ],
+          "range_Y_mm": [
+            49.0972,
+            49.3515
+          ]
+        },
+        "0.25": {
+          "area_mm2": 3.4045,
+          "range_X_mm": [
+            105.3593,
+            107.5651
+          ],
+          "range_Y_mm": [
+            47.6898,
+            51.9296
+          ]
+        },
+        "0.8": {
+          "area_mm2": 14.5839,
+          "range_X_mm": [
+            104.6047,
+            108.2763
+          ],
+          "range_Y_mm": [
+            46.8229,
+            52.651
+          ]
+        }
+      }
+    }
+  },
+  "signed_support_polygon_edge_distance_for_hypothetical_X0_Y0_mm": {
+    "four_feet": 49.2243,
+    "lift_plus_X_claw": 20.5199,
+    "lift_minus_X_claw": 20.5199,
+    "lift_minus_X_rear": -20.5199,
+    "lift_plus_X_rear": -20.5199
+  },
+  "support_method": "Convex polygon using midpoints of bottom contour bounding rectangles. X0 Y0 is a test projection, not a measured center of mass. The clipped hulls describe geometry, not true area under load.",
+  "front_envelope_overlap_with_outer_shells_mm3_exact_boolean": {
+    "HW_11_MG90S_Hip_FR_NegX": {
+      "02_UpperShell_Orange": 12.5979,
+      "01_LowerBelly_Black": 10.6476
+    },
+    "HW_11_MG90S_Hip_FL_PosX": {
+      "02_UpperShell_Orange": 12.5979,
+      "01_LowerBelly_Black": 10.6476
+    },
+    "HW_KneeServo_Mirrored_Stand_Proxy": {
+      "02_UpperShell_Orange": 0.0,
+      "01_LowerBelly_Black": 0.0
+    },
+    "HW_KneeServo_05a_FrontClaw_Left_Planted_Orange": {
+      "02_UpperShell_Orange": 0.0,
+      "01_LowerBelly_Black": 0.0
+    }
+  },
+  "limit": "Static mesh measurements only. Hardware geometry represents envelopes, no mass or real mechanical validation inferred."
+}

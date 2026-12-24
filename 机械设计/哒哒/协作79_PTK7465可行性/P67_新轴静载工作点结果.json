@@ -1,0 +1,435 @@
+{
+  "scope": "Static vertical-only contact LP on actual sole vertices and P60 provisional mass/CG/design axes. Motor mass now on upper leg. Envelope mode ranges only over statically BALANCED assignments, not a guarantee all assignments can balance. No inertia/impact/friction, gear loss, print/shaft side-load or 5V continuous capability pass. Hip Z gravity torque0 by axis choice does not validate MG hip/bearing ability. No completed lower load chain.",
+  "results": [
+    {
+      "omitted_leg": null,
+      "mode": "nominal",
+      "static_vertical_balance_exists": true,
+      "knees": [
+        {
+          "leg": 0,
+          "torque_range_Nm": [
+            -0.001489226840779945,
+            0.08618718887757346
+          ],
+          "absolute_static_extreme_Nm": 0.08618718887757346,
+          "ground_vertical_force_max_N": 2.5840253264105124
+        },
+        {
+          "leg": 1,
+          "torque_range_Nm": [
+            -0.08618305863688983,
+            0.001493376978191154
+          ],
+          "absolute_static_extreme_Nm": 0.08618305863688983,
+          "ground_vertical_force_max_N": 2.598504578644464
+        },
+        {
+          "leg": 2,
+          "torque_range_Nm": [
+            -0.12481507575236395,
+            0.008257611708479594
+          ],
+          "absolute_static_extreme_Nm": 0.12481507575236395,
+          "ground_vertical_force_max_N": 2.8545049774245803
+        },
+        {
+          "leg": 3,
+          "torque_range_Nm": [
+            -0.008257585036553187,
+            0.12447768920079512
+          ],
+          "absolute_static_extreme_Nm": 0.12447768920079512,
+          "ground_vertical_force_max_N": 2.8451535830666375
+        }
+      ]
+    },
+    {
+      "omitted_leg": null,
+      "mode": "mass_CG_envelope_balanced_subset",
+      "static_vertical_balance_exists": true,
+      "knees": [
+        {
+          "leg": 0,
+          "torque_range_Nm": [
+            -0.0064588527114874715,
+            0.12003813690668477
+          ],
+          "absolute_static_extreme_Nm": 0.12003813690668477,
+          "ground_vertical_force_max_N": 3.472732724080921
+        },
+        {
+          "leg": 1,
+          "torque_range_Nm": [
+            -0.12004744653029177,
+            0.006643356865252631
+          ],
+          "absolute_static_extreme_Nm": 0.12004744653029177,
+          "ground_vertical_force_max_N": 3.5004829445710066
+        },
+        {
+          "leg": 2,
+          "torque_range_Nm": [
+            -0.16948777469294476,
+            0.014531107211934713
+          ],
+          "absolute_static_extreme_Nm": 0.16948777469294476,
+          "ground_vertical_force_max_N": 3.782139858205543
+        },
+        {
+          "leg": 3,
+          "torque_range_Nm": [
+            -0.014531070833938963,
+            0.1694574645850363
+          ],
+          "absolute_static_extreme_Nm": 0.1694574645850363,
+          "ground_vertical_force_max_N": 3.7664897744632757
+        }
+      ]
+    },
+    {
+      "omitted_leg": 0,
+      "mode": "nominal",
+      "static_vertical_balance_exists": true,
+      "knees": [
+        {
+          "leg": 0,
+          "torque_range_Nm": [
+            -0.001489226840779945,
+            -0.001489226840779945
+          ],
+          "absolute_static_extreme_Nm": 0.001489226840779945,
+          "ground_vertical_force_max_N": -0.0
+        },
+        {
+          "leg": 1,
+          "torque_range_Nm": [
+            -0.08618305863688983,
+            -0.06700559459879425
+          ],
+          "absolute_static_extreme_Nm": 0.08618305863688983,
+          "ground_vertical_force_max_N": 2.598504578644464
+        },
+        {
+          "leg": 2,
+          "torque_range_Nm": [
+            -0.0025058269496384565,
+            0.008257611708479594
+          ],
+          "absolute_static_extreme_Nm": 0.008257611708479594,
+          "ground_vertical_force_max_N": 0.23145007584717378
+        },
+        {
+          "leg": 3,
+          "torque_range_Nm": [
+            0.10861982890356459,
+            0.12447768920079512
+          ],
+          "absolute_static_extreme_Nm": 0.12447768920079512,
+          "ground_vertical_force_max_N": 2.8451535830666375
+        }
+      ]
+    },
+    {
+      "omitted_leg": 0,
+      "mode": "mass_CG_envelope_balanced_subset",
+      "static_vertical_balance_exists": true,
+      "knees": [
+        {
+          "leg": 0,
+          "torque_range_Nm": [
+            -0.0064588527114874715,
+            0.003078095401953125
+          ],
+          "absolute_static_extreme_Nm": 0.0064588527114874715,
+          "ground_vertical_force_max_N": -0.0
+        },
+        {
+          "leg": 1,
+          "torque_range_Nm": [
+            -0.12004744653029177,
+            -0.028216907426713896
+          ],
+          "absolute_static_extreme_Nm": 0.12004744653029177,
+          "ground_vertical_force_max_N": 3.5004829445710066
+        },
+        {
+          "leg": 2,
+          "torque_range_Nm": [
+            -0.03503107778672121,
+            0.014531107050200522
+          ],
+          "absolute_static_extreme_Nm": 0.03503107778672121,
+          "ground_vertical_force_max_N": 0.9012545888724987
+        },
+        {
+          "leg": 3,
+          "torque_range_Nm": [
+            0.06779290624140562,
+            0.1694574645850363
+          ],
+          "absolute_static_extreme_Nm": 0.1694574645850363,
+          "ground_vertical_force_max_N": 3.7664897744632757
+        }
+      ]
+    },
+    {
+      "omitted_leg": 1,
+      "mode": "nominal",
+      "static_vertical_balance_exists": true,
+      "knees": [
+        {
+          "leg": 0,
+          "torque_range_Nm": [
+            0.06930146113349217,
+            0.08618718887757346
+          ],
+          "absolute_static_extreme_Nm": 0.08618718887757346,
+          "ground_vertical_force_max_N": 2.5840253264105124
+        },
+        {
+          "leg": 1,
+          "torque_range_Nm": [
+            0.001493376978191154,
+            0.001493376978191154
+          ],
+          "absolute_static_extreme_Nm": 0.001493376978191154,
+          "ground_vertical_force_max_N": -0.0
+        },
+        {
+          "leg": 2,
+          "torque_range_Nm": [
+            -0.12481507575236395,
+            -0.11001767070854764
+          ],
+          "absolute_static_extreme_Nm": 0.12481507575236395,
+          "ground_vertical_force_max_N": 2.8545049774245803
+        },
+        {
+          "leg": 3,
+          "torque_range_Nm": [
+            -0.008257585036553187,
+            0.001064196694875998
+          ],
+          "absolute_static_extreme_Nm": 0.008257585036553187,
+          "ground_vertical_force_max_N": 0.20044974322352468
+        }
+      ]
+    },
+    {
+      "omitted_leg": 1,
+      "mode": "mass_CG_envelope_balanced_subset",
+      "static_vertical_balance_exists": true,
+      "knees": [
+        {
+          "leg": 0,
+          "torque_range_Nm": [
+            0.028353952482058617,
+            0.12003813690668477
+          ],
+          "absolute_static_extreme_Nm": 0.12003813690668477,
+          "ground_vertical_force_max_N": 3.472732724080921
+        },
+        {
+          "leg": 1,
+          "torque_range_Nm": [
+            -0.0030955617299379297,
+            0.006643356865252631
+          ],
+          "absolute_static_extreme_Nm": 0.006643356865252631,
+          "ground_vertical_force_max_N": -0.0
+        },
+        {
+          "leg": 2,
+          "torque_range_Nm": [
+            -0.1694877746929447,
+            -0.06822531006562454
+          ],
+          "absolute_static_extreme_Nm": 0.1694877746929447,
+          "ground_vertical_force_max_N": 3.782139858205543
+        },
+        {
+          "leg": 3,
+          "torque_range_Nm": [
+            -0.014531070672205508,
+            0.03353903534351387
+          ],
+          "absolute_static_extreme_Nm": 0.03353903534351387,
+          "ground_vertical_force_max_N": 0.8691707548891368
+        }
+      ]
+    },
+    {
+      "omitted_leg": 2,
+      "mode": "nominal",
+      "static_vertical_balance_exists": true,
+      "knees": [
+        {
+          "leg": 0,
+          "torque_range_Nm": [
+            -0.001489226840779945,
+            0.010474694438312764
+          ],
+          "absolute_static_extreme_Nm": 0.010474694438312764,
+          "ground_vertical_force_max_N": 0.34961953929084416
+        },
+        {
+          "leg": 1,
+          "torque_range_Nm": [
+            -0.07896726453220529,
+            -0.04048342418545317
+          ],
+          "absolute_static_extreme_Nm": 0.07896726453220529,
+          "ground_vertical_force_max_N": 2.598504578644464
+        },
+        {
+          "leg": 2,
+          "torque_range_Nm": [
+            0.008257611708479594,
+            0.008257611708479594
+          ],
+          "absolute_static_extreme_Nm": 0.008257611708479594,
+          "ground_vertical_force_max_N": -0.0
+        },
+        {
+          "leg": 3,
+          "torque_range_Nm": [
+            0.10873213952859247,
+            0.12447768920079512
+          ],
+          "absolute_static_extreme_Nm": 0.12447768920079512,
+          "ground_vertical_force_max_N": 2.8451535830666375
+        }
+      ]
+    },
+    {
+      "omitted_leg": 2,
+      "mode": "mass_CG_envelope_balanced_subset",
+      "static_vertical_balance_exists": true,
+      "knees": [
+        {
+          "leg": 0,
+          "torque_range_Nm": [
+            -0.0064588527114874715,
+            0.03454978431268868
+          ],
+          "absolute_static_extreme_Nm": 0.03454978431268868,
+          "ground_vertical_force_max_N": 0.9681216885803544
+        },
+        {
+          "leg": 1,
+          "torque_range_Nm": [
+            -0.12004744590791915,
+            -0.022434200151997465
+          ],
+          "absolute_static_extreme_Nm": 0.12004744590791915,
+          "ground_vertical_force_max_N": 3.5004829445710066
+        },
+        {
+          "leg": 2,
+          "torque_range_Nm": [
+            0.0025807230906006776,
+            0.014531107211934713
+          ],
+          "absolute_static_extreme_Nm": 0.014531107211934713,
+          "ground_vertical_force_max_N": -0.0
+        },
+        {
+          "leg": 3,
+          "torque_range_Nm": [
+            0.07241762289906274,
+            0.1694574645850363
+          ],
+          "absolute_static_extreme_Nm": 0.1694574645850363,
+          "ground_vertical_force_max_N": 3.7664897744632757
+        }
+      ]
+    },
+    {
+      "omitted_leg": 3,
+      "mode": "nominal",
+      "static_vertical_balance_exists": true,
+      "knees": [
+        {
+          "leg": 0,
+          "torque_range_Nm": [
+            0.03999143447082314,
+            0.08120470789804674
+          ],
+          "absolute_static_extreme_Nm": 0.08120470789804674,
+          "ground_vertical_force_max_N": 2.5840253264105124
+        },
+        {
+          "leg": 1,
+          "torque_range_Nm": [
+            -0.011359434016212781,
+            0.001493376978191154
+          ],
+          "absolute_static_extreme_Nm": 0.011359434016212781,
+          "ground_vertical_force_max_N": 0.37559523896112096
+        },
+        {
+          "leg": 2,
+          "torque_range_Nm": [
+            -0.12481507575236395,
+            -0.10873215958358506
+          ],
+          "absolute_static_extreme_Nm": 0.12481507575236395,
+          "ground_vertical_force_max_N": 2.8545049774245803
+        },
+        {
+          "leg": 3,
+          "torque_range_Nm": [
+            -0.008257585036553187,
+            -0.008257585036553187
+          ],
+          "absolute_static_extreme_Nm": 0.008257585036553187,
+          "ground_vertical_force_max_N": -0.0
+        }
+      ]
+    },
+    {
+      "omitted_leg": 3,
+      "mode": "mass_CG_envelope_balanced_subset",
+      "static_vertical_balance_exists": true,
+      "knees": [
+        {
+          "leg": 0,
+          "torque_range_Nm": [
+            0.02245009001972887,
+            0.12003813733594951
+          ],
+          "absolute_static_extreme_Nm": 0.12003813733594951,
+          "ground_vertical_force_max_N": 3.472732724080921
+        },
+        {
+          "leg": 1,
+          "torque_range_Nm": [
+            -0.03590939014563039,
+            0.006643356865252631
+          ],
+          "absolute_static_extreme_Nm": 0.03590939014563039,
+          "ground_vertical_force_max_N": 1.0075756934020013
+        },
+        {
+          "leg": 2,
+          "torque_range_Nm": [
+            -0.1694877746929447,
+            -0.07241763223875708
+          ],
+          "absolute_static_extreme_Nm": 0.1694877746929447,
+          "ground_vertical_force_max_N": 3.782139858205543
+        },
+        {
+          "leg": 3,
+          "torque_range_Nm": [
+            -0.014531070833938963,
+            -0.0025807117681749744
+          ],
+          "absolute_static_extreme_Nm": 0.014531070833938963,
+          "ground_vertical_force_max_N": -0.0
+        }
+      ]
+    }
+  ]
+}

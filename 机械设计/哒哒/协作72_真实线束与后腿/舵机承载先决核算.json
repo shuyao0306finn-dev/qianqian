@@ -1,0 +1,156 @@
+{
+  "model_sha256": "2b5897b93f2b60ab405c1ba6d37577f5f359eb952f93fc10d2ceda0c7a90547f",
+  "ledger_source_sha256": "29b312a1ba5b22e9130ba69ddda95e958e7cad581442b01e1906fabcd24b8a55",
+  "scope": "Conditional current modeled axes, gravity only, contact patch centroids, listed mass/position intervals. Actual MG90S shafts not calibrated, rear links not connected. Not actual reaction sensing, thermal/continuous torque, friction, impact, dynamics or motion validation. Full final harness mass/position not frozen. Four-foot allocation is the OPTIMISTIC best minimax torque distribution, not proven controllable actual load sharing.",
+  "reference_sources": {
+    "original_manufacturer": "https://towerpro.com.tw/product/mg90s-3/",
+    "reference_stall_4p8V_kgfcm": 1.8,
+    "reference_stall_Nm": 0.1765197,
+    "actual_project_supply": "DFR0753 nominal5V; actual servo-end voltage and batch torque unknown",
+    "halfstall_screen_Nm": 0.08825985,
+    "halfstall_note": "Provisional engineering screening reserve, NOT manufacturer continuous torque rating; no interpolation to 5V or use of6V/6.6V high-voltage torque."
+  },
+  "mass_interval_g": [
+    429.29621273255,
+    796.144584776724
+  ],
+  "nominal_mass_g": 612.7203987546368,
+  "foot_centroids_mm": {
+    "A67_P_DistalClaw": [
+      75.4084701538086,
+      -76.49345397949219,
+      4.2740011849673465e-06
+    ],
+    "05c_FrontClaw_Mirrored_Planted": [
+      -75.40802764892578,
+      -76.49397277832031,
+      3.1719379900430056e-10
+    ],
+    "06a_RearLeg_Right_Teardrop_Orange": [
+      -106.86100006103516,
+      50.0564079284668,
+      0.0
+    ],
+    "06b_RearLeg_Left_Teardrop_Orange": [
+      106.8609848022461,
+      50.0564079284668,
+      0.0
+    ]
+  },
+  "four_feet_optimistic_nominal": {
+    "A67_P_DistalClaw": {
+      "reaction_N": 1.2943624626597467,
+      "effective_ground_force_lever_mm": 26.54300355911255,
+      "required_signed_torque_Nm": 0.029683652234502825,
+      "abs_torque_Nm": 0.029683652234502825,
+      "transverse_bending_moment_Nm": 0.0176801863743008,
+      "fraction_of_reference_stall": 0.1681605635773391,
+      "fraction_of_halfstall_screen": 0.3363211271546782
+    },
+    "05c_FrontClaw_Mirrored_Planted": {
+      "reaction_N": 1.2943333267431925,
+      "effective_ground_force_lever_mm": -26.543601989746094,
+      "required_signed_torque_Nm": -0.029683652234502825,
+      "abs_torque_Nm": 0.029683652234502825,
+      "transverse_bending_moment_Nm": 0.016309023975201915,
+      "fraction_of_reference_stall": 0.1681605635773391,
+      "fraction_of_halfstall_screen": 0.3363211271546782
+    },
+    "06a_RearLeg_Right_Teardrop_Orange": {
+      "reaction_N": 1.715715147751493,
+      "effective_ground_force_lever_mm": 1.0447254180908203,
+      "required_signed_torque_Nm": 0.0017513041474053613,
+      "abs_torque_Nm": 0.0017513041474053613,
+      "transverse_bending_moment_Nm": 0.043912837461158,
+      "fraction_of_reference_stall": 0.00992129573869297,
+      "fraction_of_halfstall_screen": 0.01984259147738594
+    },
+    "06b_RearLeg_Left_Teardrop_Orange": {
+      "reaction_N": 1.7043235612927305,
+      "effective_ground_force_lever_mm": -1.0447311401367188,
+      "required_signed_torque_Nm": -0.0017394128196971566,
+      "abs_torque_Nm": 0.0017394128196971566,
+      "transverse_bending_moment_Nm": 0.04360309164468536,
+      "fraction_of_reference_stall": 0.009853930296149135,
+      "fraction_of_halfstall_screen": 0.01970786059229827
+    }
+  },
+  "single_front_wave_frame40_nominal": {
+    "A67_P_DistalClaw": {
+      "reaction_N": 0.0,
+      "effective_ground_force_lever_mm": 26.5430006980896,
+      "required_signed_torque_Nm": -0.004723022309721716,
+      "abs_torque_Nm": 0.004723022309721716,
+      "transverse_bending_moment_Nm": 0.0077361714321881585,
+      "fraction_of_reference_stall": 0.02675634679710942,
+      "fraction_of_halfstall_screen": 0.05351269359421884
+    },
+    "05c_FrontClaw_Mirrored_Planted": {
+      "reaction_N": 2.5914596432061034,
+      "effective_ground_force_lever_mm": -26.543601989746094,
+      "required_signed_torque_Nm": -0.06411405690911978,
+      "abs_torque_Nm": 0.06411405690911978,
+      "transverse_bending_moment_Nm": 0.03581422976536107,
+      "fraction_of_reference_stall": 0.36321190727788333,
+      "fraction_of_halfstall_screen": 0.7264238145557667
+    },
+    "06a_RearLeg_Right_Teardrop_Orange": {
+      "reaction_N": 0.7986307512685348,
+      "effective_ground_force_lever_mm": 1.0447254180908203,
+      "required_signed_torque_Nm": 0.0007932027678651352,
+      "abs_torque_Nm": 0.0007932027678651352,
+      "transverse_bending_moment_Nm": 0.018978580260591866,
+      "fraction_of_reference_stall": 0.004493565125394702,
+      "fraction_of_halfstall_screen": 0.008987130250789404
+    },
+    "06b_RearLeg_Left_Teardrop_Orange": {
+      "reaction_N": 2.61864410397252,
+      "effective_ground_force_lever_mm": -1.0447311401367188,
+      "required_signed_torque_Nm": -0.0026946319627014366,
+      "abs_torque_Nm": 0.0026946319627014366,
+      "transverse_bending_moment_Nm": 0.06846220102263367,
+      "fraction_of_reference_stall": 0.015265332779862173,
+      "fraction_of_halfstall_screen": 0.030530665559724345
+    }
+  },
+  "single_front_wave_interval_support_joints": {
+    "05c_FrontClaw_Mirrored_Planted": {
+      "conservative_static_reaction_range_N": [
+        1.771361411201169,
+        3.498732220983235
+      ],
+      "static_torque_abs_range_Nm": [
+        0.044208642270232676,
+        0.08633339268590058
+      ],
+      "upper_fraction_of_reference_stall": 0.4890864457955717,
+      "upper_fraction_of_halfstall_screen": 0.9781728915911434
+    },
+    "06a_RearLeg_Right_Teardrop_Orange": {
+      "conservative_static_reaction_range_N": [
+        0.15457846144194562,
+        1.5053417489678211
+      ],
+      "static_torque_abs_range_Nm": [
+        0.0001347099574646751,
+        0.0015171567230449295
+      ],
+      "upper_fraction_of_reference_stall": 0.008594829489540995,
+      "upper_fraction_of_halfstall_screen": 0.01718965897908199
+    },
+    "06b_RearLeg_Left_Teardrop_Orange": {
+      "conservative_static_reaction_range_N": [
+        1.7900580994366904,
+        3.536621804388377
+      ],
+      "static_torque_abs_range_Nm": [
+        0.0018433473488423638,
+        0.003639306864916004
+      ],
+      "upper_fraction_of_reference_stall": 0.02061700118975958,
+      "upper_fraction_of_halfstall_screen": 0.04123400237951916
+    }
+  },
+  "rear_foot_lift_stability": "Existing negative support margins remain; no quasistatic walking acceptance.",
+  "gate": "Do not freeze shape/scale/print until motor capacity + real kinematics + load transfer close. No new procurement/voltage change or student powered stall tests authorized."
+}

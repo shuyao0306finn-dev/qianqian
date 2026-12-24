@@ -1,0 +1,434 @@
+{
+  "dimensions_mm": {
+    "front_Y": -42,
+    "glass_front_Y": -39.40000066,
+    "PCB_front_Y": -37,
+    "PCB_back_Y": -35.40000066,
+    "mouth": [
+      60.2,
+      18.8
+    ],
+    "throat": [
+      57.4,
+      16
+    ],
+    "wall_depth": 2.1,
+    "cavity": [
+      66.5,
+      22,
+      32
+    ],
+    "mount_axes_XZ": [
+      [
+        -29.02242,
+        49.64827
+      ],
+      [
+        28.97762,
+        49.64827
+      ]
+    ],
+    "pilot_diameter": 1.6,
+    "pilot_depth": 3.2,
+    "M2_thread_engagement": 2.4,
+    "screw_tip_clearance": 0.8
+  },
+  "solid_bounds": {
+    "PCB": [
+      -32.616198520000005,
+      -37.0000001,
+      46.012254449999865,
+      32.61619852000015,
+      -35.40000056,
+      76.78774555000015
+    ],
+    "glass_envelope": [
+      -31.022418460000004,
+      -39.40000066,
+      48.148267090000004,
+      30.97758154,
+      -34.25,
+      76.64826709
+    ],
+    "header": [
+      -25.67241846,
+      -35.40000075998141,
+      46.34669749988275,
+      25.62758154,
+      -31.398572673843766,
+      52.94677433470252
+    ]
+  },
+  "pairs": [
+    {
+      "pair": "front_shell_OLED",
+      "intersection_mm3": 0.0
+    },
+    {
+      "pair": "lid_OLED",
+      "intersection_mm3": 0.0
+    },
+    {
+      "pair": "19_M2_screw_1_OLED",
+      "intersection_mm3": 0.0
+    },
+    {
+      "pair": "19_M2_screw_2_OLED",
+      "intersection_mm3": 0.0
+    },
+    {
+      "pair": "boss1_glass",
+      "intersection_mm3": 0.0
+    },
+    {
+      "pair": "boss2_glass",
+      "intersection_mm3": 0.0
+    },
+    {
+      "pair": "tool1_14_battery_UNSELECTED",
+      "intersection_mm3": 252.33984217243787
+    },
+    {
+      "pair": "tool2_14_battery_UNSELECTED",
+      "intersection_mm3": 258.16376424463976
+    }
+  ],
+  "optical_assumption": {
+    "size": [
+      55.02,
+      13.1
+    ],
+    "center_XZ": [
+      -0.02241846,
+      67.09826709
+    ],
+    "depth_plane_Y": -39.40000066,
+    "published_variant": "SSD1305 reference only",
+    "actual_active_registration": null,
+    "worst_axis_margin_at_30deg_mm": [
+      [
+        -42,
+        1.0888896811581525,
+        1.3488896811581532
+      ],
+      [
+        -39.9,
+        0.9013252464563654,
+        1.161325246456368
+      ]
+    ]
+  },
+  "validity": {
+    "01_internal_bottom_service": {
+      "valid": true,
+      "solids": 1
+    },
+    "02_frame_ear_support_measured": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_12": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_13": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_26": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_27": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_30": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_31": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_8": {
+      "valid": true,
+      "solids": 1
+    },
+    "05_leg_reference_9": {
+      "valid": true,
+      "solids": 1
+    },
+    "06_MG90S_hip_envelope_-57.4_-19.35": {
+      "valid": true,
+      "solids": 1
+    },
+    "06_MG90S_hip_envelope_-57.4_18.75": {
+      "valid": true,
+      "solids": 1
+    },
+    "06_MG90S_hip_envelope_57.4_-19.35": {
+      "valid": true,
+      "solids": 1
+    },
+    "06_MG90S_hip_envelope_57.4_18.75": {
+      "valid": true,
+      "solids": 1
+    },
+    "07_knee_SG90_REFERENCE_10": {
+      "valid": true,
+      "solids": 13
+    },
+    "07_knee_SG90_REFERENCE_14": {
+      "valid": true,
+      "solids": 13
+    },
+    "07_knee_SG90_REFERENCE_28": {
+      "valid": true,
+      "solids": 13
+    },
+    "07_knee_SG90_REFERENCE_29": {
+      "valid": true,
+      "solids": 13
+    },
+    "08_OLED17009_exact": {
+      "valid": true,
+      "solids": 162
+    },
+    "11_S3_conservative": {
+      "valid": true,
+      "solids": 1
+    },
+    "12_S2_headers_budget": {
+      "valid": true,
+      "solids": 1
+    },
+    "13_speaker": {
+      "valid": true,
+      "solids": 1
+    },
+    "14_battery_UNSELECTED": {
+      "valid": true,
+      "solids": 1
+    },
+    "15_power_reg_service_52x32x18": {
+      "valid": true,
+      "solids": 1
+    },
+    "16_logic_reg_service_30x30x18": {
+      "valid": true,
+      "solids": 1
+    },
+    "17_electronics_shelf_strap_slots": {
+      "valid": true,
+      "solids": 1
+    },
+    "03_screen_shell": {
+      "valid": true,
+      "solids": 1
+    },
+    "04_service_lid": {
+      "valid": true,
+      "solids": 1
+    },
+    "19_M2_screw_1": {
+      "valid": true,
+      "solids": 1
+    },
+    "19_M2_screw_2": {
+      "valid": true,
+      "solids": 1
+    }
+  },
+  "屏窗局部装配.step": {
+    "valid": true,
+    "solids": 166,
+    "bounds": [
+      -76.0000001,
+      -42.00000010000002,
+      30.830259999999992,
+      76.00000010000002,
+      58.00000009999852,
+      91.9878510346
+    ]
+  },
+  "整机审核装配.step": {
+    "valid": true,
+    "solids": 239,
+    "bounds": [
+      -97.27233272217042,
+      -67.84070523361,
+      4.953651500004353e-12,
+      97.27233272216942,
+      66.90279564785453,
+      91.9878510346
+    ]
+  },
+  "reread_service": {
+    "fasteners": [
+      {
+        "hole": 1,
+        "nominal_thread_overlap_mm3": 2.7143367991440632,
+        "outside_thread_zone_overlap_mm3": 0.0,
+        "seat_area_estimate_mm2": 16.84679060487772,
+        "glass_to_seat_zone_min_mm": 0.549997089999998
+      },
+      {
+        "hole": 2,
+        "nominal_thread_overlap_mm3": 2.714336799144062,
+        "outside_thread_zone_overlap_mm3": 0.0,
+        "seat_area_estimate_mm2": 16.84679060487772,
+        "glass_to_seat_zone_min_mm": 0.549997089999998
+      }
+    ],
+    "first_3mm_sampled": [
+      {
+        "rearward_mm": 0,
+        "local_wall_overlap_mm3": 0.0
+      },
+      {
+        "rearward_mm": 0.5,
+        "local_wall_overlap_mm3": 0.0
+      },
+      {
+        "rearward_mm": 1,
+        "local_wall_overlap_mm3": 0.0
+      },
+      {
+        "rearward_mm": 1.5,
+        "local_wall_overlap_mm3": 0.0
+      },
+      {
+        "rearward_mm": 2,
+        "local_wall_overlap_mm3": 0.0
+      },
+      {
+        "rearward_mm": 2.5,
+        "local_wall_overlap_mm3": 0.0
+      },
+      {
+        "rearward_mm": 3,
+        "local_wall_overlap_mm3": 0.0
+      }
+    ],
+    "remaining_3_to_13mm_slide_blockers": {},
+    "remaining_13mm_shift_then_lift_blockers": {},
+    "installed_OLED_overlap_with_neighbors_mm3": {
+      "01_internal_bottom_service": 0.0,
+      "02_frame_ear_support_measured": 0.0,
+      "05_leg_reference_12": 0.0,
+      "05_leg_reference_13": 0.0,
+      "05_leg_reference_26": 0.0,
+      "05_leg_reference_27": 0.0,
+      "05_leg_reference_30": 0.0,
+      "05_leg_reference_31": 0.0,
+      "05_leg_reference_8": 0.0,
+      "05_leg_reference_9": 0.0,
+      "06_MG90S_hip_envelope_-57.4_-19.35": 0.0,
+      "06_MG90S_hip_envelope_-57.4_18.75": 0.0,
+      "06_MG90S_hip_envelope_57.4_-19.35": 0.0,
+      "06_MG90S_hip_envelope_57.4_18.75": 0.0,
+      "07_knee_SG90_REFERENCE_10": 0.0,
+      "07_knee_SG90_REFERENCE_14": 0.0,
+      "07_knee_SG90_REFERENCE_28": 0.0,
+      "07_knee_SG90_REFERENCE_29": 0.0,
+      "11_S3_conservative": 0.0,
+      "12_S2_headers_budget": 0.0,
+      "13_speaker": 0.0,
+      "14_battery_UNSELECTED": 0.0,
+      "15_power_reg_service_52x32x18": 0.0,
+      "16_logic_reg_service_30x30x18": 0.0,
+      "17_electronics_shelf_strap_slots": 0.0
+    },
+    "withdrawal_AABB": [
+      {
+        "rearward_mm": 7,
+        "slide_blockers": {
+          "12_S2_headers_budget": 1231.020503,
+          "13_speaker": 587.703591,
+          "14_battery_UNSELECTED": 1208.871035,
+          "17_electronics_shelf_strap_slots": 1221.99528,
+          "03_screen_shell": 80.864617
+        },
+        "lift_blockers": {
+          "12_S2_headers_budget": 1240.557751,
+          "13_speaker": 587.703591,
+          "14_battery_UNSELECTED": 1208.871035,
+          "17_electronics_shelf_strap_slots": 1221.99528,
+          "03_screen_shell": 0.345288
+        }
+      },
+      {
+        "rearward_mm": 10,
+        "slide_blockers": {
+          "12_S2_headers_budget": 1764.589858,
+          "13_speaker": 871.096884,
+          "14_battery_UNSELECTED": 3315.61876,
+          "17_electronics_shelf_strap_slots": 1811.246854,
+          "03_screen_shell": 80.864617
+        },
+        "lift_blockers": {
+          "12_S2_headers_budget": 1477.147254,
+          "13_speaker": 778.521804,
+          "14_battery_UNSELECTED": 3315.61876,
+          "17_electronics_shelf_strap_slots": 1618.758136
+        }
+      },
+      {
+        "rearward_mm": 13,
+        "slide_blockers": {
+          "12_S2_headers_budget": 2298.159212,
+          "13_speaker": 1154.490176,
+          "14_battery_UNSELECTED": 5422.366486,
+          "17_electronics_shelf_strap_slots": 2400.498427,
+          "03_screen_shell": 80.864617
+        },
+        "lift_blockers": {
+          "12_S2_headers_budget": 1477.147254,
+          "13_speaker": 778.521804,
+          "14_battery_UNSELECTED": 5422.366486,
+          "17_electronics_shelf_strap_slots": 1618.758136
+        }
+      },
+      {
+        "rearward_mm": 16,
+        "slide_blockers": {
+          "12_S2_headers_budget": 2831.728566,
+          "13_speaker": 1437.883469,
+          "14_battery_UNSELECTED": 7529.114212,
+          "17_electronics_shelf_strap_slots": 2989.75,
+          "03_screen_shell": 80.864617
+        },
+        "lift_blockers": {
+          "12_S2_headers_budget": 1477.147254,
+          "13_speaker": 778.521804,
+          "14_battery_UNSELECTED": 5787.536555,
+          "17_electronics_shelf_strap_slots": 1618.758136
+        }
+      },
+      {
+        "rearward_mm": 20,
+        "slide_blockers": {
+          "12_S2_headers_budget": 3543.154372,
+          "13_speaker": 1815.741192,
+          "14_battery_UNSELECTED": 10338.111179,
+          "17_electronics_shelf_strap_slots": 3775.418765,
+          "03_screen_shell": 80.864617
+        },
+        "lift_blockers": {
+          "12_S2_headers_budget": 1477.147254,
+          "13_speaker": 778.521804,
+          "14_battery_UNSELECTED": 5787.536555,
+          "17_electronics_shelf_strap_slots": 1618.758136
+        }
+      }
+    ],
+    "connector_4mm_exit_budget_hits": {},
+    "removable_during_service": [
+      "04 lid",
+      "19 screws remove",
+      "14 battery",
+      "17 tray + 11/12/13 electronics only if path requires"
+    ]
+  }
+}

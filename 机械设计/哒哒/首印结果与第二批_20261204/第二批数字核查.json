@@ -1,0 +1,186 @@
+{
+  "units": "mm",
+  "screen_fixture_mount_axes_XZ_mm": [
+    [
+      -29.02242,
+      49.64827
+    ],
+    [
+      28.97762,
+      49.64827
+    ]
+  ],
+  "PCB_hole_diameter_mm": [
+    2.99999908,
+    2.99999908
+  ],
+  "scope": "Local coupon geometry and dry unpowered fit. Actual jumpers, optical registration, tapped strength, and tool access are physical checks.",
+  "sources": {
+    "候选P2_屏窗双支座局部_待审核.step": "9367bbd36c32c144257440f2396dd8afd7f2be6b78ae38be949c6c8f09ac50ae",
+    "候选P3_H7侧壁局部_待审核.step": "d13cb6fa495df5dcc9a8f2b4200208f02050a874e28549819ddc35a6161d1695",
+    "屏窗局部装配.step": "7a6c5632c31e8d39c64d68e907ce2a7dfe3aa8d59d32c2bf36c93307fe79d968"
+  },
+  "P2": {
+    "bores_and_seats": [
+      {
+        "axes_XZ": [
+          -29.02242,
+          49.64827
+        ],
+        "cylinders_D_Ymin_Ymax_mm": [
+          [
+            4.9,
+            -39.9,
+            -37.0
+          ],
+          [
+            1.6,
+            -40.2,
+            -37.0
+          ]
+        ],
+        "minimum_glass_gap_near_seat_mm": 0.549997089999998
+      },
+      {
+        "axes_XZ": [
+          28.97762,
+          49.64827
+        ],
+        "cylinders_D_Ymin_Ymax_mm": [
+          [
+            4.9,
+            -39.9,
+            -37.0
+          ],
+          [
+            1.6,
+            -40.2,
+            -37.0
+          ]
+        ],
+        "minimum_glass_gap_near_seat_mm": 0.549997089999998
+      }
+    ],
+    "OLED_overlap_mm3": 0.0,
+    "digital": {
+      "STEP": "P2_双支座屏窗_待提提审核.step",
+      "STL": "P2_双支座屏窗_待提提审核.stl",
+      "STEP_SHA256": "319ffc6931199376f8c2674f464543ca8aa83df7d7f2b165ab06d5a64ccf4038",
+      "STL_SHA256": "8e1ae593309ed6baa391472b16a5568b52c4ef9b6b8a9e17704d159f206c037d",
+      "size_print_mm": [
+        78.0,
+        37.0,
+        13.0
+      ],
+      "valid_solids": 1,
+      "CAD_volume_mm3": 4149.143589925505,
+      "mesh": {
+        "triangles": 24288,
+        "degenerate_facets": 0,
+        "edge_incidence_not_two": 0,
+        "inconsistent_edge_winding": 0,
+        "connected_components": 1,
+        "signed_volume_mm3": 4152.021608723106,
+        "volume_difference_pct": 0.06936416480231983,
+        "bounds_mm": [
+          [
+            -39.0,
+            -19.0,
+            0.0
+          ],
+          [
+            39.0,
+            18.0,
+            13.0
+          ]
+        ],
+        "bounds_max_difference_mm": 1.0000943007071328e-07,
+        "bed_contact_mesh_area_mm2": 1097.0919914004899
+      },
+      "repeated_vertex_facets_removed": 0,
+      "meshing": [
+        0.001,
+        0.03
+      ]
+    }
+  },
+  "P3": {
+    "fixture_pins_count": 2,
+    "pin_diameter_mm": 2.6,
+    "pin_height_over_seat_mm": 1.1,
+    "hole_diametral_clearance_nominal_mm": 0.4,
+    "OLED_overlap_mm3": 0.0,
+    "OLED_sampled_approach_mm": [
+      {
+        "outward_after_disengaging_mm": 0,
+        "volume_mm3": 0.0
+      },
+      {
+        "outward_after_disengaging_mm": 0.5,
+        "volume_mm3": 0.0
+      },
+      {
+        "outward_after_disengaging_mm": 1,
+        "volume_mm3": 0.0
+      },
+      {
+        "outward_after_disengaging_mm": 2,
+        "volume_mm3": 0.0
+      },
+      {
+        "outward_after_disengaging_mm": 4,
+        "volume_mm3": 0.0
+      },
+      {
+        "outward_after_disengaging_mm": 8,
+        "volume_mm3": 0.0
+      },
+      {
+        "outward_after_disengaging_mm": 13,
+        "volume_mm3": 0.0
+      }
+    ],
+    "hypothetical_connector_box_overlap_mm3": 4.45120222960934,
+    "digital": {
+      "STEP": "P3_H7旁壁带双孔定位_待提提审核.step",
+      "STL": "P3_H7旁壁带双孔定位_待提提审核.stl",
+      "STEP_SHA256": "38ddccde04b2e9f0c1eea13b10f2a5f6c62de81fd989dde70b9e58b2c2af0035",
+      "STL_SHA256": "1314828930ecc5b256848e6cb9c592c91992a58eb68ccbc15db8ad2c409447d0",
+      "size_print_mm": [
+        91.0,
+        37.0,
+        13.2057
+      ],
+      "valid_solids": 1,
+      "CAD_volume_mm3": 4270.775142614212,
+      "mesh": {
+        "triangles": 25002,
+        "degenerate_facets": 0,
+        "edge_incidence_not_two": 0,
+        "inconsistent_edge_winding": 0,
+        "connected_components": 1,
+        "signed_volume_mm3": 4273.718398821509,
+        "volume_difference_pct": 0.06891620628604292,
+        "bounds_mm": [
+          [
+            -39.0,
+            -19.0,
+            0.0
+          ],
+          [
+            52.0,
+            18.0,
+            13.20569
+          ]
+        ],
+        "bounds_max_difference_mm": 3.3128999810116966e-07,
+        "bed_contact_mesh_area_mm2": 1097.0919914004899
+      },
+      "repeated_vertex_facets_removed": 0,
+      "meshing": [
+        0.001,
+        0.03
+      ]
+    }
+  }
+}

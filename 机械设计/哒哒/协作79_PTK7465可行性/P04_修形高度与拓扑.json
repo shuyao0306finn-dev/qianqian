@@ -1,0 +1,18 @@
+{
+  "model_sha256": "fdcf47c68912f3b6cc2b22a3df3039383879bf579cd324df8ab32b2a0ae24b1c",
+  "components": [
+    39976
+  ],
+  "nonmanifold_edges": 0,
+  "volume_mm3": 6889.029090689506,
+  "solid_PLA_mass_g": 8.542396072454988,
+  "stand_minimum_z_mm": 2.9350921977311373e-06,
+  "old_contact_vertex_count": 157,
+  "old_contact_vertices_missing_at_round0p0001mm": 10,
+  "hold_knee_design_deg": 48.2773304,
+  "held_original_contact_minimum_z_mm": 20.0,
+  "held_all_claw_minimum_z_mm": 10.338226318359375,
+  "scope": "Right-side candidate only, inherited conditional axis. Geometry height/topology checks, NOT real8axis, minimum thickness, self-intersection, strength, retention, assembly or dynamic validation.",
+  "old_contact_to_actual_new_mesh_max_distance_mm": 7.62939453125e-06,
+  "held_actual_new_contact_minimum_z_mm": 19.999996185302734
+}

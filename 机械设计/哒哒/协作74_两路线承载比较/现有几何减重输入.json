@@ -1,0 +1,61 @@
+{
+  "model_sha256": "4508a73682a5a8a830150c23949b565c280a90d8dd1b8f4be9a6ab53cc09a4fe",
+  "records": [
+    {
+      "name": "A67_P_DistalClaw",
+      "volume_mm3": 36769.55832129868,
+      "surface_area_mm2": 9139.502190946067,
+      "bbox_mm": [
+        56.906917572021484,
+        56.42170333862305,
+        38.613643646240234
+      ],
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "05c_FrontClaw_Mirrored_Planted",
+      "volume_mm3": 36769.53437390024,
+      "surface_area_mm2": 9139.497795849276,
+      "bbox_mm": [
+        56.906898498535156,
+        56.421688079833984,
+        38.61363983154297
+      ],
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "S71_UpperShell_InternalSeat_CandidateA",
+      "volume_mm3": 69043.61699774108,
+      "surface_area_mm2": 53252.15303716775,
+      "bbox_mm": [
+        168.24960327148438,
+        117.67659759521484,
+        42.961158752441406
+      ],
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "01_LowerBelly_Black",
+      "volume_mm3": 60115.89585424357,
+      "surface_area_mm2": 64189.605256171635,
+      "bbox_mm": [
+        165.60000610351562,
+        116.85093688964844,
+        28.5
+      ],
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "03_Upper_Deck_Tray_Printable",
+      "volume_mm3": 16723.260568579364,
+      "surface_area_mm2": 15099.692441865802,
+      "bbox_mm": [
+        97.0,
+        71.0,
+        10.0
+      ],
+      "nonmanifold_edges": 0
+    }
+  ],
+  "scope": "Read-only geometry. area*t*1.24mg/mm3 is a thin-wall planning approximation for claws, not manufactured mass or shell/core CAD validation."
+}

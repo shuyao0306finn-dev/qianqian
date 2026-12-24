@@ -1,0 +1,15 @@
+{
+  "model_sha256": "24c99abf61e454a529f7d02b9d46ff471b5d486930c9968d57bd1eb1cfea532a",
+  "note": "All photos generated from the same saved process14 main. Lower view explicitly removes tray group; battery-out illustration is not extraction proof. Switch A internally shifts the switch group -Y2mm; sections use transient X=0 bisect copies. No CAD file saved by render task.",
+  "files": [
+    "过程14_整机外观.png",
+    "过程14_双板边夹布局.png",
+    "过程14_下层可拆固定.png",
+    "过程14_承托与限位_移去电池示意.png",
+    "过程14_T插头可释放盖.png",
+    "过程14_开关A_同角度.png",
+    "过程14_开关B_同角度.png",
+    "过程14_开关A_剖面候选.png",
+    "过程14_开关B_剖面候选.png"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "animation": {
+    "frames": 1292,
+    "unique": 199,
+    "err": 0,
+    "dist": 0,
+    "markers": [
+      1,
+      183,
+      269,
+      401,
+      569,
+      737,
+      929,
+      1047
+    ]
+  },
+  "bvh": [
+    4924,
+    4978,
+    5097,
+    1898
+  ],
+  "shell_change_mm3": 451.13152,
+  "seam_pairs": 49,
+  "after_001mm_separation": 0,
+  "nonmanifold": 0,
+  "nonadjacent_intersections": 0,
+  "hip_samples": 41
+}

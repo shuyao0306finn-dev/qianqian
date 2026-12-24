@@ -1,0 +1,10 @@
+from pathlib import Path
+def read(i):return Path('P%d.py'%i).read_text(encoding='utf-8-sig')
+def run(s):exec(s,dict(__file__=__file__))
+s=read(512).replace("Path('P512.json').write_text","Path('P546path.json').write_text")
+for a,b in [(513,547),(514,548),(515,549),(516,550),(517,551)]:s=s.replace('P'+str(a),'P'+str(b)).replace("'"+str(a)+"'","'"+str(b)+"'")
+s=s.replace('110','90')
+run(s)
+run(read(520).replace('P520','P552').replace('P513','P547').replace('P515','P549').replace('521+number','553+number').replace('solve(110)','solve(90)'))
+run(read(526).replace('P526','P558').replace('521,526','553,558'))
+run(read(527).replace('P526','P558').replace('P527','P559').replace('521,526','553,558').replace('110**2','90**2'))

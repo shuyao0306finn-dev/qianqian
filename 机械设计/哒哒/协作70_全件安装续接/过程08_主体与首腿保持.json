@@ -1,0 +1,73 @@
+{
+  "sha256": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c",
+  "reference_sha256": "0c1cc29932c8dc4b241c322e46980ebfb88554d339c5600c4437c4966d6e6f66",
+  "objects": {
+    "01_LowerBelly_Black": {
+      "mesh_same": true,
+      "max_matrix_difference_5_frames": 0.0,
+      "parent_same": true
+    },
+    "02_UpperShell_Orange": {
+      "mesh_same": true,
+      "max_matrix_difference_5_frames": 0.0,
+      "parent_same": true
+    },
+    "03_Upper_Deck_Tray_Printable": {
+      "mesh_same": false,
+      "max_matrix_difference_5_frames": 0.0,
+      "parent_same": true
+    },
+    "Visual_OLED_Screen_Glass": {
+      "mesh_same": true,
+      "max_matrix_difference_5_frames": 0.0,
+      "parent_same": true
+    },
+    "Visual_OLED_Eyes_Preview": {
+      "mesh_same": true,
+      "max_matrix_difference_5_frames": 0.0,
+      "parent_same": true
+    },
+    "06a_RearLeg_Right_Teardrop_Orange": {
+      "mesh_same": true,
+      "max_matrix_difference_5_frames": 0.0,
+      "parent_same": true
+    },
+    "06b_RearLeg_Left_Teardrop_Orange": {
+      "mesh_same": true,
+      "max_matrix_difference_5_frames": 0.0,
+      "parent_same": true
+    },
+    "A67_P_HipAxis_Conditional": {
+      "mesh_same": true,
+      "max_matrix_difference_5_frames": 0.0,
+      "parent_same": true
+    },
+    "A67_P_KneeAxis_Model": {
+      "mesh_same": true,
+      "max_matrix_difference_5_frames": 0.0,
+      "parent_same": true
+    },
+    "A67_P_UpperLink": {
+      "mesh_same": true,
+      "max_matrix_difference_5_frames": 0.0,
+      "parent_same": true
+    },
+    "A67_P_DistalClaw": {
+      "mesh_same": true,
+      "max_matrix_difference_5_frames": 0.0,
+      "parent_same": true
+    },
+    "A67_P_DistalServo": {
+      "mesh_same": true,
+      "max_matrix_difference_5_frames": 0.0,
+      "parent_same": true
+    }
+  },
+  "tray_topology": {
+    "vertices": 282,
+    "faces": 171,
+    "non_manifold_edges": 0,
+    "volume_mm3": 15840.185015713892
+  },
+  "max_upper_Z_mm": 90.4611587524414
+}

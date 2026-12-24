@@ -1,0 +1,108 @@
+{
+  "units": "mm",
+  "frame_axes": {
+    "X": [
+      -24.0,
+      24.0
+    ],
+    "Y": [
+      -11.0,
+      11.0
+    ],
+    "Z": [
+      13.3,
+      17.3
+    ]
+  },
+  "G02_slot_XY_mm": [
+    23.12,
+    12.67
+  ],
+  "body_datum_Z_mm": 0,
+  "ear_bottom_derived_from_19p93_minus_2p63_mm": 17.3,
+  "keeper_axial_free_play_nominal_mm": 0.15,
+  "keeper_hole_diameter_mm": 3.3,
+  "keeper_hole_xy_mm": [
+    [
+      -20.5,
+      -6
+    ],
+    [
+      -20.5,
+      6
+    ],
+    [
+      20.5,
+      -6
+    ],
+    [
+      20.5,
+      6
+    ]
+  ],
+  "hardware_clearance_samples": [
+    {
+      "hardware_xy_mm": [
+        -20.5,
+        -6
+      ],
+      "driver_above_vs_body_overlap_mm3": 0.0,
+      "nut_tool_below_vs_body_overlap_mm3": 0.0
+    },
+    {
+      "hardware_xy_mm": [
+        -20.5,
+        6
+      ],
+      "driver_above_vs_body_overlap_mm3": 0.0,
+      "nut_tool_below_vs_body_overlap_mm3": 0.0
+    },
+    {
+      "hardware_xy_mm": [
+        20.5,
+        -6
+      ],
+      "driver_above_vs_body_overlap_mm3": 0.0,
+      "nut_tool_below_vs_body_overlap_mm3": 0.0
+    },
+    {
+      "hardware_xy_mm": [
+        20.5,
+        6
+      ],
+      "driver_above_vs_body_overlap_mm3": 0.0,
+      "nut_tool_below_vs_body_overlap_mm3": 0.0
+    }
+  ],
+  "cable_reserve_XYZ_mm": [
+    [
+      10,
+      -3,
+      0
+    ],
+    [
+      24,
+      3,
+      12
+    ]
+  ],
+  "horn_reserve_reference_axis_only_XY_mm": [
+    5.15,
+    0
+  ],
+  "horn_reserve_nominal_z_mm": [
+    31.75,
+    36.9
+  ],
+  "unverified": [
+    "true shaft offset and horn seating height",
+    "actual ear shoulder and open-slot dimensions",
+    "connector feed and bend",
+    "real fastener engagement, preload and fatigue",
+    "enclosure/tool access",
+    "motion and physical assembly"
+  ],
+  "file": "\u5355MG90S_G02\u8033\u5ea7\u4e0e\u8235\u76d8\u907f\u8ba9_\u5e03\u5c40\u5019\u9009.step",
+  "SHA256": "99e59bce03eb856ceaeb30e091d808ad3942a5490302f5f935391374afe4c3f2",
+  "review_only": true
+}
