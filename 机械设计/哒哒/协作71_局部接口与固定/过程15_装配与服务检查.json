@@ -1,0 +1,1148 @@
+{
+  "boolean_configuration": {
+    "solver": "EXACT",
+    "use_self": true,
+    "use_hole_tolerant": true
+  },
+  "T_carrier_lift_discrete_0p5mm": [
+    {
+      "lift_z": 0.0,
+      "hits": []
+    },
+    {
+      "lift_z": 0.5,
+      "hits": []
+    },
+    {
+      "lift_z": 1.0,
+      "hits": []
+    },
+    {
+      "lift_z": 1.5,
+      "hits": []
+    },
+    {
+      "lift_z": 2.0,
+      "hits": []
+    },
+    {
+      "lift_z": 2.5,
+      "hits": []
+    },
+    {
+      "lift_z": 3.0,
+      "hits": []
+    },
+    {
+      "lift_z": 3.5,
+      "hits": []
+    },
+    {
+      "lift_z": 4.0,
+      "hits": []
+    },
+    {
+      "lift_z": 4.5,
+      "hits": []
+    },
+    {
+      "lift_z": 5.0,
+      "hits": []
+    },
+    {
+      "lift_z": 5.5,
+      "hits": []
+    },
+    {
+      "lift_z": 6.0,
+      "hits": []
+    },
+    {
+      "lift_z": 6.5,
+      "hits": []
+    },
+    {
+      "lift_z": 7.0,
+      "hits": []
+    },
+    {
+      "lift_z": 7.5,
+      "hits": []
+    },
+    {
+      "lift_z": 8.0,
+      "hits": []
+    },
+    {
+      "lift_z": 8.5,
+      "hits": []
+    },
+    {
+      "lift_z": 9.0,
+      "hits": []
+    },
+    {
+      "lift_z": 9.5,
+      "hits": []
+    },
+    {
+      "lift_z": 10.0,
+      "hits": []
+    },
+    {
+      "lift_z": 10.5,
+      "hits": []
+    },
+    {
+      "lift_z": 11.0,
+      "hits": []
+    },
+    {
+      "lift_z": 11.5,
+      "hits": []
+    },
+    {
+      "lift_z": 12.0,
+      "hits": []
+    },
+    {
+      "lift_z": 12.5,
+      "hits": []
+    },
+    {
+      "lift_z": 13.0,
+      "hits": []
+    },
+    {
+      "lift_z": 13.5,
+      "hits": []
+    },
+    {
+      "lift_z": 14.0,
+      "hits": []
+    },
+    {
+      "lift_z": 14.5,
+      "hits": []
+    },
+    {
+      "lift_z": 15.0,
+      "hits": []
+    },
+    {
+      "lift_z": 15.5,
+      "hits": []
+    },
+    {
+      "lift_z": 16.0,
+      "hits": []
+    },
+    {
+      "lift_z": 16.5,
+      "hits": []
+    },
+    {
+      "lift_z": 17.0,
+      "hits": []
+    },
+    {
+      "lift_z": 17.5,
+      "hits": []
+    },
+    {
+      "lift_z": 18.0,
+      "hits": []
+    },
+    {
+      "lift_z": 18.5,
+      "hits": []
+    },
+    {
+      "lift_z": 19.0,
+      "hits": []
+    },
+    {
+      "lift_z": 19.5,
+      "hits": []
+    },
+    {
+      "lift_z": 20.0,
+      "hits": []
+    },
+    {
+      "lift_z": 20.5,
+      "hits": []
+    },
+    {
+      "lift_z": 21.0,
+      "hits": []
+    },
+    {
+      "lift_z": 21.5,
+      "hits": []
+    },
+    {
+      "lift_z": 22.0,
+      "hits": []
+    },
+    {
+      "lift_z": 22.5,
+      "hits": []
+    },
+    {
+      "lift_z": 23.0,
+      "hits": []
+    },
+    {
+      "lift_z": 23.5,
+      "hits": []
+    },
+    {
+      "lift_z": 24.0,
+      "hits": []
+    },
+    {
+      "lift_z": 24.5,
+      "hits": []
+    },
+    {
+      "lift_z": 25.0,
+      "hits": []
+    },
+    {
+      "lift_z": 25.5,
+      "hits": []
+    },
+    {
+      "lift_z": 26.0,
+      "hits": []
+    },
+    {
+      "lift_z": 26.5,
+      "hits": []
+    },
+    {
+      "lift_z": 27.0,
+      "hits": []
+    },
+    {
+      "lift_z": 27.5,
+      "hits": []
+    },
+    {
+      "lift_z": 28.0,
+      "hits": []
+    },
+    {
+      "lift_z": 28.5,
+      "hits": []
+    },
+    {
+      "lift_z": 29.0,
+      "hits": []
+    },
+    {
+      "lift_z": 29.5,
+      "hits": []
+    },
+    {
+      "lift_z": 30.0,
+      "hits": []
+    }
+  ],
+  "model_sha256": "29b312a1ba5b22e9130ba69ddda95e958e7cad581442b01e1906fabcd24b8a55",
+  "scope": "Expanded static screen of current visible printed parts, electronics/servo proxies and nominal screw heads; all clashes retained for classification, not an assembly pass. Thread shanks intentionally not treated as smooth interference-free fits. Hardware precision varies; 3mm pin budget and source sizes are conditional.",
+  "printed_topology": {
+    "C71_SpeakerClamps": {
+      "vertices": 144,
+      "faces": 80,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        72,
+        72
+      ],
+      "volume_mm3": 140.89233448740552,
+      "bounds_mm": [
+        [
+          -23.799999237060547,
+          -36.5,
+          37.29999923706055
+        ],
+        [
+          23.799999237060547,
+          -31.5,
+          39.29999923706055
+        ]
+      ]
+    },
+    "Carrier71_T_Clean": {
+      "vertices": 787,
+      "faces": 331,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        787
+      ],
+      "volume_mm3": 1487.6224196316093,
+      "bounds_mm": [
+        [
+          -48.5,
+          -19.5,
+          38.29999923706055
+        ],
+        [
+          -36.499996185302734,
+          15.5,
+          74.0
+        ]
+      ]
+    },
+    "C71_S2_RemovableRail": {
+      "vertices": 310,
+      "faces": 164,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        310
+      ],
+      "volume_mm3": 177.56606964687396,
+      "bounds_mm": [
+        [
+          6.800000190734863,
+          -25.700000762939453,
+          60.5
+        ],
+        [
+          12.699999809265137,
+          -2.1000003814697266,
+          63.70000076293945
+        ]
+      ]
+    },
+    "C71_S3_RemovableRail": {
+      "vertices": 308,
+      "faces": 168,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        308
+      ],
+      "volume_mm3": 186.31892926493256,
+      "bounds_mm": [
+        [
+          -36.400001525878906,
+          4.5,
+          60.5
+        ],
+        [
+          -30.350000381469727,
+          28.5,
+          63.70000076293945
+        ]
+      ]
+    },
+    "C71_Battery_RemovableCrossbar": {
+      "vertices": 204,
+      "faces": 106,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        204
+      ],
+      "volume_mm3": 828.3181588137809,
+      "bounds_mm": [
+        [
+          -39.04999923706055,
+          11.800000190734863,
+          50.79999923706055
+        ],
+        [
+          39.04999923706055,
+          17.200000762939453,
+          52.79999923706055
+        ]
+      ]
+    },
+    "C71_DFR_motor_RearKeeper": {
+      "vertices": 221,
+      "faces": 101,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        221
+      ],
+      "volume_mm3": 123.48609578240138,
+      "bounds_mm": [
+        [
+          -43.0,
+          38.0,
+          36.70000076293945
+        ],
+        [
+          -29.0,
+          44.0,
+          44.599998474121094
+        ]
+      ]
+    },
+    "C71_DFR_logic_RearKeeper": {
+      "vertices": 221,
+      "faces": 101,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        221
+      ],
+      "volume_mm3": 123.486095782402,
+      "bounds_mm": [
+        [
+          29.0,
+          38.0,
+          36.70000076293945
+        ],
+        [
+          43.0,
+          44.0,
+          44.599998474121094
+        ]
+      ]
+    },
+    "C71_Fuse_RearKeeper": {
+      "vertices": 120,
+      "faces": 66,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        120
+      ],
+      "volume_mm3": 81.73119527254262,
+      "bounds_mm": [
+        [
+          -7.5,
+          40.20000076293945,
+          48.55000305175781
+        ],
+        [
+          7.5,
+          47.5,
+          49.75
+        ]
+      ]
+    },
+    "C71_T_RemovableLid": {
+      "vertices": 521,
+      "faces": 208,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        521
+      ],
+      "volume_mm3": 631.1448195878535,
+      "bounds_mm": [
+        [
+          -48.099998474121094,
+          -19.0,
+          47.70000076293945
+        ],
+        [
+          -37.900001525878906,
+          15.0,
+          49.70000076293945
+        ]
+      ]
+    },
+    "03_Upper_Deck_Tray_Printable": {
+      "vertices": 1416,
+      "faces": 773,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        1416
+      ],
+      "volume_mm3": 17052.01137360792,
+      "bounds_mm": [
+        [
+          -48.5,
+          -26.5,
+          53.5
+        ],
+        [
+          48.5,
+          44.5,
+          63.5
+        ]
+      ]
+    },
+    "01_LowerBelly_Black": {
+      "vertices": 6305,
+      "faces": 4044,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        6305
+      ],
+      "volume_mm3": 60115.89585424357,
+      "bounds_mm": [
+        [
+          -82.80000305175781,
+          -55.3509407043457,
+          25.0
+        ],
+        [
+          82.80000305175781,
+          61.5,
+          53.5
+        ]
+      ]
+    },
+    "A67_P_DistalClaw": {
+      "vertices": 20507,
+      "faces": 20171,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        20507
+      ],
+      "volume_mm3": 36769.55832129868,
+      "bounds_mm": [
+        [
+          61.689605712890625,
+          -97.6475830078125,
+          2.9350921977311373e-06
+        ],
+        [
+          118.5965347290039,
+          -41.225887298583984,
+          38.6136474609375
+        ]
+      ]
+    },
+    "A67_P_UpperLink": {
+      "vertices": 1035,
+      "faces": 691,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        1035
+      ],
+      "volume_mm3": 6084.467451455235,
+      "bounds_mm": [
+        [
+          56.445899963378906,
+          -55.41883087158203,
+          23.63748550415039
+        ],
+        [
+          100.0047836303711,
+          -15.075246810913086,
+          74.95683288574219
+        ]
+      ]
+    },
+    "06a_RearLeg_Right_Teardrop_Orange": {
+      "vertices": 380,
+      "faces": 299,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        380
+      ],
+      "volume_mm3": 15860.015294762108,
+      "bounds_mm": [
+        [
+          -112.3492660522461,
+          30.002506256103516,
+          0.0
+        ],
+        [
+          -76.12565612792969,
+          58.348785400390625,
+          61.30406188964844
+        ]
+      ]
+    },
+    "04c_Femur_RearRight_Black": {
+      "vertices": 793,
+      "faces": 584,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        793
+      ],
+      "volume_mm3": 4746.35827090286,
+      "bounds_mm": [
+        [
+          -87.39616394042969,
+          24.399999618530273,
+          33.213340759277344
+        ],
+        [
+          -60.400001525878906,
+          45.146400451660156,
+          49.100040435791016
+        ]
+      ]
+    },
+    "06b_RearLeg_Left_Teardrop_Orange": {
+      "vertices": 380,
+      "faces": 299,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        380
+      ],
+      "volume_mm3": 15860.074028291623,
+      "bounds_mm": [
+        [
+          76.12565612792969,
+          30.002506256103516,
+          0.0
+        ],
+        [
+          112.3492660522461,
+          58.348785400390625,
+          61.30406188964844
+        ]
+      ]
+    },
+    "04d_Femur_RearLeft_Black": {
+      "vertices": 793,
+      "faces": 584,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        793
+      ],
+      "volume_mm3": 4746.356293655913,
+      "bounds_mm": [
+        [
+          60.400001525878906,
+          24.399999618530273,
+          33.213340759277344
+        ],
+        [
+          87.39616394042969,
+          45.146400451660156,
+          49.100040435791016
+        ]
+      ]
+    },
+    "05c_FrontClaw_Mirrored_Planted": {
+      "vertices": 20507,
+      "faces": 20171,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        20507
+      ],
+      "volume_mm3": 36769.53437390024,
+      "bounds_mm": [
+        [
+          -118.59652709960938,
+          -97.64757537841797,
+          0.0
+        ],
+        [
+          -61.68962860107422,
+          -41.225887298583984,
+          38.61363983154297
+        ]
+      ]
+    },
+    "04f_Femur_Revised_MinusX": {
+      "vertices": 937,
+      "faces": 646,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        937
+      ],
+      "volume_mm3": 5595.226299693487,
+      "bounds_mm": [
+        [
+          -100.0047836303711,
+          -55.41883087158203,
+          23.63748550415039
+        ],
+        [
+          -67.4000015258789,
+          -25.899999618530273,
+          51.5
+        ]
+      ]
+    },
+    "S71_UpperShell_LocalSeat_CandidateB": {
+      "vertices": 5151,
+      "faces": 4470,
+      "nonmanifold_edges": 0,
+      "loose_vertices": 0,
+      "zero_area_faces": 0,
+      "connected_vertex_components": [
+        5151
+      ],
+      "volume_mm3": 69488.25862533288,
+      "bounds_mm": [
+        [
+          -84.12480163574219,
+          -55.82865524291992,
+          47.5
+        ],
+        [
+          84.12480163574219,
+          62.499996185302734,
+          90.4611587524414
+        ]
+      ]
+    }
+  },
+  "counts": {
+    "printed": 20,
+    "hardware": 29,
+    "pair_tests": 1030,
+    "exact_boolean_tests": 125
+  },
+  "static_clashes": [
+    {
+      "a": "03_Upper_Deck_Tray_Printable",
+      "b": "S71_UpperShell_LocalSeat_CandidateB",
+      "volume_mm3": 14.318648
+    },
+    {
+      "a": "01_LowerBelly_Black",
+      "b": "04c_Femur_RearRight_Black",
+      "volume_mm3": 440.14084
+    },
+    {
+      "a": "01_LowerBelly_Black",
+      "b": "04d_Femur_RearLeft_Black",
+      "volume_mm3": 440.050943
+    },
+    {
+      "a": "01_LowerBelly_Black",
+      "b": "S71_UpperShell_LocalSeat_CandidateB",
+      "volume_mm3": 41.356517
+    },
+    {
+      "a": "06a_RearLeg_Right_Teardrop_Orange",
+      "b": "04c_Femur_RearRight_Black",
+      "volume_mm3": 5.952536
+    },
+    {
+      "a": "06b_RearLeg_Left_Teardrop_Orange",
+      "b": "04d_Femur_RearLeft_Black",
+      "volume_mm3": 5.956364
+    },
+    {
+      "a": "E71_Speaker_M2x4_Shanks",
+      "b": "01_LowerBelly_Black",
+      "volume_mm3": 4.494829
+    },
+    {
+      "a": "HW_11_MG90S_Hip_RR_NegX",
+      "b": "04c_Femur_RearRight_Black",
+      "volume_mm3": 287.075609
+    },
+    {
+      "a": "HW_11_MG90S_Hip_RL_PosX",
+      "b": "04d_Femur_RearLeft_Black",
+      "volume_mm3": 287.07561
+    },
+    {
+      "a": "HW_KneeServo_06a_RearLeg_Right_Teardrop_Orange",
+      "b": "04c_Femur_RearRight_Black",
+      "volume_mm3": 1002.415224
+    },
+    {
+      "a": "HW_KneeServo_06b_RearLeg_Left",
+      "b": "04d_Femur_RearLeft_Black",
+      "volume_mm3": 1002.415131
+    }
+  ],
+  "speaker_rays": [
+    {
+      "xy": [
+        -8,
+        -40
+      ],
+      "blocked": false
+    },
+    {
+      "xy": [
+        -8,
+        -34
+      ],
+      "blocked": false
+    },
+    {
+      "xy": [
+        -8,
+        -28
+      ],
+      "blocked": false
+    },
+    {
+      "xy": [
+        0,
+        -40
+      ],
+      "blocked": false
+    },
+    {
+      "xy": [
+        0,
+        -34
+      ],
+      "blocked": false
+    },
+    {
+      "xy": [
+        0,
+        -28
+      ],
+      "blocked": false
+    },
+    {
+      "xy": [
+        8,
+        -40
+      ],
+      "blocked": false
+    },
+    {
+      "xy": [
+        8,
+        -34
+      ],
+      "blocked": false
+    },
+    {
+      "xy": [
+        8,
+        -28
+      ],
+      "blocked": false
+    }
+  ],
+  "speaker_web_nominal_mm": {
+    "x_pitch8_minus_d2p4": 5.6,
+    "y_pitch6_minus_d2p4": 3.6
+  },
+  "service_corridors": [
+    {
+      "label": "T_complete_carrier_lift30_BATTERY_BAR_STILL_INSTALLED",
+      "lo": [
+        -48.5,
+        -19.5,
+        38.29999923706055
+      ],
+      "hi": [
+        -36.499996185302734,
+        15.5,
+        104.0
+      ],
+      "explicitly_removed": [
+        "S71_UpperShell_LocalSeat_CandidateB",
+        "03_Upper_Deck_Tray_Printable",
+        "E03_S2_PCB",
+        "E04_S2_headers_components",
+        "E05_S3_PCB",
+        "E06_S3_connector_and_module",
+        "E15_distribution_piece",
+        "C71_S2_RemovableRail",
+        "C71_S3_RemovableRail",
+        "Carrier71_T_Clean",
+        "C71_T_RemovableLid",
+        "E12_AM1015_mated_battery_half",
+        "E13_AM1015_mated_robot_half"
+      ],
+      "hits": [
+        {
+          "name": "C71_Battery_RemovableCrossbar",
+          "volume_mm3": 14.72043
+        },
+        {
+          "name": "01_LowerBelly_Black",
+          "volume_mm3": 89.06037
+        }
+      ]
+    },
+    {
+      "label": "T_complete_carrier_lift30_after_battery_bar_removed",
+      "lo": [
+        -48.5,
+        -19.5,
+        38.29999923706055
+      ],
+      "hi": [
+        -36.499996185302734,
+        15.5,
+        104.0
+      ],
+      "explicitly_removed": [
+        "S71_UpperShell_LocalSeat_CandidateB",
+        "03_Upper_Deck_Tray_Printable",
+        "E03_S2_PCB",
+        "E04_S2_headers_components",
+        "E05_S3_PCB",
+        "E06_S3_connector_and_module",
+        "E15_distribution_piece",
+        "C71_S2_RemovableRail",
+        "C71_S3_RemovableRail",
+        "Carrier71_T_Clean",
+        "C71_T_RemovableLid",
+        "E12_AM1015_mated_battery_half",
+        "E13_AM1015_mated_robot_half",
+        "C71_Battery_RemovableCrossbar"
+      ],
+      "hits": [
+        {
+          "name": "01_LowerBelly_Black",
+          "volume_mm3": 89.06037
+        }
+      ]
+    },
+    {
+      "label": "battery_after_bar_and_tray_removed_up72",
+      "lo": [
+        -33.5,
+        -19.5,
+        28.5
+      ],
+      "hi": [
+        33.5,
+        17.5,
+        122.5
+      ],
+      "explicitly_removed": [
+        "S71_UpperShell_LocalSeat_CandidateB",
+        "03_Upper_Deck_Tray_Printable",
+        "E03_S2_PCB",
+        "E04_S2_headers_components",
+        "E05_S3_PCB",
+        "E06_S3_connector_and_module",
+        "E15_distribution_piece",
+        "C71_S2_RemovableRail",
+        "C71_S3_RemovableRail",
+        "E02_battery_2S",
+        "C71_Battery_RemovableCrossbar"
+      ],
+      "hits": []
+    },
+    {
+      "label": "T_battery_half_after_lift30_pull_minusY12",
+      "lo": [
+        -47,
+        -30,
+        69.5
+      ],
+      "hi": [
+        -39,
+        -4,
+        76.5
+      ],
+      "explicitly_removed": [
+        "S71_UpperShell_LocalSeat_CandidateB",
+        "03_Upper_Deck_Tray_Printable",
+        "E03_S2_PCB",
+        "E04_S2_headers_components",
+        "E05_S3_PCB",
+        "E06_S3_connector_and_module",
+        "E15_distribution_piece",
+        "C71_S2_RemovableRail",
+        "C71_S3_RemovableRail",
+        "Carrier71_T_Clean",
+        "C71_T_RemovableLid",
+        "E12_AM1015_mated_battery_half",
+        "E13_AM1015_mated_robot_half",
+        "C71_Battery_RemovableCrossbar"
+      ],
+      "hits": []
+    }
+  ],
+  "T_lid_release_discrete": [
+    {
+      "slide_y": 0.0,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 0.25,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 0.5,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 0.75,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 1.0,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 1.25,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 1.5,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 1.75,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 2.0,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 2.25,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 2.5,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 2.75,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 3.0,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 3.25,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 3.5,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 3.75,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 4.0,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 4.25,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 4.5,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 4.75,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "slide_y": 5.0,
+      "carrier_intersection_mm3": 0.0
+    }
+  ],
+  "T_unplug_discrete": [
+    {
+      "pull_y": 0,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "pull_y": 1,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "pull_y": 2,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "pull_y": 3,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "pull_y": 4,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "pull_y": 5,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "pull_y": 6,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "pull_y": 7,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "pull_y": 8,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "pull_y": 9,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "pull_y": 10,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "pull_y": 11,
+      "carrier_intersection_mm3": 0.0
+    },
+    {
+      "pull_y": 12,
+      "carrier_intersection_mm3": 0.0
+    }
+  ],
+  "T_wire_budget": {
+    "lead_nominal_mm": 150,
+    "end_allowance_assumed_mm": 30,
+    "available_assumed_mm": 120,
+    "displacement_upper_mm": 32.31098884280702,
+    "initial_routed_length_upper_mm": 87.68901115719298,
+    "outer_diameter_and_bend_radius": "Unknown; 4.5mm OD / 15mm bend radius are planning assumptions, no actual route pass."
+  },
+  "M2x4_candidate_total": 15,
+  "M2_stock_quantity": "Unconfirmed; no additional purchase authorized or made",
+  "m2_head_objects": [
+    "E71_Speaker_M2x4_Heads",
+    "F71_OLED_M2x4_Head_-29.02242",
+    "F71_OLED_M2x4_Head_28.97758",
+    "F71_S2_M2x4_Head_-23",
+    "F71_S2_M2x4_Head_-6",
+    "F71_S3_M2x4_Head_8",
+    "F71_S3_M2x4_Head_25",
+    "F71_Battery_M2x4_Head_-36.6",
+    "F71_Battery_M2x4_Head_36.6",
+    "F71_DFR_motor_M2x4_Head",
+    "F71_DFR_logic_M2x4_Head",
+    "F71_Fuse_M2x4_Head",
+    "F71_T_M2x4_Head_-45.5",
+    "F71_T_M2x4_Head_-40.5"
+  ]
+}

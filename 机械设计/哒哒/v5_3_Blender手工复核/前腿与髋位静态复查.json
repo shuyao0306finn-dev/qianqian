@@ -1,0 +1,471 @@
+{
+  "purpose": "Intersections measured with original geometry in a transient Blender session. Pose and original hardware remain saved as authored. Offsets are exploratory translations of +X front hip volume only; no design or axis fit approval.",
+  "front_pairs_exact_mm3": {
+    "05c_FrontClaw_Mirrored_Planted | 02_UpperShell_Orange": 0.0,
+    "05c_FrontClaw_Mirrored_Planted | 01_LowerBelly_Black": 0.0,
+    "04e_Femur_Mirrored_Planted | 02_UpperShell_Orange": 0.0,
+    "04e_Femur_Mirrored_Planted | 01_LowerBelly_Black": 0.0,
+    "05c_FrontClaw_Mirrored_Planted | HW_KneeServo_Mirrored_Stand_Proxy": 0.0,
+    "04e_Femur_Mirrored_Planted | HW_KneeServo_Mirrored_Stand_Proxy": 0.0,
+    "04e_Femur_Mirrored_Planted | HW_11_MG90S_Hip_FR_NegX": 0.0,
+    "05c_FrontClaw_Mirrored_Planted | 04e_Femur_Mirrored_Planted": 10.6162,
+    "05a_FrontClaw_Left_Planted_Orange | 02_UpperShell_Orange": 0.0,
+    "05a_FrontClaw_Left_Planted_Orange | 01_LowerBelly_Black": 0.0,
+    "04b_Femur_FrontLeft_Black | 02_UpperShell_Orange": 0.0,
+    "04b_Femur_FrontLeft_Black | 01_LowerBelly_Black": 0.0,
+    "05a_FrontClaw_Left_Planted_Orange | HW_KneeServo_05a_FrontClaw_Left_Planted_Orange": 0.0,
+    "04b_Femur_FrontLeft_Black | HW_KneeServo_05a_FrontClaw_Left_Planted_Orange": 0.0,
+    "04b_Femur_FrontLeft_Black | HW_11_MG90S_Hip_FL_PosX": 0.0,
+    "05a_FrontClaw_Left_Planted_Orange | 04b_Femur_FrontLeft_Black": 10.6162
+  },
+  "positive_X_front_hip_unshifted_world_bounds_mm": [
+    [
+      51.26499938964844,
+      63.535003662109375
+    ],
+    [
+      -35.54499816894531,
+      -3.155000686645508
+    ],
+    [
+      35.5,
+      67.25
+    ]
+  ],
+  "front_hip_horizontal_shift_search": [
+    {
+      "delta_xyz_mm": [
+        0,
+        0,
+        0
+      ],
+      "total_mm3": 23.2455,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 12.5979,
+        "01_LowerBelly_Black": 10.6476
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        -5,
+        0,
+        0
+      ],
+      "total_mm3": 993.4156,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 170.1217,
+        "01_LowerBelly_Black": 698.4111,
+        "03_Upper_Deck_Tray_Printable": 124.8828
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        0,
+        -5,
+        0
+      ],
+      "total_mm3": 311.7854,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 200.5412,
+        "01_LowerBelly_Black": 111.2442
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        -4,
+        0,
+        0
+      ],
+      "total_mm3": 794.2437,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 142.7578,
+        "01_LowerBelly_Black": 581.9772,
+        "03_Upper_Deck_Tray_Printable": 69.5087
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        0,
+        -4,
+        0
+      ],
+      "total_mm3": 183.1284,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 118.2946,
+        "01_LowerBelly_Black": 64.8338
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        -3,
+        0,
+        0
+      ],
+      "total_mm3": 609.5642,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 108.2978,
+        "01_LowerBelly_Black": 489.7001,
+        "03_Upper_Deck_Tray_Printable": 11.5663
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        0,
+        -3,
+        0
+      ],
+      "total_mm3": 96.3327,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 63.2631,
+        "01_LowerBelly_Black": 33.0696
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        -2,
+        0,
+        0
+      ],
+      "total_mm3": 526.1302,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 79.1543,
+        "01_LowerBelly_Black": 446.9759
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        0,
+        -2,
+        0
+      ],
+      "total_mm3": 56.87,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 34.7919,
+        "01_LowerBelly_Black": 22.0781
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        -1,
+        0,
+        0
+      ],
+      "total_mm3": 218.8721,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 46.3309,
+        "01_LowerBelly_Black": 172.5412
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        0,
+        -1,
+        0
+      ],
+      "total_mm3": 40.234,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 21.8943,
+        "01_LowerBelly_Black": 18.3397
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        1,
+        0,
+        0
+      ],
+      "total_mm3": 0.1128,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 0.1128
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        0,
+        1,
+        0
+      ],
+      "total_mm3": 6.1105,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 3.3232,
+        "01_LowerBelly_Black": 2.7873
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        2,
+        0,
+        0
+      ],
+      "total_mm3": 4.8462,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 4.8462
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        0,
+        2,
+        0
+      ],
+      "total_mm3": 0.0,
+      "non_zero_volume_mm3": {}
+    },
+    {
+      "delta_xyz_mm": [
+        3,
+        0,
+        0
+      ],
+      "total_mm3": 20.2776,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 19.7344,
+        "01_LowerBelly_Black": 0.5432
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        0,
+        3,
+        0
+      ],
+      "total_mm3": 0.0,
+      "non_zero_volume_mm3": {}
+    },
+    {
+      "delta_xyz_mm": [
+        4,
+        0,
+        0
+      ],
+      "total_mm3": 45.5815,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 43.9139,
+        "01_LowerBelly_Black": 1.6676
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        0,
+        4,
+        0
+      ],
+      "total_mm3": 0.0,
+      "non_zero_volume_mm3": {}
+    },
+    {
+      "delta_xyz_mm": [
+        5,
+        0,
+        0
+      ],
+      "total_mm3": 79.5018,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 76.9925,
+        "01_LowerBelly_Black": 2.5093
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        0,
+        5,
+        0
+      ],
+      "total_mm3": 0.0,
+      "non_zero_volume_mm3": {}
+    },
+    {
+      "delta_xyz_mm": [
+        -5,
+        -4,
+        0
+      ],
+      "total_mm3": 1266.7063,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 337.4435,
+        "01_LowerBelly_Black": 826.3551,
+        "03_Upper_Deck_Tray_Printable": 102.9077
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        -5,
+        -2,
+        0
+      ],
+      "total_mm3": 1205.1881,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 298.5809,
+        "01_LowerBelly_Black": 792.7119,
+        "03_Upper_Deck_Tray_Printable": 113.8953
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        -5,
+        2,
+        0
+      ],
+      "total_mm3": 787.4073,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 44.3823,
+        "01_LowerBelly_Black": 607.1546,
+        "03_Upper_Deck_Tray_Printable": 135.8704
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        -5,
+        4,
+        0
+      ],
+      "total_mm3": 716.2786,
+      "non_zero_volume_mm3": {
+        "01_LowerBelly_Black": 569.4207,
+        "03_Upper_Deck_Tray_Printable": 146.8579
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        -3,
+        -4,
+        0
+      ],
+      "total_mm3": 800.6882,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 219.8558,
+        "01_LowerBelly_Black": 571.2863,
+        "03_Upper_Deck_Tray_Printable": 9.5461
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        -3,
+        -2,
+        0
+      ],
+      "total_mm3": 738.1306,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 184.5221,
+        "01_LowerBelly_Black": 543.0523,
+        "03_Upper_Deck_Tray_Printable": 10.5562
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        -3,
+        2,
+        0
+      ],
+      "total_mm3": 479.786,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 31.3201,
+        "01_LowerBelly_Black": 435.8895,
+        "03_Upper_Deck_Tray_Printable": 12.5764
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        -3,
+        4,
+        0
+      ],
+      "total_mm3": 422.8734,
+      "non_zero_volume_mm3": {
+        "01_LowerBelly_Black": 409.2869,
+        "03_Upper_Deck_Tray_Printable": 13.5865
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        3,
+        -4,
+        0
+      ],
+      "total_mm3": 301.0291,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 219.9945,
+        "01_LowerBelly_Black": 81.0346
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        3,
+        -2,
+        0
+      ],
+      "total_mm3": 106.7567,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 94.4418,
+        "01_LowerBelly_Black": 12.3149
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        3,
+        2,
+        0
+      ],
+      "total_mm3": 0.0181,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 0.0181
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        3,
+        4,
+        0
+      ],
+      "total_mm3": 0.0,
+      "non_zero_volume_mm3": {}
+    },
+    {
+      "delta_xyz_mm": [
+        5,
+        -4,
+        0
+      ],
+      "total_mm3": 382.5835,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 294.5048,
+        "01_LowerBelly_Black": 88.0787
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        5,
+        -2,
+        0
+      ],
+      "total_mm3": 188.467,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 169.3683,
+        "01_LowerBelly_Black": 19.0987
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        5,
+        2,
+        0
+      ],
+      "total_mm3": 16.6699,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 16.6697,
+        "01_LowerBelly_Black": 0.0002
+      }
+    },
+    {
+      "delta_xyz_mm": [
+        5,
+        4,
+        0
+      ],
+      "total_mm3": 0.0192,
+      "non_zero_volume_mm3": {
+        "02_UpperShell_Orange": 0.0192
+      }
+    }
+  ]
+}

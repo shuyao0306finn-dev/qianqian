@@ -1,0 +1,32 @@
+{
+  "model_sha256": "f3a6281adf21b635553d02fe3a6f91140333fb6e850dc4ea2dbcd027a7a461de",
+  "scope": "Conservative datasheet maximum box, not exact manufacturer solid or functional retention pass",
+  "tests": [
+    {
+      "other": "C71_Fuse_RearKeeper",
+      "intersection_mm3": 0.0
+    },
+    {
+      "other": "01_LowerBelly_Black",
+      "intersection_mm3": 0.0
+    },
+    {
+      "other": "03_Upper_Deck_Tray_Printable",
+      "intersection_mm3": 0.0
+    },
+    {
+      "other": "E08_NKK_switch_body",
+      "intersection_mm3": 0.0
+    },
+    {
+      "other": "E16_DFR0753_motor",
+      "intersection_mm3": 0.0
+    },
+    {
+      "other": "E16_DFR0753_logic",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "old_front_lip_to_new_holder_side_y_gap_mm": 3.125,
+  "old_rear_lip_to_new_holder_side_y_gap_mm": 2.075000000000003
+}

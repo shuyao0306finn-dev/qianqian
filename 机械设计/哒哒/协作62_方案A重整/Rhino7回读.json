@@ -1,0 +1,19 @@
+{
+  "Rhino": "7.9.21222.15001",
+  "units": "Millimeters",
+  "objects": 409,
+  "layers_with_objects": {
+    "Default": 402,
+    "01 橙色上壳": 1,
+    "02 黑色底腹": 1,
+    "03 内框托盘与电池承托": 1,
+    "04 OLED 与双板": 1,
+    "05 已购供电件与喇叭": 1,
+    "06 四腿承力与参考关节": 1,
+    "07 前钳外甲与标准小腿": 1
+  },
+  "breps": 202,
+  "closed_breps": 202,
+  "invalid_breps": 0,
+  "size_bytes": 17824169
+}

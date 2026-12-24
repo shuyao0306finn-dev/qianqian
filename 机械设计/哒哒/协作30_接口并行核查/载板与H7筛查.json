@@ -1,0 +1,116 @@
+{
+  "scope": "Provisional connector reserve only. No actual installed plugs or screw carrier joints.",
+  "shift_S2_mm": [
+    -4,
+    3,
+    0
+  ],
+  "old_bounds_mm": [
+    [
+      17.8,
+      -31.2,
+      65.0
+    ],
+    [
+      52.2,
+      -4.8,
+      77.0
+    ]
+  ],
+  "new_bounds_mm": [
+    [
+      13.8,
+      -28.2,
+      65.0
+    ],
+    [
+      48.2,
+      -1.7999999999999998,
+      77.0
+    ]
+  ],
+  "opened_tray_valid": true,
+  "opened_tray_solid_count": 1,
+  "lower_reserve_Z_mm": [
+    56,
+    65
+  ],
+  "under_board_original_tray_mm3": 2611.84994,
+  "under_board_open_tray_mm3": 0.0,
+  "shifted_S2_fixed_part_overlap_mm3": {
+    "03_screen_shell": 0.0,
+    "04_service_lid": 0,
+    "11_S3_conservative": 0,
+    "13_speaker": 0,
+    "08_OLED17009_exact": 0
+  },
+  "H7_box_screening": [
+    {
+      "assumed_wire_half_width_Y_mm": 1.5,
+      "assumed_end_X_mm": 47,
+      "original_S2_overlap_mm3": 0,
+      "shifted_S2_overlap_mm3": 0,
+      "front_shell_overlap_mm3": 0.53062,
+      "original_tray_overlap_mm3": 0,
+      "opened_tray_overlap_mm3": 0
+    },
+    {
+      "assumed_wire_half_width_Y_mm": 3.0,
+      "assumed_end_X_mm": 47,
+      "original_S2_overlap_mm3": 12.635,
+      "shifted_S2_overlap_mm3": 0,
+      "front_shell_overlap_mm3": 4.4512,
+      "original_tray_overlap_mm3": 0,
+      "opened_tray_overlap_mm3": 0
+    },
+    {
+      "assumed_wire_half_width_Y_mm": 4.0,
+      "assumed_end_X_mm": 47,
+      "original_S2_overlap_mm3": 193.135,
+      "shifted_S2_overlap_mm3": 0,
+      "front_shell_overlap_mm3": 10.99969,
+      "original_tray_overlap_mm3": 16.21795,
+      "opened_tray_overlap_mm3": 16.21795
+    },
+    {
+      "assumed_wire_half_width_Y_mm": 4.0,
+      "assumed_end_X_mm": 53,
+      "original_S2_overlap_mm3": 245.993,
+      "shifted_S2_overlap_mm3": 0,
+      "front_shell_overlap_mm3": 25.28079,
+      "original_tray_overlap_mm3": 16.21795,
+      "opened_tray_overlap_mm3": 16.21795
+    }
+  ],
+  "under_board_fixed_part_overlap_mm3": {
+    "02_frame_ear_support_measured": 0,
+    "14_battery_UNSELECTED": 735.68,
+    "15_power_reg_service_52x32x18": 0,
+    "16_logic_reg_service_30x30x18": 0,
+    "03_screen_shell": 0.0
+  },
+  "alternative_lower_reserve": {
+    "Z_mm": [
+      58.5,
+      65
+    ],
+    "footprint_mm": [
+      [
+        13.8,
+        -28.2
+      ],
+      [
+        48.2,
+        -1.8
+      ]
+    ],
+    "overlaps_mm3": {
+      "02_frame_ear_support_measured": 0.0,
+      "14_battery_UNSELECTED": 0.0,
+      "15_power_reg_service_52x32x18": 0.0,
+      "16_logic_reg_service_30x30x18": 0.0,
+      "03_screen_shell": 0.0,
+      "open_tray_cutout_draft": 0.0
+    }
+  }
+}

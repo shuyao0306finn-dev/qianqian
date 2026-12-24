@@ -1,0 +1,430 @@
+{
+  "source_SHA256": "5df8921b2bfb91b54d6f182cf214d50d71badcc040e7ee3a1ed1d28ec560943d",
+  "cases": [
+    {
+      "leg": "FR",
+      "pose_hip_knee_deg": [
+        3,
+        -12
+      ],
+      "minimum_nominal_sampled_margin_mm": 3.3947138546296114,
+      "minimum_perturbed_sampled_margin_mm": 0.7930266457509635,
+      "samples": [
+        {
+          "fractions": 0.0,
+          "com_mm": [
+            -0.3205317319951583,
+            3.0257651042077494,
+            52.234604434998445
+          ],
+          "nominal_margin_mm": 3.416147406218867,
+          "margin_worst_of_20g_scenarios_mm": 0.8136557480498677
+        },
+        {
+          "fractions": 0.125,
+          "com_mm": [
+            -0.30330157254129186,
+            3.0288531270521135,
+            52.24078772305744
+          ],
+          "nominal_margin_mm": 3.412383924690111,
+          "margin_worst_of_20g_scenarios_mm": 0.8100335184285404
+        },
+        {
+          "fractions": 0.25,
+          "com_mm": [
+            -0.28615517054839734,
+            3.0322265619199302,
+            52.247287363360684
+          ],
+          "nominal_margin_mm": 3.40891613945996,
+          "margin_worst_of_20g_scenarios_mm": 0.806695886960168
+        },
+        {
+          "fractions": 0.375,
+          "com_mm": [
+            -0.2691022054149699,
+            3.035889356588561,
+            52.254098901379386
+          ],
+          "nominal_margin_mm": 3.4057514118250114,
+          "margin_worst_of_20g_scenarios_mm": 0.8036499386553487
+        },
+        {
+          "fractions": 0.5,
+          "com_mm": [
+            -0.2521523940744541,
+            3.039845179183799,
+            52.26121766882563
+          ],
+          "nominal_margin_mm": 3.40289685927021,
+          "margin_worst_of_20g_scenarios_mm": 0.800902523863842
+        },
+        {
+          "fractions": 0.625,
+          "com_mm": [
+            -0.23531548128729468,
+            3.044097415082132,
+            52.2686387868518
+          ],
+          "nominal_margin_mm": 3.400359348881491,
+          "margin_worst_of_20g_scenarios_mm": 0.7984602519344604
+        },
+        {
+          "fractions": 0.75,
+          "com_mm": [
+            -0.21860122987451985,
+            3.048649164120742,
+            52.27635716939429
+          ],
+          "nominal_margin_mm": 3.3981454910201614,
+          "margin_worst_of_20g_scenarios_mm": 0.7963294851268135
+        },
+        {
+          "fractions": 0.875,
+          "com_mm": [
+            -0.20201941090316838,
+            3.053503238117724,
+            52.284367526659246
+          ],
+          "nominal_margin_mm": 3.396261633265232,
+          "margin_worst_of_20g_scenarios_mm": 0.7945163327810033
+        },
+        {
+          "fractions": 1.0,
+          "com_mm": [
+            -0.1855797938339288,
+            3.058662158704714,
+            52.29266436874793
+          ],
+          "nominal_margin_mm": 3.3947138546296114,
+          "margin_worst_of_20g_scenarios_mm": 0.7930266457509635
+        }
+      ]
+    },
+    {
+      "leg": "FL",
+      "pose_hip_knee_deg": [
+        -3,
+        -12
+      ],
+      "minimum_nominal_sampled_margin_mm": 3.069125535385856,
+      "minimum_perturbed_sampled_margin_mm": 0.4780021352096901,
+      "samples": [
+        {
+          "fractions": 0.0,
+          "com_mm": [
+            -0.3205317319951583,
+            3.0257651042077494,
+            52.234604434998445
+          ],
+          "nominal_margin_mm": 3.0908550141591764,
+          "margin_worst_of_20g_scenarios_mm": 0.4989160578813685
+        },
+        {
+          "fractions": 0.125,
+          "com_mm": [
+            -0.337800101770001,
+            3.028815091967825,
+            52.24078772305761
+          ],
+          "nominal_margin_mm": 3.0870540061509373,
+          "margin_worst_of_20g_scenarios_mm": 0.4952577102335446
+        },
+        {
+          "fractions": 0.25,
+          "com_mm": [
+            -0.3549849622027365,
+            3.0321507426501877,
+            52.24728736336104
+          ],
+          "nominal_margin_mm": 3.083548854108409,
+          "margin_worst_of_20g_scenarios_mm": 0.4918841144131182
+        },
+        {
+          "fractions": 0.375,
+          "com_mm": [
+            -0.3720766322474372,
+            3.0357760056507472,
+            52.25409890137993
+          ],
+          "nominal_margin_mm": 3.0803469161352557,
+          "margin_worst_of_20g_scenarios_mm": 0.4888023523576027
+        },
+        {
+          "fractions": 0.5,
+          "com_mm": [
+            -0.38906539331266854,
+            3.039694550703028,
+            52.261217668826376
+          ],
+          "nominal_margin_mm": 3.0774553064158967,
+          "margin_worst_of_20g_scenarios_mm": 0.4860192712400845
+        },
+        {
+          "fractions": 0.625,
+          "com_mm": [
+            -0.4059414989695102,
+            3.043909764780365,
+            52.268638786852755
+          ],
+          "nominal_margin_mm": 3.07488088863357,
+          "margin_worst_of_20g_scenarios_mm": 0.483541477134392
+        },
+        {
+          "fractions": 0.75,
+          "com_mm": [
+            -0.42269518471804063,
+            3.0484247493058314,
+            52.27635716939547
+          ],
+          "nominal_margin_mm": 3.0726302696503427,
+          "margin_worst_of_20g_scenarios_mm": 0.4813753289322463
+        },
+        {
+          "fractions": 0.875,
+          "com_mm": [
+            -0.43931667780198436,
+            3.0532423176723915,
+            52.28436752666067
+          ],
+          "nominal_margin_mm": 3.0707097934551495,
+          "margin_worst_of_20g_scenarios_mm": 0.47952693251840806
+        },
+        {
+          "fractions": 1.0,
+          "com_mm": [
+            -0.45579620706114754,
+            3.0583649930754615,
+            52.29266436874959
+          ],
+          "nominal_margin_mm": 3.069125535385856,
+          "margin_worst_of_20g_scenarios_mm": 0.4780021352096901
+        }
+      ]
+    },
+    {
+      "leg": "FR",
+      "pose_hip_knee_deg": [
+        5,
+        -25
+      ],
+      "minimum_nominal_sampled_margin_mm": 3.3657152290803274,
+      "minimum_perturbed_sampled_margin_mm": 0.7651164036945769,
+      "samples": [
+        {
+          "fractions": 0.0,
+          "com_mm": [
+            -0.3205317319951583,
+            3.0257651042077494,
+            52.234604434998445
+          ],
+          "nominal_margin_mm": 3.416147406218867,
+          "margin_worst_of_20g_scenarios_mm": 0.8136557480498677
+        },
+        {
+          "fractions": 0.08333333333333333,
+          "com_mm": [
+            -0.2990095628801402,
+            3.0268656461489916,
+            52.24327800999689
+          ],
+          "nominal_margin_mm": 3.408900990454824,
+          "margin_worst_of_20g_scenarios_mm": 0.8066813065311813
+        },
+        {
+          "fractions": 0.16666666666666666,
+          "com_mm": [
+            -0.27764442307020754,
+            3.0284377264578755,
+            52.25255850789399
+          ],
+          "nominal_margin_mm": 3.402150264352804,
+          "margin_worst_of_20g_scenarios_mm": 0.8001839503291287
+        },
+        {
+          "fractions": 0.25,
+          "com_mm": [
+            -0.2564594545779647,
+            3.0304925018465303,
+            52.26243366007051
+          ],
+          "nominal_margin_mm": 3.3959144141821582,
+          "margin_worst_of_20g_scenarios_mm": 0.7941821456093096
+        },
+        {
+          "fractions": 0.3333333333333333,
+          "com_mm": [
+            -0.23547784045931291,
+            3.0330402584793767,
+            52.272890411787046
+          ],
+          "nominal_margin_mm": 3.3902118381319433,
+          "margin_worst_of_20g_scenarios_mm": 0.788693600035461
+        },
+        {
+          "fractions": 0.4166666666666667,
+          "com_mm": [
+            -0.2147227631973554,
+            3.0360903977949643,
+            52.28391493944205
+          ],
+          "nominal_margin_mm": 3.3850601172423573,
+          "margin_worst_of_20g_scenarios_mm": 0.7837352347918731
+        },
+        {
+          "fractions": 0.5,
+          "com_mm": [
+            -0.1942173628873126,
+            3.0396514240532446,
+            52.295492668846364
+          ],
+          "nominal_margin_mm": 3.380475987852889,
+          "margin_worst_of_20g_scenarios_mm": 0.7793231580656726
+        },
+        {
+          "fractions": 0.5833333333333334,
+          "com_mm": [
+            -0.17398469530072497,
+            3.043730933626461,
+            52.30760829448999
+          ],
+          "nominal_margin_mm": 3.3764753156142397,
+          "margin_worst_of_20g_scenarios_mm": 0.775472640034072
+        },
+        {
+          "fractions": 0.6666666666666666,
+          "com_mm": [
+            -0.154047689907585,
+            3.048335606048465,
+            52.32024579977563
+          ],
+          "nominal_margin_mm": 3.373073071107661,
+          "margin_worst_of_20g_scenarios_mm": 0.772198089398832
+        },
+        {
+          "fractions": 0.75,
+          "com_mm": [
+            -0.1344291079353164,
+            3.0534711968339048,
+            52.33338847819227
+          ],
+          "nominal_margin_mm": 3.3702833071128246,
+          "margin_worst_of_20g_scenarios_mm": 0.7695130315072547
+        },
+        {
+          "fractions": 0.8333333333333334,
+          "com_mm": [
+            -0.11515150054359821,
+            3.0591425320753376,
+            52.34701895540089
+          ],
+          "nominal_margin_mm": 3.368119137561704,
+          "margin_worst_of_20g_scenarios_mm": 0.7674300880960155
+        },
+        {
+          "fractions": 0.9166666666666666,
+          "com_mm": [
+            -0.09623716719398273,
+            3.0653535048229004,
+            52.36111921220289
+          ],
+          "nominal_margin_mm": 3.366592718213273,
+          "margin_worst_of_20g_scenarios_mm": 0.7659609586911851
+        },
+        {
+          "fractions": 1.0,
+          "com_mm": [
+            -0.07770811429303506,
+            3.0721070732477833,
+            52.37567060836114
+          ],
+          "nominal_margin_mm": 3.3657152290803274,
+          "margin_worst_of_20g_scenarios_mm": 0.7651164036945769
+        }
+      ]
+    },
+    {
+      "leg": "FR",
+      "pose_hip_knee_deg": [
+        -2,
+        6
+      ],
+      "minimum_nominal_sampled_margin_mm": 3.416147406218867,
+      "minimum_perturbed_sampled_margin_mm": 0.8136557480498677,
+      "samples": [
+        {
+          "fractions": 0.0,
+          "com_mm": [
+            -0.3205317319951583,
+            3.0257651042077494,
+            52.234604434998445
+          ],
+          "nominal_margin_mm": 3.416147406218867,
+          "margin_worst_of_20g_scenarios_mm": 0.8136557480498677
+        },
+        {
+          "fractions": 0.16666666666666666,
+          "com_mm": [
+            -0.33397809787687394,
+            3.0213019232915626,
+            52.23066009591653
+          ],
+          "nominal_margin_mm": 3.4171884641520314,
+          "margin_worst_of_20g_scenarios_mm": 0.8146577327425485
+        },
+        {
+          "fractions": 0.3333333333333333,
+          "com_mm": [
+            -0.3474634141800383,
+            3.0169988236955136,
+            52.226859447266904
+          ],
+          "nominal_margin_mm": 3.4183922898528154,
+          "margin_worst_of_20g_scenarios_mm": 0.8158163761632736
+        },
+        {
+          "fractions": 0.5,
+          "com_mm": [
+            -0.36098424170815835,
+            3.012854567445416,
+            52.22320364676397
+          ],
+          "nominal_margin_mm": 3.4197564198640613,
+          "margin_worst_of_20g_scenarios_mm": 0.8171293073139523
+        },
+        {
+          "fractions": 0.6666666666666666,
+          "com_mm": [
+            -0.37453716293208994,
+            3.008867845743131,
+            52.21969380799998
+          ],
+          "nominal_margin_mm": 3.4212783336503083,
+          "margin_worst_of_20g_scenarios_mm": 0.8185941002604542
+        },
+        {
+          "fractions": 0.8333333333333334,
+          "com_mm": [
+            -0.3881187836647953,
+            3.005037279678392,
+            52.216331000105825
+          ],
+          "nominal_margin_mm": 3.422955454897973,
+          "margin_worst_of_20g_scenarios_mm": 0.8202082753840606
+        },
+        {
+          "fractions": 1.0,
+          "com_mm": [
+            -0.4017257347207279,
+            3.001361420978607,
+            52.21311624742536
+          ],
+          "nominal_margin_mm": 3.424785152844807,
+          "margin_worst_of_20g_scenarios_mm": 0.8219693006609065
+        }
+      ]
+    }
+  ],
+  "scope": "Sampled quasi-static sensitivity with nominal hard-floor pad centres. No proof of actual CG, friction, stability, or actuator sufficiency."
+}

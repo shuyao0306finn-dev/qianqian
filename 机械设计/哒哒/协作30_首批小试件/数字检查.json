@@ -1,0 +1,247 @@
+{
+  "units": "mm",
+  "stl_has_no_units_field": true,
+  "records": [
+    {
+      "id": "O1_OLED_M2支座",
+      "removed_repeated_vertex_facets": 1,
+      "source_step": "V3_屏窗装配复核\\M2盲孔支座_局部试件STEP.step",
+      "source_step_sha256": "2e4036dc7335cbb1edb772e4ff1fb3ee6952b250bfec9fc87036e04c1e69bc50",
+      "source_stl_sha256": null,
+      "step_sha256": "91726920de96d25ab3c09938d8f63b91b93bb5977d8f705b668cb15d9466b86e",
+      "stl_sha256": "54e06201164005df9bfe14deec68797e4debc9bbead6f3afa0efe5d565256cd1",
+      "step_valid": true,
+      "step_solids": 1,
+      "step_bounds_mm": [
+        [
+          -8.000000100000038,
+          -7.0000001,
+          -9.999999715521086e-08
+        ],
+        [
+          8.0000001,
+          7.000000100000182,
+          11.0000001
+        ]
+      ],
+      "step_volume_mm3": 548.2285316832149,
+      "mesh": {
+        "triangles": 6584,
+        "degenerate_facets": 0,
+        "edge_incidence_not_two": 0,
+        "inconsistent_edge_winding": 0,
+        "connected_components": 1,
+        "signed_volume_mm3": 548.6550214645374,
+        "volume_difference_pct": 0.07779416003998793,
+        "bounds_mm": [
+          [
+            -8.0,
+            -7.0,
+            0.0
+          ],
+          [
+            8.0,
+            7.0,
+            11.0
+          ]
+        ],
+        "bounds_max_difference_mm": 1.0000018235700736e-07,
+        "bed_contact_mesh_area_mm2": 126.51889313928149
+      },
+      "assembly_clip_symmetric_difference_mm3": 4.321450433053542e-07,
+      "mount_cylinders_diameter_to_Z_mm": {
+        "4.9": [
+          2.0999999999999996,
+          5.0
+        ],
+        "1.6": [
+          1.8,
+          5.0
+        ]
+      },
+      "seat_and_bottom_planes": [
+        {
+          "Z_mm": 5.0,
+          "area_mm2": 16.846790604875267
+        },
+        {
+          "Z_mm": 1.8,
+          "area_mm2": 2.0106192982974678
+        }
+      ],
+      "orientation": "Exterior face downward. PCB seat upward. Hole is blind, opens +Z.",
+      "thread_not_modeled": true
+    },
+    {
+      "id": "G02_MG90S_每侧0.2mm",
+      "removed_repeated_vertex_facets": 0,
+      "source_step": "M03_宽体重建\\局部试件_需打印方复核\\主体通槽_每侧间隙_0.2mm.step",
+      "source_step_sha256": "d3dd82a8371c3c62b4ecf783f9ce24349d9074cefa179de8750a28a2bcdb10c5",
+      "source_stl_sha256": "e50ea29d076243cc39636de77b7cfdf1d9436afae6c9d27db0f6b2076b20246d",
+      "step_sha256": "d3dd82a8371c3c62b4ecf783f9ce24349d9074cefa179de8750a28a2bcdb10c5",
+      "stl_sha256": "e50ea29d076243cc39636de77b7cfdf1d9436afae6c9d27db0f6b2076b20246d",
+      "step_valid": true,
+      "step_solids": 1,
+      "step_bounds_mm": [
+        [
+          -10.0,
+          -19.0,
+          0.0
+        ],
+        [
+          10.0,
+          19.0,
+          4.0
+        ]
+      ],
+      "step_volume_mm3": 1868.2783999999997,
+      "mesh": {
+        "triangles": 32,
+        "degenerate_facets": 0,
+        "edge_incidence_not_two": 0,
+        "inconsistent_edge_winding": 0,
+        "connected_components": 1,
+        "signed_volume_mm3": 1868.278350411987,
+        "volume_difference_pct": 2.654208957490126e-06,
+        "bounds_mm": [
+          [
+            -10.0,
+            -19.0,
+            0.0
+          ],
+          [
+            10.0,
+            19.0,
+            4.0
+          ]
+        ],
+        "bounds_max_difference_mm": 0.0,
+        "bed_contact_mesh_area_mm2": 467.06958760299676
+      },
+      "nominal_photo_body_mm": [
+        12.27,
+        22.72
+      ],
+      "gap_each_side_mm": 0.2,
+      "slot_cad_readback_mm": [
+        12.670000000000002,
+        23.12
+      ],
+      "orientation": "Flat Z=0 on bed. Opening passes along Z."
+    },
+    {
+      "id": "G03_MG90S_每侧0.3mm",
+      "removed_repeated_vertex_facets": 0,
+      "source_step": "M03_宽体重建\\局部试件_需打印方复核\\主体通槽_每侧间隙_0.3mm.step",
+      "source_step_sha256": "7f12d3de565a7597fff59a64300606c5ff33f66c5b1bf6fbe355c6209e0488b8",
+      "source_stl_sha256": "3b37aa03cf35331126c41996a8359ea12ef9050ff99c39192eb390ce21a7705a",
+      "step_sha256": "7f12d3de565a7597fff59a64300606c5ff33f66c5b1bf6fbe355c6209e0488b8",
+      "stl_sha256": "3b37aa03cf35331126c41996a8359ea12ef9050ff99c39192eb390ce21a7705a",
+      "step_valid": true,
+      "step_solids": 1,
+      "step_bounds_mm": [
+        [
+          -10.0,
+          -19.0,
+          0.0
+        ],
+        [
+          10.0,
+          19.0,
+          4.0
+        ]
+      ],
+      "step_volume_mm3": 1839.4864,
+      "mesh": {
+        "triangles": 32,
+        "degenerate_facets": 0,
+        "edge_incidence_not_two": 0,
+        "inconsistent_edge_winding": 0,
+        "connected_components": 1,
+        "signed_volume_mm3": 1839.486426385498,
+        "volume_difference_pct": 1.434394834552864e-06,
+        "bounds_mm": [
+          [
+            -10.0,
+            -19.0,
+            0.0
+          ],
+          [
+            10.0,
+            19.0,
+            4.0
+          ]
+        ],
+        "bounds_max_difference_mm": 0.0,
+        "bed_contact_mesh_area_mm2": 459.8716065963745
+      },
+      "nominal_photo_body_mm": [
+        12.27,
+        22.72
+      ],
+      "gap_each_side_mm": 0.3,
+      "slot_cad_readback_mm": [
+        12.870000000000001,
+        23.32
+      ],
+      "orientation": "Flat Z=0 on bed. Opening passes along Z."
+    },
+    {
+      "id": "G04_MG90S_每侧0.4mm",
+      "removed_repeated_vertex_facets": 0,
+      "source_step": "M03_宽体重建\\局部试件_需打印方复核\\主体通槽_每侧间隙_0.4mm.step",
+      "source_step_sha256": "8ea8c8056f28ae0e6bd68b323f0ec47e82aeeebab3bc2d1461a019b250641833",
+      "source_stl_sha256": "680c157c19cf7a8d0ee289b97c0c9190dcd8c80e8ff293989480d42b7c69f9cd",
+      "step_sha256": "8ea8c8056f28ae0e6bd68b323f0ec47e82aeeebab3bc2d1461a019b250641833",
+      "stl_sha256": "680c157c19cf7a8d0ee289b97c0c9190dcd8c80e8ff293989480d42b7c69f9cd",
+      "step_valid": true,
+      "step_solids": 1,
+      "step_bounds_mm": [
+        [
+          -10.0,
+          -19.0,
+          0.0
+        ],
+        [
+          10.0,
+          19.0,
+          4.0
+        ]
+      ],
+      "step_volume_mm3": 1810.3744000000002,
+      "mesh": {
+        "triangles": 32,
+        "degenerate_facets": 0,
+        "edge_incidence_not_two": 0,
+        "inconsistent_edge_winding": 0,
+        "connected_components": 1,
+        "signed_volume_mm3": 1810.3744047790533,
+        "volume_difference_pct": 2.6398148043610326e-07,
+        "bounds_mm": [
+          [
+            -10.0,
+            -19.0,
+            0.0
+          ],
+          [
+            10.0,
+            19.0,
+            4.0
+          ]
+        ],
+        "bounds_max_difference_mm": 0.0,
+        "bed_contact_mesh_area_mm2": 452.5936011947633
+      },
+      "nominal_photo_body_mm": [
+        12.27,
+        22.72
+      ],
+      "gap_each_side_mm": 0.4,
+      "slot_cad_readback_mm": [
+        13.07,
+        23.52
+      ],
+      "orientation": "Flat Z=0 on bed. Opening passes along Z."
+    }
+  ]
+}

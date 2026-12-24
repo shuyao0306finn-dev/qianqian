@@ -1,0 +1,365 @@
+{
+  "model_sha256": "bf01b37211cfb5360b1534359bb1e49ef89f3399b9da478b79fadaa7575f62a8",
+  "scope": "Rigid free-space candidate planning for seven source-backed OD2.9 branches, 0.75mm guide clearance and2mm grid. Actual pins unregistered. No wire-wire, bend/motion or terminal closure acceptance. Convex body hull is guide volume only; any subsequent rounded tube must be rechecked against actual closed CAD. Search failure is not proof of body too small.",
+  "routes": [
+    {
+      "points": [
+        [
+          -8.0,
+          30.0,
+          58.0
+        ],
+        [
+          -10.0,
+          34.0,
+          60.0
+        ],
+        [
+          -10.0,
+          32.0,
+          66.0
+        ],
+        [
+          -14.0,
+          24.0,
+          66.0
+        ],
+        [
+          -18.0,
+          6.0,
+          66.0
+        ],
+        [
+          -34.0,
+          -10.0,
+          66.0
+        ]
+      ],
+      "regional_start_offset_mm": 4.0623269193899185,
+      "regional_end_offset_mm": 1.0,
+      "visited": 1223,
+      "length_before_bend_mm": 61.23431262845757,
+      "id": "P02",
+      "requested_regional_start": [
+        -5,
+        29,
+        60.55
+      ],
+      "requested_regional_end": [
+        -34,
+        -9,
+        66
+      ]
+    },
+    {
+      "points": [
+        [
+          -34.0,
+          -10.0,
+          66.0
+        ],
+        [
+          -34.0,
+          20.0,
+          68.0
+        ],
+        [
+          -34.0,
+          30.0,
+          68.0
+        ],
+        [
+          -34.0,
+          40.0,
+          56.0
+        ],
+        [
+          -34.0,
+          40.0,
+          50.0
+        ],
+        [
+          -36.0,
+          24.0,
+          44.0
+        ]
+      ],
+      "regional_start_offset_mm": 1.0,
+      "regional_end_offset_mm": 0.0,
+      "visited": 6550,
+      "length_before_bend_mm": 78.89174264264437,
+      "id": "P03",
+      "requested_regional_start": [
+        -34,
+        -9,
+        66
+      ],
+      "requested_regional_end": [
+        -36,
+        24,
+        44
+      ]
+    },
+    {
+      "points": [
+        [
+          -34.0,
+          -10.0,
+          66.0
+        ],
+        [
+          14.0,
+          8.0,
+          66.0
+        ],
+        [
+          14.0,
+          12.0,
+          66.0
+        ],
+        [
+          34.0,
+          22.0,
+          66.0
+        ],
+        [
+          34.0,
+          32.0,
+          66.0
+        ],
+        [
+          34.0,
+          40.0,
+          56.0
+        ],
+        [
+          36.0,
+          40.0,
+          50.0
+        ],
+        [
+          36.0,
+          24.0,
+          44.0
+        ]
+      ],
+      "regional_start_offset_mm": 1.0,
+      "regional_end_offset_mm": 0.0,
+      "visited": 23603,
+      "length_before_bend_mm": 123.8435135327406,
+      "id": "P04",
+      "requested_regional_start": [
+        -34,
+        -9,
+        66
+      ],
+      "requested_regional_end": [
+        36,
+        24,
+        44
+      ]
+    },
+    {
+      "points": [
+        [
+          -40.0,
+          -10.0,
+          66.0
+        ],
+        [
+          -40.0,
+          32.0,
+          60.0
+        ],
+        [
+          -38.0,
+          40.0,
+          58.0
+        ],
+        [
+          -38.0,
+          40.0,
+          50.0
+        ],
+        [
+          -40.0,
+          30.0,
+          44.0
+        ]
+      ],
+      "regional_start_offset_mm": 1.0,
+      "regional_end_offset_mm": 1.4142135623730951,
+      "visited": 4112,
+      "length_before_bend_mm": 70.74384781163066,
+      "id": "G01",
+      "requested_regional_start": [
+        -40,
+        -9,
+        66
+      ],
+      "requested_regional_end": [
+        -39,
+        30,
+        45
+      ]
+    },
+    {
+      "points": [
+        [
+          -40.0,
+          -10.0,
+          66.0
+        ],
+        [
+          14.0,
+          8.0,
+          66.0
+        ],
+        [
+          14.0,
+          12.0,
+          66.0
+        ],
+        [
+          34.0,
+          22.0,
+          66.0
+        ],
+        [
+          34.0,
+          32.0,
+          66.0
+        ],
+        [
+          34.0,
+          40.0,
+          56.0
+        ],
+        [
+          36.0,
+          40.0,
+          50.0
+        ],
+        [
+          38.0,
+          30.0,
+          44.0
+        ]
+      ],
+      "regional_start_offset_mm": 1.0,
+      "regional_end_offset_mm": 1.4142135623730951,
+      "visited": 22089,
+      "length_before_bend_mm": 124.24464101943042,
+      "id": "G02",
+      "requested_regional_start": [
+        -40,
+        -9,
+        66
+      ],
+      "requested_regional_end": [
+        39,
+        30,
+        45
+      ]
+    },
+    {
+      "points": [
+        [
+          -34.0,
+          32.0,
+          44.0
+        ],
+        [
+          -34.0,
+          40.0,
+          52.0
+        ],
+        [
+          -34.0,
+          40.0,
+          58.0
+        ],
+        [
+          -40.0,
+          26.0,
+          60.0
+        ],
+        [
+          -44.0,
+          -18.0,
+          70.0
+        ],
+        [
+          -44.0,
+          -18.0,
+          72.0
+        ]
+      ],
+      "regional_start_offset_mm": 1.4142135623730951,
+      "regional_end_offset_mm": 0.0,
+      "visited": 2584,
+      "length_before_bend_mm": 79.97500660634648,
+      "id": "M01",
+      "requested_regional_start": [
+        -33,
+        32,
+        45
+      ],
+      "requested_regional_end": [
+        -44,
+        -18,
+        72
+      ]
+    },
+    {
+      "points": [
+        [
+          -40.0,
+          32.0,
+          44.0
+        ],
+        [
+          -38.0,
+          40.0,
+          52.0
+        ],
+        [
+          -38.0,
+          40.0,
+          58.0
+        ],
+        [
+          -40.0,
+          24.0,
+          60.0
+        ],
+        [
+          -44.0,
+          -14.0,
+          70.0
+        ],
+        [
+          -48.0,
+          -18.0,
+          76.0
+        ]
+      ],
+      "regional_start_offset_mm": 1.4142135623730951,
+      "regional_end_offset_mm": 0.0,
+      "visited": 3143,
+      "length_before_bend_mm": 81.48024866984629,
+      "id": "M02",
+      "requested_regional_start": [
+        -39,
+        32,
+        45
+      ],
+      "requested_regional_end": [
+        -48,
+        -18,
+        76
+      ]
+    }
+  ],
+  "occupancy_queries": 76797
+}

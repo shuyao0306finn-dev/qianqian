@@ -1,0 +1,167 @@
+{
+  "FL_femur_load_beam": {
+    "triangles": 856,
+    "byte_length": 42884,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 4710.9581310818685,
+    "binary_roundtrip_sha256": "f966cebc8456cbaa394f5f5571d7b4317983846dcaf740eecb305ec754144df8",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  },
+  "FL_shin_load_beam": {
+    "triangles": 944,
+    "byte_length": 47284,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 7109.752609963087,
+    "binary_roundtrip_sha256": "e888d75d41d62d882a9b4ee34f453344bcab16635ac314f1a890f8e083bb70f4",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  },
+  "FR_femur_load_beam": {
+    "triangles": 624,
+    "byte_length": 31284,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 4488.939428247447,
+    "binary_roundtrip_sha256": "84955802a6ad9febf1078bf316425ee5ab664b2f9b424fbcf0bd1f7130953ef5",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  },
+  "FR_shin_load_beam": {
+    "triangles": 944,
+    "byte_length": 47284,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 7109.752708730589,
+    "binary_roundtrip_sha256": "7b7942ff79348f660b3af5c317bcdffed54e438ca7bd2997aa4ebe5fb3910d88",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  },
+  "RR_femur_load_beam": {
+    "triangles": 856,
+    "byte_length": 42884,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 4710.958920471839,
+    "binary_roundtrip_sha256": "a81695ab48f437ee003c49f6f03287b8242a971d01efc4cb6d9461c81fdbcf4b",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  },
+  "RR_shin_load_beam": {
+    "triangles": 944,
+    "byte_length": 47284,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 7109.752675441692,
+    "binary_roundtrip_sha256": "54c69ae8b6b79f79796c08c3007b3b1833ec8d1ca87b9c17679dc49b253c0d61",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  },
+  "RL_femur_load_beam": {
+    "triangles": 624,
+    "byte_length": 31284,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 4488.938910939129,
+    "binary_roundtrip_sha256": "1ec30bd024e55ccf144adfa9ad028d687fe75b2dff3743861f5d78533730e2b5",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  },
+  "RL_shin_load_beam": {
+    "triangles": 944,
+    "byte_length": 47284,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 7109.752575461085,
+    "binary_roundtrip_sha256": "3053ac48530bd28dd3121f82c5b3c209aca7b7c4f44afe4945cf0ef349a77f5a",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  },
+  "Face_74p8_black_translucent_1mm": {
+    "triangles": 204,
+    "byte_length": 10284,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 1631.72184530256,
+    "binary_roundtrip_sha256": "ca88a3f277723ac70cb8b14757faeb6291637e20d72004fa58f16c664e67d067",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  },
+  "FR_v53_cladding": {
+    "triangles": 165960,
+    "byte_length": 8298084,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 3832.6505404828977,
+    "binary_roundtrip_sha256": "91eb4e90e64f5453270b032add94c0c32eaf9b2763c57a8ee98e27d3e7d8bc9d",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  },
+  "FL_v53_cladding": {
+    "triangles": 165960,
+    "byte_length": 8298084,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 3832.602190140208,
+    "binary_roundtrip_sha256": "dd6db117bcac8072c1fd3b7ed29aa691d25a911252289a0176c18af111dd730d",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  },
+  "RR_v53_cladding": {
+    "triangles": 44064,
+    "byte_length": 2203284,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 3682.191977995869,
+    "binary_roundtrip_sha256": "0a0dcfcfd55ad27568b23786dc0eaf05d04a386ff7b749e826a2503a66187e2a",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  },
+  "RL_v53_cladding": {
+    "triangles": 44064,
+    "byte_length": 2203284,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 3682.284248079413,
+    "binary_roundtrip_sha256": "8955a21245142524d47c1fa408e0295a9615560679b779e1539752f9fa1b2acc",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  },
+  "upper": {
+    "triangles": 8376,
+    "byte_length": 418884,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 44290.66915364347,
+    "binary_roundtrip_sha256": "a24225e02250ba0badc3f4afedf2a795af66b5834008ec7817785b651faf4362",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  },
+  "belly": {
+    "triangles": 7050,
+    "byte_length": 352584,
+    "degenerate_facets": 0,
+    "boundary_edges": 0,
+    "multi_face_edges": 0,
+    "inconsistent_edge_orientation": 0,
+    "signed_mm3": 41020.91092791837,
+    "binary_roundtrip_sha256": "cdd4c72a9ee2f03ae85672c6f308b3a068f677eaa8f839347e2248f1f85e8227",
+    "method": "Blender 4.2 STL exporter; temporary files only, independent binary read"
+  }
+}

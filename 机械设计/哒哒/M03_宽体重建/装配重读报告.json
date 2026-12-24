@@ -1,0 +1,18 @@
+{
+  "part_count": 30,
+  "invalid_parts": 0,
+  "part_solids_sum": 239,
+  "assembly_valid": true,
+  "assembly_solids": 239,
+  "assembly_bounds_mm": [
+    -97.27233272217042,
+    -67.84070523361,
+    4.953651500004353e-12,
+    97.27233272216942,
+    66.90279554786,
+    91.987851034674
+  ],
+  "model_reference_height_difference_mm": 1.0000006511745596e-07,
+  "pair_hits": 0,
+  "units": "mm STEP exporter default; STL import must select mm"
+}

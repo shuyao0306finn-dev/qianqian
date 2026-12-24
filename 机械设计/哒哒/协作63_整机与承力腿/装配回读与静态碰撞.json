@@ -1,0 +1,47 @@
+{
+  "maximum_standing_Z_mm": 91.40000010000037,
+  "shell_contacts_mm3": [
+    [
+      "B01_upper_orange",
+      "B08_OLED_M2x4_pair",
+      5.2025
+    ]
+  ],
+  "body_internal_contacts_mm3": [
+    [
+      "E10_fuse_holder",
+      "E11_MINI297_fuse_in_holder",
+      402.21
+    ],
+    [
+      "E08_NKK_switch_body",
+      "E09_NKK_terminal_sleeves",
+      43.008
+    ]
+  ],
+  "battery_path_contacts_mm3": {
+    "B02_belly_black": 0.0,
+    "B03_internal_frame": 0.0,
+    "B04_removable_tray": 0.0,
+    "E10_fuse_holder": 0.0
+  },
+  "selected_for_CAD": "compact",
+  "files": {
+    "方案A全零件_审核装配.step": {
+      "components": 135,
+      "sha256": "1467c140da6035195d89a729fcf328307903b0e32d57ecc931d16272cdb4b82c"
+    },
+    "内部布局与维修区.step": {
+      "components": 69,
+      "sha256": "b6ba5e089e418c977ca378014700d3816860a91373a0edc72091a248172d9eb6"
+    },
+    "前钳承力全腿.step": {
+      "components": 21,
+      "sha256": "a51b88c8a9636058346f79c78363769d51c9c9199baaaa3fe628ad616e3ac252"
+    },
+    "后足承力全腿.step": {
+      "components": 21,
+      "sha256": "e0da804c07d4fa15913c13d8b8343feb00d9ae42b346386d6ede931c9523267c"
+    }
+  }
+}

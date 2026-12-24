@@ -1,0 +1,409 @@
+{
+  "units": "mm",
+  "screen_fixture_mount_axes_XZ_mm": [
+    [
+      -29.02242,
+      49.64827
+    ],
+    [
+      28.97762,
+      49.64827
+    ]
+  ],
+  "PCB_hole_diameter_mm": [
+    2.99999908,
+    2.99999908
+  ],
+  "scope": "Local coupon geometry and dry unpowered fit. Actual jumpers, optical registration, tapped strength, and tool access are physical checks.",
+  "sources": {
+    "候选P2_屏窗双支座局部_待审核.step": "9367bbd36c32c144257440f2396dd8afd7f2be6b78ae38be949c6c8f09ac50ae",
+    "候选P3_H7侧壁局部_待审核.step": "d13cb6fa495df5dcc9a8f2b4200208f02050a874e28549819ddc35a6161d1695",
+    "屏窗局部装配.step": "7a6c5632c31e8d39c64d68e907ce2a7dfe3aa8d59d32c2bf36c93307fe79d968"
+  },
+  "P3": {
+    "wall_crop_XYZ_mm": [
+      [
+        24,
+        -45,
+        53
+      ],
+      [
+        52,
+        -27,
+        75
+      ]
+    ],
+    "full_wall_volume_mm3": 951.8538222022378,
+    "old_crop_volume_mm3": 122.76372028343738,
+    "previous_0p1mm_probe_XZ_mm": [
+      29.581416068889,
+      61.666666666666664
+    ],
+    "probe_old_Y_intervals_mm": [
+      [
+        -40.0,
+        -39.9
+      ]
+    ],
+    "probe_new_Y_intervals_mm": [
+      [
+        -41.255752,
+        -39.9
+      ]
+    ],
+    "sampled_minimum_wall_span_along_Y_mm": 1.3557520000000025,
+    "wall_samples": [
+      {
+        "XZ_mm": [
+          29.75,
+          60.25
+        ],
+        "shell_Y_intervals_mm": [
+          [
+            -41.508628,
+            -39.9
+          ]
+        ],
+        "old_crop_Y_intervals_mm": [
+          [
+            -40.0,
+            -39.9
+          ]
+        ]
+      },
+      {
+        "XZ_mm": [
+          29.75,
+          62.5
+        ],
+        "shell_Y_intervals_mm": [
+          [
+            -41.508628,
+            -39.9
+          ]
+        ],
+        "old_crop_Y_intervals_mm": [
+          [
+            -40.0,
+            -39.9
+          ]
+        ]
+      },
+      {
+        "XZ_mm": [
+          29.75,
+          64.75
+        ],
+        "shell_Y_intervals_mm": [
+          [
+            -41.508628,
+            -39.9
+          ]
+        ],
+        "old_crop_Y_intervals_mm": [
+          [
+            -40.0,
+            -39.9
+          ]
+        ]
+      },
+      {
+        "XZ_mm": [
+          29.75,
+          69.5
+        ],
+        "shell_Y_intervals_mm": [
+          [
+            -41.508628,
+            -39.9
+          ]
+        ],
+        "old_crop_Y_intervals_mm": [
+          [
+            -40.0,
+            -39.9
+          ]
+        ]
+      },
+      {
+        "XZ_mm": [
+          42.5,
+          60.25
+        ],
+        "shell_Y_intervals_mm": [
+          [
+            -42.0,
+            -39.9
+          ]
+        ],
+        "old_crop_Y_intervals_mm": [
+          [
+            -40.0,
+            -39.9
+          ]
+        ]
+      },
+      {
+        "XZ_mm": [
+          42.5,
+          62.5
+        ],
+        "shell_Y_intervals_mm": [
+          [
+            -42.0,
+            -39.9
+          ]
+        ],
+        "old_crop_Y_intervals_mm": [
+          [
+            -40.0,
+            -39.9
+          ]
+        ]
+      },
+      {
+        "XZ_mm": [
+          42.5,
+          64.75
+        ],
+        "shell_Y_intervals_mm": [
+          [
+            -42.0,
+            -39.9
+          ]
+        ],
+        "old_crop_Y_intervals_mm": [
+          [
+            -40.0,
+            -39.9
+          ]
+        ]
+      },
+      {
+        "XZ_mm": [
+          42.5,
+          69.5
+        ],
+        "shell_Y_intervals_mm": [
+          [
+            -41.996692,
+            -39.9
+          ]
+        ],
+        "old_crop_Y_intervals_mm": [
+          [
+            -40.0,
+            -39.9
+          ]
+        ]
+      },
+      {
+        "XZ_mm": [
+          47.5,
+          60.25
+        ],
+        "shell_Y_intervals_mm": [
+          [
+            -42.0,
+            -39.9
+          ]
+        ],
+        "old_crop_Y_intervals_mm": [
+          [
+            -40.0,
+            -39.9
+          ]
+        ]
+      },
+      {
+        "XZ_mm": [
+          47.5,
+          62.5
+        ],
+        "shell_Y_intervals_mm": [
+          [
+            -42.0,
+            -39.9
+          ]
+        ],
+        "old_crop_Y_intervals_mm": [
+          [
+            -40.0,
+            -39.9
+          ]
+        ]
+      },
+      {
+        "XZ_mm": [
+          47.5,
+          64.75
+        ],
+        "shell_Y_intervals_mm": [
+          [
+            -42.0,
+            -39.9
+          ]
+        ],
+        "old_crop_Y_intervals_mm": [
+          [
+            -40.0,
+            -39.9
+          ]
+        ]
+      },
+      {
+        "XZ_mm": [
+          47.5,
+          69.5
+        ],
+        "shell_Y_intervals_mm": [
+          [
+            -41.454852,
+            -39.356048
+          ]
+        ],
+        "old_crop_Y_intervals_mm": [
+          [
+            -40.0,
+            -39.356048
+          ]
+        ]
+      },
+      {
+        "XZ_mm": [
+          29.581416068889,
+          61.666666666666664
+        ],
+        "shell_Y_intervals_mm": [
+          [
+            -41.255752,
+            -39.9
+          ]
+        ],
+        "old_crop_Y_intervals_mm": [
+          [
+            -40.0,
+            -39.9
+          ]
+        ]
+      }
+    ],
+    "excluded_open_window_samples": 12,
+    "fixture_pins_count": 2,
+    "pin_diameter_mm": 2.6,
+    "pin_height_over_seat_mm": 1.1,
+    "pin_and_seat_step_readback": [
+      {
+        "XZ_mm": [
+          -29.02242,
+          49.64827
+        ],
+        "cylinder_D_Ymin_Ymax_mm": [
+          [
+            4.9,
+            -39.9,
+            -37.0
+          ],
+          [
+            2.6,
+            -37.0,
+            -35.9
+          ]
+        ]
+      },
+      {
+        "XZ_mm": [
+          28.97762,
+          49.64827
+        ],
+        "cylinder_D_Ymin_Ymax_mm": [
+          [
+            4.9,
+            -39.9,
+            -37.0
+          ],
+          [
+            2.6,
+            -37.0,
+            -35.9
+          ]
+        ]
+      }
+    ],
+    "source_bores_filled": true,
+    "hole_diametral_clearance_nominal_mm": 0.4,
+    "OLED_overlap_mm3": 0.0,
+    "OLED_sampled_approach_mm": [
+      {
+        "rearward_offset_mm": 0,
+        "volume_mm3": 0.0
+      },
+      {
+        "rearward_offset_mm": 0.5,
+        "volume_mm3": 0.0
+      },
+      {
+        "rearward_offset_mm": 1,
+        "volume_mm3": 0.0
+      },
+      {
+        "rearward_offset_mm": 2,
+        "volume_mm3": 0.0
+      },
+      {
+        "rearward_offset_mm": 4,
+        "volume_mm3": 0.0
+      },
+      {
+        "rearward_offset_mm": 8,
+        "volume_mm3": 0.0
+      },
+      {
+        "rearward_offset_mm": 13,
+        "volume_mm3": 0.0
+      }
+    ],
+    "hypothetical_connector_box_overlap_mm3": 4.451202229609297,
+    "digital": {
+      "STEP": "P3R_原厚H7旁壁与双孔定位_交审.step",
+      "STL": "P3R_原厚H7旁壁与双孔定位_交审.stl",
+      "STEP_SHA256": "d5efcb973826b3459315780ac8d5ca5a7abbb24a5b95d4a1dae65f4c5d52bcf7",
+      "STL_SHA256": "6e1e27ae3523bf36272003a2ad7ba9c86b6362063049f6d840ce84bdd7b14519",
+      "size_print_mm": [
+        91.0,
+        37.0,
+        13.2057
+      ],
+      "valid_solids": 1,
+      "CAD_volume_mm3": 4623.609248430509,
+      "mesh": {
+        "triangles": 27338,
+        "degenerate_facets": 0,
+        "edge_incidence_not_two": 0,
+        "inconsistent_edge_winding": 0,
+        "connected_components": 1,
+        "signed_volume_mm3": 4626.492074387839,
+        "volume_difference_pct": 0.06235012092141543,
+        "bounds_mm": [
+          [
+            -39.0,
+            -19.0,
+            0.0
+          ],
+          [
+            52.0,
+            18.0,
+            13.20569
+          ]
+        ],
+        "bounds_max_difference_mm": 3.3128599952192417e-07,
+        "bed_contact_mesh_area_mm2": 1223.5441782653797
+      },
+      "repeated_vertex_facets_removed": 0,
+      "meshing": [
+        0.001,
+        0.03
+      ]
+    }
+  }
+}

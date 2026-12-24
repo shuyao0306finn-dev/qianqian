@@ -1,0 +1,194 @@
+{
+  "scope": "Packaging-only hip support alternative: drive plate turned90deg, hip shifted inward/down; no actual horn registration/chassis or thigh connection. No real8axis claim.",
+  "source_model_sha256": "278eeff487e10a966712faee6aae40d58dec3c498d9778cfac54081f4b265987",
+  "trials": [
+    {
+      "dx_mm": -2,
+      "dz_mm": -6,
+      "nonzero_pairs": [
+        {
+          "part": "P06_Bearing688AZZ1_Envelope_1",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 0.0008725399833492131
+        },
+        {
+          "part": "P06_FixedBearingHousing_PROPOSAL",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 11.053069080141745
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 2.9285348464569836
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 266.4959137121094
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 33.55887495100487
+        }
+      ],
+      "sum_pair_volume_mm3": 314.0372651296964
+    },
+    {
+      "dx_mm": -4,
+      "dz_mm": -6,
+      "nonzero_pairs": [
+        {
+          "part": "P06_FixedBearingHousing_PROPOSAL",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 1.5328800109637513
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 4.739213342036295
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 5.119921951292355
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 735.6327514476982
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 90.71706368657
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 11.818808259697136
+        }
+      ],
+      "sum_pair_volume_mm3": 849.5606386982577
+    },
+    {
+      "dx_mm": -2,
+      "dz_mm": -8,
+      "nonzero_pairs": [
+        {
+          "part": "P06_FixedBearingHousing_PROPOSAL",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 8.074978587226283
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 19.900840916202206
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 350.1295337709325
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 28.642068577628322
+        }
+      ],
+      "sum_pair_volume_mm3": 406.7474218519893
+    },
+    {
+      "dx_mm": 0,
+      "dz_mm": -6,
+      "nonzero_pairs": [
+        {
+          "part": "P06_Bearing688AZZ1_Envelope_1",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 2.85604199061355
+        },
+        {
+          "part": "P06_FixedBearingHousing_PROPOSAL",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 30.614893330153222
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 6.931108052904797
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 38.262581279102896
+        }
+      ],
+      "sum_pair_volume_mm3": 78.66462465277446
+    },
+    {
+      "dx_mm": -4,
+      "dz_mm": -4,
+      "nonzero_pairs": [
+        {
+          "part": "P06_Bearing688AZZ1_Envelope_1",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 18.161861651161885
+        },
+        {
+          "part": "P06_FixedBearingHousing_PROPOSAL",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 66.4441017921296
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 0.6399902439103897
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 645.8037132362781
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 92.96868360905499
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 11.818808259697136
+        }
+      ],
+      "sum_pair_volume_mm3": 835.8371587922321
+    }
+  ],
+  "best": {
+    "dx_mm": 0,
+    "dz_mm": -6,
+    "nonzero_pairs": [
+      {
+        "part": "P06_Bearing688AZZ1_Envelope_1",
+        "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+        "intersection_mm3": 2.85604199061355
+      },
+      {
+        "part": "P06_FixedBearingHousing_PROPOSAL",
+        "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+        "intersection_mm3": 30.614893330153222
+      },
+      {
+        "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+        "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+        "intersection_mm3": 6.931108052904797
+      },
+      {
+        "part": "HW_11_MG90S_Hip_FL_PosX",
+        "fixed": "01_LowerBelly_Black",
+        "intersection_mm3": 38.262581279102896
+      }
+    ],
+    "sum_pair_volume_mm3": 78.66462465277446
+  },
+  "candidate_sha256": "3c73a4f72da31a182b68f6afd052cac5d46cb604fcbd702e9eb99ef94a7331a8"
+}

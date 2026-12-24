@@ -1,0 +1,169 @@
+{
+  "source": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\v5_3_Blender工程复核\\小螃蟹_v5.3_整机与八轴工程审核.blend",
+  "scope": "Transient translations of existing archived component models, retained central shell. OLED exact mesh, others dimensions/proxies as source. No persisted model edits in this script.",
+  "plan": {
+    "E01_OLED17009": [
+      [
+        0,
+        -2.05,
+        -3.388268
+      ],
+      0
+    ],
+    "E02_battery_2S": [
+      [
+        0,
+        -6.5,
+        -12
+      ],
+      0
+    ],
+    "E03_S2_PCB": [
+      [
+        28.7,
+        6.7,
+        -6.3
+      ],
+      0
+    ],
+    "E04_S2_headers_components": [
+      [
+        28.7,
+        6.7,
+        -6.3
+      ],
+      0
+    ],
+    "E05_S3_PCB": [
+      [
+        0,
+        -6.3,
+        -6.3
+      ],
+      0
+    ],
+    "E06_S3_connector_and_module": [
+      [
+        0,
+        -6.3,
+        -6.3
+      ],
+      0
+    ],
+    "E07_speaker": [
+      [
+        0,
+        -6.9,
+        -11.5
+      ],
+      0
+    ],
+    "E08_NKK_switch_body": [
+      [
+        0,
+        -4.8,
+        0
+      ],
+      0
+    ],
+    "E09_NKK_terminal_sleeves": [
+      [
+        0,
+        -4.8,
+        0
+      ],
+      0
+    ],
+    "E10_fuse_holder": [
+      [
+        -15,
+        -3,
+        -11.75
+      ],
+      0
+    ],
+    "E11_MINI297_fuse_in_holder": [
+      [
+        -15,
+        -3,
+        -11.75
+      ],
+      0
+    ],
+    "E12_AM1015_mated_battery_half": [
+      [
+        -16.5,
+        21,
+        -5.5
+      ],
+      90
+    ],
+    "E13_AM1015_mated_robot_half": [
+      [
+        -16.5,
+        21,
+        -5.5
+      ],
+      90
+    ],
+    "E14_battery_DC_tail_socket": [
+      [
+        71,
+        -38.7,
+        -2.5
+      ],
+      0
+    ],
+    "E15_distribution_piece": [
+      [
+        -40,
+        -11,
+        -6.3
+      ],
+      0
+    ],
+    "E16_DFR0753_motor": [
+      [
+        -2,
+        36.8,
+        -29.6
+      ],
+      0
+    ],
+    "E16_DFR0753_logic": [
+      [
+        2,
+        36.8,
+        -29.6
+      ],
+      0
+    ]
+  },
+  "overlaps_mm3": [
+    [
+      "E07_speaker",
+      "01_LowerBelly_Black",
+      50.1261
+    ],
+    [
+      "E08_NKK_switch_body",
+      "03_Upper_Deck_Tray_Printable",
+      152.9443
+    ],
+    [
+      "E09_NKK_terminal_sleeves",
+      "03_Upper_Deck_Tray_Printable",
+      9.6
+    ],
+    [
+      "E16_DFR0753_motor",
+      "01_LowerBelly_Black",
+      8.0661
+    ],
+    [
+      "E16_DFR0753_logic",
+      "01_LowerBelly_Black",
+      8.0661
+    ]
+  ]
+}

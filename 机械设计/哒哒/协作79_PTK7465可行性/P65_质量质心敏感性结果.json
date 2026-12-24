@@ -1,0 +1,98 @@
+{
+  "scope": "Sensitivity of P60/64 conditional input, not new physical data or validated CG bounds. Shrinking boxes does not establish that hardware meets them. This identifies evidence requirements rather than changing facts to force a pass.",
+  "cases": [
+    {
+      "label": "all_CG_box_scale",
+      "scale": 0,
+      "mass_interval_retained": true,
+      "margins_mm": [
+        -1.9172193188495585,
+        -2.6368948229632814,
+        1.6784674876678922,
+        1.9434154629711804
+      ]
+    },
+    {
+      "label": "all_CG_box_scale",
+      "scale": 0.25,
+      "mass_interval_retained": true,
+      "margins_mm": [
+        -3.7755624194306234,
+        -4.477838693677299,
+        -0.09130272774228487,
+        0.20299671762356475
+      ]
+    },
+    {
+      "label": "all_CG_box_scale",
+      "scale": 0.5,
+      "mass_interval_retained": true,
+      "margins_mm": [
+        -5.633905520011695,
+        -6.318880696970179,
+        -1.9048296182780806,
+        -1.5813983802896523
+      ]
+    },
+    {
+      "label": "all_CG_box_scale",
+      "scale": 1,
+      "mass_interval_retained": true,
+      "margins_mm": [
+        -9.369575515381264,
+        -10.020692754240066,
+        -5.731152959512203,
+        -5.3716214747099365
+      ]
+    },
+    {
+      "label": "battery_CG_xy_radius_mm",
+      "radius": 0,
+      "margins_mm": [
+        -9.369575515381264,
+        -10.020692754240066,
+        -5.731152959512203,
+        -5.3716214747099365
+      ]
+    },
+    {
+      "label": "battery_CG_xy_radius_mm",
+      "radius": 2,
+      "margins_mm": [
+        -10.007520038092222,
+        -10.647124615248503,
+        -6.35937854549821,
+        -6.0069338910245325
+      ]
+    },
+    {
+      "label": "battery_CG_xy_radius_mm",
+      "radius": 5,
+      "margins_mm": [
+        -10.964436822158655,
+        -11.586772406761158,
+        -7.301917004996351,
+        -6.960702863762187
+      ]
+    },
+    {
+      "label": "battery_CG_xy_radius_mm",
+      "radius": 10,
+      "margins_mm": [
+        -12.559298128936048,
+        -13.153149921852387,
+        -8.87290735757669,
+        -8.550526783760382
+      ]
+    },
+    {
+      "label": "all_nominal_only_NOT_evidence",
+      "margins_mm": [
+        4.3787552307224615,
+        3.792265507413227,
+        7.379360030784845,
+        7.927626430353419
+      ]
+    }
+  ]
+}

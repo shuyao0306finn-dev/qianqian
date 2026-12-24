@@ -1,0 +1,1952 @@
+{
+  "model_sha256": "0c1cc29932c8dc4b241c322e46980ebfb88554d339c5600c4437c4966d6e6f66",
+  "scope": "Conditional first +X leg, saved geometry. Assumes current approximate hardware, rigid bodies and exact nominal axes. Checks the listed fixed targets and the same-side upper link. Both axes are examined separately, not all joint combinations. Hip sweep is a clearance trial on a horizontal plane, with no planted-foot no-slip constraint or whole-body balance claim.",
+  "fixed_targets": [
+    "01_LowerBelly_Black",
+    "02_UpperShell_Orange",
+    "03_Upper_Deck_Tray_Printable",
+    "HW_11_MG90S_Hip_FL_PosX",
+    "HW_02_Battery_2S",
+    "HW_01_OLED_17009",
+    "HW_03_DFR0753_Power",
+    "HW_04_DFR0753_Logic",
+    "HW_08_ESP32_S3",
+    "HW_09_ESP32_S2",
+    "04d_Femur_RearLeft_Black",
+    "06b_RearLeg_Left_Teardrop_Orange"
+  ],
+  "cases": [
+    {
+      "joint": "hip",
+      "range_deg": [
+        -10.0,
+        10.0
+      ],
+      "adaptive_evaluations": 144,
+      "interval_count": 90,
+      "minimum_interval_clearance_lower_bound_mm": 0.007873,
+      "worst_interval": {
+        "mover": "A67_P_UpperLink",
+        "target": "HW_11_MG90S_Hip_FL_PosX",
+        "range_deg": [
+          7.5,
+          8.125
+        ],
+        "mid_distance_or_box_lower_mm": 0.331729,
+        "method": "mesh_distance",
+        "displacement_bound_mm": 0.323757,
+        "signed_clearance_lower_mm": 0.007873,
+        "intersection_mm3": 0.0,
+        "status": "separated"
+      },
+      "positive_clearance_for_listed_pairs": true,
+      "intervals": [
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            8.75,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 0.81207,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.16446,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            7.5,
+            8.75
+          ],
+          "mid_distance_or_box_lower_mm": 0.865291,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.217681,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            6.25,
+            7.5
+          ],
+          "mid_distance_or_box_lower_mm": 0.947268,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.299657,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            5.0,
+            6.25
+          ],
+          "mid_distance_or_box_lower_mm": 1.048629,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.401018,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            3.75,
+            5.0
+          ],
+          "mid_distance_or_box_lower_mm": 1.147256,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.499646,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            2.5,
+            3.75
+          ],
+          "mid_distance_or_box_lower_mm": 1.245371,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.59776,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            0.0,
+            2.5
+          ],
+          "mid_distance_or_box_lower_mm": 1.429686,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 1.295002,
+          "signed_clearance_lower_mm": 0.134584,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            -2.5,
+            0.0
+          ],
+          "mid_distance_or_box_lower_mm": 1.668746,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 1.295002,
+          "signed_clearance_lower_mm": 0.373644,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            -5.0,
+            -2.5
+          ],
+          "mid_distance_or_box_lower_mm": 1.380221,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 1.295002,
+          "signed_clearance_lower_mm": 0.085119,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            -6.25,
+            -5.0
+          ],
+          "mid_distance_or_box_lower_mm": 1.153749,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.506138,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            -7.5,
+            -6.25
+          ],
+          "mid_distance_or_box_lower_mm": 1.003962,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.356351,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            -8.75,
+            -7.5
+          ],
+          "mid_distance_or_box_lower_mm": 0.855191,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.207581,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            -10.0,
+            -8.75
+          ],
+          "mid_distance_or_box_lower_mm": 0.675165,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.027555,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            8.75,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 0.911544,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.263934,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            7.5,
+            8.75
+          ],
+          "mid_distance_or_box_lower_mm": 1.261984,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.614373,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            5.0,
+            7.5
+          ],
+          "mid_distance_or_box_lower_mm": 1.783407,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 1.295002,
+          "signed_clearance_lower_mm": 0.488305,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            2.5,
+            5.0
+          ],
+          "mid_distance_or_box_lower_mm": 1.810521,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 1.295002,
+          "signed_clearance_lower_mm": 0.515419,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            0.0,
+            2.5
+          ],
+          "mid_distance_or_box_lower_mm": 1.758952,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 1.295002,
+          "signed_clearance_lower_mm": 0.46385,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            -2.5,
+            0.0
+          ],
+          "mid_distance_or_box_lower_mm": 1.587769,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 1.295002,
+          "signed_clearance_lower_mm": 0.292667,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            -5.0,
+            -2.5
+          ],
+          "mid_distance_or_box_lower_mm": 1.390917,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 1.295002,
+          "signed_clearance_lower_mm": 0.095815,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            -6.25,
+            -5.0
+          ],
+          "mid_distance_or_box_lower_mm": 1.245424,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.597813,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            -7.5,
+            -6.25
+          ],
+          "mid_distance_or_box_lower_mm": 1.164855,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.517244,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            -8.75,
+            -7.5
+          ],
+          "mid_distance_or_box_lower_mm": 1.079022,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.431411,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            -10.0,
+            -8.75
+          ],
+          "mid_distance_or_box_lower_mm": 0.991423,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.343813,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "03_Upper_Deck_Tray_Printable",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 7.700493,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 5.178468,
+          "signed_clearance_lower_mm": 2.521925,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "03_Upper_Deck_Tray_Printable",
+          "range_deg": [
+            -10.0,
+            0.0
+          ],
+          "mid_distance_or_box_lower_mm": 8.175358,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 5.178468,
+          "signed_clearance_lower_mm": 2.99679,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            9.921875,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 0.053956,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.04047,
+          "signed_clearance_lower_mm": 0.013386,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            9.84375,
+            9.921875
+          ],
+          "mid_distance_or_box_lower_mm": 0.064188,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.04047,
+          "signed_clearance_lower_mm": 0.023618,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            9.765625,
+            9.84375
+          ],
+          "mid_distance_or_box_lower_mm": 0.074405,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.04047,
+          "signed_clearance_lower_mm": 0.033836,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            9.6875,
+            9.765625
+          ],
+          "mid_distance_or_box_lower_mm": 0.084625,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.04047,
+          "signed_clearance_lower_mm": 0.044055,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            9.53125,
+            9.6875
+          ],
+          "mid_distance_or_box_lower_mm": 0.099918,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.080939,
+          "signed_clearance_lower_mm": 0.018879,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            9.375,
+            9.53125
+          ],
+          "mid_distance_or_box_lower_mm": 0.12029,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.080939,
+          "signed_clearance_lower_mm": 0.039251,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            9.21875,
+            9.375
+          ],
+          "mid_distance_or_box_lower_mm": 0.140621,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.080939,
+          "signed_clearance_lower_mm": 0.059582,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            9.0625,
+            9.21875
+          ],
+          "mid_distance_or_box_lower_mm": 0.160906,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.080939,
+          "signed_clearance_lower_mm": 0.079867,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            8.75,
+            9.0625
+          ],
+          "mid_distance_or_box_lower_mm": 0.19127,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.161878,
+          "signed_clearance_lower_mm": 0.029292,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            8.4375,
+            8.75
+          ],
+          "mid_distance_or_box_lower_mm": 0.231605,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.161878,
+          "signed_clearance_lower_mm": 0.069627,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            8.125,
+            8.4375
+          ],
+          "mid_distance_or_box_lower_mm": 0.271779,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.161878,
+          "signed_clearance_lower_mm": 0.109801,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            7.5,
+            8.125
+          ],
+          "mid_distance_or_box_lower_mm": 0.331729,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.323757,
+          "signed_clearance_lower_mm": 0.007873,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            6.875,
+            7.5
+          ],
+          "mid_distance_or_box_lower_mm": 0.411079,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.323757,
+          "signed_clearance_lower_mm": 0.087223,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            6.25,
+            6.875
+          ],
+          "mid_distance_or_box_lower_mm": 0.489734,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.323757,
+          "signed_clearance_lower_mm": 0.165878,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            5.625,
+            6.25
+          ],
+          "mid_distance_or_box_lower_mm": 0.567681,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.323757,
+          "signed_clearance_lower_mm": 0.243824,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            5.0,
+            5.625
+          ],
+          "mid_distance_or_box_lower_mm": 0.644888,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.323757,
+          "signed_clearance_lower_mm": 0.321031,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            3.75,
+            5.0
+          ],
+          "mid_distance_or_box_lower_mm": 0.759299,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.111689,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            2.5,
+            3.75
+          ],
+          "mid_distance_or_box_lower_mm": 0.909148,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.261537,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            1.25,
+            2.5
+          ],
+          "mid_distance_or_box_lower_mm": 1.055768,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.408158,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            0.0,
+            1.25
+          ],
+          "mid_distance_or_box_lower_mm": 1.068924,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.421313,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            -1.25,
+            0.0
+          ],
+          "mid_distance_or_box_lower_mm": 1.079602,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.431991,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            -2.5,
+            -1.25
+          ],
+          "mid_distance_or_box_lower_mm": 1.089696,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.442085,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            -3.75,
+            -2.5
+          ],
+          "mid_distance_or_box_lower_mm": 1.099238,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.451627,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            -5.0,
+            -3.75
+          ],
+          "mid_distance_or_box_lower_mm": 1.108258,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.460647,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            -6.25,
+            -5.0
+          ],
+          "mid_distance_or_box_lower_mm": 1.116783,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.469172,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            -7.5,
+            -6.25
+          ],
+          "mid_distance_or_box_lower_mm": 1.005371,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.35776,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            -8.75,
+            -7.5
+          ],
+          "mid_distance_or_box_lower_mm": 0.872093,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.224483,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            -10.0,
+            -8.75
+          ],
+          "mid_distance_or_box_lower_mm": 0.735481,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.647511,
+          "signed_clearance_lower_mm": 0.087871,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_02_Battery_2S",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 21.9459,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 10.347078,
+          "signed_clearance_lower_mm": 11.598722,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_01_OLED_17009",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 23.825901,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 10.347078,
+          "signed_clearance_lower_mm": 13.478723,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_03_DFR0753_Power",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 67.786147,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 10.347078,
+          "signed_clearance_lower_mm": 57.438969,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_04_DFR0753_Logic",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 36.051665,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 10.347078,
+          "signed_clearance_lower_mm": 25.704487,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_08_ESP32_S3",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 32.618582,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 10.347078,
+          "signed_clearance_lower_mm": 22.271405,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "HW_09_ESP32_S2",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 10.545898,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 10.347078,
+          "signed_clearance_lower_mm": 0.198721,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "04d_Femur_RearLeft_Black",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 39.475246,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 10.347078,
+          "signed_clearance_lower_mm": 29.128069,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_UpperLink",
+          "target": "06b_RearLeg_Left_Teardrop_Orange",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 45.077753,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 10.347078,
+          "signed_clearance_lower_mm": 34.730576,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 28.022036,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 16.053696,
+          "signed_clearance_lower_mm": 11.968239,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 8.886353,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 8.034495,
+          "signed_clearance_lower_mm": 0.851757,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            -10.0,
+            0.0
+          ],
+          "mid_distance_or_box_lower_mm": 8.886353,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 8.034495,
+          "signed_clearance_lower_mm": 0.851757,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "03_Upper_Deck_Tray_Printable",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 24.74714,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 16.053696,
+          "signed_clearance_lower_mm": 8.693344,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            5.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 4.513123,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 4.018204,
+          "signed_clearance_lower_mm": 0.494819,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            0.0,
+            5.0
+          ],
+          "mid_distance_or_box_lower_mm": 4.186325,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 4.018204,
+          "signed_clearance_lower_mm": 0.168021,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            -10.0,
+            0.0
+          ],
+          "mid_distance_or_box_lower_mm": 9.975582,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 8.034495,
+          "signed_clearance_lower_mm": 1.940987,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_02_Battery_2S",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 32.187045,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 16.053696,
+          "signed_clearance_lower_mm": 16.133248,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_01_OLED_17009",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 29.328242,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 16.053696,
+          "signed_clearance_lower_mm": 13.274446,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_03_DFR0753_Power",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 87.36976,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 16.053696,
+          "signed_clearance_lower_mm": 71.315963,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_04_DFR0753_Logic",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 62.263871,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 16.053696,
+          "signed_clearance_lower_mm": 46.210075,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_08_ESP32_S3",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 58.901814,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 16.053696,
+          "signed_clearance_lower_mm": 42.848018,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_09_ESP32_S2",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 29.322522,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 16.053696,
+          "signed_clearance_lower_mm": 13.268726,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "04d_Femur_RearLeft_Black",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 65.625887,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 16.053696,
+          "signed_clearance_lower_mm": 49.572091,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "06b_RearLeg_Left_Teardrop_Orange",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 71.228394,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 16.053696,
+          "signed_clearance_lower_mm": 55.174597,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 22.095406,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 14.491479,
+          "signed_clearance_lower_mm": 7.603826,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 12.358013,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 7.252643,
+          "signed_clearance_lower_mm": 5.105271,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            -10.0,
+            0.0
+          ],
+          "mid_distance_or_box_lower_mm": 12.358013,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 7.252643,
+          "signed_clearance_lower_mm": 5.105271,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "03_Upper_Deck_Tray_Printable",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 39.282341,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 14.491479,
+          "signed_clearance_lower_mm": 24.790762,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 16.601181,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 14.491479,
+          "signed_clearance_lower_mm": 2.109602,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "HW_02_Battery_2S",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 48.307123,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 14.491479,
+          "signed_clearance_lower_mm": 33.815544,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "HW_01_OLED_17009",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 46.353102,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 14.491479,
+          "signed_clearance_lower_mm": 31.861523,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "HW_03_DFR0753_Power",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 102.123865,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 14.491479,
+          "signed_clearance_lower_mm": 87.632286,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "HW_04_DFR0753_Logic",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 72.134394,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 14.491479,
+          "signed_clearance_lower_mm": 57.642814,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "HW_08_ESP32_S3",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 71.984008,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 14.491479,
+          "signed_clearance_lower_mm": 57.492429,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "HW_09_ESP32_S2",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 43.727344,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 14.491479,
+          "signed_clearance_lower_mm": 29.235764,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "04d_Femur_RearLeft_Black",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 68.590391,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 14.491479,
+          "signed_clearance_lower_mm": 54.098812,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "06b_RearLeg_Left_Teardrop_Orange",
+          "range_deg": [
+            -10.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 74.192898,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 14.491479,
+          "signed_clearance_lower_mm": 59.701319,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        }
+      ]
+    },
+    {
+      "joint": "knee",
+      "range_deg": [
+        0.0,
+        10.0
+      ],
+      "adaptive_evaluations": 62,
+      "interval_count": 44,
+      "minimum_interval_clearance_lower_bound_mm": 0.1117,
+      "worst_interval": {
+        "mover": "A67_P_DistalServo",
+        "target": "A67_P_UpperLink",
+        "range_deg": [
+          6.25,
+          6.875
+        ],
+        "mid_distance_or_box_lower_mm": 0.299992,
+        "method": "mesh_distance",
+        "displacement_bound_mm": 0.188192,
+        "signed_clearance_lower_mm": 0.1117,
+        "intersection_mm3": 0.0,
+        "status": "separated"
+      },
+      "positive_clearance_for_listed_pairs": true,
+      "intervals": [
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 28.020796,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 4.754889,
+          "signed_clearance_lower_mm": 23.265807,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 7.054031,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 4.754889,
+          "signed_clearance_lower_mm": 2.299043,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "03_Upper_Deck_Tray_Printable",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 23.699284,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 4.754889,
+          "signed_clearance_lower_mm": 18.944295,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 5.951477,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 4.754889,
+          "signed_clearance_lower_mm": 1.196488,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_02_Battery_2S",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 32.292209,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 4.754889,
+          "signed_clearance_lower_mm": 27.53722,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_01_OLED_17009",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 29.409178,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 4.754889,
+          "signed_clearance_lower_mm": 24.65419,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_03_DFR0753_Power",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 87.414508,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 4.754889,
+          "signed_clearance_lower_mm": 82.659519,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_04_DFR0753_Logic",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 62.137336,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 4.754889,
+          "signed_clearance_lower_mm": 57.382347,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_08_ESP32_S3",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 58.315783,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 4.754889,
+          "signed_clearance_lower_mm": 53.560794,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "HW_09_ESP32_S2",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 28.238746,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 4.754889,
+          "signed_clearance_lower_mm": 23.483757,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "04d_Femur_RearLeft_Black",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 65.396475,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 4.754889,
+          "signed_clearance_lower_mm": 60.641486,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "06b_RearLeg_Left_Teardrop_Orange",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 70.998981,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 4.754889,
+          "signed_clearance_lower_mm": 66.243993,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            7.5,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 1.899992,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 1.189076,
+          "signed_clearance_lower_mm": 0.710816,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            5.0,
+            7.5
+          ],
+          "mid_distance_or_box_lower_mm": 1.899978,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 1.189076,
+          "signed_clearance_lower_mm": 0.710802,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            2.5,
+            5.0
+          ],
+          "mid_distance_or_box_lower_mm": 1.899981,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 1.189076,
+          "signed_clearance_lower_mm": 0.710805,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalClaw",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            0.0,
+            2.5
+          ],
+          "mid_distance_or_box_lower_mm": 1.89998,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 1.189076,
+          "signed_clearance_lower_mm": 0.710804,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "01_LowerBelly_Black",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 22.092669,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 3.010125,
+          "signed_clearance_lower_mm": 19.082444,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "02_UpperShell_Orange",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 12.325935,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 3.010125,
+          "signed_clearance_lower_mm": 9.315711,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "03_Upper_Deck_Tray_Printable",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 39.418867,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 3.010125,
+          "signed_clearance_lower_mm": 36.408642,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "HW_11_MG90S_Hip_FL_PosX",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 16.767575,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 3.010125,
+          "signed_clearance_lower_mm": 13.75735,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "HW_02_Battery_2S",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 48.485925,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 3.010125,
+          "signed_clearance_lower_mm": 45.4757,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "HW_01_OLED_17009",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 46.535163,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 3.010125,
+          "signed_clearance_lower_mm": 43.524938,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "HW_03_DFR0753_Power",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 102.284471,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 3.010125,
+          "signed_clearance_lower_mm": 99.274247,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "HW_04_DFR0753_Logic",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 72.246265,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 3.010125,
+          "signed_clearance_lower_mm": 69.23604,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "HW_08_ESP32_S3",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 72.108807,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 3.010125,
+          "signed_clearance_lower_mm": 69.098582,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "HW_09_ESP32_S2",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 43.859574,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 3.010125,
+          "signed_clearance_lower_mm": 40.849349,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "04d_Femur_RearLeft_Black",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 68.606161,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 3.010125,
+          "signed_clearance_lower_mm": 65.595936,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "06b_RearLeg_Left_Teardrop_Orange",
+          "range_deg": [
+            0.0,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 74.208668,
+          "method": "bounding_box_lower_bound",
+          "displacement_bound_mm": 3.010125,
+          "signed_clearance_lower_mm": 71.198443,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            9.375,
+            10.0
+          ],
+          "mid_distance_or_box_lower_mm": 0.299995,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111703,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            8.75,
+            9.375
+          ],
+          "mid_distance_or_box_lower_mm": 0.299998,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111706,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            8.125,
+            8.75
+          ],
+          "mid_distance_or_box_lower_mm": 0.299995,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111703,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            7.5,
+            8.125
+          ],
+          "mid_distance_or_box_lower_mm": 0.299999,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111706,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            6.875,
+            7.5
+          ],
+          "mid_distance_or_box_lower_mm": 0.300001,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111709,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            6.25,
+            6.875
+          ],
+          "mid_distance_or_box_lower_mm": 0.299992,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.1117,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            5.625,
+            6.25
+          ],
+          "mid_distance_or_box_lower_mm": 0.300001,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111709,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            5.0,
+            5.625
+          ],
+          "mid_distance_or_box_lower_mm": 0.300001,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111709,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            4.375,
+            5.0
+          ],
+          "mid_distance_or_box_lower_mm": 0.299994,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111702,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            3.75,
+            4.375
+          ],
+          "mid_distance_or_box_lower_mm": 0.300001,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111709,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            3.125,
+            3.75
+          ],
+          "mid_distance_or_box_lower_mm": 0.299994,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111702,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            2.5,
+            3.125
+          ],
+          "mid_distance_or_box_lower_mm": 0.299999,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111707,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            1.875,
+            2.5
+          ],
+          "mid_distance_or_box_lower_mm": 0.299994,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111702,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            1.25,
+            1.875
+          ],
+          "mid_distance_or_box_lower_mm": 0.299998,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111705,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            0.625,
+            1.25
+          ],
+          "mid_distance_or_box_lower_mm": 0.299997,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111705,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        },
+        {
+          "mover": "A67_P_DistalServo",
+          "target": "A67_P_UpperLink",
+          "range_deg": [
+            0.0,
+            0.625
+          ],
+          "mid_distance_or_box_lower_mm": 0.300005,
+          "method": "mesh_distance",
+          "displacement_bound_mm": 0.188192,
+          "signed_clearance_lower_mm": 0.111713,
+          "intersection_mm3": 0.0,
+          "status": "separated"
+        }
+      ]
+    }
+  ],
+  "exact_claw_minimum_Z_over_0to10_deg_mm": 2.86e-06,
+  "ground_tolerance_mm": 0.002
+}

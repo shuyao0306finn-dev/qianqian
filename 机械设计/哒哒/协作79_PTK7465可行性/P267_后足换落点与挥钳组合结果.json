@@ -1,0 +1,4141 @@
+{
+  "scope": "Actual rear hip yaw changes landing points while body stays fixed, no fictitious body translation. Grounded three feet remain at unchanged coordinates in each swing stage. Pre-spread2then3, wave, restore3then2 candidate; no collision/harness or strength pass. All interval CG checks retained. Full walking/net body displacement not solved.",
+  "grid": [
+    {
+      "rear_hip_deg": [
+        5,
+        -5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 6.02071504767742,
+          "interval_margin_mm": -18.07433314316488
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 5.362078537264985,
+          "interval_margin_mm": -18.547093831860792
+        }
+      ],
+      "minimum_nominal_margin_mm": 5.362078537264985
+    },
+    {
+      "rear_hip_deg": [
+        5,
+        -2.5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 4.928719881637452,
+          "interval_margin_mm": -19.200130350975957
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 5.279182836662683,
+          "interval_margin_mm": -18.62515271594665
+        }
+      ],
+      "minimum_nominal_margin_mm": 4.928719881637452
+    },
+    {
+      "rear_hip_deg": [
+        2.5,
+        -5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 5.937819338355392,
+          "interval_margin_mm": -18.153434064255347
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 4.257014160504744,
+          "interval_margin_mm": -19.679501958621728
+        }
+      ],
+      "minimum_nominal_margin_mm": 4.257014160504744
+    },
+    {
+      "rear_hip_deg": [
+        2.5,
+        -2.5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 4.845283960032321,
+          "interval_margin_mm": -19.279528835536556
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 4.173578247749101,
+          "interval_margin_mm": -19.757854486128466
+        }
+      ],
+      "minimum_nominal_margin_mm": 4.173578247749101
+    },
+    {
+      "rear_hip_deg": [
+        5,
+        0
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 3.848424825129843,
+          "interval_margin_mm": -20.310712520844785
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 5.1941353761842235,
+          "interval_margin_mm": -18.70435749448393
+        }
+      ],
+      "minimum_nominal_margin_mm": 3.848424825129843
+    },
+    {
+      "rear_hip_deg": [
+        2.5,
+        0
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 3.7644645426803485,
+          "interval_margin_mm": -20.390396109330418
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 4.088029745078921,
+          "interval_margin_mm": -19.837316278278518
+        }
+      ],
+      "minimum_nominal_margin_mm": 3.7644645426803485
+    },
+    {
+      "rear_hip_deg": [
+        0,
+        -5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 5.852771868548636,
+          "interval_margin_mm": -18.233696177199125
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 3.1638832246335844,
+          "interval_margin_mm": -20.804721510933636
+        }
+      ],
+      "minimum_nominal_margin_mm": 3.1638832246335844
+    },
+    {
+      "rear_hip_deg": [
+        0,
+        -2.5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 4.759735447906806,
+          "interval_margin_mm": -19.36005139315874
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 3.0799229511608575,
+          "interval_margin_mm": -20.883355386452948
+        }
+      ],
+      "minimum_nominal_margin_mm": 3.0799229511608575
+    },
+    {
+      "rear_hip_deg": [
+        0,
+        0
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 3.6784306003252203,
+          "interval_margin_mm": -20.471166976776374
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 2.9938890183856506,
+          "interval_margin_mm": -20.9630622172206
+        }
+      ],
+      "minimum_nominal_margin_mm": 2.9938890183856506
+    },
+    {
+      "rear_hip_deg": [
+        5,
+        2.5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 2.781003771975451,
+          "interval_margin_mm": -21.406499866460916
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 5.107098048504408,
+          "interval_margin_mm": -18.78455739667498
+        }
+      ],
+      "minimum_nominal_margin_mm": 2.781003771975451
+    },
+    {
+      "rear_hip_deg": [
+        2.5,
+        2.5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 2.6965351947104823,
+          "interval_margin_mm": -21.48510400522152
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 4.000531498931291,
+          "interval_margin_mm": -19.917736075034213
+        }
+      ],
+      "minimum_nominal_margin_mm": 2.6965351947104823
+    },
+    {
+      "rear_hip_deg": [
+        0,
+        2.5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 2.6100315976467243,
+          "interval_margin_mm": -21.565931058958917
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 2.9059451967888577,
+          "interval_margin_mm": -21.043690276753964
+        }
+      ],
+      "minimum_nominal_margin_mm": 2.6100315976467243
+    },
+    {
+      "rear_hip_deg": [
+        -2.5,
+        -5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 5.765734530949711,
+          "interval_margin_mm": -18.31496669850241
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 2.08387068890409,
+          "interval_margin_mm": -21.913358693441555
+        }
+      ],
+      "minimum_nominal_margin_mm": 2.08387068890409
+    },
+    {
+      "rear_hip_deg": [
+        -2.5,
+        -2.5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 4.672237191716002,
+          "interval_margin_mm": -19.44154474457749
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 1.9994021207405428,
+          "interval_margin_mm": -21.992261648840085
+        }
+      ],
+      "minimum_nominal_margin_mm": 1.9994021207405428
+    },
+    {
+      "rear_hip_deg": [
+        -2.5,
+        0
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 3.59048676856361,
+          "interval_margin_mm": -20.552871371245722
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 1.9128985333786843,
+          "interval_margin_mm": -22.07220161456751
+        }
+      ],
+      "minimum_nominal_margin_mm": 1.9128985333786843
+    },
+    {
+      "rear_hip_deg": [
+        -2.5,
+        2.5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 2.5216576452977284,
+          "interval_margin_mm": -21.64783482621661
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 1.8245245913135988,
+          "interval_margin_mm": -22.153026420355587
+        }
+      ],
+      "minimum_nominal_margin_mm": 1.8245245913135988
+    },
+    {
+      "rear_hip_deg": [
+        5,
+        5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 1.727660934386751,
+          "interval_margin_mm": -22.487434167071036
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 5.018236534123356,
+          "interval_margin_mm": -18.865599757447715
+        }
+      ],
+      "minimum_nominal_margin_mm": 1.727660934386751
+    },
+    {
+      "rear_hip_deg": [
+        2.5,
+        5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 1.6427003242811742,
+          "interval_margin_mm": -22.566294195345673
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 3.9112500671908306,
+          "interval_margin_mm": -19.998960792741677
+        }
+      ],
+      "minimum_nominal_margin_mm": 1.6427003242811742
+    },
+    {
+      "rear_hip_deg": [
+        0,
+        5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 1.5557429909429565,
+          "interval_margin_mm": -22.646151906675485
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 2.8162588924332743,
+          "interval_margin_mm": -21.125086084959143
+        }
+      ],
+      "minimum_nominal_margin_mm": 1.5557429909429565
+    },
+    {
+      "rear_hip_deg": [
+        -2.5,
+        5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 1.4669544625984379,
+          "interval_margin_mm": -22.726855287368142
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 1.7344485193668566,
+          "interval_margin_mm": -22.234582211592706
+        }
+      ],
+      "minimum_nominal_margin_mm": 1.4669544625984379
+    },
+    {
+      "rear_hip_deg": [
+        -5,
+        -5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 5.676873006077615,
+          "interval_margin_mm": -18.397090925108785
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 1.0181919122548664,
+          "interval_margin_mm": -23.004265423057603
+        }
+      ],
+      "minimum_nominal_margin_mm": 1.0181919122548664
+    },
+    {
+      "rear_hip_deg": [
+        -5,
+        -2.5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 4.582955749363645,
+          "interval_margin_mm": -19.52385376256659
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 0.9332313113726199,
+          "interval_margin_mm": -23.08342524065457
+        }
+      ],
+      "minimum_nominal_margin_mm": 0.9332313113726199
+    },
+    {
+      "rear_hip_deg": [
+        -5,
+        0
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 3.5008004534776624,
+          "interval_margin_mm": -20.635353763779833
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 0.846273987855599,
+          "interval_margin_mm": -23.16358653360941
+        }
+      ],
+      "minimum_nominal_margin_mm": 0.846273987855599
+    },
+    {
+      "rear_hip_deg": [
+        -5,
+        2.5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 2.431581562504639,
+          "interval_margin_mm": -21.73047933755132
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 0.7574854699114512,
+          "interval_margin_mm": -23.244596710344915
+        }
+      ],
+      "minimum_nominal_margin_mm": 0.7574854699114512
+    },
+    {
+      "rear_hip_deg": [
+        -5,
+        5
+      ],
+      "front_wave_cases": [
+        {
+          "front": 0,
+          "nominal_margin_mm": 1.3765037532577333,
+          "interval_margin_mm": -22.80825071395162
+        },
+        {
+          "front": 1,
+          "nominal_margin_mm": 0.6670347715304916,
+          "interval_margin_mm": -23.326301563385353
+        }
+      ],
+      "minimum_nominal_margin_mm": 0.6670347715304916
+    }
+  ],
+  "chosen": {
+    "rear_hip_deg": [
+      5,
+      -5
+    ],
+    "front_wave_cases": [
+      {
+        "front": 0,
+        "nominal_margin_mm": 6.02071504767742,
+        "interval_margin_mm": -18.07433314316488
+      },
+      {
+        "front": 1,
+        "nominal_margin_mm": 5.362078537264985,
+        "interval_margin_mm": -18.547093831860792
+      }
+    ],
+    "minimum_nominal_margin_mm": 5.362078537264985
+  },
+  "rear_reposition_paths": [
+    {
+      "stage": "spread_rear_2",
+      "leg": 2,
+      "minimum_nominal_margin_mm": 7.81211553569586,
+      "minimum_interval_margin_mm": -15.399738513473896,
+      "rows": [
+        {
+          "phase": 0.0,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.9954815852501895,
+          "interval_support_margin_mm": -15.187534668459854,
+          "whole_swing_lower_min_z_mm": -2.049133399850689e-05
+        },
+        {
+          "phase": 0.025,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.001775966783231113,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.995212502623801,
+          "interval_support_margin_mm": -15.187842093093796,
+          "whole_swing_lower_min_z_mm": 0.05909848922203764
+        },
+        {
+          "phase": 0.05,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.012389682961688143,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.993643118326817,
+          "interval_support_margin_mm": -15.189635101432877,
+          "whole_swing_lower_min_z_mm": 0.4150932288113154
+        },
+        {
+          "phase": 0.07500000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.03613376967019512,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.990373240446752,
+          "interval_support_margin_mm": -15.193370909365964,
+          "whole_swing_lower_min_z_mm": 1.2279874575163916
+        },
+        {
+          "phase": 0.1,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.07326073403432988,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.985931629911346,
+          "interval_support_margin_mm": -15.198445411987304,
+          "whole_swing_lower_min_z_mm": 2.54381579373657
+        },
+        {
+          "phase": 0.125,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.12099299767273579,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.981432898236382,
+          "interval_support_margin_mm": -15.20358517502941,
+          "whole_swing_lower_min_z_mm": 4.313122587251755
+        },
+        {
+          "phase": 0.15000000000000002,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.174532925199433,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.978020176740984,
+          "interval_support_margin_mm": -15.207484180589724,
+          "whole_swing_lower_min_z_mm": 6.396943327182534
+        },
+        {
+          "phase": 0.17500000000000002,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.2280728527261302,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.9763438001869185,
+          "interval_support_margin_mm": -15.209399426681237,
+          "whole_swing_lower_min_z_mm": 8.579930861927025
+        },
+        {
+          "phase": 0.2,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.27580511636453586,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.97631731950395,
+          "interval_support_margin_mm": -15.209429680638458,
+          "whole_swing_lower_min_z_mm": 10.604658560540955
+        },
+        {
+          "phase": 0.225,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.3129320807286708,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.9772537592137045,
+          "interval_support_margin_mm": -15.20835980615847,
+          "whole_swing_lower_min_z_mm": 12.227640154425778
+        },
+        {
+          "phase": 0.25,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.3366761674371778,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.978291125360052,
+          "interval_support_margin_mm": -15.207174624074863,
+          "whole_swing_lower_min_z_mm": 13.286531347450676
+        },
+        {
+          "phase": 0.275,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.3472898836156347,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.978865290791479,
+          "interval_support_margin_mm": -15.206518644906126,
+          "whole_swing_lower_min_z_mm": 13.764949317027444
+        },
+        {
+          "phase": 0.30000000000000004,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.3324272161110258e-48,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.978968022726952,
+          "interval_support_margin_mm": -15.20640127453525,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.325,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0001935785217351351,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.978594009554801,
+          "interval_support_margin_mm": -15.20683891603603,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.35000000000000003,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0014008227333816826,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.976262476758207,
+          "interval_support_margin_mm": -15.209566691119164,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.375,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.004255897869514753,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.970755279964023,
+          "interval_support_margin_mm": -15.216007049072662,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.4,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.009033442417548781,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.961561183777677,
+          "interval_support_margin_mm": -15.226750268977469,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.42500000000000004,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.015708489242264267,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.948760631981401,
+          "interval_support_margin_mm": -15.24168919250467,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.45,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.02401638671033458,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.932903148120058,
+          "interval_support_margin_mm": -15.260165639325397,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.47500000000000003,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.033512719814852765,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.914879559828055,
+          "interval_support_margin_mm": -15.28112488955173,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.5,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.04363323129985824,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.895793177136487,
+          "interval_support_margin_mm": -15.303271569339906,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.525,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.05375374278486373,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.87683445303006,
+          "interval_support_margin_mm": -15.325219788699151,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.55,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0632500758893819,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.859162821625691,
+          "interval_support_margin_mm": -15.345631880151885,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.5750000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.07155797335745223,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.843797571596003,
+          "interval_support_margin_mm": -15.363343091032888,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.6000000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.07823302018216766,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.831517114009047,
+          "interval_support_margin_mm": -15.37747346635511,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.625,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08301056473020173,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.822763422112304,
+          "interval_support_margin_mm": -15.387532025497613,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.65,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08586563986633479,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.8175465524894,
+          "interval_support_margin_mm": -15.393521035389565,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.675,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08707288407798142,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.81534388924132,
+          "interval_support_margin_mm": -15.396048467457415,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.7000000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.814990877636339,
+          "interval_support_margin_mm": -15.396453459528285,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.7250000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.3472898836156348,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.81487943949414,
+          "interval_support_margin_mm": -15.396580776667012,
+          "whole_swing_lower_min_z_mm": 13.764949317027451
+        },
+        {
+          "phase": 0.75,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.33667616743717776,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.814256615357726,
+          "interval_support_margin_mm": -15.397292347996299,
+          "whole_swing_lower_min_z_mm": 13.286531347450676
+        },
+        {
+          "phase": 0.775,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.31293208072867074,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.813131335710294,
+          "interval_support_margin_mm": -15.398577970514328,
+          "whole_swing_lower_min_z_mm": 12.227640154425778
+        },
+        {
+          "phase": 0.8,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.27580511636453586,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.81211553569586,
+          "interval_support_margin_mm": -15.399738513473896,
+          "whole_swing_lower_min_z_mm": 10.604658560540955
+        },
+        {
+          "phase": 0.8250000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.2280728527261299,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.812144260532985,
+          "interval_support_margin_mm": -15.399705695589454,
+          "whole_swing_lower_min_z_mm": 8.57993086192701
+        },
+        {
+          "phase": 0.8500000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.17453292519943264,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.813962704699845,
+          "interval_support_margin_mm": -15.397628138447075,
+          "whole_swing_lower_min_z_mm": 6.39694332718252
+        },
+        {
+          "phase": 0.875,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.1209929976727357,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.817664643552049,
+          "interval_support_margin_mm": -15.393398704492927,
+          "whole_swing_lower_min_z_mm": 4.313122587251755
+        },
+        {
+          "phase": 0.9,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.07326073403432974,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.8225446285129205,
+          "interval_support_margin_mm": -15.387823362783283,
+          "whole_swing_lower_min_z_mm": 2.543815793736556
+        },
+        {
+          "phase": 0.925,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.03613376967019495,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.827362651498258,
+          "interval_support_margin_mm": -15.382318812108732,
+          "whole_swing_lower_min_z_mm": 1.2279874575163774
+        },
+        {
+          "phase": 0.9500000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.012389682961687926,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.830909641190354,
+          "interval_support_margin_mm": -15.37826640626474,
+          "whole_swing_lower_min_z_mm": 0.4150932288113154
+        },
+        {
+          "phase": 0.9750000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.0017759667832308985,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.832612025844618,
+          "interval_support_margin_mm": -15.37632144613784,
+          "whole_swing_lower_min_z_mm": 0.05909848922203764
+        },
+        {
+          "phase": 1.0,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.83290391237284,
+          "interval_support_margin_mm": -15.37598796823815,
+          "whole_swing_lower_min_z_mm": -2.049133399850689e-05
+        }
+      ]
+    },
+    {
+      "stage": "spread_rear_3",
+      "leg": 3,
+      "minimum_nominal_margin_mm": 6.381725869094909,
+      "minimum_interval_margin_mm": -17.093363553147746,
+      "rows": [
+        {
+          "phase": 0.0,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nominal_support_margin_mm": 6.5632963349042,
+          "interval_support_margin_mm": -16.881549429525393,
+          "whole_swing_lower_min_z_mm": -2.3870756194810383e-05
+        },
+        {
+          "phase": 0.025,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.001775966783231113
+          ],
+          "nominal_support_margin_mm": 6.563021927974374,
+          "interval_support_margin_mm": -16.881866747504986,
+          "whole_swing_lower_min_z_mm": 0.05909518676102721
+        },
+        {
+          "phase": 0.05,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.012389682961688143
+          ],
+          "nominal_support_margin_mm": 6.561421490471473,
+          "interval_support_margin_mm": -16.883717457307448,
+          "whole_swing_lower_min_z_mm": 0.4150899265985686
+        },
+        {
+          "phase": 0.07500000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.03613376967019512
+          ],
+          "nominal_support_margin_mm": 6.558086911936934,
+          "interval_support_margin_mm": -16.88757348865498,
+          "whole_swing_lower_min_z_mm": 1.2279841572058672
+        },
+        {
+          "phase": 0.1,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.07326073403432988
+          ],
+          "nominal_support_margin_mm": 6.553557415823198,
+          "interval_support_margin_mm": -16.892811295718808,
+          "whole_swing_lower_min_z_mm": 2.54381250012878
+        },
+        {
+          "phase": 0.125,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.12099299767273579
+          ],
+          "nominal_support_margin_mm": 6.548969668321237,
+          "interval_support_margin_mm": -16.898116463373096,
+          "whole_swing_lower_min_z_mm": 4.313119308928975
+        },
+        {
+          "phase": 0.15000000000000002,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.174532925199433
+          ],
+          "nominal_support_margin_mm": 6.545489419743058,
+          "interval_support_margin_mm": -16.90214094427095,
+          "whole_swing_lower_min_z_mm": 6.396940074888207
+        },
+        {
+          "phase": 0.17500000000000002,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.2280728527261302
+          ],
+          "nominal_support_margin_mm": 6.543779872940998,
+          "interval_support_margin_mm": -16.90411782560409,
+          "whole_swing_lower_min_z_mm": 8.579927644981694
+        },
+        {
+          "phase": 0.2,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.27580511636453586
+          ],
+          "nominal_support_margin_mm": 6.54375286828815,
+          "interval_support_margin_mm": -16.904149053175082,
+          "whole_swing_lower_min_z_mm": 10.604655382887287
+        },
+        {
+          "phase": 0.225,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3129320807286708
+          ],
+          "nominal_support_margin_mm": 6.5447078372104075,
+          "interval_support_margin_mm": -16.90304474866943,
+          "whole_swing_lower_min_z_mm": 12.22763701234377
+        },
+        {
+          "phase": 0.25,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3366761674371778
+          ],
+          "nominal_support_margin_mm": 6.54576572958772,
+          "interval_support_margin_mm": -16.901821425803593,
+          "whole_swing_lower_min_z_mm": 13.286528230391816
+        },
+        {
+          "phase": 0.275,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3472898836156347
+          ],
+          "nominal_support_margin_mm": 6.546351255956942,
+          "interval_support_margin_mm": -16.901144336327025,
+          "whole_swing_lower_min_z_mm": 13.764946211723242
+        },
+        {
+          "phase": 0.30000000000000004,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -2.3324272161110258e-48,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.546456020636054,
+          "interval_support_margin_mm": -16.901023188816904,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.325,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.0001935785217351351,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.546086508626323,
+          "interval_support_margin_mm": -16.901458970251237,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.35000000000000003,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.0014008227333816826,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.543783079066402,
+          "interval_support_margin_mm": -16.904175088447282,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.375,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.004255897869514753,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.538342563874266,
+          "interval_support_margin_mm": -16.91058748989618,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.4,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.009033442417548781,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.529260736060735,
+          "interval_support_margin_mm": -16.921282707746297,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.42500000000000004,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.015708489242264267,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.516618477513934,
+          "interval_support_margin_mm": -16.936152006314202,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.45,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.02401638671033458,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.500960335680114,
+          "interval_support_margin_mm": -16.95453763585681,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.47500000000000003,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.033512719814852765,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.483167749324862,
+          "interval_support_margin_mm": -16.97538743371242,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.5,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.04363323129985824,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.464331221523292,
+          "interval_support_margin_mm": -16.997410850597433,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.525,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.05375374278486373,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.445626113571647,
+          "interval_support_margin_mm": -17.019228992497613,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.55,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.0632500758893819,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.428195853974929,
+          "interval_support_margin_mm": -17.039512843733274,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.5750000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.07155797335745223,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.41304444888908,
+          "interval_support_margin_mm": -17.057106961351998,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.6000000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.07823302018216766,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.400937608331294,
+          "interval_support_margin_mm": -17.07113994851312,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.625,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08301056473020173,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.392309160645565,
+          "interval_support_margin_mm": -17.081126996334824,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.65,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08586563986633479,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.387167526670366,
+          "interval_support_margin_mm": -17.087072551737972,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.675,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08707288407798142,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.384996763602925,
+          "interval_support_margin_mm": -17.089581447720274,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.7000000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.3846488719393895,
+          "interval_support_margin_mm": -17.089983458637903,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.7250000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.3472898836156348
+          ],
+          "nominal_support_margin_mm": 6.3845355866281555,
+          "interval_support_margin_mm": -17.09011445921468,
+          "whole_swing_lower_min_z_mm": 13.764946211723242
+        },
+        {
+          "phase": 0.75,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.33667616743717776
+          ],
+          "nominal_support_margin_mm": 6.383902438724347,
+          "interval_support_margin_mm": -17.090846617158906,
+          "whole_swing_lower_min_z_mm": 13.28652823039181
+        },
+        {
+          "phase": 0.775,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.31293208072867074
+          ],
+          "nominal_support_margin_mm": 6.382758506740476,
+          "interval_support_margin_mm": -17.092169434283637,
+          "whole_swing_lower_min_z_mm": 12.22763701234377
+        },
+        {
+          "phase": 0.8,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.27580511636453586
+          ],
+          "nominal_support_margin_mm": 6.381725869094909,
+          "interval_support_margin_mm": -17.093363553147746,
+          "whole_swing_lower_min_z_mm": 10.604655382887287
+        },
+        {
+          "phase": 0.8250000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.2280728527261299
+          ],
+          "nominal_support_margin_mm": 6.381755070067303,
+          "interval_support_margin_mm": -17.09332978580241,
+          "whole_swing_lower_min_z_mm": 8.579927644981687
+        },
+        {
+          "phase": 0.8500000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.17453292519943264
+          ],
+          "nominal_support_margin_mm": 6.383603656281496,
+          "interval_support_margin_mm": -17.091192122431547,
+          "whole_swing_lower_min_z_mm": 6.396940074888192
+        },
+        {
+          "phase": 0.875,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.1209929976727357
+          ],
+          "nominal_support_margin_mm": 6.387366957488475,
+          "interval_support_margin_mm": -17.086840325862955,
+          "whole_swing_lower_min_z_mm": 4.313119308928968
+        },
+        {
+          "phase": 0.9,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.07326073403432974
+          ],
+          "nominal_support_margin_mm": 6.392327831783404,
+          "interval_support_margin_mm": -17.081103682807683,
+          "whole_swing_lower_min_z_mm": 2.54381250012878
+        },
+        {
+          "phase": 0.925,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.03613376967019495
+          ],
+          "nominal_support_margin_mm": 6.397225717037554,
+          "interval_support_margin_mm": -17.07543987885735,
+          "whole_swing_lower_min_z_mm": 1.2279841572058672
+        },
+        {
+          "phase": 0.9500000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.012389682961687926
+          ],
+          "nominal_support_margin_mm": 6.400831500688321,
+          "interval_support_margin_mm": -17.071270232035193,
+          "whole_swing_lower_min_z_mm": 0.4150899265985686
+        },
+        {
+          "phase": 0.9750000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0017759667832308985
+          ],
+          "nominal_support_margin_mm": 6.4025621036182745,
+          "interval_support_margin_mm": -17.06926900187105,
+          "whole_swing_lower_min_z_mm": 0.05909518676102721
+        },
+        {
+          "phase": 1.0,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nominal_support_margin_mm": 6.402858828380032,
+          "interval_support_margin_mm": -17.068925876054376,
+          "whole_swing_lower_min_z_mm": -2.3870756194810383e-05
+        }
+      ]
+    },
+    {
+      "stage": "restore_rear_3",
+      "leg": 3,
+      "minimum_nominal_margin_mm": 6.381725869094909,
+      "minimum_interval_margin_mm": -17.093363553147746,
+      "rows": [
+        {
+          "phase": 0.0,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nominal_support_margin_mm": 6.402858828380032,
+          "interval_support_margin_mm": -17.068925876054376,
+          "whole_swing_lower_min_z_mm": -2.3870756194810383e-05
+        },
+        {
+          "phase": 0.025,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.001775966783231113
+          ],
+          "nominal_support_margin_mm": 6.4025621036182745,
+          "interval_support_margin_mm": -17.06926900187105,
+          "whole_swing_lower_min_z_mm": 0.05909518676102721
+        },
+        {
+          "phase": 0.05,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.012389682961688143
+          ],
+          "nominal_support_margin_mm": 6.400831500688321,
+          "interval_support_margin_mm": -17.071270232035193,
+          "whole_swing_lower_min_z_mm": 0.4150899265985686
+        },
+        {
+          "phase": 0.07500000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.03613376967019512
+          ],
+          "nominal_support_margin_mm": 6.397225717037554,
+          "interval_support_margin_mm": -17.07543987885735,
+          "whole_swing_lower_min_z_mm": 1.2279841572058672
+        },
+        {
+          "phase": 0.1,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.07326073403432988
+          ],
+          "nominal_support_margin_mm": 6.392327831783404,
+          "interval_support_margin_mm": -17.081103682807683,
+          "whole_swing_lower_min_z_mm": 2.54381250012878
+        },
+        {
+          "phase": 0.125,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.12099299767273579
+          ],
+          "nominal_support_margin_mm": 6.387366957488475,
+          "interval_support_margin_mm": -17.086840325862955,
+          "whole_swing_lower_min_z_mm": 4.313119308928975
+        },
+        {
+          "phase": 0.15000000000000002,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.174532925199433
+          ],
+          "nominal_support_margin_mm": 6.383603656281496,
+          "interval_support_margin_mm": -17.091192122431547,
+          "whole_swing_lower_min_z_mm": 6.396940074888207
+        },
+        {
+          "phase": 0.17500000000000002,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.2280728527261302
+          ],
+          "nominal_support_margin_mm": 6.381755070067303,
+          "interval_support_margin_mm": -17.09332978580241,
+          "whole_swing_lower_min_z_mm": 8.579927644981694
+        },
+        {
+          "phase": 0.2,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.27580511636453586
+          ],
+          "nominal_support_margin_mm": 6.381725869094909,
+          "interval_support_margin_mm": -17.093363553147746,
+          "whole_swing_lower_min_z_mm": 10.604655382887287
+        },
+        {
+          "phase": 0.225,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.3129320807286708
+          ],
+          "nominal_support_margin_mm": 6.382758506740476,
+          "interval_support_margin_mm": -17.092169434283637,
+          "whole_swing_lower_min_z_mm": 12.22763701234377
+        },
+        {
+          "phase": 0.25,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.3366761674371778
+          ],
+          "nominal_support_margin_mm": 6.383902438724347,
+          "interval_support_margin_mm": -17.090846617158906,
+          "whole_swing_lower_min_z_mm": 13.286528230391816
+        },
+        {
+          "phase": 0.275,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.3472898836156347
+          ],
+          "nominal_support_margin_mm": 6.3845355866281555,
+          "interval_support_margin_mm": -17.09011445921468,
+          "whole_swing_lower_min_z_mm": 13.764946211723242
+        },
+        {
+          "phase": 0.30000000000000004,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.3846488719393895,
+          "interval_support_margin_mm": -17.089983458637903,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.325,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08707288407798133,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.384996763602925,
+          "interval_support_margin_mm": -17.089581447720274,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.35000000000000003,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08586563986633479,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.387167526670366,
+          "interval_support_margin_mm": -17.087072551737972,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.375,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.08301056473020171,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.392309160645565,
+          "interval_support_margin_mm": -17.081126996334824,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.4,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.0782330201821677,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.400937608331294,
+          "interval_support_margin_mm": -17.07113994851312,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.42500000000000004,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.0715579733574522,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.41304444888908,
+          "interval_support_margin_mm": -17.057106961351998,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.45,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.06325007588938189,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.428195853974929,
+          "interval_support_margin_mm": -17.039512843733274,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.47500000000000003,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.05375374278486371,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.445626113571647,
+          "interval_support_margin_mm": -17.019228992497613,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.5,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.04363323129985824,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.464331221523292,
+          "interval_support_margin_mm": -16.997410850597433,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.525,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.033512719814852744,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.483167749324862,
+          "interval_support_margin_mm": -16.97538743371242,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.55,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.02401638671033457,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.500960335680114,
+          "interval_support_margin_mm": -16.95453763585681,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.5750000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.015708489242264242,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.516618477513934,
+          "interval_support_margin_mm": -16.936152006314202,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.6000000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.009033442417548818,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.529260736060735,
+          "interval_support_margin_mm": -16.921282707746297,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.625,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.0042558978695147465,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.538342563874266,
+          "interval_support_margin_mm": -16.91058748989618,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.65,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.0014008227333816847,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.543783079066401,
+          "interval_support_margin_mm": -16.904175088447282,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.675,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            -0.00019357852173505774,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.546086508626323,
+          "interval_support_margin_mm": -16.901458970251237,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.7000000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3490658503988659
+          ],
+          "nominal_support_margin_mm": 6.546456020636054,
+          "interval_support_margin_mm": -16.901023188816904,
+          "whole_swing_lower_min_z_mm": 13.845299803735408
+        },
+        {
+          "phase": 0.7250000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.3472898836156348
+          ],
+          "nominal_support_margin_mm": 6.546351255956942,
+          "interval_support_margin_mm": -16.901144336327025,
+          "whole_swing_lower_min_z_mm": 13.764946211723242
+        },
+        {
+          "phase": 0.75,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.33667616743717776
+          ],
+          "nominal_support_margin_mm": 6.54576572958772,
+          "interval_support_margin_mm": -16.901821425803593,
+          "whole_swing_lower_min_z_mm": 13.28652823039181
+        },
+        {
+          "phase": 0.775,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.31293208072867074
+          ],
+          "nominal_support_margin_mm": 6.5447078372104075,
+          "interval_support_margin_mm": -16.90304474866943,
+          "whole_swing_lower_min_z_mm": 12.22763701234377
+        },
+        {
+          "phase": 0.8,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.27580511636453586
+          ],
+          "nominal_support_margin_mm": 6.54375286828815,
+          "interval_support_margin_mm": -16.904149053175082,
+          "whole_swing_lower_min_z_mm": 10.604655382887287
+        },
+        {
+          "phase": 0.8250000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.2280728527261299
+          ],
+          "nominal_support_margin_mm": 6.543779872940998,
+          "interval_support_margin_mm": -16.90411782560409,
+          "whole_swing_lower_min_z_mm": 8.579927644981687
+        },
+        {
+          "phase": 0.8500000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.17453292519943264
+          ],
+          "nominal_support_margin_mm": 6.545489419743058,
+          "interval_support_margin_mm": -16.90214094427095,
+          "whole_swing_lower_min_z_mm": 6.396940074888192
+        },
+        {
+          "phase": 0.875,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.1209929976727357
+          ],
+          "nominal_support_margin_mm": 6.548969668321237,
+          "interval_support_margin_mm": -16.898116463373096,
+          "whole_swing_lower_min_z_mm": 4.313119308928968
+        },
+        {
+          "phase": 0.9,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.07326073403432974
+          ],
+          "nominal_support_margin_mm": 6.553557415823198,
+          "interval_support_margin_mm": -16.892811295718808,
+          "whole_swing_lower_min_z_mm": 2.54381250012878
+        },
+        {
+          "phase": 0.925,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.03613376967019495
+          ],
+          "nominal_support_margin_mm": 6.558086911936934,
+          "interval_support_margin_mm": -16.88757348865498,
+          "whole_swing_lower_min_z_mm": 1.2279841572058672
+        },
+        {
+          "phase": 0.9500000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.012389682961687926
+          ],
+          "nominal_support_margin_mm": 6.561421490471473,
+          "interval_support_margin_mm": -16.883717457307448,
+          "whole_swing_lower_min_z_mm": 0.4150899265985686
+        },
+        {
+          "phase": 0.9750000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0017759667832308985
+          ],
+          "nominal_support_margin_mm": 6.563021927974374,
+          "interval_support_margin_mm": -16.881866747504986,
+          "whole_swing_lower_min_z_mm": 0.05909518676102721
+        },
+        {
+          "phase": 1.0,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "nominal_support_margin_mm": 6.5632963349042,
+          "interval_support_margin_mm": -16.881549429525393,
+          "whole_swing_lower_min_z_mm": -2.3870756194810383e-05
+        }
+      ]
+    },
+    {
+      "stage": "restore_rear_2",
+      "leg": 2,
+      "minimum_nominal_margin_mm": 7.81211553569586,
+      "minimum_interval_margin_mm": -15.399738513473896,
+      "rows": [
+        {
+          "phase": 0.0,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.83290391237284,
+          "interval_support_margin_mm": -15.37598796823815,
+          "whole_swing_lower_min_z_mm": -2.049133399850689e-05
+        },
+        {
+          "phase": 0.025,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.001775966783231113,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.832612025844618,
+          "interval_support_margin_mm": -15.37632144613784,
+          "whole_swing_lower_min_z_mm": 0.05909848922203764
+        },
+        {
+          "phase": 0.05,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.012389682961688143,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.830909641190354,
+          "interval_support_margin_mm": -15.37826640626474,
+          "whole_swing_lower_min_z_mm": 0.4150932288113154
+        },
+        {
+          "phase": 0.07500000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.03613376967019512,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.827362651498258,
+          "interval_support_margin_mm": -15.382318812108732,
+          "whole_swing_lower_min_z_mm": 1.2279874575163916
+        },
+        {
+          "phase": 0.1,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.07326073403432988,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.8225446285129205,
+          "interval_support_margin_mm": -15.387823362783283,
+          "whole_swing_lower_min_z_mm": 2.54381579373657
+        },
+        {
+          "phase": 0.125,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.12099299767273579,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.817664643552049,
+          "interval_support_margin_mm": -15.393398704492927,
+          "whole_swing_lower_min_z_mm": 4.313122587251755
+        },
+        {
+          "phase": 0.15000000000000002,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.174532925199433,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.813962704699845,
+          "interval_support_margin_mm": -15.397628138447075,
+          "whole_swing_lower_min_z_mm": 6.396943327182534
+        },
+        {
+          "phase": 0.17500000000000002,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.2280728527261302,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.812144260532985,
+          "interval_support_margin_mm": -15.399705695589454,
+          "whole_swing_lower_min_z_mm": 8.579930861927025
+        },
+        {
+          "phase": 0.2,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.27580511636453586,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.81211553569586,
+          "interval_support_margin_mm": -15.399738513473896,
+          "whole_swing_lower_min_z_mm": 10.604658560540955
+        },
+        {
+          "phase": 0.225,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.3129320807286708,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.813131335710294,
+          "interval_support_margin_mm": -15.398577970514328,
+          "whole_swing_lower_min_z_mm": 12.227640154425778
+        },
+        {
+          "phase": 0.25,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.3366761674371778,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.814256615357726,
+          "interval_support_margin_mm": -15.397292347996299,
+          "whole_swing_lower_min_z_mm": 13.286531347450676
+        },
+        {
+          "phase": 0.275,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.3472898836156347,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.814879439494139,
+          "interval_support_margin_mm": -15.396580776667012,
+          "whole_swing_lower_min_z_mm": 13.764949317027444
+        },
+        {
+          "phase": 0.30000000000000004,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08726646259971647,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.814990877636339,
+          "interval_support_margin_mm": -15.396453459528285,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.325,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08707288407798133,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.815343889241321,
+          "interval_support_margin_mm": -15.396048467457415,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.35000000000000003,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08586563986633479,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.8175465524894,
+          "interval_support_margin_mm": -15.393521035389565,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.375,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.08301056473020171,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.822763422112304,
+          "interval_support_margin_mm": -15.387532025497613,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.4,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0782330201821677,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.831517114009047,
+          "interval_support_margin_mm": -15.37747346635511,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.42500000000000004,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0715579733574522,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.843797571596003,
+          "interval_support_margin_mm": -15.363343091032888,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.45,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.06325007588938189,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.859162821625691,
+          "interval_support_margin_mm": -15.345631880151885,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.47500000000000003,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.05375374278486371,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.87683445303006,
+          "interval_support_margin_mm": -15.325219788699151,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.5,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.04363323129985824,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.895793177136487,
+          "interval_support_margin_mm": -15.303271569339906,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.525,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.033512719814852744,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.914879559828055,
+          "interval_support_margin_mm": -15.28112488955173,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.55,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.02401638671033457,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.932903148120058,
+          "interval_support_margin_mm": -15.260165639325397,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.5750000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.015708489242264242,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.9487606319814015,
+          "interval_support_margin_mm": -15.24168919250467,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.6000000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.009033442417548818,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.961561183777677,
+          "interval_support_margin_mm": -15.226750268977469,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.625,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0042558978695147465,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.970755279964023,
+          "interval_support_margin_mm": -15.216007049072662,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.65,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0014008227333816847,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.976262476758207,
+          "interval_support_margin_mm": -15.209566691119164,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.675,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.00019357852173505774,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.978594009554801,
+          "interval_support_margin_mm": -15.20683891603603,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.7000000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.3490658503988659,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.978968022726952,
+          "interval_support_margin_mm": -15.20640127453525,
+          "whole_swing_lower_min_z_mm": 13.845302907038537
+        },
+        {
+          "phase": 0.7250000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.3472898836156348,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.978865290791479,
+          "interval_support_margin_mm": -15.206518644906126,
+          "whole_swing_lower_min_z_mm": 13.764949317027451
+        },
+        {
+          "phase": 0.75,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.33667616743717776,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.978291125360052,
+          "interval_support_margin_mm": -15.207174624074863,
+          "whole_swing_lower_min_z_mm": 13.286531347450676
+        },
+        {
+          "phase": 0.775,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.31293208072867074,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.9772537592137045,
+          "interval_support_margin_mm": -15.20835980615847,
+          "whole_swing_lower_min_z_mm": 12.227640154425778
+        },
+        {
+          "phase": 0.8,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.27580511636453586,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.97631731950395,
+          "interval_support_margin_mm": -15.209429680638458,
+          "whole_swing_lower_min_z_mm": 10.604658560540955
+        },
+        {
+          "phase": 0.8250000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.2280728527261299,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.9763438001869185,
+          "interval_support_margin_mm": -15.209399426681237,
+          "whole_swing_lower_min_z_mm": 8.57993086192701
+        },
+        {
+          "phase": 0.8500000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.17453292519943264,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.978020176740984,
+          "interval_support_margin_mm": -15.207484180589724,
+          "whole_swing_lower_min_z_mm": 6.39694332718252
+        },
+        {
+          "phase": 0.875,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.1209929976727357,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.981432898236382,
+          "interval_support_margin_mm": -15.20358517502941,
+          "whole_swing_lower_min_z_mm": 4.313122587251755
+        },
+        {
+          "phase": 0.9,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.07326073403432974,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.985931629911346,
+          "interval_support_margin_mm": -15.198445411987304,
+          "whole_swing_lower_min_z_mm": 2.543815793736556
+        },
+        {
+          "phase": 0.925,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.03613376967019495,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.990373240446752,
+          "interval_support_margin_mm": -15.193370909365964,
+          "whole_swing_lower_min_z_mm": 1.2279874575163774
+        },
+        {
+          "phase": 0.9500000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.012389682961687926,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.993643118326817,
+          "interval_support_margin_mm": -15.189635101432877,
+          "whole_swing_lower_min_z_mm": 0.4150932288113154
+        },
+        {
+          "phase": 0.9750000000000001,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.0017759667832308985,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.995212502623801,
+          "interval_support_margin_mm": -15.187842093093796,
+          "whole_swing_lower_min_z_mm": 0.05909848922203764
+        },
+        {
+          "phase": 1.0,
+          "pose14_mm_radians": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.0,
+            0.0
+          ],
+          "nominal_support_margin_mm": 7.9954815852501895,
+          "interval_support_margin_mm": -15.187534668459854,
+          "whole_swing_lower_min_z_mm": -2.049133399850689e-05
+        }
+      ]
+    }
+  ]
+}

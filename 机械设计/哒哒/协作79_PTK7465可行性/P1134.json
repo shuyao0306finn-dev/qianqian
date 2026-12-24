@@ -1,0 +1,52 @@
+{
+ "ear0_-1": [
+  "S71_UpperShell_InternalSeat_CandidateA",
+  "P289_0"
+ ],
+ "ear0_1": [
+  "S71_UpperShell_InternalSeat_CandidateA"
+ ],
+ "center0": [
+  "S71_UpperShell_InternalSeat_CandidateA"
+ ],
+ "ear1_-1": [
+  "S71_UpperShell_InternalSeat_CandidateA",
+  "P340_Arc"
+ ],
+ "ear1_1": [
+  "S71_UpperShell_InternalSeat_CandidateA",
+  "P289_5",
+  "A82_Drive2_1"
+ ],
+ "center1": [
+  "S71_UpperShell_InternalSeat_CandidateA"
+ ],
+ "ear2_-1": [
+  "S71_UpperShell_InternalSeat_CandidateA",
+  "P289_5",
+  "A82_Drive2_1",
+  "A82_Tie2_10"
+ ],
+ "ear2_1": [
+  "S71_UpperShell_InternalSeat_CandidateA"
+ ],
+ "center2": [
+  "S71_UpperShell_InternalSeat_CandidateA"
+ ],
+ "ear3_-1": [
+  "S71_UpperShell_InternalSeat_CandidateA",
+  "P289_6",
+  "A82_Drive3_1",
+  "A82_Tie3_10"
+ ],
+ "ear3_1": [
+  "S71_UpperShell_InternalSeat_CandidateA"
+ ],
+ "center3": [
+  "S71_UpperShell_InternalSeat_CandidateA"
+ ],
+ "knee0": [],
+ "knee1": [],
+ "knee2": [],
+ "knee3": []
+}

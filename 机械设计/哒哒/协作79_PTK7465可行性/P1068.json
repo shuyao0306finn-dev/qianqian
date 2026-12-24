@@ -1,0 +1,96 @@
+{
+ "0": {
+  "angles": [
+   [
+    0,
+    [
+     [],
+     [],
+     [],
+     []
+    ]
+   ],
+   [
+    3,
+    [
+     [],
+     [],
+     [],
+     []
+    ]
+   ]
+  ],
+  "tool": [
+   "S71_UpperShell_InternalSeat_CandidateA"
+  ],
+  "shaft": [
+   "P289_0"
+  ]
+ },
+ "1": {
+  "angles": [
+   [
+    0,
+    [
+     [],
+     [],
+     [],
+     []
+    ]
+   ],
+   [
+    3,
+    [
+     [],
+     [],
+     [],
+     []
+    ]
+   ]
+  ],
+  "tool": [
+   "S71_UpperShell_InternalSeat_CandidateA"
+  ],
+  "shaft": [
+   "P340_Arc"
+  ]
+ },
+ "2": {
+  "angles": [
+   [
+    0,
+    [
+     [],
+     [],
+     [],
+     []
+    ]
+   ]
+  ],
+  "tool": [
+   "S71_UpperShell_InternalSeat_CandidateA"
+  ],
+  "shaft": [
+   "P289_5"
+  ]
+ },
+ "3": {
+  "angles": [
+   [
+    0,
+    [
+     [],
+     [],
+     [],
+     []
+    ]
+   ]
+  ],
+  "tool": [
+   "S71_UpperShell_InternalSeat_CandidateA"
+  ],
+  "shaft": [
+   "P289_6"
+  ]
+ }
+}

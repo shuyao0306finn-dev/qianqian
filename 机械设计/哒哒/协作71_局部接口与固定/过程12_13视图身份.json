@@ -1,0 +1,14 @@
+[
+  {
+    "image": "过程12_双板边夹_修前.png",
+    "source": "过程12_OLED螺钉与双板可拆边夹.blend",
+    "sha256": "d89748b86cec9e723b768ba41638e41a7c05ca7b2036f4436cb256f58976e4d8",
+    "status": "Historical candidate only, not latest cleared geometry"
+  },
+  {
+    "image": "过程13_下层固定_修前.png",
+    "source": "过程13_电池横梁与双稳压托座.blend",
+    "sha256": "da178dcea70e9602df971e2d8a4ce2f883cc6bba9a78fcee33a5d89106880eae",
+    "status": "Historical candidate only, not latest cleared geometry"
+  }
+]

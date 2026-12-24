@@ -1,0 +1,765 @@
+{
+  "model_sha256": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c",
+  "scope": "Current v70 electronics positions and modified tray, revised individually split archived component mass intervals, enclosing switch mass includes bezel and rocker. Geometric centers assumed; no installed weighing. Equivalent missing hardware clusters remain assumed. Sole shape projection only, no measured friction, compliance, execution, full eight-axis assembly or reachable body shift. The single-foot whole-weight force is an intentionally conservative scale, not solved actual three-foot reactions.",
+  "mass_sources": {
+    "02_UpperShell_Orange": {
+      "center_XYZ_mm": [
+        0.00012,
+        4.12696,
+        73.36745
+      ],
+      "mass_g": [
+        34.51307,
+        85.59242
+      ],
+      "source": "current saved mesh centroid and volume, effective PLA 0.50–1.24 g/cm³ assumed uniformly distributed and not sliced"
+    },
+    "01_LowerBelly_Black": {
+      "center_XYZ_mm": [
+        4e-05,
+        3.74773,
+        32.51514
+      ],
+      "mass_g": [
+        25.38485,
+        62.95442
+      ],
+      "source": "current saved mesh centroid and volume, effective PLA 0.50–1.24 g/cm³ assumed uniformly distributed and not sliced"
+    },
+    "03_Upper_Deck_Tray_Printable": {
+      "center_XYZ_mm": [
+        -0.29552,
+        7.273532,
+        54.75
+      ],
+      "mass_g": [
+        7.920096131356353,
+        19.641838405763757
+      ],
+      "source": "Current GUI-cut tray mesh; unmeasured effective PLA density range 0.50..1.24 g/cm3"
+    },
+    "04f_Femur_Revised_MinusX": {
+      "center_XYZ_mm": [
+        -81.14871,
+        -38.18127,
+        39.84374
+      ],
+      "mass_g": [
+        2.79764,
+        6.93814
+      ],
+      "source": "current saved mesh centroid and volume, effective PLA 0.50–1.24 g/cm³ assumed uniformly distributed and not sliced"
+    },
+    "04c_Femur_RearRight_Black": {
+      "center_XYZ_mm": [
+        -73.57378,
+        34.66571,
+        41.3147
+      ],
+      "mass_g": [
+        2.37319,
+        5.88552
+      ],
+      "source": "current saved mesh centroid and volume, effective PLA 0.50–1.24 g/cm³ assumed uniformly distributed and not sliced"
+    },
+    "04d_Femur_RearLeft_Black": {
+      "center_XYZ_mm": [
+        73.57378,
+        34.66571,
+        41.3147
+      ],
+      "mass_g": [
+        2.37319,
+        5.88552
+      ],
+      "source": "current saved mesh centroid and volume, effective PLA 0.50–1.24 g/cm³ assumed uniformly distributed and not sliced"
+    },
+    "05c_FrontClaw_Mirrored_Planted": {
+      "center_XYZ_mm": [
+        -90.70741,
+        -70.9526,
+        19.05292
+      ],
+      "mass_g": [
+        18.38601,
+        45.59729
+      ],
+      "source": "current saved mesh centroid and volume, effective PLA 0.50–1.24 g/cm³ assumed uniformly distributed and not sliced"
+    },
+    "06a_RearLeg_Right_Teardrop_Orange": {
+      "center_XYZ_mm": [
+        -97.92726,
+        45.58318,
+        35.89654
+      ],
+      "mass_g": [
+        7.92779,
+        19.66091
+      ],
+      "source": "current saved mesh centroid and volume, effective PLA 0.50–1.24 g/cm³ assumed uniformly distributed and not sliced"
+    },
+    "06b_RearLeg_Left_Teardrop_Orange": {
+      "center_XYZ_mm": [
+        97.92726,
+        45.58318,
+        35.89655
+      ],
+      "mass_g": [
+        7.92779,
+        19.66091
+      ],
+      "source": "current saved mesh centroid and volume, effective PLA 0.50–1.24 g/cm³ assumed uniformly distributed and not sliced"
+    },
+    "HW_11_MG90S_Hip_FR_NegX": {
+      "center_XYZ_mm": [
+        -58.39998,
+        -18.85,
+        51.375
+      ],
+      "mass_g": [
+        13.0,
+        15.0
+      ],
+      "source": "archived seller label about 14 g; current approximate envelope centroid"
+    },
+    "HW_11_MG90S_Hip_FR_NegX_horn_mounting_hardware": {
+      "center_XYZ_mm": [
+        -58.39998,
+        -18.85,
+        51.375
+      ],
+      "mass_g": [
+        1.0,
+        3.5
+      ],
+      "source": "one approximate cluster for horn, five fasteners and retention hardware near the assembly; replacement core geometry remains unverified"
+    },
+    "HW_11_MG90S_Hip_FL_PosX": {
+      "center_XYZ_mm": [
+        58.40001,
+        -18.85,
+        51.375
+      ],
+      "mass_g": [
+        13.0,
+        15.0
+      ],
+      "source": "archived seller label about 14 g; current approximate envelope centroid"
+    },
+    "HW_11_MG90S_Hip_FL_PosX_horn_mounting_hardware": {
+      "center_XYZ_mm": [
+        58.40001,
+        -18.85,
+        51.375
+      ],
+      "mass_g": [
+        1.0,
+        3.5
+      ],
+      "source": "one approximate cluster for horn, five fasteners and retention hardware near the assembly; replacement core geometry remains unverified"
+    },
+    "HW_11_MG90S_Hip_RR_NegX": {
+      "center_XYZ_mm": [
+        -57.39998,
+        18.75,
+        51.375
+      ],
+      "mass_g": [
+        13.0,
+        15.0
+      ],
+      "source": "archived seller label about 14 g; current approximate envelope centroid"
+    },
+    "HW_11_MG90S_Hip_RR_NegX_horn_mounting_hardware": {
+      "center_XYZ_mm": [
+        -57.39998,
+        18.75,
+        51.375
+      ],
+      "mass_g": [
+        1.0,
+        3.5
+      ],
+      "source": "one approximate cluster for horn, five fasteners and retention hardware near the assembly; replacement core geometry remains unverified"
+    },
+    "HW_11_MG90S_Hip_RL_PosX": {
+      "center_XYZ_mm": [
+        57.40001,
+        18.75,
+        51.375
+      ],
+      "mass_g": [
+        13.0,
+        15.0
+      ],
+      "source": "archived seller label about 14 g; current approximate envelope centroid"
+    },
+    "HW_11_MG90S_Hip_RL_PosX_horn_mounting_hardware": {
+      "center_XYZ_mm": [
+        57.40001,
+        18.75,
+        51.375
+      ],
+      "mass_g": [
+        1.0,
+        3.5
+      ],
+      "source": "one approximate cluster for horn, five fasteners and retention hardware near the assembly; replacement core geometry remains unverified"
+    },
+    "HW_KneeServo_06a_RearLeg_Right_Teardrop_Orange": {
+      "center_XYZ_mm": [
+        -85.4304,
+        40.4331,
+        38.93213
+      ],
+      "mass_g": [
+        13.0,
+        15.0
+      ],
+      "source": "archived seller label about 14 g; current approximate envelope centroid"
+    },
+    "HW_KneeServo_06a_RearLeg_Right_Teardrop_Orange_horn_mounting_hardware": {
+      "center_XYZ_mm": [
+        -77.52283,
+        37.22739,
+        38.62078
+      ],
+      "mass_g": [
+        1.0,
+        3.5
+      ],
+      "source": "one approximate cluster for horn, five fasteners and retention hardware near the assembly; replacement core geometry remains unverified"
+    },
+    "HW_KneeServo_06b_RearLeg_Left": {
+      "center_XYZ_mm": [
+        85.4304,
+        40.4331,
+        38.93213
+      ],
+      "mass_g": [
+        13.0,
+        15.0
+      ],
+      "source": "archived seller label about 14 g; current approximate envelope centroid"
+    },
+    "HW_KneeServo_06b_RearLeg_Left_horn_mounting_hardware": {
+      "center_XYZ_mm": [
+        77.52283,
+        37.22739,
+        38.62078
+      ],
+      "mass_g": [
+        1.0,
+        3.5
+      ],
+      "source": "one approximate cluster for horn, five fasteners and retention hardware near the assembly; replacement core geometry remains unverified"
+    },
+    "HW_KneeServo_Mirrored_Stand_Proxy": {
+      "center_XYZ_mm": [
+        -92.67358,
+        -55.20613,
+        26.53134
+      ],
+      "mass_g": [
+        13.0,
+        15.0
+      ],
+      "source": "archived seller label about 14 g; current approximate envelope centroid"
+    },
+    "HW_KneeServo_Mirrored_Stand_Proxy_horn_mounting_hardware": {
+      "center_XYZ_mm": [
+        -89.68799,
+        -48.35957,
+        30.66826
+      ],
+      "mass_g": [
+        1.0,
+        3.5
+      ],
+      "source": "one approximate cluster for horn, five fasteners and retention hardware near the assembly; replacement core geometry remains unverified"
+    },
+    "estimated_wire_battery": {
+      "center_XYZ_mm": [
+        0.0,
+        11.5,
+        44.0
+      ],
+      "mass_g": [
+        5.0,
+        20.0
+      ],
+      "source": "missing final routes/mount plates; assigned conditional position range",
+      "location_min_mm": [
+        -38,
+        -5,
+        28
+      ],
+      "location_max_mm": [
+        38,
+        28,
+        60
+      ]
+    },
+    "estimated_wire_OLED": {
+      "center_XYZ_mm": [
+        0.0,
+        -30.5,
+        53.0
+      ],
+      "mass_g": [
+        1.4,
+        4.69
+      ],
+      "source": "missing final routes/mount plates; assigned conditional position range",
+      "location_min_mm": [
+        -33,
+        -51,
+        40
+      ],
+      "location_max_mm": [
+        33,
+        -10,
+        66
+      ]
+    },
+    "estimated_missing_body_hardware": {
+      "center_XYZ_mm": [
+        0.0,
+        0.0,
+        47.0
+      ],
+      "mass_g": [
+        6.0,
+        24.0
+      ],
+      "source": "missing final routes/mount plates; assigned conditional position range",
+      "location_min_mm": [
+        -55,
+        -45,
+        24
+      ],
+      "location_max_mm": [
+        55,
+        45,
+        70
+      ]
+    },
+    "A67_P_UpperLink": {
+      "center_XYZ_mm": [
+        79.529854,
+        -36.654812,
+        42.754364
+      ],
+      "mass_g": [
+        3.0443067454648167,
+        7.549880728752745
+      ],
+      "source": "Current saved mesh centroid and volume, effective PLA 0.50–1.24 g/cm³ as previous unmeasured interval."
+    },
+    "A67_P_DistalClaw": {
+      "center_XYZ_mm": [
+        90.70739,
+        -70.952606,
+        19.052919
+      ],
+      "mass_g": [
+        18.386018291879072,
+        45.597325363860094
+      ],
+      "source": "Current saved mesh centroid and volume, effective PLA 0.50–1.24 g/cm³ as previous unmeasured interval."
+    },
+    "A67_P_DistalServo": {
+      "center_XYZ_mm": [
+        92.673553,
+        -55.206135,
+        26.531347
+      ],
+      "mass_g": [
+        13.0,
+        15.0
+      ],
+      "source": "archived seller label about 14 g; current approximate envelope centroid"
+    },
+    "A67_P_DistalHardware_Estimated": {
+      "center_XYZ_mm": [
+        88.414139,
+        -47.151707,
+        31.626579
+      ],
+      "mass_g": [
+        1.0,
+        3.5
+      ],
+      "source": "one approximate cluster for horn, five fasteners and retention hardware near the assembly; replacement core geometry remains unverified"
+    },
+    "E10_fuse_holder.002": {
+      "center_XYZ_mm": [
+        0.0,
+        31.0,
+        39.0
+      ],
+      "mass_g": [
+        5.0,
+        12.0
+      ],
+      "source": "XF-C506-53厂家归档，机械外廓45×22.5×18.5; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E11_MINI297_fuse_in_holder": {
+      "center_XYZ_mm": [
+        1e-06,
+        31.0,
+        41.75
+      ],
+      "mass_g": [
+        1.0,
+        3.0
+      ],
+      "source": "已购MINI，候选插入位置，余片机外; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E12_AM1015_mated_battery_half": {
+      "center_XYZ_mm": [
+        -44.0,
+        -11.000004,
+        43.0
+      ],
+      "mass_g": [
+        1.0,
+        3.8
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E13_AM1015_mated_robot_half": {
+      "center_XYZ_mm": [
+        -44.0,
+        2.999997,
+        43.0
+      ],
+      "mass_g": [
+        1.0,
+        3.8
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E14_battery_DC_tail_socket": {
+      "center_XYZ_mm": [
+        44.0,
+        -3.999996,
+        43.0
+      ],
+      "mass_g": [
+        0.8,
+        3.0
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E15_distribution_piece": {
+      "center_XYZ_mm": [
+        -40.0,
+        -6.999999,
+        59.549999
+      ],
+      "mass_g": [
+        1.8,
+        6.0
+      ],
+      "source": "沿牛牛49端接流向，按所需分电局部的候选包络; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E16_DFR0753_logic": {
+      "center_XYZ_mm": [
+        36.0,
+        28.0,
+        37.350002
+      ],
+      "mass_g": [
+        5.0,
+        9.0
+      ],
+      "source": "DFR0753厂页型号，归档同板号渠道25×20×7.7mm对版候选; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E16_DFR0753_motor": {
+      "center_XYZ_mm": [
+        -36.0,
+        28.0,
+        37.350002
+      ],
+      "mass_g": [
+        5.0,
+        9.0
+      ],
+      "source": "DFR0753厂页型号，归档同板号渠道25×20×7.7mm对版候选; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E01_OLED17009": {
+      "center_XYZ_mm": [
+        0.0,
+        -46.249287,
+        54.501732
+      ],
+      "mass_g": [
+        8.0,
+        14.0
+      ],
+      "source": "17009真实厂家Brep、P2/P3R; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E02_battery_2S": {
+      "center_XYZ_mm": [
+        0.0,
+        -2.5,
+        39.0
+      ],
+      "mass_g": [
+        105.0,
+        125.0
+      ],
+      "source": "亚博当前已购，67×37×22mm及约115g为归档标称; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E03_S2_PCB": {
+      "center_XYZ_mm": [
+        28.700001,
+        -14.3,
+        57.650002
+      ],
+      "mass_g": [
+        3.0,
+        6.0
+      ],
+      "source": "沿现有S2安装包络+照片，精确板外廓未到; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E04_S2_headers_components": {
+      "center_XYZ_mm": [
+        28.699997,
+        -12.4,
+        62.400002
+      ],
+      "mass_g": [
+        2.0,
+        5.0
+      ],
+      "source": "归档S2板照、8针7线与USB/按键；方向暂定; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E05_S3_PCB": {
+      "center_XYZ_mm": [
+        0.0,
+        13.5,
+        57.650002
+      ],
+      "mass_g": [
+        11.0,
+        20.0
+      ],
+      "source": "亚博S3/N16R8官方标称包络及既有归档装配; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E06_S3_connector_and_module": {
+      "center_XYZ_mm": [
+        0.75,
+        13.400001,
+        64.5
+      ],
+      "mass_g": [
+        5.0,
+        11.0
+      ],
+      "source": "归档S3板照片与右COM/H4标识，接头外廓区间; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E07_speaker": {
+      "center_XYZ_mm": [
+        0.0,
+        -34.0,
+        34.0
+      ],
+      "mass_g": [
+        6.0,
+        13.0
+      ],
+      "source": "原配标称35×25×6.2及既有H4实播; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E08_NKK_switch_body": {
+      "center_XYZ_mm": [
+        0,
+        47,
+        59.1
+      ],
+      "mass_g": [
+        6.0,
+        12.0
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    },
+    "E09_NKK_terminal_sleeves": {
+      "center_XYZ_mm": [
+        0.0,
+        32.5,
+        58.049999
+      ],
+      "mass_g": [
+        0.25,
+        1.5
+      ],
+      "source": "协作52原厂密封JWMW图，端片位置与热缩暂定; box centroid assumed; mass not weighed. E08 range includes E17/E18 bezel and rocker, no added mass for those duplicate envelopes."
+    }
+  },
+  "total_mass_interval_g": [
+    422.28395116870024,
+    778.7541744983764
+  ],
+  "nominal_mass_g": 600.5190628335383,
+  "frame_results": {
+    "1": {
+      "nominal_center_XYZ_mm": [
+        -0.047749,
+        -5.11462,
+        42.973156
+      ],
+      "geometric_active_feet": [
+        "A67_P_DistalClaw",
+        "05c_FrontClaw_Mirrored_Planted",
+        "06a_RearLeg_Right_Teardrop_Orange",
+        "06b_RearLeg_Left_Teardrop_Orange"
+      ],
+      "support_when_lifted_P_claw": {
+        "nominal_margin_mm": 22.13257,
+        "interval_worst_margin_mm": 9.20685,
+        "limiting_inward_XY": [
+          -0.598485,
+          0.801134
+        ],
+        "projection_shift_to_3mm_mm": 0
+      }
+    },
+    "20": {
+      "nominal_center_XYZ_mm": [
+        -0.026852,
+        -5.145673,
+        43.04007
+      ],
+      "geometric_active_feet": [
+        "05c_FrontClaw_Mirrored_Planted",
+        "06a_RearLeg_Right_Teardrop_Orange",
+        "06b_RearLeg_Left_Teardrop_Orange"
+      ],
+      "support_when_lifted_P_claw": {
+        "nominal_margin_mm": 22.09519,
+        "interval_worst_margin_mm": 9.14854,
+        "limiting_inward_XY": [
+          -0.598485,
+          0.801134
+        ],
+        "projection_shift_to_3mm_mm": 0
+      }
+    },
+    "40": {
+      "nominal_center_XYZ_mm": [
+        0.000835,
+        -5.174127,
+        43.112736
+      ],
+      "geometric_active_feet": [
+        "05c_FrontClaw_Mirrored_Planted",
+        "06a_RearLeg_Right_Teardrop_Orange",
+        "06b_RearLeg_Left_Teardrop_Orange"
+      ],
+      "support_when_lifted_P_claw": {
+        "nominal_margin_mm": 22.05582,
+        "interval_worst_margin_mm": 9.08715,
+        "limiting_inward_XY": [
+          -0.598485,
+          0.801134
+        ],
+        "projection_shift_to_3mm_mm": 0
+      }
+    },
+    "60": {
+      "nominal_center_XYZ_mm": [
+        -0.025919,
+        -5.146823,
+        43.042759
+      ],
+      "geometric_active_feet": [
+        "05c_FrontClaw_Mirrored_Planted",
+        "06a_RearLeg_Right_Teardrop_Orange",
+        "06b_RearLeg_Left_Teardrop_Orange"
+      ],
+      "support_when_lifted_P_claw": {
+        "nominal_margin_mm": 22.09371,
+        "interval_worst_margin_mm": 9.14624,
+        "limiting_inward_XY": [
+          -0.598485,
+          0.801134
+        ],
+        "projection_shift_to_3mm_mm": 0
+      }
+    },
+    "80": {
+      "nominal_center_XYZ_mm": [
+        -0.047749,
+        -5.11462,
+        42.973156
+      ],
+      "geometric_active_feet": [
+        "A67_P_DistalClaw",
+        "05c_FrontClaw_Mirrored_Planted",
+        "06a_RearLeg_Right_Teardrop_Orange",
+        "06b_RearLeg_Left_Teardrop_Orange"
+      ],
+      "support_when_lifted_P_claw": {
+        "nominal_margin_mm": 22.13257,
+        "interval_worst_margin_mm": 9.20685,
+        "limiting_inward_XY": [
+          -0.598485,
+          0.801134
+        ],
+        "projection_shift_to_3mm_mm": 0
+      }
+    }
+  },
+  "single_foot_release_geometry": {
+    "A67_P_DistalClaw": {
+      "nominal_margin_mm": 22.13257,
+      "interval_worst_margin_mm": 9.20685,
+      "limiting_inward_XY": [
+        -0.598485,
+        0.801134
+      ],
+      "projection_shift_to_3mm_mm": 0
+    },
+    "05c_FrontClaw_Mirrored_Planted": {
+      "nominal_margin_mm": 22.07543,
+      "interval_worst_margin_mm": 9.24205,
+      "limiting_inward_XY": [
+        0.598485,
+        0.801134
+      ],
+      "projection_shift_to_3mm_mm": 0
+    },
+    "06a_RearLeg_Right_Teardrop_Orange": {
+      "nominal_margin_mm": -9.59507,
+      "interval_worst_margin_mm": -21.07931,
+      "limiting_inward_XY": [
+        0.544698,
+        -0.838632
+      ],
+      "projection_shift_to_3mm_mm": 24.07931
+    },
+    "06b_RearLeg_Left_Teardrop_Orange": {
+      "nominal_margin_mm": -9.54306,
+      "interval_worst_margin_mm": -21.01202,
+      "limiting_inward_XY": [
+        -0.544698,
+        -0.838632
+      ],
+      "projection_shift_to_3mm_mm": 24.01202
+    }
+  },
+  "ground_triangle_projection_mm2": {
+    "A67_P_DistalClaw": 171.15574817731977,
+    "05c_FrontClaw_Mirrored_Planted": 171.16891326967743,
+    "06a_RearLeg_Right_Teardrop_Orange": 7.36105463738204,
+    "06b_RearLeg_Left_Teardrop_Orange": 7.36105463738204
+  },
+  "whole_weight_on_one_foot_scale": {
+    "upper_vertical_N": 7.636969625344503,
+    "rear_average_pressure_MPa": 1.0374830783840767,
+    "front_knee_gravity_lever_max_mm": 35.494760513305664,
+    "front_knee_torque_upper_Nm": 0.27107240789899284,
+    "note": "No servo continuous capacity or PLA allowable stress is assumed."
+  }
+}

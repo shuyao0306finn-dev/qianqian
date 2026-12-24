@@ -1,0 +1,33 @@
+[
+  {
+    "source_length": 75.92406552377386,
+    "radius": 1.0,
+    "valid": true
+  },
+  {
+    "source_length": 25.304077785652797,
+    "radius": 1.0,
+    "valid": true
+  },
+  {
+    "source_length": 31.135242950681512,
+    "radius": 1.0,
+    "valid": true
+  },
+  {
+    "source_length": 31.135243327959508,
+    "valid": false
+  },
+  {
+    "source_length": 106.85026782619805,
+    "valid": false
+  },
+  {
+    "source_length": 71.98352841762636,
+    "valid": false
+  },
+  {
+    "source_length": 34.86673927732109,
+    "valid": false
+  }
+]

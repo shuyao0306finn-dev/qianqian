@@ -1,0 +1,58 @@
+{
+  "model_sha256": "8810cc58ad6b49e6d1a4b42b037b97ddba10386dfe4b1696a586c39f065f3657",
+  "objects": [
+    {
+      "name": "B75_Savox_OEM_BODY",
+      "volume_mm3": 7634.084977033308,
+      "solid_PLA_mass_g": 9.466265371521303,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "B75_LoadCore_EarCradle_Ribs",
+      "volume_mm3": 1465.0127370294574,
+      "solid_PLA_mass_g": 1.8166157939165273,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "B75_ClawSkin_1p2_working",
+      "volume_mm3": 7117.122149481387,
+      "solid_PLA_mass_g": 8.82523146535692,
+      "nonmanifold_edges": 0
+    },
+    {
+      "name": "A67_P_UpperLink",
+      "volume_mm3": 6084.467451455235,
+      "solid_PLA_mass_g": 7.544739639804492,
+      "nonmanifold_edges": 0
+    }
+  ],
+  "intersections": [
+    {
+      "a": "Savox_低分辨率诊断",
+      "b": "B75_LoadCore_EarCradle_Ribs",
+      "volume_mm3": 0.0008177969978078181
+    },
+    {
+      "a": "Savox_低分辨率诊断",
+      "b": "B75_ClawSkin_1p2_working",
+      "volume_mm3": 1.0358339206774048
+    },
+    {
+      "a": "Savox_低分辨率诊断",
+      "b": "A67_P_UpperLink",
+      "volume_mm3": 47.99441723898626
+    },
+    {
+      "a": "B75_LoadCore_EarCradle_Ribs",
+      "b": "B75_ClawSkin_1p2_working",
+      "volume_mm3": 4.491056878573741
+    },
+    {
+      "a": "B75_LoadCore_EarCradle_Ribs",
+      "b": "A67_P_UpperLink",
+      "volume_mm3": 0.0
+    }
+  ],
+  "scope": "Static candidate, no final horn/outer bearing/hip or movement approval",
+  "diagnostic_mesh_note": "Boolean checks use OEM tessellation tolerance0.15/angular0.35, NOT final fit acceptance. Original CAD geometry not saved."
+}

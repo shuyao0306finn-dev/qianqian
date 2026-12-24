@@ -1,0 +1,34 @@
+{
+  "reference": "V3_屏窗装配复核/整机审核装配.step, millimetres",
+  "S2_proxy_min_max": [
+    [
+      17.8,
+      -31.2,
+      65.0
+    ],
+    [
+      52.2,
+      -4.8,
+      77.0
+    ]
+  ],
+  "tray_top_Z": 63.0,
+  "vertical_gap_tray_top_to_proxy_bottom": 2.0,
+  "illustration_whole_PCB_projected_5mm_below_proxy_overlap_tray_mm3": 2205.736,
+  "illustration_scope": "Nominal footprint placement only. Not an actual seven-plug sweep or actual PCB Z datum.",
+  "H7_actual_in_plane_pin_direction_in_V3": "+X outward pin tip, female socket inserts along -X",
+  "H7_fitted_male_pins_min_max": [
+    [
+      20.164242208892112,
+      -35.40000210659005,
+      55.71123561083714
+    ],
+    [
+      31.264242230747804,
+      -32.860001936989946,
+      73.4912375681757
+    ]
+  ],
+  "H7_deepest_pin_to_S2_budget_Y_gap": 1.6600019369899464,
+  "unverified": "No actual female plugs, cable bends, USB cable head, or finger access dimensions."
+}

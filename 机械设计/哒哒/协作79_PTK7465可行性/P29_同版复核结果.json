@@ -1,0 +1,203 @@
+{
+  "model_sha256": "712814acf89b07d8d2ed4a49184fbd17b2dac7874b80cc7c7f8fb39d9f5433c7",
+  "scope": "Same saved fourPTK CAD re-read. Five discrete poses, true transformed foot meshes and exact drawing-body/fixed-item intersections after AABB. Not continuous sweep, print/strength/OEM-lock/power acceptance. P17 old-ledger support margins do not certify this changed assembly.",
+  "poses": [
+    {
+      "frame": 1,
+      "foot_min_z_mm": {
+        "P20_Foot_0": -3.8471585867227986e-05,
+        "P20_Foot_1": -1.199486359837465e-05,
+        "P20_Foot_2": -5.81743142902269e-06,
+        "P20_Foot_3": 5.592754860117566e-06
+      },
+      "motor_hits": [
+        {
+          "motor": "P20_PTK_2_BODY",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 979.6340305556773
+        },
+        {
+          "motor": "P20_PTK_2_BODY",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 653.3237133725114
+        },
+        {
+          "motor": "P20_PTK_3_BODY",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 981.3734434382758
+        },
+        {
+          "motor": "P20_PTK_3_BODY",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 653.5350286604531
+        }
+      ]
+    },
+    {
+      "frame": 41,
+      "foot_min_z_mm": {
+        "P20_Foot_0": -4.1484832763671875e-05,
+        "P20_Foot_1": -1.2636184692382812e-05,
+        "P20_Foot_2": 1.9073486328125e-06,
+        "P20_Foot_3": -4.348158836364746e-05
+      },
+      "motor_hits": [
+        {
+          "motor": "P20_PTK_2_BODY",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 1063.1880325771642
+        },
+        {
+          "motor": "P20_PTK_2_BODY",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 782.6222542436814
+        },
+        {
+          "motor": "P20_PTK_2_BODY",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 6.5590816265566145
+        },
+        {
+          "motor": "P20_PTK_3_BODY",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 863.5107823464048
+        },
+        {
+          "motor": "P20_PTK_3_BODY",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 429.68797048676277
+        },
+        {
+          "motor": "P20_PTK_3_BODY",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 39.076547926357705
+        }
+      ]
+    },
+    {
+      "frame": 61,
+      "foot_min_z_mm": {
+        "P20_Foot_0": -4.1484832763671875e-05,
+        "P20_Foot_1": -1.2636184692382812e-05,
+        "P20_Foot_2": 10.097124099731445,
+        "P20_Foot_3": -4.348158836364746e-05
+      },
+      "motor_hits": [
+        {
+          "motor": "P20_PTK_2_BODY",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 1201.6924105890696
+        },
+        {
+          "motor": "P20_PTK_2_BODY",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 483.1602608461015
+        },
+        {
+          "motor": "P20_PTK_2_BODY",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 60.521818669836364
+        },
+        {
+          "motor": "P20_PTK_3_BODY",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 863.5107823464048
+        },
+        {
+          "motor": "P20_PTK_3_BODY",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 429.68797048676277
+        },
+        {
+          "motor": "P20_PTK_3_BODY",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 39.076547926357705
+        }
+      ]
+    },
+    {
+      "frame": 171,
+      "foot_min_z_mm": {
+        "P20_Foot_0": -4.00543212890625e-05,
+        "P20_Foot_1": 2.8610215849766973e-06,
+        "P20_Foot_2": -5.608797073364258e-05,
+        "P20_Foot_3": -4.76837158203125e-07
+      },
+      "motor_hits": [
+        {
+          "motor": "P20_PTK_2_BODY",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 867.7793160103388
+        },
+        {
+          "motor": "P20_PTK_2_BODY",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 456.53842729800397
+        },
+        {
+          "motor": "P20_PTK_2_BODY",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 31.633474913048712
+        },
+        {
+          "motor": "P20_PTK_3_BODY",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 1066.0132565944289
+        },
+        {
+          "motor": "P20_PTK_3_BODY",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 776.2893936564907
+        },
+        {
+          "motor": "P20_PTK_3_BODY",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 4.9401231214799015
+        }
+      ]
+    },
+    {
+      "frame": 191,
+      "foot_min_z_mm": {
+        "P20_Foot_0": -4.00543212890625e-05,
+        "P20_Foot_1": 2.8610215849766973e-06,
+        "P20_Foot_2": -5.608797073364258e-05,
+        "P20_Foot_3": 10.033770561218262
+      },
+      "motor_hits": [
+        {
+          "motor": "P20_PTK_2_BODY",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 867.7793160103388
+        },
+        {
+          "motor": "P20_PTK_2_BODY",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 456.53842729800397
+        },
+        {
+          "motor": "P20_PTK_2_BODY",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 31.633474913048712
+        },
+        {
+          "motor": "P20_PTK_3_BODY",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 1195.9893035961145
+        },
+        {
+          "motor": "P20_PTK_3_BODY",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 482.1755717830303
+        },
+        {
+          "motor": "P20_PTK_3_BODY",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 62.23865880178877
+        }
+      ]
+    }
+  ],
+  "all_case_space_checks_pass": false,
+  "all_foot_ground_checks_pass": true
+}

@@ -1,0 +1,139 @@
+{
+  "source_model_sha256": "d363d56f818af0b79f7f11d43e0423441d4259b8573e9de717312a912295facf",
+  "scope": "Original front design axis retained. New two-sided clevis, passive printed journal and integrated ear-to-foot core. OEM horn seat/thread, tolerances, side-bearing pressure/friction and strength unverified. Not printing/load approval.",
+  "topology": {
+    "P19_UpperFork_Integrated": {
+      "components": [
+        1387
+      ],
+      "nonmanifold_edges": 17,
+      "volume_mm3": 3498.9037402987674,
+      "min_z_mm": 11.178497314453125
+    },
+    "P19_LowerCore_Integrated": {
+      "components": [
+        971,
+        8
+      ],
+      "nonmanifold_edges": 0,
+      "volume_mm3": 3793.6439423167085,
+      "min_z_mm": -1.049957275390625
+    },
+    "P19_ClawSkinAndCore_UnionCandidate": {
+      "components": [
+        40982,
+        8
+      ],
+      "nonmanifold_edges": 9,
+      "volume_mm3": 10623.144618100332,
+      "min_z_mm": -1.0499610900878906
+    },
+    "P16_HornClampCap_PENDING": {
+      "components": [
+        368
+      ],
+      "nonmanifold_edges": 0,
+      "volume_mm3": 361.7879530512557,
+      "min_z_mm": 29.739578247070312
+    },
+    "P19_HipRotor_Integrated": {
+      "components": [
+        990
+      ],
+      "nonmanifold_edges": 6,
+      "volume_mm3": 1660.1858924685143,
+      "min_z_mm": 27.0
+    },
+    "P19_HipStator_Integrated": {
+      "components": [
+        603
+      ],
+      "nonmanifold_edges": 0,
+      "volume_mm3": 1259.9151727028554,
+      "min_z_mm": 28.0
+    }
+  },
+  "pairs": [
+    {
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "P19_UpperFork_Integrated",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "P19_LowerCore_Integrated",
+      "intersection_mm3": 0.007559281535804985
+    },
+    {
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "P19_ClawSkinAndCore_UnionCandidate",
+      "intersection_mm3": 0.12564213224231935
+    },
+    {
+      "a": "P19_UpperFork_Integrated",
+      "b": "P19_ClawSkinAndCore_UnionCandidate",
+      "intersection_mm3": 36.93440493349144
+    },
+    {
+      "a": "P19_UpperFork_Integrated",
+      "b": "01_LowerBelly_Black",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "P19_UpperFork_Integrated",
+      "b": "S71_UpperShell_InternalSeat_CandidateA",
+      "intersection_mm3": 35.5865173943039
+    },
+    {
+      "a": "P19_LowerCore_Integrated",
+      "b": "01_LowerBelly_Black",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "P19_HipRotor_Integrated",
+      "b": "P19_HipStator_Integrated",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "P19_HipRotor_Integrated",
+      "b": "01_LowerBelly_Black",
+      "intersection_mm3": 161.79437271183048
+    },
+    {
+      "a": "P19_HipRotor_Integrated",
+      "b": "S71_UpperShell_InternalSeat_CandidateA",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "P19_HipRotor_Integrated",
+      "b": "HW_11_MG90S_Hip_FL_PosX",
+      "intersection_mm3": 149.39527771410908
+    },
+    {
+      "a": "P19_HipRotor_Integrated",
+      "b": "03_Upper_Deck_Tray_Printable",
+      "intersection_mm3": 111.57543816121296
+    },
+    {
+      "a": "P19_HipStator_Integrated",
+      "b": "01_LowerBelly_Black",
+      "intersection_mm3": 61.972158595876266
+    },
+    {
+      "a": "P19_HipStator_Integrated",
+      "b": "S71_UpperShell_InternalSeat_CandidateA",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "P19_HipStator_Integrated",
+      "b": "HW_11_MG90S_Hip_FL_PosX",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "P19_HipStator_Integrated",
+      "b": "03_Upper_Deck_Tray_Printable",
+      "intersection_mm3": 29.927313939286947
+    }
+  ],
+  "model_sha256": "5defb11e00958e01541ebd2ab3af35d09646d3051c1ce5ec977f2305867d7da6"
+}

@@ -1,0 +1,2178 @@
+{
+  "source_hash": "cc0bef2d647b5fc88372e18c75495ff128930785d240e91fa05cc51598efdf63",
+  "reference_geometry_hash": "1467c140da6035195d89a729fcf328307903b0e32d57ecc931d16272cdb4b82c",
+  "motion_starts": {
+    "stand": 1,
+    "walk": 20,
+    "wave_FL": 220,
+    "wave_FR": 300
+  },
+  "mass_and_identity": {
+    "E01_OLED17009": {
+      "object": "E01_OLED17009",
+      "range_g": [
+        8.0,
+        14.0
+      ],
+      "center_mesh_local_mm": [
+        0.38646116852760315,
+        -45.49019241333008,
+        58.2232551574707
+      ],
+      "source": "17009真实厂家Brep、P2/P3R",
+      "group": "body"
+    },
+    "B03_internal_frame": {
+      "object": "B03_internal_frame",
+      "range_g": [
+        18.56099810254027,
+        35.408673303307594
+      ],
+      "center_mesh_local_mm": [
+        -0.040143802762031555,
+        2.340282917022705,
+        42.95792770385742
+      ],
+      "source": "协作63参数化Brep",
+      "group": "body"
+    },
+    "B04_removable_tray": {
+      "object": "B04_removable_tray",
+      "range_g": [
+        4.279629899999994,
+        8.164217039999988
+      ],
+      "center_mesh_local_mm": [
+        -1.0288141965866089,
+        1.0007356405258179,
+        61.70000076293945
+      ],
+      "source": "协作63参数化Brep",
+      "group": "body"
+    },
+    "B05_battery_forks": {
+      "object": "B05_battery_forks",
+      "range_g": [
+        1.1544,
+        2.2022399999999998
+      ],
+      "center_mesh_local_mm": [
+        0.0,
+        4.0,
+        38.5
+      ],
+      "source": "协作63参数化Brep",
+      "group": "body"
+    },
+    "B06_battery_band_allowance": {
+      "object": "B06_battery_band_allowance",
+      "range_g": [
+        0.8,
+        3.0
+      ],
+      "center_mesh_local_mm": [
+        7.474479718598819e-16,
+        4.0,
+        62.32500076293945
+      ],
+      "source": "已有库存/材料需提提确认",
+      "group": "body"
+    },
+    "E02_battery_2S": {
+      "object": "E02_battery_2S",
+      "range_g": [
+        105.0,
+        125.0
+      ],
+      "center_mesh_local_mm": [
+        3.109715698849408e-17,
+        4.0,
+        51.0
+      ],
+      "source": "亚博当前已购，67×37×22mm及约115g为归档标称",
+      "group": "body"
+    },
+    "E03_S2_PCB": {
+      "object": "E03_S2_PCB",
+      "range_g": [
+        3.0,
+        6.0
+      ],
+      "center_mesh_local_mm": [
+        2.103437314963298e-16,
+        -18.0,
+        63.95000076293945
+      ],
+      "source": "沿现有S2安装包络+照片，精确板外廓未到",
+      "group": "body"
+    },
+    "E04_S2_headers_components": {
+      "object": "E04_S2_headers_components",
+      "range_g": [
+        2.0,
+        5.0
+      ],
+      "center_mesh_local_mm": [
+        -7.992414954856406e-17,
+        -17.458070755004883,
+        67.85584259033203
+      ],
+      "source": "归档S2板照、8针7线与USB/按键；方向暂定",
+      "group": "body"
+    },
+    "E05_S3_PCB": {
+      "object": "E05_S3_PCB",
+      "range_g": [
+        11.0,
+        20.0
+      ],
+      "center_mesh_local_mm": [
+        -2.8422901920444843e-17,
+        26.299999237060547,
+        63.95000076293945
+      ],
+      "source": "亚博S3/N16R8官方标称包络及既有归档装配",
+      "group": "body"
+    },
+    "E06_S3_connector_and_module": {
+      "object": "E06_S3_connector_and_module",
+      "range_g": [
+        5.0,
+        11.0
+      ],
+      "center_mesh_local_mm": [
+        -6.2465033531188965,
+        27.64695930480957,
+        68.8311767578125
+      ],
+      "source": "归档S3板照片与右COM/H4标识，接头外廓区间",
+      "group": "body"
+    },
+    "E07_speaker": {
+      "object": "E07_speaker",
+      "range_g": [
+        6.0,
+        13.0
+      ],
+      "center_mesh_local_mm": [
+        -4.820964252263103e-16,
+        -27.100000381469727,
+        42.5
+      ],
+      "source": "原配标称35×25×6.2及既有H4实播",
+      "group": "body"
+    },
+    "E08_NKK_switch_body": {
+      "object": "E08_NKK_switch_body",
+      "range_g": [
+        6.0,
+        12.0
+      ],
+      "center_mesh_local_mm": [
+        0.0,
+        54.29999923706055,
+        59.099998474121094
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "group": "body"
+    },
+    "E09_NKK_terminal_sleeves": {
+      "object": "E09_NKK_terminal_sleeves",
+      "range_g": [
+        0.25,
+        1.5
+      ],
+      "center_mesh_local_mm": [
+        0.0,
+        43.900001525878906,
+        58.04999923706055
+      ],
+      "source": "协作52原厂密封JWMW图，端片位置与热缩暂定",
+      "group": "body"
+    },
+    "E10_fuse_holder": {
+      "object": "E10_fuse_holder",
+      "range_g": [
+        5.0,
+        12.0
+      ],
+      "center_mesh_local_mm": [
+        15.0,
+        34.0,
+        50.75
+      ],
+      "source": "XF-C506-53厂家归档，机械外廓45×22.5×18.5",
+      "group": "body"
+    },
+    "E11_MINI297_fuse_in_holder": {
+      "object": "E11_MINI297_fuse_in_holder",
+      "range_g": [
+        1.0,
+        3.0
+      ],
+      "center_mesh_local_mm": [
+        15.0,
+        34.0,
+        53.5
+      ],
+      "source": "已购MINI，候选插入位置，余片机外",
+      "group": "body"
+    },
+    "E12_AM1015_mated_battery_half": {
+      "object": "E12_AM1015_mated_battery_half",
+      "range_g": [
+        1.0,
+        3.8
+      ],
+      "center_mesh_local_mm": [
+        -32.0,
+        27.5,
+        48.5
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "group": "body"
+    },
+    "E13_AM1015_mated_robot_half": {
+      "object": "E13_AM1015_mated_robot_half",
+      "range_g": [
+        1.0,
+        3.8
+      ],
+      "center_mesh_local_mm": [
+        -18.0,
+        27.5,
+        48.5
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "group": "body"
+    },
+    "E14_battery_DC_tail_socket": {
+      "object": "E14_battery_DC_tail_socket",
+      "range_g": [
+        0.8,
+        3.0
+      ],
+      "center_mesh_local_mm": [
+        -27.0,
+        34.70000076293945,
+        45.5
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "group": "body"
+    },
+    "E15_distribution_piece": {
+      "object": "E15_distribution_piece",
+      "range_g": [
+        1.8,
+        6.0
+      ],
+      "center_mesh_local_mm": [
+        -4.625929158980737e-17,
+        4.0,
+        65.8499984741211
+      ],
+      "source": "沿牛牛49端接流向，按所需分电局部的候选包络",
+      "group": "body"
+    },
+    "E16_DFR0753_motor": {
+      "object": "E16_DFR0753_motor",
+      "range_g": [
+        5.0,
+        9.0
+      ],
+      "center_mesh_local_mm": [
+        -34.0,
+        -5.800000190734863,
+        66.59368133544922
+      ],
+      "source": "DFR0753厂页型号，归档同板号渠道25×20×7.7mm对版候选",
+      "group": "body"
+    },
+    "E16_DFR0753_logic": {
+      "object": "E16_DFR0753_logic",
+      "range_g": [
+        5.0,
+        9.0
+      ],
+      "center_mesh_local_mm": [
+        34.0,
+        -5.800000190734863,
+        66.59368133544922
+      ],
+      "source": "DFR0753厂页型号，归档同板号渠道25×20×7.7mm对版候选",
+      "group": "body"
+    },
+    "B07_electronics_edge_shoes": {
+      "object": "B07_electronics_edge_shoes",
+      "range_g": [
+        0.977599999999999,
+        1.864959999999998
+      ],
+      "center_mesh_local_mm": [
+        6.954248070142107e-15,
+        -0.5,
+        64.94999694824219
+      ],
+      "source": "协作63参数化Brep",
+      "group": "body"
+    },
+    "B08_OLED_M2x4_pair": {
+      "object": "B08_OLED_M2x4_pair",
+      "range_g": [
+        0.15,
+        0.45
+      ],
+      "center_mesh_local_mm": [
+        -0.02239999920129776,
+        -44.72510528564453,
+        46.13827133178711
+      ],
+      "source": "已购M2×4及P2原座",
+      "group": "body"
+    },
+    "B09_cover_and_tray_posts": {
+      "object": "B09_cover_and_tray_posts",
+      "range_g": [
+        1.1996973282177825,
+        2.2886533646000773
+      ],
+      "center_mesh_local_mm": [
+        -8.31544780407166e-15,
+        2.5,
+        49.7822151184082
+      ],
+      "source": "协作63参数化Brep",
+      "group": "body"
+    },
+    "B10_cover_locator_tabs": {
+      "object": "B10_cover_locator_tabs",
+      "range_g": [
+        0.45208800000000043,
+        0.8624448000000008
+      ],
+      "center_mesh_local_mm": [
+        2.615294269261168e-15,
+        2.0,
+        44.5
+      ],
+      "source": "协作63参数化Brep",
+      "group": "body"
+    },
+    "W01_H7_plug_1": {
+      "object": "W01_H7_plug_1",
+      "range_g": [
+        0.08,
+        0.22
+      ],
+      "center_mesh_local_mm": [
+        32.70000076293945,
+        -42.39999771118164,
+        51.790000915527344
+      ],
+      "source": "现有七只母头，尺寸为待实配工程区间",
+      "group": "body"
+    },
+    "W02_H7_wire_1": {
+      "object": "W02_H7_wire_1",
+      "range_g": [
+        0.12,
+        0.45
+      ],
+      "center_mesh_local_mm": [
+        26.468034744262695,
+        -29.880796432495117,
+        59.530006408691406
+      ],
+      "source": "原有七线，整束转弯半径和端接方向待核",
+      "group": "body"
+    },
+    "W01_H7_plug_2": {
+      "object": "W01_H7_plug_2",
+      "range_g": [
+        0.08,
+        0.22
+      ],
+      "center_mesh_local_mm": [
+        32.70000076293945,
+        -42.39999771118164,
+        54.2400016784668
+      ],
+      "source": "现有七只母头，尺寸为待实配工程区间",
+      "group": "body"
+    },
+    "W02_H7_wire_2": {
+      "object": "W02_H7_wire_2",
+      "range_g": [
+        0.12,
+        0.45
+      ],
+      "center_mesh_local_mm": [
+        26.46550178527832,
+        -29.893207550048828,
+        60.978050231933594
+      ],
+      "source": "原有七线，整束转弯半径和端接方向待核",
+      "group": "body"
+    },
+    "W01_H7_plug_3": {
+      "object": "W01_H7_plug_3",
+      "range_g": [
+        0.08,
+        0.22
+      ],
+      "center_mesh_local_mm": [
+        32.70000076293945,
+        -42.39999771118164,
+        56.69000244140625
+      ],
+      "source": "现有七只母头，尺寸为待实配工程区间",
+      "group": "body"
+    },
+    "W02_H7_wire_3": {
+      "object": "W02_H7_wire_3",
+      "range_g": [
+        0.12,
+        0.45
+      ],
+      "center_mesh_local_mm": [
+        26.46396255493164,
+        -29.904315948486328,
+        62.427127838134766
+      ],
+      "source": "原有七线，整束转弯半径和端接方向待核",
+      "group": "body"
+    },
+    "W01_H7_plug_4": {
+      "object": "W01_H7_plug_4",
+      "range_g": [
+        0.08,
+        0.22
+      ],
+      "center_mesh_local_mm": [
+        32.70000076293945,
+        -42.39999771118164,
+        59.1400032043457
+      ],
+      "source": "现有七只母头，尺寸为待实配工程区间",
+      "group": "body"
+    },
+    "W02_H7_wire_4": {
+      "object": "W02_H7_wire_4",
+      "range_g": [
+        0.12,
+        0.45
+      ],
+      "center_mesh_local_mm": [
+        26.46368408203125,
+        -29.913742065429688,
+        63.87710952758789
+      ],
+      "source": "原有七线，整束转弯半径和端接方向待核",
+      "group": "body"
+    },
+    "W01_H7_plug_5": {
+      "object": "W01_H7_plug_5",
+      "range_g": [
+        0.08,
+        0.22
+      ],
+      "center_mesh_local_mm": [
+        32.70000076293945,
+        -42.39999771118164,
+        61.59000015258789
+      ],
+      "source": "现有七只母头，尺寸为待实配工程区间",
+      "group": "body"
+    },
+    "W02_H7_wire_5": {
+      "object": "W02_H7_wire_5",
+      "range_g": [
+        0.12,
+        0.45
+      ],
+      "center_mesh_local_mm": [
+        26.46491050720215,
+        -29.92111587524414,
+        65.32783508300781
+      ],
+      "source": "原有七线，整束转弯半径和端接方向待核",
+      "group": "body"
+    },
+    "W01_H7_plug_6": {
+      "object": "W01_H7_plug_6",
+      "range_g": [
+        0.08,
+        0.22
+      ],
+      "center_mesh_local_mm": [
+        32.70000076293945,
+        -42.39999771118164,
+        64.04000091552734
+      ],
+      "source": "现有七只母头，尺寸为待实配工程区间",
+      "group": "body"
+    },
+    "W02_H7_wire_6": {
+      "object": "W02_H7_wire_6",
+      "range_g": [
+        0.12,
+        0.45
+      ],
+      "center_mesh_local_mm": [
+        26.46782112121582,
+        -29.926130294799805,
+        66.77911376953125
+      ],
+      "source": "原有七线，整束转弯半径和端接方向待核",
+      "group": "body"
+    },
+    "W01_H7_plug_7": {
+      "object": "W01_H7_plug_7",
+      "range_g": [
+        0.08,
+        0.22
+      ],
+      "center_mesh_local_mm": [
+        32.70000076293945,
+        -42.39999771118164,
+        66.48999786376953
+      ],
+      "source": "现有七只母头，尺寸为待实配工程区间",
+      "group": "body"
+    },
+    "W02_H7_wire_7": {
+      "object": "W02_H7_wire_7",
+      "range_g": [
+        0.12,
+        0.45
+      ],
+      "center_mesh_local_mm": [
+        26.472496032714844,
+        -29.928579330444336,
+        68.23076629638672
+      ],
+      "source": "原有七线，整束转弯半径和端接方向待核",
+      "group": "body"
+    },
+    "W03_battery_T_lead": {
+      "object": "W03_battery_T_lead",
+      "range_g": [
+        0.45,
+        3.4
+      ],
+      "center_mesh_local_mm": [
+        -32.924293518066406,
+        22.403995513916016,
+        47.32440185546875
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "group": "body"
+    },
+    "W04_battery_DC_lead": {
+      "object": "W04_battery_DC_lead",
+      "range_g": [
+        0.45,
+        3.4
+      ],
+      "center_mesh_local_mm": [
+        -32.27851486206055,
+        25.688472747802734,
+        44.79594039916992
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "group": "body"
+    },
+    "W05_T_to_fuse": {
+      "object": "W05_T_to_fuse",
+      "range_g": [
+        0.45,
+        3.4
+      ],
+      "center_mesh_local_mm": [
+        1.8817329406738281,
+        27.637414932250977,
+        47.46611022949219
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "group": "body"
+    },
+    "W06_fuse_to_NKK": {
+      "object": "W06_fuse_to_NKK",
+      "range_g": [
+        0.45,
+        3.4
+      ],
+      "center_mesh_local_mm": [
+        4.169487476348877,
+        41.66038131713867,
+        52.96684265136719
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "group": "body"
+    },
+    "W07_NKK_to_distribution": {
+      "object": "W07_NKK_to_distribution",
+      "range_g": [
+        0.45,
+        3.4
+      ],
+      "center_mesh_local_mm": [
+        -19.009557723999023,
+        18.473363876342773,
+        57.243961334228516
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "group": "body"
+    },
+    "W08_distribution_to_DFR_M": {
+      "object": "W08_distribution_to_DFR_M",
+      "range_g": [
+        0.45,
+        3.4
+      ],
+      "center_mesh_local_mm": [
+        -17.189151763916016,
+        3.3494467735290527,
+        65.46830749511719
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "group": "body"
+    },
+    "W09_distribution_to_DFR_L": {
+      "object": "W09_distribution_to_DFR_L",
+      "range_g": [
+        0.45,
+        3.4
+      ],
+      "center_mesh_local_mm": [
+        18.087963104248047,
+        3.3872416019439697,
+        65.33013916015625
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "group": "body"
+    },
+    "W10_logic_spur_S2_S3": {
+      "object": "W10_logic_spur_S2_S3",
+      "range_g": [
+        0.45,
+        3.4
+      ],
+      "center_mesh_local_mm": [
+        12.014365196228027,
+        4.94556999206543,
+        66.09139251708984
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "group": "body"
+    },
+    "W11_speaker_H4": {
+      "object": "W11_speaker_H4",
+      "range_g": [
+        0.45,
+        3.4
+      ],
+      "center_mesh_local_mm": [
+        19.615001678466797,
+        -9.599664688110352,
+        59.230648040771484
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "group": "body"
+    },
+    "W12_signal_UART_route": {
+      "object": "W12_signal_UART_route",
+      "range_g": [
+        0.45,
+        3.4
+      ],
+      "center_mesh_local_mm": [
+        8.58049201965332,
+        8.058389663696289,
+        68.23658752441406
+      ],
+      "source": "协作49、36、52、牛牛协作32及已购事实；安装预留按机内走线路径",
+      "group": "body"
+    },
+    "FL_HIP_01_housing": {
+      "object": "FL_HIP_01_housing",
+      "range_g": [
+        12.1,
+        14.8
+      ],
+      "center_mesh_local_mm": [
+        -58.81434631347656,
+        -18.407123565673828,
+        51.125308990478516
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "FL_KNEE_01_housing": {
+      "object": "FL_KNEE_01_housing",
+      "range_g": [
+        12.1,
+        14.8
+      ],
+      "center_mesh_local_mm": [
+        -71.13654327392578,
+        -58.8060302734375,
+        42.533451080322266
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "FL_yaw"
+    },
+    "FL_HIP_02_split_ears": {
+      "object": "FL_HIP_02_split_ears",
+      "range_g": [
+        0.35,
+        0.85
+      ],
+      "center_mesh_local_mm": [
+        -59.024192810058594,
+        -18.14798355102539,
+        56.3650016784668
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "FL_KNEE_02_split_ears": {
+      "object": "FL_KNEE_02_split_ears",
+      "range_g": [
+        0.35,
+        0.85
+      ],
+      "center_mesh_local_mm": [
+        -74.4339828491211,
+        -54.73402404785156,
+        42.20000076293945
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "FL_yaw"
+    },
+    "FL_HIP_03_output_shaft": {
+      "object": "FL_HIP_03_output_shaft",
+      "range_g": [
+        0.28,
+        0.7
+      ],
+      "center_mesh_local_mm": [
+        -55.5,
+        -22.5,
+        67.96974182128906
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "FL_KNEE_03_output_shaft": {
+      "object": "FL_KNEE_03_output_shaft",
+      "range_g": [
+        0.28,
+        0.7
+      ],
+      "center_mesh_local_mm": [
+        -81.73709106445312,
+        -45.71544647216797,
+        47.79999923706055
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "FL_yaw"
+    },
+    "FL_HIP_04_G02_mount": {
+      "object": "FL_HIP_04_G02_mount",
+      "range_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_mesh_local_mm": [
+        -59.024192810058594,
+        -18.14798355102539,
+        53.150001525878906
+      ],
+      "source": "协作63参数化Brep",
+      "group": "body"
+    },
+    "FL_KNEE_04_G02_mount": {
+      "object": "FL_KNEE_04_G02_mount",
+      "range_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_mesh_local_mm": [
+        -72.41072082519531,
+        -57.23255157470703,
+        42.20000076293945
+      ],
+      "source": "协作63参数化Brep",
+      "group": "FL_yaw"
+    },
+    "FL_HIP_05_supplied_horn": {
+      "object": "FL_HIP_05_supplied_horn",
+      "range_g": [
+        0.32,
+        0.94
+      ],
+      "center_mesh_local_mm": [
+        -58.466896057128906,
+        -24.902545928955078,
+        69.42281341552734
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "FL_yaw"
+    },
+    "FL_KNEE_05_supplied_horn": {
+      "object": "FL_KNEE_05_supplied_horn",
+      "range_g": [
+        0.32,
+        0.94
+      ],
+      "center_mesh_local_mm": [
+        -85.6184310913086,
+        -46.98874282836914,
+        47.79999923706055
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "FL_pitch"
+    },
+    "FL_HIP_06_supplied_center_screw": {
+      "object": "FL_HIP_06_supplied_center_screw",
+      "range_g": [
+        0.08,
+        0.28
+      ],
+      "center_mesh_local_mm": [
+        -55.5,
+        -22.5,
+        71.67550659179688
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "FL_yaw"
+    },
+    "FL_KNEE_06_supplied_center_screw": {
+      "object": "FL_KNEE_06_supplied_center_screw",
+      "range_g": [
+        0.08,
+        0.28
+      ],
+      "center_mesh_local_mm": [
+        -84.06919860839844,
+        -42.83552551269531,
+        47.79999923706055
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "FL_pitch"
+    },
+    "FL_HIP_07_mount_fasteners_pair": {
+      "object": "FL_HIP_07_mount_fasteners_pair",
+      "range_g": [
+        0.18,
+        0.68
+      ],
+      "center_mesh_local_mm": [
+        -59.024192810058594,
+        -18.14798355102539,
+        56.799800872802734
+      ],
+      "source": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "group": "body"
+    },
+    "FL_KNEE_07_mount_fasteners_pair": {
+      "object": "FL_KNEE_07_mount_fasteners_pair",
+      "range_g": [
+        0.18,
+        0.68
+      ],
+      "center_mesh_local_mm": [
+        -74.70761108398438,
+        -54.396121978759766,
+        42.20000076293945
+      ],
+      "source": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "group": "FL_yaw"
+    },
+    "FL_HIP_08_servo_exit": {
+      "object": "FL_HIP_08_servo_exit",
+      "range_g": [
+        0.03,
+        0.12
+      ],
+      "center_mesh_local_mm": [
+        -70.80135345458984,
+        -7.459873199462891,
+        43.29685592651367
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "FL_KNEE_08_servo_exit": {
+      "object": "FL_KNEE_08_servo_exit",
+      "range_g": [
+        0.03,
+        0.12
+      ],
+      "center_mesh_local_mm": [
+        -68.09554290771484,
+        -66.41681671142578,
+        26.482173919677734
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "FL_yaw"
+    },
+    "FL_femur_load_beam": {
+      "object": "FL_femur_load_beam",
+      "range_g": [
+        3.0620105928545587,
+        5.841374054061005
+      ],
+      "center_mesh_local_mm": [
+        -70.90132904052734,
+        -36.63975524902344,
+        64.38481903076172
+      ],
+      "source": "协作63参数化Brep",
+      "group": "FL_yaw"
+    },
+    "FL_shin_load_beam": {
+      "object": "FL_shin_load_beam",
+      "range_g": [
+        4.621224803012567,
+        8.815875008823976
+      ],
+      "center_mesh_local_mm": [
+        -91.11388397216797,
+        -43.37238693237305,
+        30.224712371826172
+      ],
+      "source": "协作63参数化Brep",
+      "group": "FL_pitch"
+    },
+    "FL_heel_rocker": {
+      "object": "FL_heel_rocker",
+      "range_g": [
+        1.5805706933626191,
+        2.305773717376056
+      ],
+      "center_mesh_local_mm": [
+        -93.58015441894531,
+        -53.336700439453125,
+        2.4338929653167725
+      ],
+      "source": "协作63参数化Brep",
+      "group": "FL_pitch"
+    },
+    "FL_servo_main_bundle": {
+      "object": "FL_servo_main_bundle",
+      "range_g": [
+        1.0,
+        4.3
+      ],
+      "center_mesh_local_mm": [
+        -39.355804443359375,
+        -12.214754104614258,
+        51.84872817993164
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "FR_HIP_01_housing": {
+      "object": "FR_HIP_01_housing",
+      "range_g": [
+        12.1,
+        14.8
+      ],
+      "center_mesh_local_mm": [
+        52.18565368652344,
+        -26.592876434326172,
+        51.125308990478516
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "FR_KNEE_01_housing": {
+      "object": "FR_KNEE_01_housing",
+      "range_g": [
+        12.1,
+        14.8
+      ],
+      "center_mesh_local_mm": [
+        71.13654327392578,
+        -58.8060302734375,
+        53.06654739379883
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "FR_yaw"
+    },
+    "FR_HIP_02_split_ears": {
+      "object": "FR_HIP_02_split_ears",
+      "range_g": [
+        0.35,
+        0.85
+      ],
+      "center_mesh_local_mm": [
+        51.975807189941406,
+        -26.85201644897461,
+        56.3650016784668
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "FR_KNEE_02_split_ears": {
+      "object": "FR_KNEE_02_split_ears",
+      "range_g": [
+        0.35,
+        0.85
+      ],
+      "center_mesh_local_mm": [
+        74.4339828491211,
+        -54.73402404785156,
+        53.400001525878906
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "FR_yaw"
+    },
+    "FR_HIP_03_output_shaft": {
+      "object": "FR_HIP_03_output_shaft",
+      "range_g": [
+        0.28,
+        0.7
+      ],
+      "center_mesh_local_mm": [
+        55.5,
+        -22.5,
+        67.96974182128906
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "FR_KNEE_03_output_shaft": {
+      "object": "FR_KNEE_03_output_shaft",
+      "range_g": [
+        0.28,
+        0.7
+      ],
+      "center_mesh_local_mm": [
+        81.73709106445312,
+        -45.71544647216797,
+        47.79999923706055
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "FR_yaw"
+    },
+    "FR_HIP_04_G02_mount": {
+      "object": "FR_HIP_04_G02_mount",
+      "range_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_mesh_local_mm": [
+        51.975807189941406,
+        -26.85201644897461,
+        53.150001525878906
+      ],
+      "source": "协作63参数化Brep",
+      "group": "body"
+    },
+    "FR_KNEE_04_G02_mount": {
+      "object": "FR_KNEE_04_G02_mount",
+      "range_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_mesh_local_mm": [
+        72.41072082519531,
+        -57.23255157470703,
+        53.400001525878906
+      ],
+      "source": "协作63参数化Brep",
+      "group": "FR_yaw"
+    },
+    "FR_HIP_05_supplied_horn": {
+      "object": "FR_HIP_05_supplied_horn",
+      "range_g": [
+        0.32,
+        0.94
+      ],
+      "center_mesh_local_mm": [
+        58.466896057128906,
+        -24.902545928955078,
+        69.42281341552734
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "FR_yaw"
+    },
+    "FR_KNEE_05_supplied_horn": {
+      "object": "FR_KNEE_05_supplied_horn",
+      "range_g": [
+        0.32,
+        0.94
+      ],
+      "center_mesh_local_mm": [
+        85.6184310913086,
+        -46.98874282836914,
+        47.79999923706055
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "FR_pitch"
+    },
+    "FR_HIP_06_supplied_center_screw": {
+      "object": "FR_HIP_06_supplied_center_screw",
+      "range_g": [
+        0.08,
+        0.28
+      ],
+      "center_mesh_local_mm": [
+        55.5,
+        -22.5,
+        71.67550659179688
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "FR_yaw"
+    },
+    "FR_KNEE_06_supplied_center_screw": {
+      "object": "FR_KNEE_06_supplied_center_screw",
+      "range_g": [
+        0.08,
+        0.28
+      ],
+      "center_mesh_local_mm": [
+        84.06919860839844,
+        -42.83552551269531,
+        47.79999923706055
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "FR_pitch"
+    },
+    "FR_HIP_07_mount_fasteners_pair": {
+      "object": "FR_HIP_07_mount_fasteners_pair",
+      "range_g": [
+        0.18,
+        0.68
+      ],
+      "center_mesh_local_mm": [
+        51.975807189941406,
+        -26.85201644897461,
+        56.799800872802734
+      ],
+      "source": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "group": "body"
+    },
+    "FR_KNEE_07_mount_fasteners_pair": {
+      "object": "FR_KNEE_07_mount_fasteners_pair",
+      "range_g": [
+        0.18,
+        0.68
+      ],
+      "center_mesh_local_mm": [
+        74.70761108398438,
+        -54.396121978759766,
+        53.400001525878906
+      ],
+      "source": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "group": "FR_yaw"
+    },
+    "FR_HIP_08_servo_exit": {
+      "object": "FR_HIP_08_servo_exit",
+      "range_g": [
+        0.03,
+        0.12
+      ],
+      "center_mesh_local_mm": [
+        43.96986770629883,
+        -40.593997955322266,
+        43.29685592651367
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "FR_KNEE_08_servo_exit": {
+      "object": "FR_KNEE_08_servo_exit",
+      "range_g": [
+        0.03,
+        0.12
+      ],
+      "center_mesh_local_mm": [
+        68.09554290771484,
+        -66.41681671142578,
+        69.11782836914062
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "FR_yaw"
+    },
+    "FR_femur_load_beam": {
+      "object": "FR_femur_load_beam",
+      "range_g": [
+        2.9176946272507567,
+        5.566063596601443
+      ],
+      "center_mesh_local_mm": [
+        70.68232727050781,
+        -35.92771530151367,
+        64.8070068359375
+      ],
+      "source": "协作63参数化Brep",
+      "group": "FR_yaw"
+    },
+    "FR_shin_load_beam": {
+      "object": "FR_shin_load_beam",
+      "range_g": [
+        4.621224803012569,
+        8.815875008823978
+      ],
+      "center_mesh_local_mm": [
+        91.11388397216797,
+        -43.37238693237305,
+        30.224712371826172
+      ],
+      "source": "协作63参数化Brep",
+      "group": "FR_pitch"
+    },
+    "FR_heel_rocker": {
+      "object": "FR_heel_rocker",
+      "range_g": [
+        1.5805706933626191,
+        2.305773717376056
+      ],
+      "center_mesh_local_mm": [
+        93.58015441894531,
+        -53.336700439453125,
+        2.4338929653167725
+      ],
+      "source": "协作63参数化Brep",
+      "group": "FR_pitch"
+    },
+    "FR_servo_main_bundle": {
+      "object": "FR_servo_main_bundle",
+      "range_g": [
+        1.0,
+        4.3
+      ],
+      "center_mesh_local_mm": [
+        39.355804443359375,
+        -12.214754104614258,
+        51.84872817993164
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "RR_HIP_01_housing": {
+      "object": "RR_HIP_01_housing",
+      "range_g": [
+        12.1,
+        14.8
+      ],
+      "center_mesh_local_mm": [
+        52.18565368652344,
+        26.592876434326172,
+        51.125308990478516
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "RR_KNEE_01_housing": {
+      "object": "RR_KNEE_01_housing",
+      "range_g": [
+        12.1,
+        14.8
+      ],
+      "center_mesh_local_mm": [
+        71.13654327392578,
+        58.8060302734375,
+        42.533451080322266
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "RR_yaw"
+    },
+    "RR_HIP_02_split_ears": {
+      "object": "RR_HIP_02_split_ears",
+      "range_g": [
+        0.35,
+        0.85
+      ],
+      "center_mesh_local_mm": [
+        51.975807189941406,
+        26.85201644897461,
+        56.3650016784668
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "RR_KNEE_02_split_ears": {
+      "object": "RR_KNEE_02_split_ears",
+      "range_g": [
+        0.35,
+        0.85
+      ],
+      "center_mesh_local_mm": [
+        74.4339828491211,
+        54.73402404785156,
+        42.20000076293945
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "RR_yaw"
+    },
+    "RR_HIP_03_output_shaft": {
+      "object": "RR_HIP_03_output_shaft",
+      "range_g": [
+        0.28,
+        0.7
+      ],
+      "center_mesh_local_mm": [
+        55.5,
+        22.5,
+        67.96974182128906
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "RR_KNEE_03_output_shaft": {
+      "object": "RR_KNEE_03_output_shaft",
+      "range_g": [
+        0.28,
+        0.7
+      ],
+      "center_mesh_local_mm": [
+        81.73709106445312,
+        45.71544647216797,
+        47.79999923706055
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "RR_yaw"
+    },
+    "RR_HIP_04_G02_mount": {
+      "object": "RR_HIP_04_G02_mount",
+      "range_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_mesh_local_mm": [
+        51.975807189941406,
+        26.85201644897461,
+        53.150001525878906
+      ],
+      "source": "协作63参数化Brep",
+      "group": "body"
+    },
+    "RR_KNEE_04_G02_mount": {
+      "object": "RR_KNEE_04_G02_mount",
+      "range_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_mesh_local_mm": [
+        72.41072082519531,
+        57.23255157470703,
+        42.20000076293945
+      ],
+      "source": "协作63参数化Brep",
+      "group": "RR_yaw"
+    },
+    "RR_HIP_05_supplied_horn": {
+      "object": "RR_HIP_05_supplied_horn",
+      "range_g": [
+        0.32,
+        0.94
+      ],
+      "center_mesh_local_mm": [
+        58.466896057128906,
+        24.902545928955078,
+        69.42281341552734
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "RR_yaw"
+    },
+    "RR_KNEE_05_supplied_horn": {
+      "object": "RR_KNEE_05_supplied_horn",
+      "range_g": [
+        0.32,
+        0.94
+      ],
+      "center_mesh_local_mm": [
+        85.6184310913086,
+        46.98874282836914,
+        47.79999923706055
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "RR_pitch"
+    },
+    "RR_HIP_06_supplied_center_screw": {
+      "object": "RR_HIP_06_supplied_center_screw",
+      "range_g": [
+        0.08,
+        0.28
+      ],
+      "center_mesh_local_mm": [
+        55.5,
+        22.5,
+        71.67550659179688
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "RR_yaw"
+    },
+    "RR_KNEE_06_supplied_center_screw": {
+      "object": "RR_KNEE_06_supplied_center_screw",
+      "range_g": [
+        0.08,
+        0.28
+      ],
+      "center_mesh_local_mm": [
+        84.06919860839844,
+        42.83552551269531,
+        47.79999923706055
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "RR_pitch"
+    },
+    "RR_HIP_07_mount_fasteners_pair": {
+      "object": "RR_HIP_07_mount_fasteners_pair",
+      "range_g": [
+        0.18,
+        0.68
+      ],
+      "center_mesh_local_mm": [
+        51.975807189941406,
+        26.85201644897461,
+        56.799800872802734
+      ],
+      "source": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "group": "body"
+    },
+    "RR_KNEE_07_mount_fasteners_pair": {
+      "object": "RR_KNEE_07_mount_fasteners_pair",
+      "range_g": [
+        0.18,
+        0.68
+      ],
+      "center_mesh_local_mm": [
+        74.70761108398438,
+        54.396121978759766,
+        42.20000076293945
+      ],
+      "source": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "group": "RR_yaw"
+    },
+    "RR_HIP_08_servo_exit": {
+      "object": "RR_HIP_08_servo_exit",
+      "range_g": [
+        0.03,
+        0.12
+      ],
+      "center_mesh_local_mm": [
+        40.198646545410156,
+        37.54012680053711,
+        43.29685592651367
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "RR_KNEE_08_servo_exit": {
+      "object": "RR_KNEE_08_servo_exit",
+      "range_g": [
+        0.03,
+        0.12
+      ],
+      "center_mesh_local_mm": [
+        68.09554290771484,
+        66.41681671142578,
+        26.482173919677734
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "RR_yaw"
+    },
+    "RR_femur_load_beam": {
+      "object": "RR_femur_load_beam",
+      "range_g": [
+        3.0620105928545587,
+        5.841374054061005
+      ],
+      "center_mesh_local_mm": [
+        70.90132904052734,
+        36.63975524902344,
+        64.38481903076172
+      ],
+      "source": "协作63参数化Brep",
+      "group": "RR_yaw"
+    },
+    "RR_shin_load_beam": {
+      "object": "RR_shin_load_beam",
+      "range_g": [
+        4.621224803012567,
+        8.815875008823976
+      ],
+      "center_mesh_local_mm": [
+        91.11388397216797,
+        43.37238693237305,
+        30.224712371826172
+      ],
+      "source": "协作63参数化Brep",
+      "group": "RR_pitch"
+    },
+    "RR_heel_rocker": {
+      "object": "RR_heel_rocker",
+      "range_g": [
+        1.5805706933626191,
+        2.305773717376056
+      ],
+      "center_mesh_local_mm": [
+        93.58015441894531,
+        53.336700439453125,
+        2.4338929653167725
+      ],
+      "source": "协作63参数化Brep",
+      "group": "RR_pitch"
+    },
+    "RR_servo_main_bundle": {
+      "object": "RR_servo_main_bundle",
+      "range_g": [
+        1.0,
+        4.3
+      ],
+      "center_mesh_local_mm": [
+        39.62178421020508,
+        12.640673637390137,
+        51.65464401245117
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "RL_HIP_01_housing": {
+      "object": "RL_HIP_01_housing",
+      "range_g": [
+        12.1,
+        14.8
+      ],
+      "center_mesh_local_mm": [
+        -58.81434631347656,
+        18.407123565673828,
+        51.125308990478516
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "RL_KNEE_01_housing": {
+      "object": "RL_KNEE_01_housing",
+      "range_g": [
+        12.1,
+        14.8
+      ],
+      "center_mesh_local_mm": [
+        -71.13654327392578,
+        58.8060302734375,
+        53.06654739379883
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "RL_yaw"
+    },
+    "RL_HIP_02_split_ears": {
+      "object": "RL_HIP_02_split_ears",
+      "range_g": [
+        0.35,
+        0.85
+      ],
+      "center_mesh_local_mm": [
+        -59.024192810058594,
+        18.14798355102539,
+        56.3650016784668
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "RL_KNEE_02_split_ears": {
+      "object": "RL_KNEE_02_split_ears",
+      "range_g": [
+        0.35,
+        0.85
+      ],
+      "center_mesh_local_mm": [
+        -74.4339828491211,
+        54.73402404785156,
+        53.400001525878906
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "RL_yaw"
+    },
+    "RL_HIP_03_output_shaft": {
+      "object": "RL_HIP_03_output_shaft",
+      "range_g": [
+        0.28,
+        0.7
+      ],
+      "center_mesh_local_mm": [
+        -55.5,
+        22.5,
+        67.96974182128906
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "RL_KNEE_03_output_shaft": {
+      "object": "RL_KNEE_03_output_shaft",
+      "range_g": [
+        0.28,
+        0.7
+      ],
+      "center_mesh_local_mm": [
+        -81.73709106445312,
+        45.71544647216797,
+        47.79999923706055
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "RL_yaw"
+    },
+    "RL_HIP_04_G02_mount": {
+      "object": "RL_HIP_04_G02_mount",
+      "range_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_mesh_local_mm": [
+        -59.024192810058594,
+        18.14798355102539,
+        53.150001525878906
+      ],
+      "source": "协作63参数化Brep",
+      "group": "body"
+    },
+    "RL_KNEE_04_G02_mount": {
+      "object": "RL_KNEE_04_G02_mount",
+      "range_g": [
+        1.230293662,
+        2.3470217552000006
+      ],
+      "center_mesh_local_mm": [
+        -72.41072082519531,
+        57.23255157470703,
+        53.400001525878906
+      ],
+      "source": "协作63参数化Brep",
+      "group": "RL_yaw"
+    },
+    "RL_HIP_05_supplied_horn": {
+      "object": "RL_HIP_05_supplied_horn",
+      "range_g": [
+        0.32,
+        0.94
+      ],
+      "center_mesh_local_mm": [
+        -58.466896057128906,
+        24.902545928955078,
+        69.42281341552734
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "RL_yaw"
+    },
+    "RL_KNEE_05_supplied_horn": {
+      "object": "RL_KNEE_05_supplied_horn",
+      "range_g": [
+        0.32,
+        0.94
+      ],
+      "center_mesh_local_mm": [
+        -85.6184310913086,
+        46.98874282836914,
+        47.79999923706055
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "RL_pitch"
+    },
+    "RL_HIP_06_supplied_center_screw": {
+      "object": "RL_HIP_06_supplied_center_screw",
+      "range_g": [
+        0.08,
+        0.28
+      ],
+      "center_mesh_local_mm": [
+        -55.5,
+        22.5,
+        71.67550659179688
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "RL_yaw"
+    },
+    "RL_KNEE_06_supplied_center_screw": {
+      "object": "RL_KNEE_06_supplied_center_screw",
+      "range_g": [
+        0.08,
+        0.28
+      ],
+      "center_mesh_local_mm": [
+        -84.06919860839844,
+        42.83552551269531,
+        47.79999923706055
+      ],
+      "source": "保留舵机原配舵盘和中心螺钉；花键、坐深、轴向螺纹与附配螺钉实际尺寸待插合",
+      "group": "RL_pitch"
+    },
+    "RL_HIP_07_mount_fasteners_pair": {
+      "object": "RL_HIP_07_mount_fasteners_pair",
+      "range_g": [
+        0.18,
+        0.68
+      ],
+      "center_mesh_local_mm": [
+        -59.024192810058594,
+        18.14798355102539,
+        56.799800872802734
+      ],
+      "source": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "group": "body"
+    },
+    "RL_KNEE_07_mount_fasteners_pair": {
+      "object": "RL_KNEE_07_mount_fasteners_pair",
+      "range_g": [
+        0.18,
+        0.68
+      ],
+      "center_mesh_local_mm": [
+        -74.70761108398438,
+        54.396121978759766,
+        53.400001525878906
+      ],
+      "source": "舵机安装候选；开口中心按商品图27.5mm候选，样机耳跨32.39mm仅确定外廓",
+      "group": "RL_yaw"
+    },
+    "RL_HIP_08_servo_exit": {
+      "object": "RL_HIP_08_servo_exit",
+      "range_g": [
+        0.03,
+        0.12
+      ],
+      "center_mesh_local_mm": [
+        -67.03013610839844,
+        4.40600061416626,
+        43.29685592651367
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "RL_KNEE_08_servo_exit": {
+      "object": "RL_KNEE_08_servo_exit",
+      "range_g": [
+        0.03,
+        0.12
+      ],
+      "center_mesh_local_mm": [
+        -68.09554290771484,
+        66.41681671142578,
+        69.11782836914062
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "RL_yaw"
+    },
+    "RL_femur_load_beam": {
+      "object": "RL_femur_load_beam",
+      "range_g": [
+        2.9176946272507567,
+        5.566063596601443
+      ],
+      "center_mesh_local_mm": [
+        -70.68232727050781,
+        35.92771530151367,
+        64.8070068359375
+      ],
+      "source": "协作63参数化Brep",
+      "group": "RL_yaw"
+    },
+    "RL_shin_load_beam": {
+      "object": "RL_shin_load_beam",
+      "range_g": [
+        4.621224803012569,
+        8.815875008823978
+      ],
+      "center_mesh_local_mm": [
+        -91.11388397216797,
+        43.37238693237305,
+        30.224712371826172
+      ],
+      "source": "协作63参数化Brep",
+      "group": "RL_pitch"
+    },
+    "RL_heel_rocker": {
+      "object": "RL_heel_rocker",
+      "range_g": [
+        1.5805706933626191,
+        2.305773717376056
+      ],
+      "center_mesh_local_mm": [
+        -93.58015441894531,
+        53.336700439453125,
+        2.4338929653167725
+      ],
+      "source": "协作63参数化Brep",
+      "group": "RL_pitch"
+    },
+    "RL_servo_main_bundle": {
+      "object": "RL_servo_main_bundle",
+      "range_g": [
+        1.0,
+        4.3
+      ],
+      "center_mesh_local_mm": [
+        -39.62178421020508,
+        12.640673637390137,
+        51.65464401245117
+      ],
+      "source": "MG90S样机01归档实测+途格斯商品图；轴位置、鼓包、线根与安装槽为区间中的建模值",
+      "group": "body"
+    },
+    "F1_OLED柱_Φ4p9": {
+      "object": "F1_OLED柱_Φ4p9",
+      "range_g": [
+        0.09813801811824753,
+        0.16225485662216924
+      ],
+      "center_mesh_local_mm": [
+        -29.02242088317871,
+        -49.55051040649414,
+        46.13827133178711
+      ],
+      "source": "P2/58mm，柱后沿至PCB；上壳连接与实际攻牙待验",
+      "group": "body"
+    },
+    "F2_OLED柱_Φ4p9": {
+      "object": "F2_OLED柱_Φ4p9",
+      "range_g": [
+        0.09813798715661463,
+        0.16225480543226953
+      ],
+      "center_mesh_local_mm": [
+        28.977619171142578,
+        -49.55051040649414,
+        46.13827133178711
+      ],
+      "source": "P2/58mm，柱后沿至PCB；上壳连接与实际攻牙待验",
+      "group": "body"
+    },
+    "Face_74p8_black_translucent_1mm": {
+      "object": "Face_74p8_black_translucent_1mm",
+      "range_g": [
+        1.4,
+        2.3
+      ],
+      "center_mesh_local_mm": [
+        7.48107368053752e-07,
+        -53.70000076293945,
+        60.20000076293945
+      ],
+      "source": "1mm黑透亚克力设计需求未购；透光与胶层待原样",
+      "group": "body"
+    },
+    "面罩胶层候选_-1": {
+      "object": "面罩胶层候选_-1",
+      "range_g": [
+        0.04,
+        0.18
+      ],
+      "center_mesh_local_mm": [
+        0.0,
+        -52.85499954223633,
+        50.19999694824219
+      ],
+      "source": "0.17mm胶层厚度预算；需确认粘接面和有效发光区",
+      "group": "body"
+    },
+    "面罩胶层候选_1": {
+      "object": "面罩胶层候选_1",
+      "range_g": [
+        0.04,
+        0.18
+      ],
+      "center_mesh_local_mm": [
+        0.0,
+        -52.85499954223633,
+        70.19999694824219
+      ],
+      "source": "0.17mm胶层厚度预算；需确认粘接面和有效发光区",
+      "group": "body"
+    },
+    "FR_v53_cladding": {
+      "object": "FR_v53_cladding",
+      "range_g": [
+        3.5260384972442815,
+        4.752486670198814
+      ],
+      "center_mesh_local_mm": [
+        107.2732162475586,
+        -58.79191589355469,
+        19.30396270751953
+      ],
+      "source": "源v5.3外甲重整并镜像；前甲空心，CAD未称重",
+      "group": "FR_pitch"
+    },
+    "FL_v53_cladding": {
+      "object": "FL_v53_cladding",
+      "range_g": [
+        3.5259939742175086,
+        4.752426660901859
+      ],
+      "center_mesh_local_mm": [
+        -107.273193359375,
+        -58.791954040527344,
+        19.30397605895996
+      ],
+      "source": "源v5.3外甲重整并镜像；前甲空心，CAD未称重",
+      "group": "FL_pitch"
+    },
+    "RR_v53_cladding": {
+      "object": "RR_v53_cladding",
+      "range_g": [
+        3.387616619756191,
+        4.565918052714866
+      ],
+      "center_mesh_local_mm": [
+        96.27055358886719,
+        50.377376556396484,
+        30.392854690551758
+      ],
+      "source": "源v5.3外甲重整并镜像；前甲空心，CAD未称重",
+      "group": "RR_pitch"
+    },
+    "RL_v53_cladding": {
+      "object": "RL_v53_cladding",
+      "range_g": [
+        3.3877015082331194,
+        4.566032467618552
+      ],
+      "center_mesh_local_mm": [
+        -96.27055358886719,
+        50.377376556396484,
+        30.392871856689453
+      ],
+      "source": "源v5.3外甲重整并镜像；前甲空心，CAD未称重",
+      "group": "RL_pitch"
+    },
+    "upper": {
+      "object": "02_UpperShell_Orange__v65",
+      "range_g": [
+        28.788934949868253,
+        54.9204297505179
+      ],
+      "center_mesh_local_mm": [
+        -0.4626675844192505,
+        5.785438537597656,
+        76.05889892578125
+      ],
+      "source": "实际修整后网格体积×PLA有效密度范围，未切片",
+      "group": "body"
+    },
+    "belly": {
+      "object": "01_LowerBelly_Black__v65",
+      "range_g": [
+        26.66359210314694,
+        50.86592955061878
+      ],
+      "center_mesh_local_mm": [
+        -0.041517287492752075,
+        4.899280071258545,
+        30.651023864746094
+      ],
+      "source": "实际修整后网格体积×PLA有效密度范围，未切片",
+      "group": "body"
+    }
+  },
+  "mount_exact": [
+    {
+      "leg": "FL",
+      "original_vs_shell_mm3": {
+        "upper": 13.623028666566825,
+        "belly": 11.676881714200135
+      },
+      "post_original_relief_mm3": {
+        "upper": 0.0,
+        "belly": 0.0
+      },
+      "v65_measured_dimensional_proxy_vs_shell_mm3": {
+        "upper": 0.0,
+        "belly": 0.0
+      }
+    },
+    {
+      "leg": "FR",
+      "original_vs_shell_mm3": {
+        "upper": 13.623028666566768,
+        "belly": 11.676881714200135
+      },
+      "post_original_relief_mm3": {
+        "upper": 0.0,
+        "belly": 0.0
+      },
+      "v65_measured_dimensional_proxy_vs_shell_mm3": {
+        "upper": 0.0,
+        "belly": 0.0
+      }
+    }
+  ],
+  "known_crawl_clearances": [
+    {
+      "leg": "RR",
+      "hip_deg": 15.77917235314695,
+      "before_mm3": 47.54432256218263,
+      "after_mm3": 0.0
+    },
+    {
+      "leg": "RL",
+      "hip_deg": -15.77917235314695,
+      "before_mm3": 47.55583888501445,
+      "after_mm3": 0.0
+    }
+  ],
+  "axes": {
+    "FL": {
+      "hip_point_XYZ_mm": [
+        -55.5,
+        -22.5,
+        69.5
+      ],
+      "hip_direction": [
+        0,
+        0,
+        1
+      ],
+      "knee_point_XYZ_mm": [
+        -82.70010865099398,
+        -44.52621368674431,
+        47.8
+      ],
+      "knee_direction": [
+        0.6293203910498374,
+        -0.7771459614569709,
+        0.0
+      ],
+      "standing_foot_center_XYZ_mm": [
+        -93.58015211139157,
+        -53.336699161442034,
+        0.0
+      ],
+      "nominal_body_axis_offset_long_short_mm": [
+        5.6,
+        0
+      ],
+      "allowance_long_short_mm": [
+        1.5,
+        0.5
+      ],
+      "hip_mark_pitch_mark_zero": "CAD站姿零点；实际舵盘零齿、正转及机械限位待确认"
+    },
+    "FR": {
+      "hip_point_XYZ_mm": [
+        55.5,
+        -22.5,
+        69.5
+      ],
+      "hip_direction": [
+        0,
+        0,
+        1
+      ],
+      "knee_point_XYZ_mm": [
+        82.70010865099398,
+        -44.52621368674431,
+        47.8
+      ],
+      "knee_direction": [
+        0.6293203910498374,
+        0.7771459614569709,
+        0.0
+      ],
+      "standing_foot_center_XYZ_mm": [
+        93.58015211139157,
+        -53.336699161442034,
+        0.0
+      ],
+      "nominal_body_axis_offset_long_short_mm": [
+        5.6,
+        0
+      ],
+      "allowance_long_short_mm": [
+        1.5,
+        0.5
+      ],
+      "hip_mark_pitch_mark_zero": "CAD站姿零点；实际舵盘零齿、正转及机械限位待确认"
+    },
+    "RR": {
+      "hip_point_XYZ_mm": [
+        55.5,
+        22.5,
+        69.5
+      ],
+      "hip_direction": [
+        0,
+        0,
+        1
+      ],
+      "knee_point_XYZ_mm": [
+        82.70010865099398,
+        44.52621368674431,
+        47.8
+      ],
+      "knee_direction": [
+        -0.6293203910498374,
+        0.7771459614569709,
+        0.0
+      ],
+      "standing_foot_center_XYZ_mm": [
+        93.58015211139157,
+        53.336699161442034,
+        0.0
+      ],
+      "nominal_body_axis_offset_long_short_mm": [
+        5.6,
+        0
+      ],
+      "allowance_long_short_mm": [
+        1.5,
+        0.5
+      ],
+      "hip_mark_pitch_mark_zero": "CAD站姿零点；实际舵盘零齿、正转及机械限位待确认"
+    },
+    "RL": {
+      "hip_point_XYZ_mm": [
+        -55.5,
+        22.5,
+        69.5
+      ],
+      "hip_direction": [
+        0,
+        0,
+        1
+      ],
+      "knee_point_XYZ_mm": [
+        -82.70010865099398,
+        44.52621368674431,
+        47.8
+      ],
+      "knee_direction": [
+        -0.6293203910498374,
+        -0.7771459614569709,
+        0.0
+      ],
+      "standing_foot_center_XYZ_mm": [
+        -93.58015211139157,
+        53.336699161442034,
+        0.0
+      ],
+      "nominal_body_axis_offset_long_short_mm": [
+        5.6,
+        0
+      ],
+      "allowance_long_short_mm": [
+        1.5,
+        0.5
+      ],
+      "hip_mark_pitch_mark_zero": "CAD站姿零点；实际舵盘零齿、正转及机械限位待确认"
+    }
+  },
+  "fixed_dimensions_mm": {
+    "G02": [
+      23.12,
+      12.67
+    ],
+    "OLED_holes": 58,
+    "OLED_M2_pilot": [
+      1.6,
+      3.2
+    ],
+    "stock_horn_arm_length": 21.53
+  },
+  "geometry_scope": "外壳源v5.3，结构接口1:1引用工程Brep；外甲前0.77后0.68，仅装饰形状",
+  "original_unchanged": true
+}

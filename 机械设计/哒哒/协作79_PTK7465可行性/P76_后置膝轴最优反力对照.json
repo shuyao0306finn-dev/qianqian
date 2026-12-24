@@ -1,0 +1,99 @@
+{
+  "scope": "P74 geometry and rear knee(+-44,42.3,41), provisional mass and prior remaining connection budgets. P76 extreme LP reused P67 assumptions. Minimax is ideal nominal ground-force redistribution, not an implemented controller or guaranteed load. No 5V continuous/side-load/dynamic or physical acceptance. Current black belly collisions unresolved.",
+  "mass_range_g": [
+    397.32084534138295,
+    678.9253454078279
+  ],
+  "minimax_nominal": [
+    {
+      "omitted_leg": null,
+      "success": true,
+      "best_possible_max_abs_knee_torque_Nm": 0.038082998901712746,
+      "torques_Nm": [
+        0.024192946448407172,
+        -0.024689451323449237,
+        -0.038082998901712635,
+        0.038082998901782204
+      ],
+      "vertical_force_by_leg_N": [
+        1.3191768243943722,
+        1.3448921693094105,
+        1.3065662469411035,
+        1.306549612603032
+      ],
+      "max_balance_residual": 8.157812203535286e-10
+    },
+    {
+      "omitted_leg": 0,
+      "success": true,
+      "best_possible_max_abs_knee_torque_Nm": 0.08179322325739036,
+      "torques_Nm": [
+        -0.001489226840779945,
+        -0.08179322325739034,
+        -0.0006631636258589702,
+        0.08179322325739036
+      ],
+      "vertical_force_by_leg_N": [
+        0.0,
+        2.485793465206097,
+        0.17216653941390136,
+        2.6192248486353775
+      ],
+      "max_balance_residual": 2.1316282072803006e-14
+    },
+    {
+      "omitted_leg": 1,
+      "success": true,
+      "best_possible_max_abs_knee_torque_Nm": 0.08272992279774592,
+      "torques_Nm": [
+        0.08272992279774592,
+        0.001493376978191154,
+        -0.08272992279774592,
+        6.8356936139124e-05
+      ],
+      "vertical_force_by_leg_N": [
+        2.4746081668787188,
+        0.0,
+        2.6474070774172884,
+        0.1551696089593677
+      ],
+      "max_balance_residual": 4.618527782440651e-14
+    },
+    {
+      "omitted_leg": 2,
+      "success": true,
+      "best_possible_max_abs_knee_torque_Nm": 0.08152788783951967,
+      "torques_Nm": [
+        0.0028225065338490954,
+        -0.046059999014033494,
+        0.00536137078410061,
+        0.08152788783951967
+      ],
+      "vertical_force_by_leg_N": [
+        0.22147419833714546,
+        2.4425994877017247,
+        0.0,
+        2.6131111672165046
+      ],
+      "max_balance_residual": 4.618527782440651e-14
+    },
+    {
+      "omitted_leg": 3,
+      "success": true,
+      "best_possible_max_abs_knee_torque_Nm": 0.08152697150459,
+      "torques_Nm": [
+        0.04556319103669141,
+        -0.0033190989604956374,
+        -0.08152697150459,
+        -0.005361492948412427
+      ],
+      "vertical_force_by_leg_N": [
+        2.416869417426327,
+        0.24719488400435044,
+        2.6131205518246974,
+        0.0
+      ],
+      "max_balance_residual": 4.973799150320701e-14
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-12",
+  "status": "Static packaging candidate only; linkage, motion, load and purchase not accepted",
+  "files": [
+    {
+      "name": "P47_旧柱局部让位_静态候选.blend",
+      "bytes": 62591828,
+      "sha256": "33e8aeaf2b971e11bc99f6a98478d0ddfe99a65e7dea55c54852da2a9fee45ab"
+    },
+    {
+      "name": "P47_过程_电机容纳_连接未闭合.png",
+      "bytes": 1542210,
+      "sha256": "acd25943019337b96b95709093769ef06505249b674fe51579db8da5647ebaeb"
+    },
+    {
+      "name": "P47_过程_主体保持.png",
+      "bytes": 1464140,
+      "sha256": "b0cd3b4564a62a102602b6bd5c8ce4edd4f873ec6fba08926e4b5410e09c680e"
+    },
+    {
+      "name": "P47_检查记录_20261212.md",
+      "bytes": 4560,
+      "sha256": "52cf3b72e663ae1fdfb37ed424881c39b4e3eb8c01c2e8e51784e23bc397c0d3"
+    },
+    {
+      "name": "P45_后膝碰点结果.json",
+      "bytes": 10408,
+      "sha256": "5ccd9ff7550bf1002c79f2cf948487003949aa7e14ba6449fdde0117a795c9b5"
+    },
+    {
+      "name": "P46_后膝反装结果.json",
+      "bytes": 38317,
+      "sha256": "7bf1d7f0f54eff0f7ba495854d71cf543eecdf3903242b5c36b2be70569e2a19"
+    }
+  ]
+}

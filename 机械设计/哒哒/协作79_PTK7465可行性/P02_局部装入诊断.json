@@ -1,0 +1,42 @@
+{
+  "model_sha256": "5c724e40e14f86445091223e91f5dca34f0e21c691fa6e44a9f183b8290114c0",
+  "scope": "EXACT Boolean of seller-drawing approximation, single provisional knee location only. Shape uncertainty means neither overlap nor zero proves actual PTK fit. No real horn/screw/assembly/line path acceptance.",
+  "pairs": [
+    {
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "B75_ClawSkin_1p2_working",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "A67_P_UpperLink",
+      "intersection_mm3": 3.3583726060377503
+    },
+    {
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "01_LowerBelly_Black",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "S71_UpperShell_InternalSeat_CandidateA",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "03_Upper_Deck_Tray_Printable",
+      "intersection_mm3": 0.0
+    },
+    {
+      "a": "PTK79_BODY_DrawingRebuild_23p9_12_26p6",
+      "b": "PTK79_EarCradle_27p8_M1p6_PROPOSAL",
+      "intersection_mm3": 0.0
+    }
+  ],
+  "protected_geometry_matrix_equal_to75": {
+    "01_LowerBelly_Black": true,
+    "S71_UpperShell_InternalSeat_CandidateA": true,
+    "03_Upper_Deck_Tray_Printable": true,
+    "E01_OLED17009": true
+  }
+}

@@ -1,0 +1,279 @@
+[
+  {
+    "id": "M03",
+    "name": "宽体重建",
+    "status": "DRAFT NOT FOR PRINTING",
+    "groups": [
+      {
+        "name": "01_bottom_M3_clearance_proposal",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\01_bottom_M3_clearance_proposal.step",
+        "color": [
+          0.13,
+          0.15,
+          0.18
+        ]
+      },
+      {
+        "name": "02_frame_ear_support_measured",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\02_frame_ear_support_measured.step",
+        "color": [
+          0.13,
+          0.15,
+          0.18
+        ]
+      },
+      {
+        "name": "03_rounded_shell",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\03_rounded_shell.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "04_service_lid",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\04_service_lid.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "05_leg_reference_8",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\05_leg_reference_8.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "05_leg_reference_9",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\05_leg_reference_9.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "05_leg_reference_12",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\05_leg_reference_12.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "05_leg_reference_13",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\05_leg_reference_13.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "05_leg_reference_26",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\05_leg_reference_26.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "05_leg_reference_27",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\05_leg_reference_27.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "05_leg_reference_30",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\05_leg_reference_30.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "05_leg_reference_31",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\05_leg_reference_31.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "06_MG90S_hip_envelope_-57.4_-19.35",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\06_MG90S_hip_envelope_-57.4_-19.35.step",
+        "color": [
+          0.25,
+          0.27,
+          0.3
+        ]
+      },
+      {
+        "name": "06_MG90S_hip_envelope_-57.4_18.75",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\06_MG90S_hip_envelope_-57.4_18.75.step",
+        "color": [
+          0.25,
+          0.27,
+          0.3
+        ]
+      },
+      {
+        "name": "06_MG90S_hip_envelope_57.4_-19.35",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\06_MG90S_hip_envelope_57.4_-19.35.step",
+        "color": [
+          0.25,
+          0.27,
+          0.3
+        ]
+      },
+      {
+        "name": "06_MG90S_hip_envelope_57.4_18.75",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\06_MG90S_hip_envelope_57.4_18.75.step",
+        "color": [
+          0.25,
+          0.27,
+          0.3
+        ]
+      },
+      {
+        "name": "07_knee_SG90_REFERENCE_10",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\07_knee_SG90_REFERENCE_10.step",
+        "color": [
+          0.13,
+          0.15,
+          0.18
+        ]
+      },
+      {
+        "name": "07_knee_SG90_REFERENCE_14",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\07_knee_SG90_REFERENCE_14.step",
+        "color": [
+          0.13,
+          0.15,
+          0.18
+        ]
+      },
+      {
+        "name": "07_knee_SG90_REFERENCE_28",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\07_knee_SG90_REFERENCE_28.step",
+        "color": [
+          0.13,
+          0.15,
+          0.18
+        ]
+      },
+      {
+        "name": "07_knee_SG90_REFERENCE_29",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\07_knee_SG90_REFERENCE_29.step",
+        "color": [
+          0.13,
+          0.15,
+          0.18
+        ]
+      },
+      {
+        "name": "08_OLED17009_exact",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\08_OLED17009_exact.step",
+        "color": [
+          0.08,
+          0.17,
+          0.24
+        ]
+      },
+      {
+        "name": "09_screen_removable_carrier",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\09_screen_removable_carrier.step",
+        "color": [
+          0.13,
+          0.15,
+          0.18
+        ]
+      },
+      {
+        "name": "10_face_removable",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\10_face_removable.step",
+        "color": [
+          0.95,
+          0.52,
+          0.12
+        ]
+      },
+      {
+        "name": "11_S3_conservative",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\11_S3_conservative.step",
+        "color": [
+          0.1,
+          0.45,
+          0.3
+        ]
+      },
+      {
+        "name": "12_S2_headers_budget",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\12_S2_headers_budget.step",
+        "color": [
+          0.1,
+          0.45,
+          0.3
+        ]
+      },
+      {
+        "name": "13_speaker",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\13_speaker.step",
+        "color": [
+          0.13,
+          0.15,
+          0.18
+        ]
+      },
+      {
+        "name": "14_battery_UNSELECTED",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\14_battery_UNSELECTED.step",
+        "color": [
+          0.45,
+          0.3,
+          0.6
+        ]
+      },
+      {
+        "name": "15_power_reg_service_52x32x18",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\15_power_reg_service_52x32x18.step",
+        "color": [
+          0.25,
+          0.45,
+          0.65
+        ]
+      },
+      {
+        "name": "16_logic_reg_service_30x30x18",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\16_logic_reg_service_30x30x18.step",
+        "color": [
+          0.25,
+          0.45,
+          0.65
+        ]
+      },
+      {
+        "name": "17_electronics_shelf_strap_slots",
+        "path": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\M03_宽体重建\\17_electronics_shelf_strap_slots.step",
+        "color": [
+          0.13,
+          0.15,
+          0.18
+        ]
+      }
+    ]
+  }
+]

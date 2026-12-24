@@ -1,0 +1,1000 @@
+{
+  "sha256": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c",
+  "scope": "Local translation trials of conservative switch envelope, not exact switch profile or global infeasibility proof. No CAD saved.",
+  "trials": [
+    {
+      "delta_YZ_mm": [
+        0,
+        -3
+      ],
+      "hits": [
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 291.961602076014
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "01_LowerBelly_Black",
+          "volume_mm3": 115.22567080064232
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        0,
+        -2
+      ],
+      "hits": [
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 314.59227467816726
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "01_LowerBelly_Black",
+          "volume_mm3": 54.720892951341966
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        0,
+        -1
+      ],
+      "hits": [
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 380.9967011067706
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        0,
+        0
+      ],
+      "hits": [
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 417.0982813153419
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        0,
+        1
+      ],
+      "hits": [
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 458.24008807194684
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        0,
+        2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 0.7240977739502483
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 492.4886097800802
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        0,
+        3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 22.174226646915038
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 497.12406302725117
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        1,
+        -3
+      ],
+      "hits": [
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 415.29546086277446
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "01_LowerBelly_Black",
+          "volume_mm3": 130.5054047989699
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        1,
+        -2
+      ],
+      "hits": [
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 440.2276764266669
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "01_LowerBelly_Black",
+          "volume_mm3": 61.7238504788847
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        1,
+        -1
+      ],
+      "hits": [
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 508.7176658999697
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        1,
+        0
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 0.004341906134136764
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 514.6949238533716
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        1,
+        1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 6.073514026180828
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 514.0869502725373
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        1,
+        2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 25.005380377896365
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 499.07959851930354
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        1,
+        3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 71.06062984451302
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 451.81246057368156
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        2,
+        -3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 40.64963635164041
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 309.76767439221345
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "01_LowerBelly_Black",
+          "volume_mm3": 76.14107781097334
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        2,
+        -2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 25.971147611273807
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 325.05958533484863
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "01_LowerBelly_Black",
+          "volume_mm3": 35.94591687265472
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        2,
+        -1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 14.247199661110088
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 366.15788161044
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        2,
+        0
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 5.403866733740969
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 362.79299256554054
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        2,
+        1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 28.279650713359622
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 349.3213040912982
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        2,
+        2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 71.81145191838868
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 317.97001860741176
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        2,
+        3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 142.46676813938063
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 266.04314064392986
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        3,
+        -3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 131.7361299464199
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 125.03667984530202
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "01_LowerBelly_Black",
+          "volume_mm3": 19.894315477122802
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        3,
+        -2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 92.45764401934713
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 130.68063554152053
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "01_LowerBelly_Black",
+          "volume_mm3": 9.304685790693867
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        3,
+        -1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 56.1336937728683
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 145.14158276838762
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        3,
+        0
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 22.700706276836797
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 141.93364842246507
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        3,
+        1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 50.48577234614717
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 129.77002873999197
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        3,
+        2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 118.61747662996854
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 110.11038617258913
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        3,
+        3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 213.78240799880663
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 86.47342900837182
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        4,
+        -3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 193.67800725067036
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 0.10923384794208191
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        4,
+        -2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 141.84665455973948
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 0.10923390345524164
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        4,
+        -1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 89.87661399033675
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 0.10923390345524164
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        4,
+        0
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 37.70987244503749
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 0.10923390345524164
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        4,
+        1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 64.57556353062117
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 0.10923390345524164
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        4,
+        2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 143.31864082892687
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 0.10923390345524164
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        4,
+        3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 243.91412818510847
+        },
+        {
+          "part": "E17_NKK_flange_ENVELOPE",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 0.1078949675431633
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        4.5,
+        -3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 193.67934249216296
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        4.5,
+        -2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 141.8480028365616
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        4.5,
+        -1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 89.87795996703312
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        4.5,
+        0
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 37.71120906560395
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        4.5,
+        1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 64.57545340540017
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        4.5,
+        2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 143.31860147098794
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        4.5,
+        3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 243.9140820393341
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        5,
+        -3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 193.67920505555958
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        5,
+        -2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 141.84786739007495
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        5,
+        -1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 89.87787673915886
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        5,
+        0
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 37.71120013199277
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        5,
+        1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 64.57538340276969
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        5,
+        2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 143.31845791019495
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        5,
+        3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 243.9139441418466
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        5.5,
+        -3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 193.6792200472952
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        5.5,
+        -2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 141.84787462173142
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        5.5,
+        -1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 89.87786375243638
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        5.5,
+        0
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 37.7111877110118
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        5.5,
+        1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 64.57538365920377
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        5.5,
+        2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 143.31842110368743
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        5.5,
+        3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 243.9139429434782
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        6,
+        -3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 193.67917614750365
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        6,
+        -2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 141.84786811302968
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        6,
+        -1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 89.8778631669619
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        6,
+        0
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 37.7111573441432
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        6,
+        1
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 64.57538391563716
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        6,
+        2
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 143.31838174574986
+        }
+      ]
+    },
+    {
+      "delta_YZ_mm": [
+        6,
+        3
+      ],
+      "hits": [
+        {
+          "part": "E08_NKK_switch_body",
+          "target": "02_UpperShell_Orange",
+          "volume_mm3": 243.9139371094337
+        }
+      ]
+    }
+  ]
+}

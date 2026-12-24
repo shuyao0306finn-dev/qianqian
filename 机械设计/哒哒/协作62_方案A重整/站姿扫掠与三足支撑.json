@@ -1,0 +1,591 @@
+{
+  "source_SHA256": "5df8921b2bfb91b54d6f182cf214d50d71badcc040e7ee3a1ed1d28ec560943d",
+  "support": {
+    "pads_XYZ_mm": {
+      "FR": [
+        103.36630021678296,
+        -43.34369184457488,
+        0.0
+      ],
+      "FL": [
+        -103.24350021678296,
+        -43.466481844574886,
+        0.0
+      ],
+      "RR": [
+        103.58823021678296,
+        42.528571844574884,
+        0.0
+      ],
+      "RL": [
+        -103.58823021678296,
+        42.528571844574884,
+        0.0
+      ]
+    },
+    "mass_terms": [
+      {
+        "name": "upper_orange",
+        "grams": 59.42065558655377,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          0.16639510624122678,
+          10.756303259285776,
+          75.90020283953662
+        ]
+      },
+      {
+        "name": "belly_black",
+        "grams": 32.66411053686483,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          -0.13373050173625878,
+          5.891721065628603,
+          34.506944091727895
+        ]
+      },
+      {
+        "name": "internal_chassis",
+        "grams": 35.35695484905482,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          4.2326515629613665e-08,
+          2.8830495385479473,
+          45.116581367228235
+        ]
+      },
+      {
+        "name": "removable_tray",
+        "grams": 7.156129279999971,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          -1.591901123396148,
+          9.405228837900484,
+          62.000000000000014
+        ]
+      },
+      {
+        "name": "battery_support_forks",
+        "grams": 2.190336000000003,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          7.079683055580699e-16,
+          5.854619565217392,
+          38.72133152173911
+        ]
+      },
+      {
+        "name": "OLED17009",
+        "grams": 12,
+        "basis": "placeholder scenario, not weighed",
+        "center_mm": [
+          0.3864611613998406,
+          -36.69019422933873,
+          61.73325449734675
+        ]
+      },
+      {
+        "name": "S2_service",
+        "grams": 7,
+        "basis": "placeholder scenario, not weighed",
+        "center_mm": [
+          2.002116205708181e-16,
+          -17.999999999999996,
+          68.8
+        ]
+      },
+      {
+        "name": "S3_service",
+        "grams": 24,
+        "basis": "placeholder scenario, not weighed",
+        "center_mm": [
+          1.6428799493941085e-17,
+          26.650000000000002,
+          72.1
+        ]
+      },
+      {
+        "name": "speaker",
+        "grams": 10,
+        "basis": "placeholder scenario, not weighed",
+        "center_mm": [
+          -5.206408780802646e-16,
+          -27.1,
+          42.49999999999999
+        ]
+      },
+      {
+        "name": "battery_67x37x22",
+        "grams": 115,
+        "basis": "archived selection estimate",
+        "center_mm": [
+          3.109715597230166e-17,
+          4.0,
+          50.999999999999986
+        ]
+      },
+      {
+        "name": "XF_C506_53",
+        "grams": 8,
+        "basis": "placeholder scenario, not weighed",
+        "center_mm": [
+          15.0,
+          34.0,
+          50.75
+        ]
+      },
+      {
+        "name": "JWMW21RA1A",
+        "grams": 12,
+        "basis": "placeholder scenario, not weighed",
+        "center_mm": [
+          -24.0,
+          47.3,
+          54.0
+        ]
+      },
+      {
+        "name": "regulator_L_38x30x17",
+        "grams": 9,
+        "basis": "placeholder scenario, not weighed",
+        "center_mm": [
+          -34.00000000000001,
+          -6.700000000000001,
+          71.3
+        ]
+      },
+      {
+        "name": "regulator_R_38x30x17",
+        "grams": 9,
+        "basis": "placeholder scenario, not weighed",
+        "center_mm": [
+          34.00000000000001,
+          -6.700000000000001,
+          71.3
+        ]
+      },
+      {
+        "name": "FR_hip_MG90S_envelope",
+        "grams": 13.5,
+        "basis": "placeholder scenario per servo, not weighed",
+        "center_mm": [
+          57.400000000000006,
+          -19.349999999999998,
+          53.96831104868409
+        ]
+      },
+      {
+        "name": "FR_knee_MG90S_envelope",
+        "grams": 13.5,
+        "basis": "placeholder scenario per servo, not weighed",
+        "center_mm": [
+          80.05530016492493,
+          -53.926769835067326,
+          38.02918369252983
+        ]
+      },
+      {
+        "name": "FR_thigh_Sesame_reference",
+        "grams": 6.462722506097196,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          74.23051984476363,
+          -32.27439385296587,
+          60.58682748546175
+        ]
+      },
+      {
+        "name": "FR_load_carrier",
+        "grams": 4.47112133609794,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          98.89957987211596,
+          -38.876971499905984,
+          27.1157300281172
+        ]
+      },
+      {
+        "name": "FR_horn_mount_concept",
+        "grams": 0.6435450763278787,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          93.64358197546838,
+          -40.33848802453037,
+          47.150000000000006
+        ]
+      },
+      {
+        "name": "FR_front_claw",
+        "grams": 5.541962714683473,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          109.00369008001684,
+          -52.030248903311225,
+          20.023369531477226
+        ]
+      },
+      {
+        "name": "FL_hip_MG90S_envelope",
+        "grams": 13.5,
+        "basis": "placeholder scenario per servo, not weighed",
+        "center_mm": [
+          -57.4,
+          -19.35,
+          53.968311048684114
+        ]
+      },
+      {
+        "name": "FL_knee_MG90S_envelope",
+        "grams": 13.5,
+        "basis": "placeholder scenario per servo, not weighed",
+        "center_mm": [
+          -79.93250016492213,
+          -54.049559835067896,
+          38.0291836925303
+        ]
+      },
+      {
+        "name": "FL_thigh_Sesame_reference",
+        "grams": 6.45733759332481,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          -74.24086294225515,
+          -32.2837078650595,
+          60.57831210579408
+        ]
+      },
+      {
+        "name": "FL_load_carrier",
+        "grams": 4.471121336079672,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          -98.77677987208807,
+          -38.99976149990231,
+          27.115730028129924
+        ]
+      },
+      {
+        "name": "FL_horn_mount_concept",
+        "grams": 0.6435450763281708,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          -93.52078197546,
+          -40.46127802453,
+          47.15
+        ]
+      },
+      {
+        "name": "FL_front_claw",
+        "grams": 5.541962715095628,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          -108.88089007883777,
+          -52.15303890333589,
+          20.02336953188626
+        ]
+      },
+      {
+        "name": "RR_hip_MG90S_envelope",
+        "grams": 13.5,
+        "basis": "placeholder scenario per servo, not weighed",
+        "center_mm": [
+          57.39999999999999,
+          18.749999999999996,
+          53.96831104868409
+        ]
+      },
+      {
+        "name": "RR_knee_MG90S_envelope",
+        "grams": 13.5,
+        "basis": "placeholder scenario per servo, not weighed",
+        "center_mm": [
+          80.27723016492597,
+          53.111649835074076,
+          38.02918369253085
+        ]
+      },
+      {
+        "name": "RR_thigh_Sesame_reference",
+        "grams": 6.459238813542749,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          74.23511007230923,
+          31.68858564214627,
+          60.58139877985765
+        ]
+      },
+      {
+        "name": "RR_load_carrier",
+        "grams": 4.471121336096007,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          99.12150987211444,
+          38.06185149990778,
+          27.11573002811944
+        ]
+      },
+      {
+        "name": "RR_horn_mount_concept",
+        "grams": 0.6435450763275845,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          93.86551197546801,
+          39.523368024532004,
+          47.15
+        ]
+      },
+      {
+        "name": "RR_standard_shin",
+        "grams": 2.3643153503548535,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          99.05709943899288,
+          40.44774984241194,
+          18.804100422458188
+        ]
+      },
+      {
+        "name": "RL_hip_MG90S_envelope",
+        "grams": 13.5,
+        "basis": "placeholder scenario per servo, not weighed",
+        "center_mm": [
+          -57.4,
+          18.750000000000007,
+          53.968311048684114
+        ]
+      },
+      {
+        "name": "RL_knee_MG90S_envelope",
+        "grams": 13.5,
+        "basis": "placeholder scenario per servo, not weighed",
+        "center_mm": [
+          -80.27723016492313,
+          53.11164983507531,
+          38.02918369253009
+        ]
+      },
+      {
+        "name": "RL_thigh_Sesame_reference",
+        "grams": 6.436437490247444,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          -74.2583512433967,
+          31.72185849694585,
+          60.544603704645475
+        ]
+      },
+      {
+        "name": "RL_load_carrier",
+        "grams": 4.47112133608358,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          -99.12150987209877,
+          38.061851499911455,
+          27.115730028120925
+        ]
+      },
+      {
+        "name": "RL_horn_mount_concept",
+        "grams": 0.6435450763278767,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          -93.86551197545963,
+          39.52336802453163,
+          47.15
+        ]
+      },
+      {
+        "name": "RL_standard_shin",
+        "grams": 2.364315354239626,
+        "basis": "fully solid volume at assumed 1.24g/cm3",
+        "center_mm": [
+          -99.05709943266314,
+          40.44774984448038,
+          18.804100447233278
+        ]
+      }
+    ],
+    "modeled_total_g": 512.8751444397278,
+    "illustrative_center_of_mass_mm": [
+      -0.3205317319951583,
+      3.0257651042077494,
+      52.234604434998445
+    ],
+    "four_foot_support_margin_mm": 39.502806740367134,
+    "three_foot_support": {
+      "FL": {
+        "triangle_XY_mm": [
+          [
+            103.36630021678296,
+            -43.34369184457488
+          ],
+          [
+            103.58823021678296,
+            42.528571844574884
+          ],
+          [
+            -103.58823021678296,
+            42.528571844574884
+          ]
+        ],
+        "illustrative_signed_margin_mm": 3.0908550141591764,
+        "minimum_projected_shift_for_5mm_margin_mm": 1.9091449858408236
+      },
+      "FR": {
+        "triangle_XY_mm": [
+          [
+            -103.24350021678296,
+            -43.466481844574886
+          ],
+          [
+            103.58823021678296,
+            42.528571844574884
+          ],
+          [
+            -103.58823021678296,
+            42.528571844574884
+          ]
+        ],
+        "illustrative_signed_margin_mm": 3.416147406218867,
+        "minimum_projected_shift_for_5mm_margin_mm": 1.583852593781133
+      }
+    }
+  },
+  "standing": {
+    "FR": {
+      "carrier_ground_Z_mm": 0.0,
+      "pad_nominal_XYZ_mm": [
+        103.36630021678296,
+        -43.34369184457488,
+        0.0
+      ]
+    },
+    "FL": {
+      "carrier_ground_Z_mm": 0.0,
+      "pad_nominal_XYZ_mm": [
+        -103.24350021678296,
+        -43.466481844574886,
+        0.0
+      ]
+    },
+    "RR": {
+      "carrier_ground_Z_mm": 0.0,
+      "pad_nominal_XYZ_mm": [
+        103.58823021678296,
+        42.528571844574884,
+        0.0
+      ]
+    },
+    "RL": {
+      "carrier_ground_Z_mm": 0.0,
+      "pad_nominal_XYZ_mm": [
+        -103.58823021678296,
+        42.528571844574884,
+        0.0
+      ]
+    }
+  },
+  "scope": "Reference CAD only. Wet/dry surface friction, true MG90S shaft offsets, horn index, intermediate flex and wiring, real component masses, simultaneous multi-leg gait and stands are open.",
+  "paths": [
+    {
+      "leg": "FR",
+      "modeled_goal_hip_knee_deg": [
+        3,
+        -12
+      ],
+      "segments": 8,
+      "sampled_moving_highest_Z_mm": 71.19000020000507,
+      "sampled_moving_lowest_Z_mm": -3.76099151822018e-12,
+      "sampled_frontmost_Y_mm": -72.75442432698,
+      "whole_model_highest_Z_upper_bound_mm": 91.40000010000378,
+      "whole_model_frontmost_Y_lower_bound_mm": -74.0933053584855,
+      "foot_pad_start_XYZ_mm": [
+        103.36630021678296,
+        -43.34369184457488,
+        0.0
+      ],
+      "foot_pad_end_XYZ_mm": [
+        111.42858480501589,
+        -47.34008542049568,
+        2.9015458427608922
+      ],
+      "minimum_sampled_foot_Z_mm": 0.0,
+      "pairs_below_0p05mm_lower_bound_or_collision": []
+    },
+    {
+      "leg": "FL",
+      "modeled_goal_hip_knee_deg": [
+        -3,
+        -12
+      ],
+      "segments": 8,
+      "sampled_moving_highest_Z_mm": 71.19000020000584,
+      "sampled_moving_lowest_Z_mm": -1.0544898287889737e-11,
+      "sampled_frontmost_Y_mm": -72.87960167547553,
+      "whole_model_highest_Z_upper_bound_mm": 91.40000010000378,
+      "whole_model_frontmost_Y_lower_bound_mm": -74.21837294805873,
+      "foot_pad_start_XYZ_mm": [
+        -103.24350021678296,
+        -43.466481844574886,
+        0.0
+      ],
+      "foot_pad_end_XYZ_mm": [
+        -111.31237943021512,
+        -47.46913399649485,
+        2.9015458427608927
+      ],
+      "minimum_sampled_foot_Z_mm": 0.0,
+      "pairs_below_0p05mm_lower_bound_or_collision": []
+    },
+    {
+      "leg": "FR",
+      "modeled_goal_hip_knee_deg": [
+        5,
+        -25
+      ],
+      "segments": 12,
+      "sampled_moving_highest_Z_mm": 71.19000020000507,
+      "sampled_moving_lowest_Z_mm": -3.76099151822018e-12,
+      "sampled_frontmost_Y_mm": -73.21034587593542,
+      "whole_model_highest_Z_upper_bound_mm": 91.40000010000378,
+      "whole_model_frontmost_Y_lower_bound_mm": -75.02599600134194,
+      "foot_pad_start_XYZ_mm": [
+        103.36630021678296,
+        -43.34369184457488,
+        0.0
+      ],
+      "foot_pad_end_XYZ_mm": [
+        119.45257749206304,
+        -51.53220554705408,
+        8.221152196888244
+      ],
+      "minimum_sampled_foot_Z_mm": 0.0,
+      "pairs_below_0p05mm_lower_bound_or_collision": []
+    },
+    {
+      "leg": "FR",
+      "modeled_goal_hip_knee_deg": [
+        -2,
+        6
+      ],
+      "segments": 6,
+      "sampled_moving_highest_Z_mm": 71.19000020000507,
+      "sampled_moving_lowest_Z_mm": -1.3618985472624878,
+      "sampled_frontmost_Y_mm": -72.63028107860436,
+      "whole_model_highest_Z_upper_bound_mm": 91.40000010000378,
+      "whole_model_frontmost_Y_lower_bound_mm": -73.58359911912203,
+      "foot_pad_start_XYZ_mm": [
+        103.36630021678296,
+        -43.34369184457488,
+        0.0
+      ],
+      "foot_pad_end_XYZ_mm": [
+        99.28569366248647,
+        -41.29586462012077,
+        -0.682463536022967
+      ],
+      "minimum_sampled_foot_Z_mm": -0.682463536022967,
+      "pairs_below_0p05mm_lower_bound_or_collision": []
+    }
+  ]
+}

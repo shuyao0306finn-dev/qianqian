@@ -1,0 +1,2657 @@
+{
+  "scope": "Old mass/conditional-axis ledger plus UNFITTED bearing-module mass sensitivity. No completed lighter claw credited. Not full final assembly mass or evidence of motor continuous capability. Bounds on equilibrium torque are not simultaneous realized peaks.",
+  "source_ledger_sha256": "404e0fee02dee33d188f1e9e23676acc3cb3d4fc8b2e1381596d00ea95a4b5a5",
+  "P06_geometry_sha256": "278eeff487e10a966712faee6aae40d58dec3c498d9778cfac54081f4b265987",
+  "bearing_reference": {
+    "model": "NSK688AZZ1",
+    "dimensions_mm": [
+      8,
+      16,
+      5
+    ],
+    "mass_each_g": 4.02,
+    "catalog_Cr_N": 1770,
+    "catalog_C0r_N": 710,
+    "catalog_url": "https://www.nsk.com/am-en/engineering/products/bearings/ball-bearings/deep-groove-ball-bearings/extra-small-ball-bearings-and-miniature-ball-bearings-metric-series/688azz1-esm-md.html",
+    "note": "Reference exact NSK part only, not any generic688ZZ; no purchase or fit approval."
+  },
+  "printed_volume_per_hip_mm3": 2393.875254409777,
+  "printed_PLA_density_assumption_g_mm3": 0.00124,
+  "printed_mass_per_hip_g": 2.9684053154681234,
+  "bearing_and_printed_mass_four_hips_g": 44.03362126187249,
+  "additional_unmodeled_chassis_fastening_mass_four_hips_g": [
+    4,
+    12
+  ],
+  "bearing_center_spacing_mm": 5,
+  "results": [
+    {
+      "PTK_count": 4,
+      "mass_range_g": [
+        485.3298339944224,
+        864.1782060385966
+      ],
+      "nominal_g": 674.7540200165095,
+      "motor_price_only_RMB": 239.4,
+      "fixed_body_cases": [
+        {
+          "id": "four_stand",
+          "nominal": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.004647533128796116,
+                "signed_max": 0.09357133022725392,
+                "max_abs": 0.09357133022725392
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.0935712374096572,
+                "signed_max": 0.004647534409087507,
+                "max_abs": 0.0935712374096572
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.003575796689831792,
+                "signed_max": 0.00981286105045502,
+                "max_abs": 0.00981286105045502
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.009779814258404837,
+                "signed_max": 0.0035639398536256137,
+                "max_abs": 0.009779814258404837
+              }
+            },
+            "reaction_N": {
+              "A67_P_DistalClaw": [
+                0.0,
+                3.0900150417658074
+              ],
+              "05c_FrontClaw_Mirrored_Planted": [
+                0.0,
+                3.0900150417658074
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.5923191244455404,
+                3.0250619982658074
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                0.582082184476451,
+                3.0149163755239003
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.02184905708388493,
+            "max_equilibrium_residual": 1.7209251385041924e-11,
+            "worst_case_witness": {
+              "joint": "A67_P_DistalClaw",
+              "signed_torque_Nm": 0.09357133022725392,
+              "total_mass_g": 674.7540200165092,
+              "center_of_mass_mm": [
+                -0.16427269174552941,
+                -4.284695193090047,
+                45.51701546134709
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "A67_P_DistalClaw",
+                  "point_mm": [
+                    67.25597,
+                    -82.65332,
+                    0.0
+                  ],
+                  "force_N": 2.7753346484411505
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 2.8051034503727226
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.036638411581031
+                }
+              ]
+            }
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.006485397197767029,
+                "signed_max": 0.12373273414586031,
+                "max_abs": 0.12373273414586031
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.12373261126568155,
+                "signed_max": 0.006485398951031116,
+                "max_abs": 0.12373261126568155
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.004728370284943404,
+                "signed_max": 0.012973260771313241,
+                "max_abs": 0.012973260771313241
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.01291061279289713,
+                "signed_max": 0.004705892878718191,
+                "max_abs": 0.01291061279289713
+              }
+            },
+            "reaction_N": {
+              "A67_P_DistalClaw": [
+                0.0,
+                4.096728172304375
+              ],
+              "05c_FrontClaw_Mirrored_Planted": [
+                0.0,
+                4.096728172304375
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.0,
+                3.9995449256639213
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                0.0,
+                3.9803115099993254
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.01578968317521945,
+            "max_equilibrium_residual": 2.599350993820639e-11,
+            "worst_case_witness": {
+              "joint": "A67_P_DistalClaw",
+              "signed_torque_Nm": 0.12373273414586031,
+              "total_mass_g": 864.1782060385964,
+              "center_of_mass_mm": [
+                2.3420252755330004,
+                -6.2767862766045575,
+                44.219955591062735
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "A67_P_DistalClaw",
+                  "point_mm": [
+                    67.25597,
+                    -82.65332,
+                    0.0
+                  ],
+                  "force_N": 3.6795263091483155
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 3.4696285314234943
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.3255383636765912
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": 56.614725193090045,
+            "mass_position_interval_min_margin_mm": 47.63457711627036,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        },
+        {
+          "id": "front_plus_knee_10",
+          "nominal": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.0046978188462388475,
+                "signed_max": -0.0046978188462388475,
+                "max_abs": 0.0046978188462388475
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.09366426401321032,
+                "signed_max": -0.04840022406491225,
+                "max_abs": 0.09366426401321032
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0014168376221406693,
+                "signed_max": 0.0037069088426087454,
+                "max_abs": 0.0037069088426087454
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.009783164398653487,
+                "signed_max": 0.003565141846976202,
+                "max_abs": 0.009783164398653487
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                2.6123288092490626,
+                3.0929417084196524
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.5883800245945721,
+                1.17202673144503
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                2.7635826577287914,
+                3.0159448943362746
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.04840022385535911,
+            "max_equilibrium_residual": 1.7209234037807164e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.09366426401321032,
+              "total_mass_g": 674.7540200165092,
+              "center_of_mass_mm": [
+                -0.12041027471649157,
+                -4.338317077158459,
+                45.642902421781585
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 2.7779634755457296
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.0433629943876221
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 2.795750040461552
+                }
+              ]
+            }
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.006556401785907919,
+                "signed_max": -0.002839235906569775,
+                "max_abs": 0.006556401785907919
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.12386266620010897,
+                "signed_max": -0.034421888531227046,
+                "max_abs": 0.12386266620010897
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0023188768208869106,
+                "signed_max": 0.006111839359650728,
+                "max_abs": 0.006111839359650728
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.012915278401036621,
+                "signed_max": 0.004707569053081975,
+                "max_abs": 0.012915278401036621
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                1.8334624501282206,
+                4.100819770032539
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.0,
+                1.9284765155333465
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                1.9313371381177906,
+                3.981743887567567
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.03442188843809232,
+            "max_equilibrium_residual": 2.8038374216112234e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.12386266620010897,
+              "total_mass_g": 864.1782060385964,
+              "center_of_mass_mm": [
+                -2.782246535700857,
+                -6.335319697970745,
+                44.35718741748252
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 3.6832015003499587
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.3401069763674567
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 3.451384727530986
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": 22.797984036522514,
+            "mass_position_interval_min_margin_mm": 10.811782432765801,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        },
+        {
+          "id": "rear_release_06a_RearLeg_Right_Teardrop_Orange",
+          "nominal": {
+            "feasible": false,
+            "status": 2,
+            "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits."
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.006485397197767029,
+                "signed_max": -0.00404965252529884,
+                "max_abs": 0.006485397197767029
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.06038383934039823,
+                "signed_max": -0.047105284039933235,
+                "max_abs": 0.06038383934039823
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -4.111605540032015e-05,
+                "signed_max": -2.678205182122181e-05,
+                "max_abs": 4.111605540032015e-05
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.010578639549340543,
+                "signed_max": -0.0030434574834945997,
+                "max_abs": 0.010578639549340543
+              }
+            },
+            "reaction_N": {
+              "A67_P_DistalClaw": [
+                0.0,
+                0.0739011766402897
+              ],
+              "05c_FrontClaw_Mirrored_Planted": [
+                2.7395553095691922,
+                3.4605332698640447
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                2.6013385710128527,
+                3.259371155473164
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.047105283946798505,
+            "max_equilibrium_residual": 8.424995586566191e-12,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.06038383934039823,
+              "total_mass_g": 635.2167742622112,
+              "center_of_mass_mm": [
+                8.673619777896558,
+                -11.90407157878766,
+                42.145620364078205
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -77.33816,
+                    -69.09382,
+                    0.0
+                  ],
+                  "force_N": 1.0620888702370932
+                },
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -78.12566,
+                    -68.95938,
+                    0.0
+                  ],
+                  "force_N": 2.234531685526127
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    105.95775,
+                    52.27934,
+                    0.0
+                  ],
+                  "force_N": 2.9327280235552897
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": -10.35454296742044,
+            "mass_position_interval_min_margin_mm": -20.97347286714763,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        },
+        {
+          "id": "rear_release_06b_RearLeg_Left_Teardrop_Orange",
+          "nominal": {
+            "feasible": false,
+            "status": 2,
+            "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits."
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": 0.04707787296784928,
+                "signed_max": 0.06082955184726594,
+                "max_abs": 0.06082955184726594
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": 0.003933892042703196,
+                "signed_max": 0.006485398951031116,
+                "max_abs": 0.006485398951031116
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": 0.0028251525158483155,
+                "signed_max": 0.010689073376955273,
+                "max_abs": 0.010689073376955273
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": 2.6782045440171295e-05,
+                "signed_max": 4.1797314436187516e-05,
+                "max_abs": 4.1797314436187516e-05
+              }
+            },
+            "reaction_N": {
+              "A67_P_DistalClaw": [
+                2.7381253577406857,
+                3.4773483922187087
+              ],
+              "05c_FrontClaw_Mirrored_Planted": [
+                0.0,
+                0.0774135085148738
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                2.600001725922853,
+                3.2932817878925182
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.04707787296784928,
+            "max_equilibrium_residual": 8.424967830990575e-12,
+            "worst_case_witness": {
+              "joint": "A67_P_DistalClaw",
+              "signed_torque_Nm": 0.06082955184726594,
+              "total_mass_g": 638.0195878028067,
+              "center_of_mass_mm": [
+                -8.937867438057257,
+                -11.783449348158525,
+                42.04913291919763
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "A67_P_DistalClaw",
+                  "point_mm": [
+                    78.12565,
+                    -68.95938,
+                    0.0
+                  ],
+                  "force_N": 1.7259326577311014
+                },
+                {
+                  "foot": "A67_P_DistalClaw",
+                  "point_mm": [
+                    77.33814,
+                    -69.09382,
+                    0.0
+                  ],
+                  "force_N": 1.5784414194622396
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -105.95775,
+                    52.27934,
+                    0.0
+                  ],
+                  "force_N": 2.95246071353305
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": -10.17558773393134,
+            "mass_position_interval_min_margin_mm": -20.789334391860006,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        }
+      ],
+      "conditional_hip_side_moments": [
+        {
+          "foot_group": "A67_P_DistalClaw",
+          "hip_proxy_mm": [
+            58.4,
+            -24.45,
+            67.25
+          ],
+          "signed_components_Nm": {
+            "Mx": [
+              0.013102732794465007,
+              0.02688507759183462
+            ],
+            "My": [
+              0.011292366351826724,
+              0.021806848764602482
+            ],
+            "yaw_tau_Z": [
+              0.0,
+              0.0
+            ]
+          },
+          "transverse_rectangular_upper_bound_Nm": 0.03461713521019919,
+          "scope": "Vertical reactions/gravity only; yaw0 under assumed Z axis DOES NOT establish MG90S hip sufficient. Horizontal friction/inertia/side rating missing."
+        },
+        {
+          "foot_group": "05c_FrontClaw_Mirrored_Planted",
+          "hip_proxy_mm": [
+            -57.4,
+            -19.35,
+            67.25
+          ],
+          "signed_components_Nm": {
+            "Mx": [
+              -0.20630537316901892,
+              -0.08781003776037569
+            ],
+            "My": [
+              -0.0017493948992164544,
+              0.08609700608011997
+            ],
+            "yaw_tau_Z": [
+              0.0,
+              0.0
+            ]
+          },
+          "transverse_rectangular_upper_bound_Nm": 0.22354999766130254,
+          "scope": "Vertical reactions/gravity only; yaw0 under assumed Z axis DOES NOT establish MG90S hip sufficient. Horizontal friction/inertia/side rating missing."
+        },
+        {
+          "foot_group": "06a_RearLeg_Right_Teardrop_Orange",
+          "hip_proxy_mm": [
+            -57.4,
+            18.75,
+            67.25
+          ],
+          "signed_components_Nm": {
+            "Mx": [
+              -0.00717542073313673,
+              0.053817664501288734
+            ],
+            "My": [
+              -0.009976425137521835,
+              0.08419247056878187
+            ],
+            "yaw_tau_Z": [
+              0.0,
+              0.0
+            ]
+          },
+          "transverse_rectangular_upper_bound_Nm": 0.09992353633077883,
+          "scope": "Vertical reactions/gravity only; yaw0 under assumed Z axis DOES NOT establish MG90S hip sufficient. Horizontal friction/inertia/side rating missing."
+        },
+        {
+          "foot_group": "06b_RearLeg_Left_Teardrop_Orange",
+          "hip_proxy_mm": [
+            57.4,
+            18.75,
+            67.25
+          ],
+          "signed_components_Nm": {
+            "Mx": [
+              0.05092997178341793,
+              0.12370203417150022
+            ],
+            "My": [
+              -0.1872214930544748,
+              -0.0865060516342196
+            ],
+            "yaw_tau_Z": [
+              0.0,
+              0.0
+            ]
+          },
+          "transverse_rectangular_upper_bound_Nm": 0.22439714953562526,
+          "scope": "Vertical reactions/gravity only; yaw0 under assumed Z axis DOES NOT establish MG90S hip sufficient. Horizontal friction/inertia/side rating missing."
+        }
+      ],
+      "requested_wave_static_samples": [
+        {
+          "knee_design_deg": 24.1386652,
+          "hip_design_yaw_deg": 0,
+          "nominal": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.0045258647726261385,
+                "signed_max": -0.0045258647726261385,
+                "max_abs": 0.0045258647726261385
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.09373803083295423,
+                "signed_max": -0.04844350028166645,
+                "max_abs": 0.09373803083295423
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0014116024308882917,
+                "signed_max": 0.0036926545775629164,
+                "max_abs": 0.0036926545775629164
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.009791171867277144,
+                "signed_max": 0.003568014838351581,
+                "max_abs": 0.009791171867277144
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                2.6144599399704056,
+                3.0952624519839533
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.5835989167223004,
+                1.1675686334653623
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                2.76592772226406,
+                3.01840324876554
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.04844350007211331,
+            "max_equilibrium_residual": 1.72092531197654e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.09373803083295423,
+              "total_mass_g": 674.7540200165092,
+              "center_of_mass_mm": [
+                -0.032432401571971435,
+                -4.380837342387153,
+                45.81344108332852
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 2.780047879800807
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.0389187228004055
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 2.798109907793691
+                }
+              ]
+            }
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.006317576924692784,
+                "signed_max": -0.002734152620559494,
+                "max_abs": 0.006317576924692784
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.12396582957279012,
+                "signed_max": -0.0344479188967821,
+                "max_abs": 0.12396582957279012
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.002315713047605124,
+                "signed_max": 0.006103225106468858,
+                "max_abs": 0.006103225106468858
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.012926435584472375,
+                "signed_max": 0.004711572127373108,
+                "max_abs": 0.012926435584472375
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                1.8347443115265316,
+                4.10406534485944
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.0,
+                1.9257823615672904
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                1.9327604426356528,
+                3.9851692286593026
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.03444791880364737,
+            "max_equilibrium_residual": 2.8038374216112234e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.12396582957279012,
+              "total_mass_g": 864.1782060385964,
+              "center_of_mass_mm": [
+                -2.6864989252273372,
+                -6.381750117464544,
+                44.54298238494167
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 3.68611655313021
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.333904433801711
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 3.4546722173164808
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": 22.71126617945168,
+            "mass_position_interval_min_margin_mm": 10.678780985057758,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        },
+        {
+          "knee_design_deg": 48.2773304,
+          "hip_design_yaw_deg": 0,
+          "nominal": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.003612698826220579,
+                "signed_max": -0.003612698826220579,
+                "max_abs": 0.003612698826220579
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.09371147298115089,
+                "signed_max": -0.04842791978958129,
+                "max_abs": 0.09371147298115089
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0014046700545870705,
+                "signed_max": 0.0036737792539249968,
+                "max_abs": 0.0036737792539249968
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.009812835952045431,
+                "signed_max": 0.003575787672891434,
+                "max_abs": 0.009812835952045431
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                2.6136926810040104,
+                3.094426927775803
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.5777163896883243,
+                1.1616652745825835
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                2.772667019644305,
+                3.025054289343922
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.04842791958002815,
+            "max_equilibrium_residual": 1.7209234037807164e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.09371147298115089,
+              "total_mass_g": 674.7540200165092,
+              "center_of_mass_mm": [
+                0.17992846875523708,
+                -4.365529011263445,
+                46.07642747100603
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 2.7792974435003566
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.0329134599217387
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 2.804865606972808
+                }
+              ]
+            }
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.005044918755827675,
+                "signed_max": -0.002180478896613484,
+                "max_abs": 0.005044918755827675
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.1239292369940079,
+                "signed_max": -0.03443822540133464,
+                "max_abs": 0.1239292369940079
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0023115307446257716,
+                "signed_max": 0.006091837622746543,
+                "max_abs": 0.006091837622746543
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.012956649228091591,
+                "signed_max": 0.004722412449279625,
+                "max_abs": 0.012956649228091591
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                1.8342669568154533,
+                4.1029141227787695
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.0,
+                1.9222208648494499
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                1.936840908663831,
+                3.9944450495343387
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.03443822530819991,
+            "max_equilibrium_residual": 2.803840197168785e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.1239292369940079,
+              "total_mass_g": 864.1782060385964,
+              "center_of_mass_mm": [
+                -2.4552106302234002,
+                -6.365281008913105,
+                44.82966503500679
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 3.685082568919114
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.3255173679910444
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 3.4640932673382427
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": 22.596435452498284,
+            "mass_position_interval_min_margin_mm": 10.50253236166307,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        },
+        {
+          "knee_design_deg": 48.2773304,
+          "hip_design_yaw_deg": -15,
+          "nominal": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.00361269882622058,
+                "signed_max": -0.00361269882622058,
+                "max_abs": 0.00361269882622058
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.09472063131563996,
+                "signed_max": -0.049019955002354065,
+                "max_abs": 0.09472063131563996
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0014074050649122672,
+                "signed_max": 0.003681226080640397,
+                "max_abs": 0.003681226080640397
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.009715378791709483,
+                "signed_max": 0.0035408211192558886,
+                "max_abs": 0.009715378791709483
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                2.6428473651397075,
+                3.126175588193276
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.5764315278902261,
+                1.1639943096487986
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                2.740796765460351,
+                2.995134191865478
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.04901995479280093,
+            "max_equilibrium_residual": 1.7209247915594972e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.09472063131563996,
+              "total_mass_g": 674.7540200165092,
+              "center_of_mass_mm": [
+                -0.674426341349249,
+                -4.947222517763905,
+                46.07642747100603
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 2.8078128916890996
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.0362490149763746
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 2.7730146037294294
+                }
+              ]
+            }
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.005044918755827676,
+                "signed_max": -0.0021804788966134844,
+                "max_abs": 0.005044918755827676
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.12525700198963605,
+                "signed_max": -0.03484334607753592,
+                "max_abs": 0.12525700198963605
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0023126445764480494,
+                "signed_max": 0.006094870339842411,
+                "max_abs": 0.006094870339842411
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.012826313940588474,
+                "signed_max": 0.00467564958644459,
+                "max_abs": 0.012826313940588474
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                1.854217062985948,
+                4.144686318993892
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.0,
+                1.9231693634156353
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                1.9156842657271886,
+                3.95443111424696
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.03484334598440119,
+            "max_equilibrium_residual": 2.803840197168785e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.12525700198963605,
+              "total_mass_g": 864.1782060385964,
+              "center_of_mass_mm": [
+                -3.3492771979972167,
+                -6.962864086452983,
+                44.82966503500679
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 3.722600778545585
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.330559562483999
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 3.4215328632188187
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": 22.64173928630951,
+            "mass_position_interval_min_margin_mm": 10.581827613803794,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        },
+        {
+          "knee_design_deg": 48.2773304,
+          "hip_design_yaw_deg": 15,
+          "nominal": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.0036126988262205786,
+                "signed_max": -0.0036126988262205786,
+                "max_abs": 0.0036126988262205786
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.09235308233695345,
+                "signed_max": -0.04763100312489046,
+                "max_abs": 0.09235308233695345
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0014181624260278997,
+                "signed_max": 0.0037105159898612487,
+                "max_abs": 0.0037105159898612487
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.009896207455871293,
+                "signed_max": 0.0036057004484140722,
+                "max_abs": 0.009896207455871293
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                2.5744486408856537,
+                3.0516912322927645
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.5942564676796857,
+                1.1731548861290517
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                2.8007952857178444,
+                3.05064998198257
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.04763100291533732,
+            "max_equilibrium_residual": 1.7209234037807164e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.09235308233695345,
+              "total_mass_g": 674.7540200165092,
+              "center_of_mass_mm": [
+                0.854618486754668,
+                -3.5825329342200156,
+                46.07642747100603
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 2.74091385520616
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.0432370225402567
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 2.8329256326484864
+                }
+              ]
+            }
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.005044918755827674,
+                "signed_max": -0.0021804788966134836,
+                "max_abs": 0.005044918755827674
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.12213256547576742,
+                "signed_max": -0.033898431629702734,
+                "max_abs": 0.12213256547576742
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.002321232737297452,
+                "signed_max": 0.006118253997688341,
+                "max_abs": 0.006118253997688341
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.013068487411459656,
+                "signed_max": 0.0047625387552766504,
+                "max_abs": 0.013068487411459656
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                1.807684894514397,
+                4.046389876815679
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.0,
+                1.9304827280447485
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                1.9554095271477792,
+                4.028780231645637
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.033898431536568005,
+            "max_equilibrium_residual": 2.8038374216112234e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.12213256547576742,
+              "total_mass_g": 864.1782060385964,
+              "center_of_mass_mm": [
+                -1.746274523487342,
+                -5.556658625634725,
+                44.82966503500679
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 3.6343146251389977
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.3386862687382135
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 3.5016923103711917
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": 22.819928631973088,
+            "mass_position_interval_min_margin_mm": 10.817128466115708,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        }
+      ]
+    },
+    {
+      "PTK_count": 8,
+      "mass_range_g": [
+        493.3298339944224,
+        876.1782060385966
+      ],
+      "nominal_g": 684.7540200165095,
+      "motor_price_only_RMB": 478.8,
+      "fixed_body_cases": [
+        {
+          "id": "four_stand",
+          "nominal": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.004647533128796116,
+                "signed_max": 0.09491807644360227,
+                "max_abs": 0.09491807644360227
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.09491798237087476,
+                "signed_max": 0.004647534409087507,
+                "max_abs": 0.09491798237087476
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.003628548380870054,
+                "signed_max": 0.009959888122318501,
+                "max_abs": 0.009959888122318501
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.00992684138796595,
+                "signed_max": 0.0036166915651874632,
+                "max_abs": 0.00992684138796595
+              }
+            },
+            "reaction_N": {
+              "A67_P_DistalClaw": [
+                0.0,
+                3.1323843578397677
+              ],
+              "05c_FrontClaw_Mirrored_Planted": [
+                0.0,
+                3.1323843578397677
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.6040322942876875,
+                3.0702004397315372
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                0.5937953703882167,
+                3.0600548346507646
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.02220980484200516,
+            "max_equilibrium_residual": 1.7209234037807164e-11,
+            "worst_case_witness": {
+              "joint": "A67_P_DistalClaw",
+              "signed_torque_Nm": 0.09491807644360227,
+              "total_mass_g": 684.7540200165095,
+              "center_of_mass_mm": [
+                -0.16187346595448354,
+                -4.222852620741904,
+                45.60256420392345
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "A67_P_DistalClaw",
+                  "point_mm": [
+                    67.25597,
+                    -82.65332,
+                    0.0
+                  ],
+                  "force_N": 2.8133891657627292
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 2.8471635559670987
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.0545902886650769
+                }
+              ]
+            }
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.006485397197767029,
+                "signed_max": 0.12534882960547836,
+                "max_abs": 0.12534882960547836
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.12534870521914263,
+                "signed_max": 0.006485398951031116,
+                "max_abs": 0.12534870521914263
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.004791672282472221,
+                "signed_max": 0.013149693257549416,
+                "max_abs": 0.013149693257549416
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.013087045348370461,
+                "signed_max": 0.0047691949008698276,
+                "max_abs": 0.013087045348370461
+              }
+            },
+            "reaction_N": {
+              "A67_P_DistalClaw": [
+                0.0,
+                4.147571351593127
+              ],
+              "05c_FrontClaw_Mirrored_Planted": [
+                0.0,
+                4.147571351593127
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.0,
+                4.053711055422796
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                0.0,
+                4.034477660951559
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.01607828138171562,
+            "max_equilibrium_residual": 2.599356544935762e-11,
+            "worst_case_witness": {
+              "joint": "A67_P_DistalClaw",
+              "signed_torque_Nm": 0.12534882960547836,
+              "total_mass_g": 876.1782060385962,
+              "center_of_mass_mm": [
+                2.3099494717670153,
+                -6.191505185936635,
+                44.317949962887454
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "A67_P_DistalClaw",
+                  "point_mm": [
+                    67.25597,
+                    -82.65332,
+                    0.0
+                  ],
+                  "force_N": 3.7251917299342105
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 3.520100658136746
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.347080616177446
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": 56.552882620741904,
+            "mass_position_interval_min_margin_mm": 47.650085315275845,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        },
+        {
+          "id": "front_plus_knee_10",
+          "nominal": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.0046978188462388475,
+                "signed_max": -0.0046978188462388475,
+                "max_abs": 0.0046978188462388475
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.09501100897442785,
+                "signed_max": -0.04912171959955682,
+                "max_abs": 0.09501100897442785
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0014402443111698954,
+                "signed_max": 0.0037706400671588293,
+                "max_abs": 0.0037706400671588293
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.009930191528214597,
+                "signed_max": 0.0036178935585380514,
+                "max_abs": 0.009930191528214597
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                2.647858747273124,
+                3.1353110244936127
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.600093194436719,
+                1.1919590143438668
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                2.8051763112998374,
+                3.061083353463137
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.04912171939000368,
+            "max_equilibrium_residual": 1.7209220160019356e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.09501100897442785,
+              "total_mass_g": 684.7540200165095,
+              "center_of_mass_mm": [
+                -0.11865160620217378,
+                -4.27569142238216,
+                45.72661273834284
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 2.816017995686509
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.0613148496970983
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 2.837810165011297
+                }
+              ]
+            }
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.006556401785907919,
+                "signed_max": -0.002839235906569775,
+                "max_abs": 0.006556401785907919
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.12547876015357,
+                "signed_max": -0.03499908495894269,
+                "max_abs": 0.12547876015357
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0023490988381300107,
+                "signed_max": 0.006194127211848514,
+                "max_abs": 0.006194127211848514
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.01309171095650995,
+                "signed_max": 0.0047708711069561925,
+                "max_abs": 0.01309171095650995
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                1.8618864005474687,
+                4.151662949321291
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.0,
+                1.9542124834317038
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                1.9646120609746263,
+                4.035910038519803
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.03499908486580796,
+            "max_equilibrium_residual": 2.8038346460536618e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.12547876015357,
+              "total_mass_g": 876.1782060385963,
+              "center_of_mass_mm": [
+                -2.744141112279257,
+                -6.249236942696749,
+                44.453302283624836
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 3.728866924518894
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.3616492027388283
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 3.50185687699068
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": 22.847103051345925,
+            "mass_position_interval_min_margin_mm": 10.946701536983735,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        },
+        {
+          "id": "rear_release_06a_RearLeg_Right_Teardrop_Orange",
+          "nominal": {
+            "feasible": false,
+            "status": 2,
+            "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits."
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.006485397197767029,
+                "signed_max": -0.004332950456413308,
+                "max_abs": 0.006485397197767029
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.060429579036974615,
+                "signed_max": -0.04806784634149964,
+                "max_abs": 0.060429579036974615
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -3.9448888245127454e-05,
+                "signed_max": -2.6782045440171295e-05,
+                "max_abs": 3.9448888245127454e-05
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.010677184420178098,
+                "signed_max": -0.0038908184417145867,
+                "max_abs": 0.010677184420178098
+              }
+            },
+            "reaction_N": {
+              "A67_P_DistalClaw": [
+                0.0,
+                0.06530583793924924
+              ],
+              "05c_FrontClaw_Mirrored_Planted": [
+                2.7949103472679018,
+                3.4827759637789577
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                2.658169035990499,
+                3.2895787872325486
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.04806784624836491,
+            "max_equilibrium_residual": 8.424988647672287e-12,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.060429579036974615,
+              "total_mass_g": 645.216774262211,
+              "center_of_mass_mm": [
+                8.71866501503431,
+                -11.720349272410747,
+                42.28866344671468
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -78.1912,
+                    -68.95156,
+                    0.0
+                  ],
+                  "force_N": 3.153313882691958
+                },
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -78.94135,
+                    -68.91166,
+                    0.0
+                  ],
+                  "force_N": 0.18708913197110513
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    105.95775,
+                    52.27934,
+                    0.0
+                  ],
+                  "force_N": 2.9870120646554437
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": -10.405099274992496,
+            "mass_position_interval_min_margin_mm": -20.959763448497522,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        },
+        {
+          "id": "rear_release_06b_RearLeg_Left_Teardrop_Orange",
+          "nominal": {
+            "feasible": false,
+            "status": 2,
+            "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits."
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": 0.04804178281117591,
+                "signed_max": 0.06088511128726887,
+                "max_abs": 0.06088511128726887
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": 0.004217190377429792,
+                "signed_max": 0.006485398951031116,
+                "max_abs": 0.006485398951031116
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": 0.00367153490117819,
+                "signed_max": 0.010784455767412823,
+                "max_abs": 0.010784455767412823
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": 2.6782045440171295e-05,
+                "signed_max": 4.013014307700955e-05,
+                "max_abs": 4.013014307700955e-05
+              }
+            },
+            "reaction_N": {
+              "A67_P_DistalClaw": [
+                2.7938970905977327,
+                3.499112315196469
+              ],
+              "05c_FrontClaw_Mirrored_Planted": [
+                0.0,
+                0.06881814866013786
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                2.6580696041814407,
+                3.3225205232062156
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.04804178281117591,
+            "max_equilibrium_residual": 8.424995586566191e-12,
+            "worst_case_witness": {
+              "joint": "A67_P_DistalClaw",
+              "signed_torque_Nm": 0.06088511128726887,
+              "total_mass_g": 648.0195878028067,
+              "center_of_mass_mm": [
+                -8.9786396019267,
+                -11.602383075189719,
+                42.19304627083601
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "A67_P_DistalClaw",
+                  "point_mm": [
+                    78.12565,
+                    -68.95938,
+                    0.0
+                  ],
+                  "force_N": 3.245709873772823
+                },
+                {
+                  "foot": "A67_P_DistalClaw",
+                  "point_mm": [
+                    77.33814,
+                    -69.09382,
+                    0.0
+                  ],
+                  "force_N": 0.10262840513314735
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -105.95775,
+                    52.27934,
+                    0.0
+                  ],
+                  "force_N": 3.006563011820419
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": -10.228757749509086,
+            "mass_position_interval_min_margin_mm": -20.778439898345113,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        }
+      ],
+      "requested_wave_static_samples": [
+        {
+          "knee_design_deg": 24.1386652,
+          "hip_design_yaw_deg": 0,
+          "nominal": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.0045258647726261385,
+                "signed_max": -0.0045258647726261385,
+                "max_abs": 0.0045258647726261385
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.09508477579417178,
+                "signed_max": -0.04916499581631101,
+                "max_abs": 0.09508477579417178
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0014350091199175185,
+                "signed_max": 0.003756385802113003,
+                "max_abs": 0.003756385802113003
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.009938198996838255,
+                "signed_max": 0.003620766549913431,
+                "max_abs": 0.009938198996838255
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                2.6499898779944666,
+                3.1376317680579136
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.5953120865644472,
+                1.1875009163641994
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                2.807521375835106,
+                3.0635417078924023
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.049164995606757876,
+            "max_equilibrium_residual": 1.7209234037807164e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.09508477579417178,
+              "total_mass_g": 684.7540200165095,
+              "center_of_mass_mm": [
+                -0.03195854293934519,
+                -4.317590730829502,
+                45.89466089006344
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 2.8181023999415866
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.0568705781098817
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 2.840170032343436
+                }
+              ]
+            }
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.006317576924692784,
+                "signed_max": -0.002734152620559494,
+                "max_abs": 0.006317576924692784
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.12558192352625117,
+                "signed_max": -0.03502511532449774,
+                "max_abs": 0.12558192352625117
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0023459350648482257,
+                "signed_max": 0.006185512958666647,
+                "max_abs": 0.006185512958666647
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.013102868139945703,
+                "signed_max": 0.004774874181247326,
+                "max_abs": 0.013102868139945703
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                1.8631682619457794,
+                4.1549085241481905
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.0,
+                1.9515183294656475
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                1.966035365492489,
+                4.039335379611538
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.03502511523136301,
+            "max_equilibrium_residual": 2.8038374216112234e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.12558192352625117,
+              "total_mass_g": 876.1782060385963,
+              "center_of_mass_mm": [
+                -2.6497048461393025,
+                -6.29503145840969,
+                44.63655263219922
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 3.731781977299145
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.3554466601730817
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 3.5051443667761744
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": 22.76165160315384,
+            "mass_position_interval_min_margin_mm": 10.815831461850912,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        },
+        {
+          "knee_design_deg": 48.2773304,
+          "hip_design_yaw_deg": 0,
+          "nominal": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.003612698826220579,
+                "signed_max": -0.003612698826220579,
+                "max_abs": 0.003612698826220579
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.09505821794236843,
+                "signed_max": -0.049149415324225856,
+                "max_abs": 0.09505821794236843
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0014280767436162976,
+                "signed_max": 0.0037375104784750837,
+                "max_abs": 0.0037375104784750837
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.009959863081606542,
+                "signed_max": 0.0036285393844532835,
+                "max_abs": 0.009959863081606542
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                2.649222619028071,
+                3.1367962438497634
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.5894295595304712,
+                1.1815975574814206
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                2.8142606732153514,
+                3.0701927484707863
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.04914941511467271,
+            "max_equilibrium_residual": 1.7209234037807164e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.09505821794236843,
+              "total_mass_g": 684.7540200165095,
+              "center_of_mass_mm": [
+                0.1773010550459778,
+                -4.302505959271365,
+                46.153806681264115
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 2.817351963641136
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.0508653152312148
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 2.8469257315225533
+                }
+              ]
+            }
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.005044918755827675,
+                "signed_max": -0.002180478896613484,
+                "max_abs": 0.005044918755827675
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.12554533094746897,
+                "signed_max": -0.035015421829050285,
+                "max_abs": 0.12554533094746897
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.002341752761868874,
+                "signed_max": 0.006174125474944334,
+                "max_abs": 0.006174125474944334
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.01313308178356492,
+                "signed_max": 0.004785714503153843,
+                "max_abs": 0.01313308178356492
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                1.8626909072347013,
+                4.153757302067521
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.0,
+                1.9479568327478074
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                1.9701158315206664,
+                4.048611200486576
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.035015421735915556,
+            "max_equilibrium_residual": 2.8038374216112234e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.12554533094746897,
+              "total_mass_g": 876.1782060385963,
+              "center_of_mass_mm": [
+                -2.4215842395358744,
+                -6.278787908199299,
+                44.919308921420075
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 3.73074799308805
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.347059594362415
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 3.5145654167979368
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": 22.64849783936673,
+            "mass_position_interval_min_margin_mm": 10.6424072549479,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        },
+        {
+          "knee_design_deg": 48.2773304,
+          "hip_design_yaw_deg": -15,
+          "nominal": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.00361269882622058,
+                "signed_max": -0.00361269882622058,
+                "max_abs": 0.00361269882622058
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.09606737627685748,
+                "signed_max": -0.04974145053699863,
+                "max_abs": 0.09606737627685748
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.001430811753941494,
+                "signed_max": 0.003744957305190482,
+                "max_abs": 0.003744957305190482
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.009862405921270594,
+                "signed_max": 0.003593572830817738,
+                "max_abs": 0.009862405921270594
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                2.6783773031637685,
+                3.1685449042672356
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.5881446977323731,
+                1.1839265925476354
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                2.7823904190313975,
+                3.0402726509923412
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.049741450327445494,
+            "max_equilibrium_residual": 1.7209247915594972e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.09606737627685748,
+              "total_mass_g": 684.7540200165095,
+              "center_of_mass_mm": [
+                -0.6645769417046574,
+                -4.875704539280024,
+                46.153806681264115
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 2.845867411829879
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.0542008702858503
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 2.815074728279174
+                }
+              ]
+            }
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.005044918755827676,
+                "signed_max": -0.0021804788966134844,
+                "max_abs": 0.005044918755827676
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.12687309594309704,
+                "signed_max": -0.03542054250525156,
+                "max_abs": 0.12687309594309704
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.00234286659369115,
+                "signed_max": 0.006177158192040199,
+                "max_abs": 0.006177158192040199
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.013002746496061804,
+                "signed_max": 0.004738951640318808,
+                "max_abs": 0.013002746496061804
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                1.882641013405196,
+                4.195529498282643
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.0,
+                1.9489053313139921
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                1.948959188584025,
+                4.008597265199196
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.03542054241211683,
+            "max_equilibrium_residual": 2.803840197168785e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.12687309594309704,
+              "total_mass_g": 876.1782060385963,
+              "center_of_mass_mm": [
+                -3.3034058110984827,
+                -6.868186581149955,
+                44.919308921420075
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 3.768266202714519
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.3521017888553701
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 3.4720050126785114
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": 22.693140065761465,
+            "mass_position_interval_min_margin_mm": 10.72043178614032,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        },
+        {
+          "knee_design_deg": 48.2773304,
+          "hip_design_yaw_deg": 15,
+          "nominal": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.0036126988262205786,
+                "signed_max": -0.0036126988262205786,
+                "max_abs": 0.0036126988262205786
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.09369982729817102,
+                "signed_max": -0.048352498659535025,
+                "max_abs": 0.09369982729817102
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0014415691150571266,
+                "signed_max": 0.003774247214411334,
+                "max_abs": 0.003774247214411334
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.010043234585432402,
+                "signed_max": 0.003658452159975923,
+                "max_abs": 0.010043234585432402
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                2.6099785789097147,
+                3.094060548366725
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.6059696375218327,
+                1.1930871690278888
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                2.84238893928889,
+                3.095788441109433
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.048352498449981886,
+            "max_equilibrium_residual": 1.7209247915594972e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.09369982729817102,
+              "total_mass_g": 684.7540200165095,
+              "center_of_mass_mm": [
+                0.8421380455599595,
+                -3.5309445880369577,
+                46.153806681264115
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 2.77896837534694
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.0611888778497325
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 2.874985757198232
+                }
+              ]
+            }
+          },
+          "interval": {
+            "feasible": true,
+            "status": 0,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "scope": "Nonnegative vertical pressure anywhere inside frozen actual contact patches; gravity only. Modeled knee axes, no friction/dynamics/compliance or actual motor limits.",
+            "knee_torque_Nm": {
+              "A67_P_DistalClaw": {
+                "signed_min": -0.005044918755827674,
+                "signed_max": -0.0021804788966134836,
+                "max_abs": 0.005044918755827674
+              },
+              "05c_FrontClaw_Mirrored_Planted": {
+                "signed_min": -0.12374865942922844,
+                "signed_max": -0.03447562805741837,
+                "max_abs": 0.12374865942922844
+              },
+              "06a_RearLeg_Right_Teardrop_Orange": {
+                "signed_min": -0.0023514547545405527,
+                "signed_max": 0.00620054184988613,
+                "max_abs": 0.00620054184988613
+              },
+              "06b_RearLeg_Left_Teardrop_Orange": {
+                "signed_min": -0.013244919966932986,
+                "signed_max": 0.004825840809150869,
+                "max_abs": 0.013244919966932986
+              }
+            },
+            "reaction_N": {
+              "05c_FrontClaw_Mirrored_Planted": [
+                1.836108844933645,
+                4.097233056104431
+              ],
+              "06a_RearLeg_Right_Teardrop_Orange": [
+                0.0,
+                1.9562186959431058
+              ],
+              "06b_RearLeg_Left_Teardrop_Orange": [
+                1.9886844500046144,
+                4.082946382597872
+              ]
+            },
+            "best_possible_peak_abs_Nm": 0.03447562796428364,
+            "max_equilibrium_residual": 2.8038374216112234e-11,
+            "worst_case_witness": {
+              "joint": "05c_FrontClaw_Mirrored_Planted",
+              "signed_torque_Nm": -0.12374865942922844,
+              "total_mass_g": 876.1782060385963,
+              "center_of_mass_mm": [
+                -1.7223576111025187,
+                -5.481240290913116,
+                44.919308921420075
+              ],
+              "nonzero_contact_forces": [
+                {
+                  "foot": "05c_FrontClaw_Mirrored_Planted",
+                  "point_mm": [
+                    -67.256,
+                    -82.65331,
+                    0.0
+                  ],
+                  "force_N": 3.6799800493079324
+                },
+                {
+                  "foot": "06a_RearLeg_Right_Teardrop_Orange",
+                  "point_mm": [
+                    -106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 1.3602284951095842
+                },
+                {
+                  "foot": "06b_RearLeg_Left_Teardrop_Orange",
+                  "point_mm": [
+                    106.16259,
+                    52.33003,
+                    0.0
+                  ],
+                  "force_N": 3.5521644598308844
+                }
+              ]
+            }
+          },
+          "support_margin": {
+            "nominal_min_margin_mm": 22.868727172658208,
+            "mass_position_interval_min_margin_mm": 10.951961899169424,
+            "meaning": "Positive is inside support hull. Negative nominal proves no gravity-only equilibrium with frozen body/other feet. Interval minimum is worst mass/position realization; not a physically executed step."
+          }
+        }
+      ]
+    }
+  ],
+  "purchased_quantity_approved": null,
+  "four_sufficient_verified": false,
+  "eight_required_proven": false,
+  "continuous_torque_rating_5V_Nm": null
+}

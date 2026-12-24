@@ -1,0 +1,427 @@
+{
+  "source_SHA256": "1467c140da6035195d89a729fcf328307903b0e32d57ecc931d16272cdb4b82c",
+  "axes": {
+    "FL": {
+      "hip_point_XYZ_mm": [
+        -55.5,
+        -22.5,
+        69.5
+      ],
+      "hip_direction": [
+        0,
+        0,
+        1
+      ],
+      "knee_point_XYZ_mm": [
+        -82.70010865099398,
+        -44.52621368674431,
+        47.8
+      ],
+      "knee_direction": [
+        0.6293203910498374,
+        -0.7771459614569709,
+        0.0
+      ],
+      "standing_foot_center_XYZ_mm": [
+        -93.58015211139157,
+        -53.336699161442034,
+        0.0
+      ],
+      "nominal_body_axis_offset_long_short_mm": [
+        5.6,
+        0
+      ],
+      "allowance_long_short_mm": [
+        1.5,
+        0.5
+      ],
+      "hip_mark_pitch_mark_zero": "CAD站姿零点；实际舵盘零齿、正转及机械限位待确认"
+    },
+    "FR": {
+      "hip_point_XYZ_mm": [
+        55.5,
+        -22.5,
+        69.5
+      ],
+      "hip_direction": [
+        0,
+        0,
+        1
+      ],
+      "knee_point_XYZ_mm": [
+        82.70010865099398,
+        -44.52621368674431,
+        47.8
+      ],
+      "knee_direction": [
+        0.6293203910498374,
+        0.7771459614569709,
+        0.0
+      ],
+      "standing_foot_center_XYZ_mm": [
+        93.58015211139157,
+        -53.336699161442034,
+        0.0
+      ],
+      "nominal_body_axis_offset_long_short_mm": [
+        5.6,
+        0
+      ],
+      "allowance_long_short_mm": [
+        1.5,
+        0.5
+      ],
+      "hip_mark_pitch_mark_zero": "CAD站姿零点；实际舵盘零齿、正转及机械限位待确认"
+    },
+    "RR": {
+      "hip_point_XYZ_mm": [
+        55.5,
+        22.5,
+        69.5
+      ],
+      "hip_direction": [
+        0,
+        0,
+        1
+      ],
+      "knee_point_XYZ_mm": [
+        82.70010865099398,
+        44.52621368674431,
+        47.8
+      ],
+      "knee_direction": [
+        -0.6293203910498374,
+        0.7771459614569709,
+        0.0
+      ],
+      "standing_foot_center_XYZ_mm": [
+        93.58015211139157,
+        53.336699161442034,
+        0.0
+      ],
+      "nominal_body_axis_offset_long_short_mm": [
+        5.6,
+        0
+      ],
+      "allowance_long_short_mm": [
+        1.5,
+        0.5
+      ],
+      "hip_mark_pitch_mark_zero": "CAD站姿零点；实际舵盘零齿、正转及机械限位待确认"
+    },
+    "RL": {
+      "hip_point_XYZ_mm": [
+        -55.5,
+        22.5,
+        69.5
+      ],
+      "hip_direction": [
+        0,
+        0,
+        1
+      ],
+      "knee_point_XYZ_mm": [
+        -82.70010865099398,
+        44.52621368674431,
+        47.8
+      ],
+      "knee_direction": [
+        -0.6293203910498374,
+        -0.7771459614569709,
+        0.0
+      ],
+      "standing_foot_center_XYZ_mm": [
+        -93.58015211139157,
+        53.336699161442034,
+        0.0
+      ],
+      "nominal_body_axis_offset_long_short_mm": [
+        5.6,
+        0
+      ],
+      "allowance_long_short_mm": [
+        1.5,
+        0.5
+      ],
+      "hip_mark_pitch_mark_zero": "CAD站姿零点；实际舵盘零齿、正转及机械限位待确认"
+    }
+  },
+  "leg_interface": {
+    "FL": {
+      "G02_seat_vs_servo_HIP_mm3": 0.0,
+      "G02_seat_vs_servo_KNEE_mm3": 0.0,
+      "forebeam_KNEE_seat_minimum_distance_mm": 0.0,
+      "forebeam_vs_KNEE_housing_mm3": 0.0,
+      "forebeam_vs_KNEE_seat_mm3": 0.0,
+      "shank_vs_horn_mm3": 0.0,
+      "shank_vs_pad_engagement_mm3": 119.05882,
+      "flat_shoe_Z0_area_mm2": 153.93804002590016,
+      "sole_Zmin_mm": 0.0,
+      "isolated_knee_geometry_samples": [
+        {
+          "angle_deg": -28,
+          "moving": "FL_shin_load_beam",
+          "hit_mm3": {
+            "FL_femur_load_beam": 191.8687
+          }
+        },
+        {
+          "angle_deg": -28,
+          "moving": "FL_claw_armor",
+          "hit_mm3": {}
+        },
+        {
+          "angle_deg": -14,
+          "moving": "FL_shin_load_beam",
+          "hit_mm3": {
+            "FL_femur_load_beam": 200.26211
+          }
+        },
+        {
+          "angle_deg": -14,
+          "moving": "FL_claw_armor",
+          "hit_mm3": {}
+        },
+        {
+          "angle_deg": 0,
+          "moving": "FL_shin_load_beam",
+          "hit_mm3": {
+            "FL_femur_load_beam": 199.69954
+          }
+        },
+        {
+          "angle_deg": 0,
+          "moving": "FL_claw_armor",
+          "hit_mm3": {}
+        },
+        {
+          "angle_deg": 18,
+          "moving": "FL_shin_load_beam",
+          "hit_mm3": {
+            "FL_femur_load_beam": 194.85447
+          }
+        },
+        {
+          "angle_deg": 18,
+          "moving": "FL_claw_armor",
+          "hit_mm3": {}
+        }
+      ]
+    },
+    "FR": {
+      "G02_seat_vs_servo_HIP_mm3": 0.0,
+      "G02_seat_vs_servo_KNEE_mm3": 0.0,
+      "forebeam_KNEE_seat_minimum_distance_mm": 0.0,
+      "forebeam_vs_KNEE_housing_mm3": 0.0,
+      "forebeam_vs_KNEE_seat_mm3": 0.0,
+      "shank_vs_horn_mm3": 0.0,
+      "shank_vs_pad_engagement_mm3": 119.05882,
+      "flat_shoe_Z0_area_mm2": 153.9380400259002,
+      "sole_Zmin_mm": 0.0,
+      "isolated_knee_geometry_samples": [
+        {
+          "angle_deg": -28,
+          "moving": "FR_shin_load_beam",
+          "hit_mm3": {
+            "FR_femur_load_beam": 191.8687
+          }
+        },
+        {
+          "angle_deg": -28,
+          "moving": "FR_claw_armor",
+          "hit_mm3": {}
+        },
+        {
+          "angle_deg": -14,
+          "moving": "FR_shin_load_beam",
+          "hit_mm3": {
+            "FR_femur_load_beam": 200.26211
+          }
+        },
+        {
+          "angle_deg": -14,
+          "moving": "FR_claw_armor",
+          "hit_mm3": {}
+        },
+        {
+          "angle_deg": 0,
+          "moving": "FR_shin_load_beam",
+          "hit_mm3": {
+            "FR_femur_load_beam": 199.69954
+          }
+        },
+        {
+          "angle_deg": 0,
+          "moving": "FR_claw_armor",
+          "hit_mm3": {}
+        },
+        {
+          "angle_deg": 18,
+          "moving": "FR_shin_load_beam",
+          "hit_mm3": {
+            "FR_femur_load_beam": 194.85447
+          }
+        },
+        {
+          "angle_deg": 18,
+          "moving": "FR_claw_armor",
+          "hit_mm3": {}
+        }
+      ]
+    },
+    "RR": {
+      "G02_seat_vs_servo_HIP_mm3": 0.0,
+      "G02_seat_vs_servo_KNEE_mm3": 0.0,
+      "forebeam_KNEE_seat_minimum_distance_mm": 0.0,
+      "forebeam_vs_KNEE_housing_mm3": 0.0,
+      "forebeam_vs_KNEE_seat_mm3": 0.0,
+      "shank_vs_horn_mm3": 0.0,
+      "shank_vs_pad_engagement_mm3": 119.05882,
+      "flat_shoe_Z0_area_mm2": 153.9380400259002,
+      "sole_Zmin_mm": 0.0,
+      "isolated_knee_geometry_samples": [
+        {
+          "angle_deg": -28,
+          "moving": "RR_shin_load_beam",
+          "hit_mm3": {
+            "RR_femur_load_beam": 191.8687
+          }
+        },
+        {
+          "angle_deg": -28,
+          "moving": "RR_standard_armor",
+          "hit_mm3": {}
+        },
+        {
+          "angle_deg": -14,
+          "moving": "RR_shin_load_beam",
+          "hit_mm3": {
+            "RR_femur_load_beam": 200.26211
+          }
+        },
+        {
+          "angle_deg": -14,
+          "moving": "RR_standard_armor",
+          "hit_mm3": {}
+        },
+        {
+          "angle_deg": 0,
+          "moving": "RR_shin_load_beam",
+          "hit_mm3": {
+            "RR_femur_load_beam": 199.69954
+          }
+        },
+        {
+          "angle_deg": 0,
+          "moving": "RR_standard_armor",
+          "hit_mm3": {}
+        },
+        {
+          "angle_deg": 18,
+          "moving": "RR_shin_load_beam",
+          "hit_mm3": {
+            "RR_femur_load_beam": 194.85447
+          }
+        },
+        {
+          "angle_deg": 18,
+          "moving": "RR_standard_armor",
+          "hit_mm3": {}
+        }
+      ]
+    },
+    "RL": {
+      "G02_seat_vs_servo_HIP_mm3": 0.0,
+      "G02_seat_vs_servo_KNEE_mm3": 0.0,
+      "forebeam_KNEE_seat_minimum_distance_mm": 0.0,
+      "forebeam_vs_KNEE_housing_mm3": 0.0,
+      "forebeam_vs_KNEE_seat_mm3": 0.0,
+      "shank_vs_horn_mm3": 0.0,
+      "shank_vs_pad_engagement_mm3": 119.05882,
+      "flat_shoe_Z0_area_mm2": 153.93804002590016,
+      "sole_Zmin_mm": 0.0,
+      "isolated_knee_geometry_samples": [
+        {
+          "angle_deg": -28,
+          "moving": "RL_shin_load_beam",
+          "hit_mm3": {
+            "RL_femur_load_beam": 191.8687
+          }
+        },
+        {
+          "angle_deg": -28,
+          "moving": "RL_standard_armor",
+          "hit_mm3": {}
+        },
+        {
+          "angle_deg": -14,
+          "moving": "RL_shin_load_beam",
+          "hit_mm3": {
+            "RL_femur_load_beam": 200.26211
+          }
+        },
+        {
+          "angle_deg": -14,
+          "moving": "RL_standard_armor",
+          "hit_mm3": {}
+        },
+        {
+          "angle_deg": 0,
+          "moving": "RL_shin_load_beam",
+          "hit_mm3": {
+            "RL_femur_load_beam": 199.69954
+          }
+        },
+        {
+          "angle_deg": 0,
+          "moving": "RL_standard_armor",
+          "hit_mm3": {}
+        },
+        {
+          "angle_deg": 18,
+          "moving": "RL_shin_load_beam",
+          "hit_mm3": {
+            "RL_femur_load_beam": 194.85447
+          }
+        },
+        {
+          "angle_deg": 18,
+          "moving": "RL_standard_armor",
+          "hit_mm3": {}
+        }
+      ]
+    }
+  },
+  "service_intersections_mm3": {
+    "S01_H7_straight_unplug": {
+      "E01_OLED17009": 6.77491
+    },
+    "S05_battery_vertical_lift": {
+      "B01_upper_orange": 5413.87188,
+      "E15_distribution_piece": 1188.0,
+      "E16_DFR0753_motor": 1220.1,
+      "E16_DFR0753_logic": 1220.1,
+      "B07_electronics_edge_shoes": 446.5
+    },
+    "S06_switch_finger_access": {
+      "B01_upper_orange": 1017.14221
+    },
+    "S07_fuse_extract": {},
+    "S08_speaker_air": {
+      "B02_belly_black": 639.64363
+    },
+    "S09_DFR0753_motor_heat_and_termination": {
+      "B01_upper_orange": 0.03552,
+      "B04_removable_tray": 125.9625,
+      "E16_DFR0753_motor": 2610.0,
+      "B07_electronics_edge_shoes": 270.0
+    },
+    "S09_DFR0753_logic_heat_and_termination": {
+      "B01_upper_orange": 0.03552,
+      "B04_removable_tray": 125.9625,
+      "E16_DFR0753_logic": 2610.0,
+      "B07_electronics_edge_shoes": 270.0
+    }
+  },
+  "meaning": "Nominal superposition check. Seat/pad and fastener bearing interlock entries are kept for review; non-zero housing/beam is a packaging defect. CAD axes use measured housing and explicit offset range."
+}

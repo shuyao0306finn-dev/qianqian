@@ -1,0 +1,122 @@
+{
+ "P316_Rear_2": {
+  "verts": 2683,
+  "minedge": 4.055078898090869e-05,
+  "short": 0,
+  "zero": 0,
+  "open": 0,
+  "winding": 0,
+  "vol": 15898.182767497565,
+  "selfhits": 5
+ },
+ "P316_Rear_3": {
+  "verts": 2833,
+  "minedge": 3.814697265625e-05,
+  "short": 0,
+  "zero": 0,
+  "open": 0,
+  "winding": 0,
+  "vol": 15898.188874480918,
+  "selfhits": 11
+ },
+ "A82_Post0_-1": {
+  "verts": 112,
+  "minedge": 0.22988581657409668,
+  "short": 0,
+  "zero": 0,
+  "open": 0,
+  "winding": 0,
+  "vol": 231.8774231493294,
+  "selfhits": 0
+ },
+ "A82_Post0_1": {
+  "verts": 112,
+  "minedge": 0.22988581657409668,
+  "short": 0,
+  "zero": 0,
+  "open": 0,
+  "winding": 0,
+  "vol": 231.87743896938045,
+  "selfhits": 0
+ },
+ "A82_Bridge0": {
+  "verts": 8,
+  "minedge": 1.94000244140625,
+  "short": 0,
+  "zero": 0,
+  "open": 0,
+  "winding": 0,
+  "vol": 104.29456003882115,
+  "selfhits": 0
+ },
+ "A82_Post1_-1": {
+  "verts": 112,
+  "minedge": 0.22988581657409668,
+  "short": 0,
+  "zero": 0,
+  "open": 0,
+  "winding": 0,
+  "vol": 231.87744948428474,
+  "selfhits": 0
+ },
+ "A82_Post1_1": {
+  "verts": 112,
+  "minedge": 0.22988589107990265,
+  "short": 0,
+  "zero": 0,
+  "open": 0,
+  "winding": 0,
+  "vol": 231.87743785269777,
+  "selfhits": 0
+ },
+ "A82_Bridge1": {
+  "verts": 8,
+  "minedge": 1.94000244140625,
+  "short": 0,
+  "zero": 0,
+  "open": 0,
+  "winding": 0,
+  "vol": 104.29455118759051,
+  "selfhits": 0
+ },
+ "A82_Post2_-1": {
+  "verts": 112,
+  "minedge": 0.22988581657409668,
+  "short": 0,
+  "zero": 0,
+  "open": 0,
+  "winding": 0,
+  "vol": 231.87742047281967,
+  "selfhits": 0
+ },
+ "A82_Post2_1": {
+  "verts": 112,
+  "minedge": 0.22988581657409668,
+  "short": 0,
+  "zero": 0,
+  "open": 0,
+  "winding": 0,
+  "vol": 61.921770880058745,
+  "selfhits": 0
+ },
+ "A82_Post3_-1": {
+  "verts": 112,
+  "minedge": 0.22988581657409668,
+  "short": 0,
+  "zero": 0,
+  "open": 0,
+  "winding": 0,
+  "vol": 231.8774204728191,
+  "selfhits": 0
+ },
+ "A82_Post3_1": {
+  "verts": 112,
+  "minedge": 0.22988581657409668,
+  "short": 0,
+  "zero": 0,
+  "open": 0,
+  "winding": 0,
+  "vol": 61.921770880060905,
+  "selfhits": 0
+ }
+}

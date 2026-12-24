@@ -1,0 +1,62 @@
+{
+  "model_sha256": "4fe9ca873d8a5f66763a0bd5c4ac8f0b5a7fa9c1fad138a11c3f2b1cd6100072",
+  "scope": "Same P31 model, relocated existing-item matrices, replaced foot mesh masses and full PTK case-CG boxes. New printed groups0..sum-primitive-volume*density1.36g/cm3 upper assumption (overlap included); CG anywhere in group box. Foot shell density1.24g/cm3 with +-10percent design allowance, not measured. Motor13g budget not certified upper incl leads. Conservative planning envelope, no physical acceptance.",
+  "results": [
+    {
+      "frame": 41,
+      "nominal_cg_mm": [
+        3.762622833251953,
+        1.302414059638977,
+        44.4158821105957
+      ],
+      "nominal_margin_mm": 11.158859252929688,
+      "interval_margin_mm": -2.798089504708461,
+      "mass_range_g": [
+        400.4573446001946,
+        687.3709187032204
+      ]
+    },
+    {
+      "frame": 61,
+      "nominal_cg_mm": [
+        3.7522830963134766,
+        1.3742985725402832,
+        44.57168197631836
+      ],
+      "nominal_margin_mm": 11.100975036621094,
+      "interval_margin_mm": -3.1556430785961798,
+      "mass_range_g": [
+        400.45736171746523,
+        687.3709407340629
+      ]
+    },
+    {
+      "frame": 171,
+      "nominal_cg_mm": [
+        -4.803316593170166,
+        1.509787678718567,
+        44.35646438598633
+      ],
+      "nominal_margin_mm": 11.861541748046875,
+      "interval_margin_mm": -2.2343868354759664,
+      "mass_range_g": [
+        400.45728988693736,
+        687.3708564250219
+      ]
+    },
+    {
+      "frame": 191,
+      "nominal_cg_mm": [
+        -4.793125152587891,
+        1.582716703414917,
+        44.51179122924805
+      ],
+      "nominal_margin_mm": 11.803077697753906,
+      "interval_margin_mm": -2.5985728103389913,
+      "mass_range_g": [
+        400.4573568905055,
+        687.3709368381717
+      ]
+    }
+  ]
+}

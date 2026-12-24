@@ -1,0 +1,8 @@
+{
+  "scope": "Analytic original STEP vs separately reconstructed designed cradle in OEM frame, not whole Blender mesh verification",
+  "cradle_volume_mm3": 903.8166394729844,
+  "OEM_cradle_common_mm3": 0.0,
+  "ear_hole_pitch_mm": 28.4,
+  "OEM_bore_mm": 2.5,
+  "proposed_cradle_bore_mm": 2.4
+}

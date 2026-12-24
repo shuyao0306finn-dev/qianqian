@@ -1,0 +1,384 @@
+{
+  "source_SHA256": "1467c140da6035195d89a729fcf328307903b0e32d57ecc931d16272cdb4b82c",
+  "cases": {
+    "crawl": {
+      "frames": 85,
+      "pair_intervals_screened": 4704,
+      "conservative_interval_separations": 2846,
+      "inconclusive_pair_intervals": 1858,
+      "exact_samples": [
+        {
+          "frame": 0,
+          "moving": "RR_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -3.815255882360613,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 0.2881689454299772
+        },
+        {
+          "frame": 42,
+          "moving": "RR_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -3.815255882360613,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 0.0967585180005902
+        },
+        {
+          "frame": 0,
+          "moving": "FL_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -3.2844602820078714,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 42,
+          "moving": "FL_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -3.2844602820078714,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 0.9817741298809332
+        },
+        {
+          "frame": 0,
+          "moving": "RL_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -3.1282170653889385,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 0.28816894540984717
+        },
+        {
+          "frame": 42,
+          "moving": "RL_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -3.1282170653889385,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 0.408110737851143
+        },
+        {
+          "frame": 0,
+          "moving": "FR_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -2.171126977797411,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 42,
+          "moving": "FR_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -2.171126977797411,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 0,
+          "moving": "FL_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -6.06603428144088,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 42,
+          "moving": "FL_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -6.06603428144088,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 0,
+          "moving": "RR_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -5.792190561168965,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 42,
+          "moving": "RR_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -5.792190561168965,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 0,
+          "moving": "RL_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -5.328186756551505,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 36,
+          "moving": "RL_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -5.328186756551505,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        }
+      ],
+      "minimum_swing_non_pad_Z_mm": 0.0,
+      "penetrating_non_pad_samples": [],
+      "sampled_shell_high_Z_from_mesh_mm": 91.70214270124336,
+      "sampled_belly_clearance_given_ground_Z0_mm": 29.60278220102783,
+      "body_envelope_height_screen_max_mm": 91.84497124995258,
+      "body_envelope_height_bound_note": "Candidate bounds at solved frames; connecting motions need retained height/ground check."
+    },
+    "wave_FL": {
+      "frames": 26,
+      "pair_intervals_screened": 1400,
+      "conservative_interval_separations": 863,
+      "inconclusive_pair_intervals": 537,
+      "exact_samples": [
+        {
+          "frame": 0,
+          "moving": "RL_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -2.9109514408915307,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 0.28816894540984717
+        },
+        {
+          "frame": 12,
+          "moving": "RL_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -2.9109514408915307,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 0.40526759299644194
+        },
+        {
+          "frame": 0,
+          "moving": "FL_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -2.531580133664858,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 12,
+          "moving": "FL_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -2.531580133664858,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 0,
+          "moving": "RR_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -2.1138007071394593,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 0.2881689454299772
+        },
+        {
+          "frame": 12,
+          "moving": "RR_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -2.1138007071394593,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 0.16331275429731637
+        },
+        {
+          "frame": 0,
+          "moving": "FR_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -2.0295913729540485,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 12,
+          "moving": "FR_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -2.0295913729540485,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 0,
+          "moving": "FL_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -5.870759842711749,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 12,
+          "moving": "FL_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -5.870759842711749,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 0,
+          "moving": "RL_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -4.697660192278623,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 4,
+          "moving": "RL_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -4.697660192278623,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 0,
+          "moving": "FR_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -3.953794978227725,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 12,
+          "moving": "FR_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -3.953794978227725,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        }
+      ],
+      "minimum_swing_non_pad_Z_mm": 0.0,
+      "penetrating_non_pad_samples": [],
+      "sampled_shell_high_Z_from_mesh_mm": 91.67001670132011,
+      "sampled_belly_clearance_given_ground_Z0_mm": 30.421012676102777,
+      "body_envelope_height_screen_max_mm": 91.84988672072167,
+      "body_envelope_height_bound_note": "Candidate bounds at solved frames; connecting motions need retained height/ground check."
+    },
+    "wave_FR": {
+      "frames": 26,
+      "pair_intervals_screened": 1400,
+      "conservative_interval_separations": 863,
+      "inconclusive_pair_intervals": 537,
+      "exact_samples": [
+        {
+          "frame": 0,
+          "moving": "RR_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -3.156199981740361,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 0.2881689454299772
+        },
+        {
+          "frame": 12,
+          "moving": "RR_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -3.156199981740361,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 0.4052691124591057
+        },
+        {
+          "frame": 0,
+          "moving": "FR_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -2.334866925656513,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 12,
+          "moving": "FR_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -2.334866925656513,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 0,
+          "moving": "FL_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -2.200408423524786,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 12,
+          "moving": "FL_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -2.200408423524786,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 0,
+          "moving": "RL_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -1.949396351533037,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 0.28816894540984717
+        },
+        {
+          "frame": 12,
+          "moving": "RL_yaw",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -1.949396351533037,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 0.16331700490349302
+        },
+        {
+          "frame": 0,
+          "moving": "FR_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -5.870759892423605,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 12,
+          "moving": "FR_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -5.870759892423605,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 0,
+          "moving": "RR_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -4.697660229864813,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 4,
+          "moving": "RR_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -4.697660229864813,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 0,
+          "moving": "FL_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -3.95346203590534,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        },
+        {
+          "frame": 12,
+          "moving": "FL_pitch",
+          "obstacle": "B01_upper_orange",
+          "bbox_minimum_interval_lower_bound_mm": -3.95346203590534,
+          "volume_mm3": 0.0,
+          "distance_truncated_at_1mm": 1.0
+        }
+      ],
+      "minimum_swing_non_pad_Z_mm": 0.0,
+      "penetrating_non_pad_samples": [],
+      "sampled_shell_high_Z_from_mesh_mm": 91.67001591805736,
+      "sampled_belly_clearance_given_ground_Z0_mm": 30.42096391660813,
+      "body_envelope_height_screen_max_mm": 91.84988108194665,
+      "body_envelope_height_bound_note": "Candidate bounds at solved frames; connecting motions need retained height/ground check."
+    }
+  },
+  "scope": "Reference dimensional model. Same-leg internal bearing engagement, cable deformation and verified continuous contacts remain open."
+}

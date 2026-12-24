@@ -1,0 +1,46 @@
+[
+  {
+    "released": "06a_RearLeg_Right_Teardrop_Orange",
+    "axis_design_mode": "all_horizontal",
+    "whole_mesh_ground": [
+      {
+        "mesh": "PTK79_ClawRootReprofile_SkinCandidate",
+        "min_z_mm": -3.4465409443428205
+      },
+      {
+        "mesh": "05c_FrontClaw_Mirrored_Planted",
+        "min_z_mm": -0.39496173513949806
+      },
+      {
+        "mesh": "06a_RearLeg_Right_Teardrop_Orange",
+        "min_z_mm": 9.64728437047313e-06
+      },
+      {
+        "mesh": "06b_RearLeg_Left_Teardrop_Orange",
+        "min_z_mm": -0.004996467203970845
+      }
+    ]
+  },
+  {
+    "released": "06b_RearLeg_Left_Teardrop_Orange",
+    "axis_design_mode": "all_horizontal",
+    "whole_mesh_ground": [
+      {
+        "mesh": "PTK79_ClawRootReprofile_SkinCandidate",
+        "min_z_mm": -0.474066497429936
+      },
+      {
+        "mesh": "05c_FrontClaw_Mirrored_Planted",
+        "min_z_mm": -5.2551896565668
+      },
+      {
+        "mesh": "06a_RearLeg_Right_Teardrop_Orange",
+        "min_z_mm": -0.00500147818664054
+      },
+      {
+        "mesh": "06b_RearLeg_Left_Teardrop_Orange",
+        "min_z_mm": -3.972356081405337e-06
+      }
+    ]
+  }
+]

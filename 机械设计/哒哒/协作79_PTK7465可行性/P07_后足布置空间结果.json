@@ -1,0 +1,41 @@
+{
+  "source_model_sha256": "26e645cb41d82f940599c93d79515e2720eb28039aa75acfae49741695b49fca",
+  "scope": "Static zero-stance design alternative, NOT a performed motion with planted feet, not installed PTK rear mechanics or calibrated8axis. Old rear meshes retain their existing unresolved axes/connections.",
+  "before": [
+    {
+      "part": "06a_RearLeg_Right_Teardrop_Orange",
+      "belly_intersection_mm3": 0.0
+    },
+    {
+      "part": "04c_Femur_RearRight_Black",
+      "belly_intersection_mm3": 440.13986343673633
+    },
+    {
+      "part": "06b_RearLeg_Left_Teardrop_Orange",
+      "belly_intersection_mm3": 0.0
+    },
+    {
+      "part": "04d_Femur_RearLeft_Black",
+      "belly_intersection_mm3": 440.05173940513293
+    }
+  ],
+  "after": [
+    {
+      "part": "06a_RearLeg_Right_Teardrop_Orange",
+      "belly_intersection_mm3": 0.0
+    },
+    {
+      "part": "04c_Femur_RearRight_Black",
+      "belly_intersection_mm3": 463.74066414743277
+    },
+    {
+      "part": "06b_RearLeg_Left_Teardrop_Orange",
+      "belly_intersection_mm3": 0.0
+    },
+    {
+      "part": "04d_Femur_RearLeft_Black",
+      "belly_intersection_mm3": 463.54248728768937
+    }
+  ],
+  "candidate_model_sha256": "bc273621efcda84d9a9812c7c5ed2e48c4885f0c4e6137cb857b4f79ea047d4c"
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "far_offset_mm": 0,
+    "use_self": true,
+    "hole_tolerant": true,
+    "volume_mm3": 0.1662005335531198,
+    "vertices": 6,
+    "bbox": [
+      [
+        69.39218139648438,
+        70.8686294555664
+      ],
+      [
+        -33.90943908691406,
+        -32.49962615966797
+      ],
+      [
+        34.644554138183594,
+        35.33717727661133
+      ]
+    ]
+  },
+  {
+    "far_offset_mm": 0,
+    "use_self": false,
+    "hole_tolerant": false,
+    "volume_mm3": 0.1662005335531198,
+    "vertices": 6,
+    "bbox": [
+      [
+        69.39218139648438,
+        70.8686294555664
+      ],
+      [
+        -33.90943908691406,
+        -32.49962615966797
+      ],
+      [
+        34.644554138183594,
+        35.33717727661133
+      ]
+    ]
+  },
+  {
+    "far_offset_mm": 500,
+    "use_self": true,
+    "hole_tolerant": true,
+    "volume_mm3": 0.0,
+    "vertices": 0,
+    "bbox": null
+  },
+  {
+    "far_offset_mm": 500,
+    "use_self": false,
+    "hole_tolerant": false,
+    "volume_mm3": 0.0,
+    "vertices": 0,
+    "bbox": null
+  }
+]

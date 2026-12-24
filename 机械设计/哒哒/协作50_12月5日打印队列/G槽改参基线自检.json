@@ -1,0 +1,62 @@
+[
+  {
+    "units": "mm",
+    "step_valid": true,
+    "solid_count": 1,
+    "bbox_mm": [
+      20.0,
+      38.0,
+      4.0
+    ],
+    "slot_mm": [
+      12.67,
+      23.12
+    ],
+    "per_side_mm": [
+      0.2,
+      0.2
+    ],
+    "volume_mm3": 1868.2783999999997,
+    "approval": "candidate; review STL and slicer before printing"
+  },
+  {
+    "units": "mm",
+    "step_valid": true,
+    "solid_count": 1,
+    "bbox_mm": [
+      20.0,
+      38.0,
+      4.0
+    ],
+    "slot_mm": [
+      12.87,
+      23.32
+    ],
+    "per_side_mm": [
+      0.3,
+      0.3
+    ],
+    "volume_mm3": 1839.4864,
+    "approval": "candidate; review STL and slicer before printing"
+  },
+  {
+    "units": "mm",
+    "step_valid": true,
+    "solid_count": 1,
+    "bbox_mm": [
+      20.0,
+      38.0,
+      4.0
+    ],
+    "slot_mm": [
+      13.07,
+      23.52
+    ],
+    "per_side_mm": [
+      0.4,
+      0.4
+    ],
+    "volume_mm3": 1810.3744000000002,
+    "approval": "candidate; review STL and slicer before printing"
+  }
+]

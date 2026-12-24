@@ -1,0 +1,21 @@
+{
+  "model_sha256": "4508a73682a5a8a830150c23949b565c280a90d8dd1b8f4be9a6ab53cc09a4fe",
+  "cad_modified_this_round": false,
+  "real_axes_closed": false,
+  "hardware_validation": false,
+  "route_selection": "B_priority_for_further_design_A_conditional_backup_not_purchase",
+  "files": {
+    "两路线比较.png": "68d57ea92a0b5d6223ab5543792c030faaf34bdd79cf4b0ffbc09c7195294583",
+    "两路线质量与静载敏感性.json": "62b7ed79e424d0510e4cfbbbb49fd59bae815807a7e392dd13ffae1547868933",
+    "交提提_两路线机械比较.md": "1fc48132c46267115e656063f9f82b2916855e9f6613a94929346eb704c00b49",
+    "几何读取.log": "cc6521a65aa9c02e435dd5b5ed49f328b0ff320bfd2abfd459a729a36ca9065c",
+    "可行性裁决_模型输入.json": "404e0fee02dee33d188f1e9e23676acc3cb3d4fc8b2e1381596d00ea95a4b5a5",
+    "同版导出.log": "7a00dd18f0b01b07199edfd68ef4ae6652bb920ddcb4dd88e7a5d49f50d8c316",
+    "导出74同版输入.py": "a89ca6bb0e9438908d95f9477a2f1cd2eb370dcb20414eb5744580207dc85c9f",
+    "现有几何减重输入.json": "ceacdaa089b6c772ee98481f883f8b85740fc570ac19aa894950fbc6c2d79e4e",
+    "绘制比较.py": "698f8c833fe07cd1a273988d44ef4e6aa6d5881dd1d62dc985a8ad5f18d394be",
+    "计算.log": "3e0d89a0048b2a927ed09b682d83aac32d463cc9252a357ff1def47340d32f09",
+    "计算两路线.py": "8be0930c9611dc39deb72120c6136453d838071845325b52979ecac1646ff2e9",
+    "读取几何预算.py": "a04a67ffa5d66d48410872c8e5d1c051ac51fb4a87fdb465fd158c14e1c9dafa"
+  }
+}

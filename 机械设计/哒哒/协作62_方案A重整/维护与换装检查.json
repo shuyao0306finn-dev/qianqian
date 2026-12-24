@@ -1,0 +1,151 @@
+{
+  "source_SHA256": "5df8921b2bfb91b54d6f182cf214d50d71badcc040e7ee3a1ed1d28ec560943d",
+  "battery_and_service": {
+    "travel_mm": 31,
+    "swept_battery_body_XYZ_mm": [
+      [
+        -33.5,
+        -14.5,
+        40.0
+      ],
+      [
+        33.5,
+        22.5,
+        93.0
+      ]
+    ],
+    "fixed_solid_intrusions_mm3": {},
+    "must_remove_or_unplug_mm3": {
+      "upper_orange": 5413.871879,
+      "S2_service": 4004.16,
+      "S3_service": 11560.551,
+      "regulator_L_38x30x17": 6606.2,
+      "regulator_R_38x30x17": 6606.2
+    },
+    "wire_box_removed_or_moved_mm3": {},
+    "speaker_to_bottom_vent_service_occupancy_mm3": {
+      "belly_black": 61.363361
+    },
+    "battery_support_fork_embed_by_component_mm3": [
+      182.4,
+      182.4,
+      0.0,
+      0.0
+    ],
+    "grille_bore_readback": [
+      {
+        "xy_mm": [
+          -6,
+          -31
+        ],
+        "minimum_test_bore_D_mm": 1.6,
+        "blocking_volume_mm3": {}
+      },
+      {
+        "xy_mm": [
+          -6,
+          -26
+        ],
+        "minimum_test_bore_D_mm": 1.6,
+        "blocking_volume_mm3": {}
+      },
+      {
+        "xy_mm": [
+          -6,
+          -21
+        ],
+        "minimum_test_bore_D_mm": 1.6,
+        "blocking_volume_mm3": {}
+      },
+      {
+        "xy_mm": [
+          0,
+          -31
+        ],
+        "minimum_test_bore_D_mm": 1.6,
+        "blocking_volume_mm3": {}
+      },
+      {
+        "xy_mm": [
+          0,
+          -26
+        ],
+        "minimum_test_bore_D_mm": 1.6,
+        "blocking_volume_mm3": {}
+      },
+      {
+        "xy_mm": [
+          0,
+          -21
+        ],
+        "minimum_test_bore_D_mm": 1.6,
+        "blocking_volume_mm3": {}
+      },
+      {
+        "xy_mm": [
+          6,
+          -31
+        ],
+        "minimum_test_bore_D_mm": 1.6,
+        "blocking_volume_mm3": {}
+      },
+      {
+        "xy_mm": [
+          6,
+          -26
+        ],
+        "minimum_test_bore_D_mm": 1.6,
+        "blocking_volume_mm3": {}
+      },
+      {
+        "xy_mm": [
+          6,
+          -21
+        ],
+        "minimum_test_bore_D_mm": 1.6,
+        "blocking_volume_mm3": {}
+      }
+    ],
+    "board_support_footprint_estimate_mm2": {
+      "S2_service": {
+        "support_polygon_area_mm2": 522.8799999999702,
+        "service_box_footprint_mm2": 908.16
+      },
+      "S3_service": {
+        "support_polygon_area_mm2": 959.1199999999453,
+        "service_box_footprint_mm2": 1766.8
+      },
+      "regulator_L_38x30x17": {
+        "support_polygon_area_mm2": 424.05999999997596,
+        "service_box_footprint_mm2": 1140.0
+      },
+      "regulator_R_38x30x17": {
+        "support_polygon_area_mm2": 405.159999999977,
+        "service_box_footprint_mm2": 1140.0
+      }
+    }
+  },
+  "interchange": {
+    "common_carrier": {
+      "volume_delta_symmetric_mm3": 0.0,
+      "volume_mm3": 3605.7430129816853
+    },
+    "horn_mount_candidate": {
+      "volume_delta_symmetric_mm3": 0.0,
+      "volume_mm3": 518.9879647803801
+    },
+    "claw": {
+      "external_armor_ground_area_mm2": 47.58400000000001,
+      "central_load_pad_ground_area_mm2": 63.99999999999999,
+      "skin_vs_carrier_overlap_mm3": 0.0,
+      "skin_vs_mount_overlap_mm3": 0.0
+    },
+    "standard": {
+      "external_armor_ground_area_mm2": 26.599999999999998,
+      "central_load_pad_ground_area_mm2": 63.99999999999999,
+      "skin_vs_carrier_overlap_mm3": 0.0,
+      "skin_vs_mount_overlap_mm3": 0.0
+    }
+  },
+  "scope": "CAD body clearance after power-off and disconnect. Actual connector/wire, printed grip, screws, loaded friction, and horn fit require physical specimens."
+}

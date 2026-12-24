@@ -1,0 +1,19 @@
+{
+  "decision": "NO_GO_CURRENT_ASSEMBLY",
+  "scope": "Current model and full task set; not universal impossibility of eight MG90S",
+  "model_sha256": "2b5897b93f2b60ab405c1ba6d37577f5f359eb952f93fc10d2ceda0c7a90547f",
+  "evidence": {
+    "本轮可行性裁决.md": "2b26511c08fc8c08e50f383210a396277076b70c69a558244924c7517df66ade",
+    "本轮可行性裁决_支撑与力矩.png": "d74d323a6109e82ea8d2bb1c283748cf44fa8391582f61b355e51cf0dfe2a495",
+    "可行性裁决_模型输入.json": "e9ea5f3f5d635b3c0c870efa1564d6144a0ebd0735d0000c0fd0a603d0f41807",
+    "可行性裁决_接触反力与力矩.json": "ccdc31a9570fd03ca3b3ebdf9e474173f15971f3269962a775c42407c18cd86c",
+    "导出可行性裁决输入.py": "a7d1841dec363535fbef995278993ee9ce28e3581be792d8e777bf14296c75d7",
+    "求解可行性裁决.py": "29064e17c3a8a82ec0ca5569a48f8abc41e1360e06cd3171cb7d9a7cc2ccec57",
+    "出图可行性裁决.py": "32c425a5b5e55dd8fa26a05ed38d272321cc954c4d0f0b6310739296de31e2af"
+  },
+  "cad_modified": false,
+  "hardware_test": false,
+  "all_eight_replacement_justified": false,
+  "retain_MG90S_rework_proven": false,
+  "print_release": false
+}

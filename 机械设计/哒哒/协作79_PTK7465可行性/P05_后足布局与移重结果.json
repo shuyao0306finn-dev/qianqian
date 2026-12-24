@@ -1,0 +1,586 @@
+{
+  "source_input_sha256": "404e0fee02dee33d188f1e9e23676acc3cb3d4fc8b2e1381596d00ea95a4b5a5",
+  "source_model_sha256": "4508a73682a5a8a830150c23949b565c280a90d8dd1b8f4be9a6ab53cc09a4fe",
+  "scope": "Legacy conditional axes,13g knees, novel rear stance ZERO-offset exploration and NOMINAL point-contact IK. Not measured/calibrated8axis, no real actuator sufficiency or gait acceptance. Ground filter is necessary only; not whole-limb collision.",
+  "layouts": [
+    {
+      "rear_hip_zero_offset_abs_deg": 0,
+      "foot_centers_mm": [
+        [
+          75.4084701538086,
+          -76.49345397949219,
+          4.2740011849673465e-06
+        ],
+        [
+          -75.40802764892578,
+          -76.49397277832031,
+          3.1719379900430056e-10
+        ],
+        [
+          -106.86100006103516,
+          50.0564079284668,
+          0.0
+        ],
+        [
+          106.8609848022461,
+          50.0564079284668,
+          0.0
+        ]
+      ],
+      "nominal_cg_mm": [
+        -0.20346284533003892,
+        -4.444981866038826,
+        43.269479565763746
+      ],
+      "nominal_release_margins_mm": {
+        "A67_P_DistalClaw": 22.76223693217023,
+        "05c_FrontClaw_Mirrored_Planted": 22.51870880020433,
+        "06a_RearLeg_Right_Teardrop_Orange": -10.241468242526018,
+        "06b_RearLeg_Left_Teardrop_Orange": -10.019819384464357
+      },
+      "interval_worst_release_margins_mm": {
+        "A67_P_DistalClaw": 10.20435154630198,
+        "05c_FrontClaw_Mirrored_Planted": 10.09383017539123,
+        "06a_RearLeg_Right_Teardrop_Orange": -21.344232604919043,
+        "06b_RearLeg_Left_Teardrop_Orange": -21.13422293996107
+      }
+    },
+    {
+      "rear_hip_zero_offset_abs_deg": 10,
+      "foot_centers_mm": [
+        [
+          75.4084701538086,
+          -76.49345397949219,
+          4.2740011849673465e-06
+        ],
+        [
+          -75.40802764892578,
+          -76.49397277832031,
+          3.1719379900430056e-10
+        ],
+        [
+          -100.67327564576892,
+          58.16960577309965,
+          0.0
+        ],
+        [
+          100.67326061879515,
+          58.16960312343873,
+          0.0
+        ]
+      ],
+      "nominal_cg_mm": [
+        -0.20346284533003892,
+        -3.89209117882384,
+        43.269479565763746
+      ],
+      "nominal_release_margins_mm": {
+        "A67_P_DistalClaw": 18.473481225744347,
+        "05c_FrontClaw_Mirrored_Planted": 18.21514828609823,
+        "06a_RearLeg_Right_Teardrop_Orange": -5.908405409084752,
+        "06b_RearLeg_Left_Teardrop_Orange": -5.671410101440357
+      },
+      "interval_worst_release_margins_mm": {
+        "A67_P_DistalClaw": 5.686783105070436,
+        "05c_FrontClaw_Mirrored_Planted": 5.558029863479755,
+        "06a_RearLeg_Right_Teardrop_Orange": -17.17640858917384,
+        "06b_RearLeg_Left_Teardrop_Orange": -16.94949858150782
+      }
+    },
+    {
+      "rear_hip_zero_offset_abs_deg": 20,
+      "foot_centers_mm": [
+        [
+          75.4084701538086,
+          -76.49345397949219,
+          4.2740011849673465e-06
+        ],
+        [
+          -75.40802764892578,
+          -76.49397277832031,
+          3.1719379900430056e-10
+        ],
+        [
+          -93.17071464734003,
+          65.08505884359985,
+          1.4210854715202004e-14
+        ],
+        [
+          93.17070030876855,
+          65.08505362478664,
+          1.4210854715202004e-14
+        ]
+      ],
+      "nominal_cg_mm": [
+        -0.20346284533003892,
+        -3.4318034813745832,
+        43.269479565763746
+      ],
+      "nominal_release_margins_mm": {
+        "A67_P_DistalClaw": 14.060753719135706,
+        "05c_FrontClaw_Mirrored_Planted": 13.788216460187066,
+        "06a_RearLeg_Right_Teardrop_Orange": -1.5169826046613655,
+        "06b_RearLeg_Left_Teardrop_Orange": -1.2653098747346458
+      },
+      "interval_worst_release_margins_mm": {
+        "A67_P_DistalClaw": 1.0783250785020133,
+        "05c_FrontClaw_Mirrored_Planted": 0.9287522363774663,
+        "06a_RearLeg_Right_Teardrop_Orange": -12.88499729495664,
+        "06b_RearLeg_Left_Teardrop_Orange": -12.640920888916888
+      }
+    },
+    {
+      "rear_hip_zero_offset_abs_deg": 25,
+      "foot_centers_mm": [
+        [
+          75.4084701538086,
+          -76.49345397949219,
+          4.2740011849673465e-06
+        ],
+        [
+          -75.40802764892578,
+          -76.49397277832031,
+          3.1719379900430056e-10
+        ],
+        [
+          -88.9962298098625,
+          68.02636315946668,
+          0.0
+        ],
+        [
+          88.99621598070314,
+          68.02635671082378,
+          0.0
+        ]
+      ],
+      "nominal_cg_mm": [
+        -0.20346284533004041,
+        -3.240878431206487,
+        43.269479565763746
+      ],
+      "nominal_release_margins_mm": {
+        "A67_P_DistalClaw": 11.821523196422955,
+        "05c_FrontClaw_Mirrored_Planted": 11.542147914232679,
+        "06a_RearLeg_Right_Teardrop_Orange": 0.6825303876557358,
+        "06b_RearLeg_Left_Teardrop_Orange": 0.9412206044755451
+      },
+      "interval_worst_release_margins_mm": {
+        "A67_P_DistalClaw": -1.2722988280885357,
+        "05c_FrontClaw_Mirrored_Planted": -1.4302086502585052,
+        "06a_RearLeg_Right_Teardrop_Orange": -10.710901122192297,
+        "06b_RearLeg_Left_Teardrop_Orange": -10.459461949711017
+      }
+    },
+    {
+      "rear_hip_zero_offset_abs_deg": 30,
+      "foot_centers_mm": [
+        [
+          75.4084701538086,
+          -76.49345397949219,
+          4.2740011849673465e-06
+        ],
+        [
+          -75.40802764892578,
+          -76.49397277832031,
+          3.1719379900430056e-10
+        ],
+        [
+          -84.58127858520672,
+          70.59264459780839,
+          0.0
+        ],
+        [
+          84.58126537070777,
+          70.59263696841386,
+          0.0
+        ]
+      ],
+      "nominal_cg_mm": [
+        -0.20346284533004041,
+        -3.0781043824612406,
+        43.269479565763746
+      ],
+      "nominal_release_margins_mm": {
+        "A67_P_DistalClaw": 9.57329225513768,
+        "05c_FrontClaw_Mirrored_Planted": 9.287274762060992,
+        "06a_RearLeg_Right_Teardrop_Orange": 2.8782195913081963,
+        "06b_RearLeg_Left_Teardrop_Orange": 3.143705784489007
+      },
+      "interval_worst_release_margins_mm": {
+        "A67_P_DistalClaw": -3.620047921339257,
+        "05c_FrontClaw_Mirrored_Planted": -3.786047544339919,
+        "06a_RearLeg_Right_Teardrop_Orange": -8.5247607262025,
+        "06b_RearLeg_Left_Teardrop_Orange": -8.265841645019231
+      }
+    },
+    {
+      "rear_hip_zero_offset_abs_deg": 33,
+      "foot_centers_mm": [
+        [
+          75.4084701538086,
+          -76.49345397949219,
+          4.2740011849673465e-06
+        ],
+        [
+          -75.40802764892578,
+          -76.49397277832031,
+          3.1719379900430056e-10
+        ],
+        [
+          -81.83079320839006,
+          71.94415426181877,
+          0.0
+        ],
+        [
+          81.83078041129276,
+          71.9441459512866,
+          0.0
+        ]
+      ],
+      "nominal_cg_mm": [
+        -0.20346284533004041,
+        -2.994476985127602,
+        43.269479565763746
+      ],
+      "nominal_release_margins_mm": {
+        "A67_P_DistalClaw": 8.226227614229485,
+        "05c_FrontClaw_Mirrored_Planted": 7.936333601533682,
+        "06a_RearLeg_Right_Teardrop_Orange": 4.187433826117282,
+        "06b_RearLeg_Left_Teardrop_Orange": 4.456878720734103
+      },
+      "interval_worst_release_margins_mm": {
+        "A67_P_DistalClaw": -5.021020692499457,
+        "05c_FrontClaw_Mirrored_Planted": -5.191738236965291,
+        "06a_RearLeg_Right_Teardrop_Orange": -7.213783763929184,
+        "06b_RearLeg_Left_Teardrop_Orange": -6.950369337828343
+      }
+    },
+    {
+      "rear_hip_zero_offset_abs_deg": 35,
+      "foot_centers_mm": [
+        [
+          75.4084701538086,
+          -76.49345397949219,
+          4.2740011849673465e-06
+        ],
+        [
+          -75.40802764892578,
+          -76.49397277832031,
+          3.1719379900430056e-10
+        ],
+        [
+          -79.95946141801278,
+          72.7643722073161,
+          0.0
+        ],
+        [
+          79.95944891874453,
+          72.76436345523425,
+          0.0
+        ]
+      ],
+      "nominal_cg_mm": [
+        -0.20346284533004041,
+        -2.9447201439354553,
+        43.269479565763746
+      ],
+      "nominal_release_margins_mm": {
+        "A67_P_DistalClaw": 7.329402689206829,
+        "05c_FrontClaw_Mirrored_Planted": 7.0369728626513,
+        "06a_RearLeg_Right_Teardrop_Orange": 5.05532224805451,
+        "06b_RearLeg_Left_Teardrop_Orange": 5.327353481902138
+      },
+      "interval_worst_release_margins_mm": {
+        "A67_P_DistalClaw": -5.951368734265689,
+        "05c_FrontClaw_Mirrored_Planted": -6.125171087558465,
+        "06a_RearLeg_Right_Teardrop_Orange": -6.341680535116852,
+        "06b_RearLeg_Left_Teardrop_Orange": -6.076375020039375
+      }
+    },
+    {
+      "rear_hip_zero_offset_abs_deg": 40,
+      "foot_centers_mm": [
+        [
+          75.4084701538086,
+          -76.49345397949219,
+          4.2740011849673465e-06
+        ],
+        [
+          -75.40802764892578,
+          -76.49397277832031,
+          3.1719379900430056e-10
+        ],
+        [
+          -75.16595312765253,
+          74.52501782955648,
+          0.0
+        ],
+        [
+          75.16594143874195,
+          74.52500802139593,
+          0.0
+        ]
+      ],
+      "nominal_cg_mm": [
+        -0.20346284533004041,
+        -2.8417408502239128,
+        43.269479565763746
+      ],
+      "nominal_release_margins_mm": {
+        "A67_P_DistalClaw": 5.092807944182293,
+        "05c_FrontClaw_Mirrored_Planted": 4.794207379566617,
+        "06a_RearLeg_Right_Teardrop_Orange": 7.203224191339518,
+        "06b_RearLeg_Left_Teardrop_Orange": 7.4815279237454275
+      },
+      "interval_worst_release_margins_mm": {
+        "A67_P_DistalClaw": -8.263512634472386,
+        "05c_FrontClaw_Mirrored_Planted": -8.444816234147144,
+        "06a_RearLeg_Right_Teardrop_Orange": -4.212482595596656,
+        "06b_RearLeg_Left_Teardrop_Orange": -3.9555598499840183
+      }
+    }
+  ],
+  "pre_shift_endpoint_attempts": [
+    {
+      "layout_rear_offset_deg": 0,
+      "released_foot": "06a_RearLeg_Right_Teardrop_Orange",
+      "optimizer_success": false,
+      "message": "Positive directional derivative for linesearch",
+      "max_point_closure_error_mm": 4.898413287649987,
+      "nominal_tripod_margin_mm": 0.0417154442145975,
+      "nominal_margin_target_with_frozen_interval_loss_mm": 14.102764362393025,
+      "body_translation_mm": [
+        -0.7710837526469884,
+        -18.665607245115574,
+        2.8465902284363147
+      ],
+      "body_rotvec_rad": [
+        -0.17453292519943284,
+        0.010803727399254861,
+        0.012502225653813847
+      ],
+      "hip_design_q_rad": [
+        -0.047596219778898476,
+        0.22451970660866902,
+        0.32173982777937044,
+        -0.3742967334274128
+      ],
+      "knee_design_q_rad": [
+        -0.5422437894463553,
+        0.7853981633974463,
+        0.7303689689487887,
+        -0.7483153827158325
+      ],
+      "original_sole_minimum_z_each_mm": [
+        -1.8683837565441386,
+        -4.849595011997499,
+        3.6585606813431513,
+        1.944885891019582
+      ],
+      "point_contact_solution": false,
+      "passes_necessary_original_sole_ground_check": false,
+      "scope": "Single end pose only. Frozen interval-loss margin is a conservative DESIGN TARGET, NOT exact uncertainty after changing pose. No path/collision/actual joint/print fit validation. If original sole penetrates, reject as physical pre-shift proof."
+    },
+    {
+      "layout_rear_offset_deg": 0,
+      "released_foot": "06b_RearLeg_Left_Teardrop_Orange",
+      "optimizer_success": false,
+      "message": "Positive directional derivative for linesearch",
+      "max_point_closure_error_mm": 4.813773820940298,
+      "nominal_tripod_margin_mm": 0.2758685922578401,
+      "nominal_margin_target_with_frozen_interval_loss_mm": 14.114403555496713,
+      "body_translation_mm": [
+        0.5046025960884626,
+        -18.55180346335314,
+        2.9697101314544305
+      ],
+      "body_rotvec_rad": [
+        -0.17453292519922758,
+        -0.008727840484170217,
+        -0.007459619143917673
+      ],
+      "hip_design_q_rad": [
+        -0.25491183238475806,
+        0.05717496893601747,
+        0.35757380587348075,
+        -0.3352597482035815
+      ],
+      "knee_design_q_rad": [
+        -0.7853981633974483,
+        0.5667054556494617,
+        0.7374949842350307,
+        -0.7317614847435684
+      ],
+      "original_sole_minimum_z_each_mm": [
+        -4.848601474533648,
+        -2.148946916837918,
+        1.9520003521082607,
+        3.664403888237954
+      ],
+      "point_contact_solution": false,
+      "passes_necessary_original_sole_ground_check": false,
+      "scope": "Single end pose only. Frozen interval-loss margin is a conservative DESIGN TARGET, NOT exact uncertainty after changing pose. No path/collision/actual joint/print fit validation. If original sole penetrates, reject as physical pre-shift proof."
+    },
+    {
+      "layout_rear_offset_deg": 30,
+      "released_foot": "06a_RearLeg_Right_Teardrop_Orange",
+      "optimizer_success": false,
+      "message": "Positive directional derivative for linesearch",
+      "max_point_closure_error_mm": 4.299714938461301,
+      "nominal_tripod_margin_mm": 10.25363589261629,
+      "nominal_margin_target_with_frozen_interval_loss_mm": 14.402980317510696,
+      "body_translation_mm": [
+        5.788251008859168,
+        -11.151594260230663,
+        1.654485197535077
+      ],
+      "body_rotvec_rad": [
+        -0.0966135103003166,
+        -0.038142938835916546,
+        -0.018385795710436
+      ],
+      "hip_design_q_rad": [
+        -0.2223230401106428,
+        -0.1169529152366859,
+        0.6108652381980153,
+        -0.26263652799380754
+      ],
+      "knee_design_q_rad": [
+        -0.5102109279167786,
+        0.1794820076182011,
+        0.7853981633973706,
+        -0.5412121092661246
+      ],
+      "original_sole_minimum_z_each_mm": [
+        -4.012027357406023,
+        0.010189687411758408,
+        2.8333631685058047,
+        3.0071507051718127
+      ],
+      "point_contact_solution": false,
+      "passes_necessary_original_sole_ground_check": false,
+      "scope": "Single end pose only. Frozen interval-loss margin is a conservative DESIGN TARGET, NOT exact uncertainty after changing pose. No path/collision/actual joint/print fit validation. If original sole penetrates, reject as physical pre-shift proof."
+    },
+    {
+      "layout_rear_offset_deg": 30,
+      "released_foot": "06b_RearLeg_Left_Teardrop_Orange",
+      "optimizer_success": false,
+      "message": "Positive directional derivative for linesearch",
+      "max_point_closure_error_mm": 4.290093056464469,
+      "nominal_tripod_margin_mm": 10.476025305143768,
+      "nominal_margin_target_with_frozen_interval_loss_mm": 14.409547429508237,
+      "body_translation_mm": [
+        -5.792303121640758,
+        -11.090846461127505,
+        1.5215838756471813
+      ],
+      "body_rotvec_rad": [
+        -0.09542671022338045,
+        0.03781864029736059,
+        0.018241197824188513
+      ],
+      "hip_design_q_rad": [
+        0.1340576936267945,
+        0.19241169515104684,
+        0.2606012200862947,
+        -0.6108652381973799
+      ],
+      "knee_design_q_rad": [
+        -0.17034988313316407,
+        0.49487848902790504,
+        0.539959425439046,
+        -0.7853981633958009
+      ],
+      "original_sole_minimum_z_each_mm": [
+        0.10505486841526346,
+        -3.8865095071467977,
+        2.907572657569832,
+        2.8222380808550924
+      ],
+      "point_contact_solution": false,
+      "passes_necessary_original_sole_ground_check": false,
+      "scope": "Single end pose only. Frozen interval-loss margin is a conservative DESIGN TARGET, NOT exact uncertainty after changing pose. No path/collision/actual joint/print fit validation. If original sole penetrates, reject as physical pre-shift proof."
+    },
+    {
+      "layout_rear_offset_deg": 33,
+      "released_foot": "06a_RearLeg_Right_Teardrop_Orange",
+      "optimizer_success": false,
+      "message": "Positive directional derivative for linesearch",
+      "max_point_closure_error_mm": 12.095340773422645,
+      "nominal_tripod_margin_mm": 10.887703031644026,
+      "nominal_margin_target_with_frozen_interval_loss_mm": 14.401217590046466,
+      "body_translation_mm": [
+        2.29675360816198,
+        -9.15306395555549,
+        2.942455984156743
+      ],
+      "body_rotvec_rad": [
+        -0.04863479062960554,
+        -0.008300562552233865,
+        0.002555229394753539
+      ],
+      "hip_design_q_rad": [
+        -0.0823353944968738,
+        -0.03257176910406237,
+        0.6108652381980136,
+        -0.38378452236334487
+      ],
+      "knee_design_q_rad": [
+        -0.27939979866249515,
+        0.22033869011612278,
+        0.7853981633974473,
+        -0.5589266410450087
+      ],
+      "original_sole_minimum_z_each_mm": [
+        -1.8748914455557393,
+        -1.2200463376461692,
+        10.585268753678807,
+        6.007639868615099
+      ],
+      "point_contact_solution": false,
+      "passes_necessary_original_sole_ground_check": false,
+      "scope": "Single end pose only. Frozen interval-loss margin is a conservative DESIGN TARGET, NOT exact uncertainty after changing pose. No path/collision/actual joint/print fit validation. If original sole penetrates, reject as physical pre-shift proof."
+    },
+    {
+      "layout_rear_offset_deg": 33,
+      "released_foot": "06b_RearLeg_Left_Teardrop_Orange",
+      "optimizer_success": false,
+      "message": "Positive directional derivative for linesearch",
+      "max_point_closure_error_mm": 3.8655899351579617,
+      "nominal_tripod_margin_mm": 11.512937217731306,
+      "nominal_margin_target_with_frozen_interval_loss_mm": 14.407248058562447,
+      "body_translation_mm": [
+        -6.120704176475614,
+        -10.707178695562627,
+        1.4361652103015368
+      ],
+      "body_rotvec_rad": [
+        -0.09558578302481673,
+        0.039287692468372284,
+        0.017883471625906575
+      ],
+      "hip_design_q_rad": [
+        0.1483216574822808,
+        0.2075674579769647,
+        0.27067464746454756,
+        -0.6108652381980153
+      ],
+      "knee_design_q_rad": [
+        -0.15820940516458257,
+        0.5022575466125199,
+        0.5492716786992333,
+        -0.7758896306436979
+      ],
+      "original_sole_minimum_z_each_mm": [
+        0.290204205599212,
+        -4.062357043778914,
+        2.9009695938639926,
+        2.2528910312210826
+      ],
+      "point_contact_solution": false,
+      "passes_necessary_original_sole_ground_check": false,
+      "scope": "Single end pose only. Frozen interval-loss margin is a conservative DESIGN TARGET, NOT exact uncertainty after changing pose. No path/collision/actual joint/print fit validation. If original sole penetrates, reject as physical pre-shift proof."
+    }
+  ],
+  "full_cycle_proven": false
+}

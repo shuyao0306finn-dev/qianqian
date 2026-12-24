@@ -1,0 +1,1774 @@
+{
+  "model": "D:\\ProjectFiles\\Documents\\ChatGPT\\小螃蟹之旅\\机械设计\\哒哒\\协作79_PTK7465可行性\\P84_后腿局部组合避碰复核_未验承载.blend",
+  "checks": {
+    "P68_mount_checks": [
+      {
+        "leg": 2,
+        "new_axis_shoulder_mm": [
+          -44,
+          42.3,
+          41
+        ],
+        "ear_hole_set_error_mm": 0.000006877043295791605,
+        "old_holes": [
+          [
+            -34.55000305175781,
+            22.7500057220459,
+            41
+          ],
+          [
+            -34.54999542236328,
+            50.55000305175781,
+            41
+          ]
+        ],
+        "new_holes": [
+          [
+            -34.54999923706055,
+            50.54999923706055,
+            41
+          ],
+          [
+            -34.54999923706055,
+            22.75,
+            41
+          ]
+        ]
+      },
+      {
+        "leg": 3,
+        "new_axis_shoulder_mm": [
+          44,
+          42.3,
+          41
+        ],
+        "ear_hole_set_error_mm": 0.000009344061823971473,
+        "old_holes": [
+          [
+            34.54999923706055,
+            22.7499942779541,
+            40.999996185302734
+          ],
+          [
+            34.55000686645508,
+            50.54999542236328,
+            40.999996185302734
+          ]
+        ],
+        "new_holes": [
+          [
+            34.54999923706055,
+            50.54999923706055,
+            41
+          ],
+          [
+            34.54999923706055,
+            22.75,
+            41
+          ]
+        ]
+      }
+    ],
+    "P69_checks": {
+      "scope": "P69 static proposal only. Positive core-foot/journal contact intended; running bearing contact should be0. OEM horn missing.",
+      "exact_pairs": 32,
+      "hits": [
+        {
+          "part": "P69_FootCore_2",
+          "other": "01_LowerBelly_Black",
+          "mm3": 8.702773395866606
+        },
+        {
+          "part": "P69_FootCore_2",
+          "other": "S71_UpperShell_InternalSeat_CandidateA",
+          "mm3": 32.40574190487594
+        },
+        {
+          "part": "P69_FootCore_3",
+          "other": "01_LowerBelly_Black",
+          "mm3": 8.689090503481111
+        },
+        {
+          "part": "P69_FootCore_3",
+          "other": "S71_UpperShell_InternalSeat_CandidateA",
+          "mm3": 32.40831149455995
+        },
+        {
+          "part": "P69_LowerJournal_2",
+          "other": "01_LowerBelly_Black",
+          "mm3": 66.87991324384343
+        },
+        {
+          "part": "P69_LowerJournal_3",
+          "other": "01_LowerBelly_Black",
+          "mm3": 66.87992304496863
+        },
+        {
+          "part": "P69_UpperBearing_2",
+          "other": "01_LowerBelly_Black",
+          "mm3": 136.25038411323652
+        },
+        {
+          "part": "P69_UpperBearing_2",
+          "other": "S71_UpperShell_InternalSeat_CandidateA",
+          "mm3": 2.4695695157099964
+        },
+        {
+          "part": "P69_UpperBearing_3",
+          "other": "01_LowerBelly_Black",
+          "mm3": 136.250386240052
+        },
+        {
+          "part": "P69_UpperBearing_3",
+          "other": "S71_UpperShell_InternalSeat_CandidateA",
+          "mm3": 2.469569515710153
+        },
+        {
+          "part": "P69_UpperStayA_2",
+          "other": "S71_UpperShell_InternalSeat_CandidateA",
+          "mm3": 1.745851877213937
+        },
+        {
+          "part": "P69_UpperStayA_3",
+          "other": "S71_UpperShell_InternalSeat_CandidateA",
+          "mm3": 1.745330664039244
+        },
+        {
+          "part": "P69_UpperStayB_2",
+          "other": "01_LowerBelly_Black",
+          "mm3": 10.179052141639197
+        },
+        {
+          "part": "P69_UpperStayB_2",
+          "other": "S71_UpperShell_InternalSeat_CandidateA",
+          "mm3": 9.174753311085432
+        },
+        {
+          "part": "P69_UpperStayB_3",
+          "other": "01_LowerBelly_Black",
+          "mm3": 10.178973975630814
+        },
+        {
+          "part": "P69_UpperStayB_3",
+          "other": "S71_UpperShell_InternalSeat_CandidateA",
+          "mm3": 9.174432290259244
+        }
+      ],
+      "interfaces": [
+        {
+          "leg": 2,
+          "bearing_journal_mm3": 0,
+          "bearing_core_mm3": 0,
+          "core_foot_contact_mm3": 8.290250751346008,
+          "journal_core_contact_mm3": 13.208319867155115,
+          "motor_upper_carrier_mm3": 0.0000619799646661793
+        },
+        {
+          "leg": 3,
+          "bearing_journal_mm3": 0,
+          "bearing_core_mm3": 0,
+          "core_foot_contact_mm3": 8.290340953144764,
+          "journal_core_contact_mm3": 13.208311047269829,
+          "motor_upper_carrier_mm3": 0.00006198012956707744
+        }
+      ]
+    },
+    "P70_geometry": [
+      {
+        "leg": 2,
+        "foot_core_target_mm": [
+          -55.01582336425781,
+          59.93299102783203,
+          32.80177307128906
+        ],
+        "bearing_outer_d_mm": 13,
+        "journal_d_mm": 8,
+        "bearing_bore_mm": 8.4
+      },
+      {
+        "leg": 3,
+        "foot_core_target_mm": [
+          55.01586151123047,
+          59.93296432495117,
+          32.801780700683594
+        ],
+        "bearing_outer_d_mm": 13,
+        "journal_d_mm": 8,
+        "bearing_bore_mm": 8.4
+      }
+    ],
+    "P70_checks": {
+      "scope": "P70 static lower load path only; OEM horn interface still open. Intended contact volumes do not prove strength.",
+      "exact_pairs": 28,
+      "hits": [
+        {
+          "part": "P69_LowerJournal_2",
+          "other": "01_LowerBelly_Black",
+          "mm3": 66.87991324384343
+        },
+        {
+          "part": "P69_LowerJournal_3",
+          "other": "01_LowerBelly_Black",
+          "mm3": 66.87992304496863
+        },
+        {
+          "part": "P70_FootCore_2",
+          "other": "01_LowerBelly_Black",
+          "mm3": 62.64033086322803
+        },
+        {
+          "part": "P70_FootCore_3",
+          "other": "01_LowerBelly_Black",
+          "mm3": 62.682722608298626
+        },
+        {
+          "part": "P70_UpperBearing_2",
+          "other": "01_LowerBelly_Black",
+          "mm3": 114.2926066541001
+        },
+        {
+          "part": "P70_UpperBearing_3",
+          "other": "01_LowerBelly_Black",
+          "mm3": 114.2926095202248
+        },
+        {
+          "part": "P70_UpperStay_2",
+          "other": "01_LowerBelly_Black",
+          "mm3": 12.801737820954994
+        },
+        {
+          "part": "P70_UpperStay_2",
+          "other": "P20_PTK_2_BODY",
+          "mm3": 1.2634000890504726
+        },
+        {
+          "part": "P70_UpperStay_3",
+          "other": "01_LowerBelly_Black",
+          "mm3": 12.801738236346052
+        },
+        {
+          "part": "P70_UpperStay_3",
+          "other": "P20_PTK_3_BODY",
+          "mm3": 1.2634002363989765
+        }
+      ],
+      "interfaces": [
+        {
+          "leg": 2,
+          "bearing_journal_mm3": 0,
+          "bearing_core_mm3": 0,
+          "core_foot_contact_mm3": 10.641976691817035,
+          "journal_core_contact_mm3": 19.082299725919533,
+          "stay_bearing_contact_mm3": 10.827895348693458,
+          "stay_carrier_contact_mm3": 11.749179542977496
+        },
+        {
+          "leg": 3,
+          "bearing_journal_mm3": 0,
+          "bearing_core_mm3": 0,
+          "core_foot_contact_mm3": 10.643686096444839,
+          "journal_core_contact_mm3": 19.082220232981438,
+          "stay_bearing_contact_mm3": 10.827897799828115,
+          "stay_carrier_contact_mm3": 11.7492414291387
+        }
+      ]
+    },
+    "P71_checks": {
+      "scope": "P71 actual foot lift at hip0 and upper stay static checks. No full motion/clearance or strength certification.",
+      "foot_checks": [
+        {
+          "leg": 2,
+          "world_X_knee_lift_deg": 0,
+          "whole_foot_min_z_mm": -0.00001624628930585459,
+          "foot_hits": [
+            {
+              "other": "01_LowerBelly_Black",
+              "mm3": 1.591235238139232
+            },
+            {
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 141.25822177851296
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "world_X_knee_lift_deg": 10,
+          "whole_foot_min_z_mm": 6.396846294403076,
+          "foot_hits": [
+            {
+              "other": "01_LowerBelly_Black",
+              "mm3": 1.485804455756373
+            },
+            {
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 227.5723285670875
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "world_X_knee_lift_deg": 20,
+          "whole_foot_min_z_mm": 13.845121383666992,
+          "foot_hits": [
+            {
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.7701000472395201
+            },
+            {
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 382.2700365901177
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "world_X_knee_lift_deg": 0,
+          "whole_foot_min_z_mm": -0.000007119992460502544,
+          "foot_hits": [
+            {
+              "other": "01_LowerBelly_Black",
+              "mm3": 1.6065580301874096
+            },
+            {
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 141.36473120402817
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "world_X_knee_lift_deg": 10,
+          "whole_foot_min_z_mm": 6.396856307983398,
+          "foot_hits": [
+            {
+              "other": "01_LowerBelly_Black",
+              "mm3": 1.5026454437497208
+            },
+            {
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 227.44392283864974
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "world_X_knee_lift_deg": 20,
+          "whole_foot_min_z_mm": 13.845118522644043,
+          "foot_hits": [
+            {
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.7735115323103479
+            },
+            {
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 382.28696790325057
+            }
+          ]
+        }
+      ],
+      "stay_checks": [
+        {
+          "part": "P71_BearingStay_2_0",
+          "other": "P20_PTK_2_BODY",
+          "mm3": 0
+        },
+        {
+          "part": "P71_BearingStay_2_0",
+          "other": "S71_UpperShell_InternalSeat_CandidateA",
+          "mm3": 0
+        },
+        {
+          "part": "P71_BearingStay_2_1",
+          "other": "P20_PTK_2_BODY",
+          "mm3": 0
+        },
+        {
+          "part": "P71_BearingStay_2_1",
+          "other": "S71_UpperShell_InternalSeat_CandidateA",
+          "mm3": 0
+        },
+        {
+          "part": "P71_BearingStay_3_0",
+          "other": "P20_PTK_3_BODY",
+          "mm3": 0
+        },
+        {
+          "part": "P71_BearingStay_3_0",
+          "other": "S71_UpperShell_InternalSeat_CandidateA",
+          "mm3": 0
+        },
+        {
+          "part": "P71_BearingStay_3_1",
+          "other": "P20_PTK_3_BODY",
+          "mm3": 0
+        },
+        {
+          "part": "P71_BearingStay_3_1",
+          "other": "S71_UpperShell_InternalSeat_CandidateA",
+          "mm3": 0
+        }
+      ]
+    },
+    "P72_foot_probes": [
+      {
+        "outward_shift_mm": 2,
+        "hip_deg": -5,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 234.50987527348556
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 2,
+        "hip_deg": 0,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "01_LowerBelly_Black",
+            "mm3": 0.016810873936264903
+          },
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 289.7183401895883
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 2,
+        "hip_deg": 5,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "01_LowerBelly_Black",
+            "mm3": 3.3299889465452637
+          },
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 440.7319093488036
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 4,
+        "hip_deg": -5,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 197.53499680993446
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 4,
+        "hip_deg": 0,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 245.25911411354664
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 4,
+        "hip_deg": 5,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "01_LowerBelly_Black",
+            "mm3": 0.4199300442096643
+          },
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 312.4558574928958
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 6,
+        "hip_deg": -5,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 152.43053133731286
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 6,
+        "hip_deg": 0,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 201.01513444240416
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 6,
+        "hip_deg": 5,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 255.24324992336489
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 8,
+        "hip_deg": -5,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 91.96198735302625
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 8,
+        "hip_deg": 0,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 146.98198168833193
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 8,
+        "hip_deg": 5,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 202.40988391199272
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 10,
+        "hip_deg": -5,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 31.77940702836861
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 10,
+        "hip_deg": 0,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 78.38360770252584
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 10,
+        "hip_deg": 5,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 139.1630261541719
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 12,
+        "hip_deg": -5,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 2.2544303176214218
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 12,
+        "hip_deg": 0,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 19.751791837451634
+          }
+        ]
+      },
+      {
+        "outward_shift_mm": 12,
+        "hip_deg": 5,
+        "world_X_lift_deg": 20,
+        "hits": [
+          {
+            "other": "S71_UpperShell_InternalSeat_CandidateA",
+            "mm3": 63.06732646708914
+          }
+        ]
+      }
+    ],
+    "P73_relief_checks": [
+      {
+        "leg": 2,
+        "before_mm3": 15860.015294762108,
+        "after_mm3": 14620.1277612591,
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "sole_original_vertices_missing": 28
+      },
+      {
+        "leg": 3,
+        "before_mm3": 15860.074028291623,
+        "after_mm3": 14620.943067044549,
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "sole_original_vertices_missing": 28
+      }
+    ],
+    "P74_sole_geometry_checks": [
+      {
+        "leg": 2,
+        "old_sole_vertices": 28,
+        "new_sole_vertices": 28,
+        "maximum_bidirectional_nearest_vertex_mm": 0.0002916383231082655,
+        "foot_min_z_mm": -0.00001624626384000294
+      },
+      {
+        "leg": 3,
+        "old_sole_vertices": 28,
+        "new_sole_vertices": 28,
+        "maximum_bidirectional_nearest_vertex_mm": 0.0002757873098635287,
+        "foot_min_z_mm": -0.000010934689271380194
+      }
+    ],
+    "P74_foot_sweep_checks": {
+      "scope": "P73 actual internally relieved foot,30 sampled hip/knee combinations vs unchanged orange upper shell. Nominal relief offset not certified distance. No whole leg or continuous motion/standing stability acceptance.",
+      "rows": [
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 0,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": -0.00002362550003454089
+        },
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 5,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 3.0539917945861816
+        },
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 10,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 6.396799087524414
+        },
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 15,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 10.002950668334961
+        },
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 20,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 13.84503173828125
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 0,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": -0.000023644472094019875
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 5,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 3.0539915561676025
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 10,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 6.396794319152832
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 15,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 10.00295639038086
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 20,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 13.84502124786377
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 0,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": -0.000026722649636212736
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 5,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 3.0540032386779785
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 10,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 6.396801948547363
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 15,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 10.002948760986328
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 20,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 13.845012664794922
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 0,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": -0.000020402452719281428
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 5,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 3.054056406021118
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 10,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 6.396894454956055
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 15,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 10.003100395202637
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 20,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 13.845209121704102
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 0,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": -0.000014749386537005194
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 5,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 3.05403995513916
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 10,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 6.396895885467529
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 15,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 10.003093719482422
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 20,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 13.845211029052734
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 0,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": -0.000011608481145231053
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 5,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 3.054042100906372
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 10,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 6.396899223327637
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 15,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 10.003100395202637
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 20,
+          "upper_overlap_mm3": 0,
+          "whole_foot_min_z_mm": 13.845205307006836
+        }
+      ]
+    },
+    "P78_port_checks": {
+      "black_before_mm3": 59452.02860933028,
+      "black_after_mm3": 57365.109149127034,
+      "removed_mm3": 2086.919460203244,
+      "removed_fraction": 0.035102577809695244,
+      "nonmanifold_edges": 0,
+      "black_components": 3,
+      "upper_vertices_identical": true,
+      "upper_faces_identical": true,
+      "upper_matrix_identical": true
+    },
+    "P78_components_detail": [
+      {
+        "vertices": 7221,
+        "faces": 4624,
+        "volume_mm3_approx": 57364.829107578706,
+        "bbox_mm": [
+          [
+            -82.80000305175781,
+            82.80000305175781
+          ],
+          [
+            -55.3509407043457,
+            61.5
+          ],
+          [
+            25,
+            53.5
+          ]
+        ]
+      },
+      {
+        "vertices": 42,
+        "faces": 23,
+        "volume_mm3_approx": 0.5389518340428685,
+        "bbox_mm": [
+          [
+            46.21734619140625,
+            51.55507278442383
+          ],
+          [
+            46.5654411315918,
+            48.418418884277344
+          ],
+          [
+            46.86820983886719,
+            47.5
+          ]
+        ]
+      },
+      {
+        "vertices": 40,
+        "faces": 22,
+        "volume_mm3_approx": 0.5381033817927063,
+        "bbox_mm": [
+          [
+            -51.55507278442383,
+            -46.21734619140625
+          ],
+          [
+            46.5654411315918,
+            48.418418884277344
+          ],
+          [
+            46.86820983886719,
+            47.5
+          ]
+        ]
+      }
+    ],
+    "P79_union_checks": [
+      {
+        "name": "01_LowerBelly_Black",
+        "components": 1,
+        "nonmanifold_edges": 0,
+        "volume_mm3": 57364.03203314289
+      },
+      {
+        "name": "P79_RearUpper_2",
+        "components": 1,
+        "nonmanifold_edges": 3,
+        "volume_mm3": 1730.1581646422603
+      },
+      {
+        "name": "P79_RearLower_2",
+        "components": 1,
+        "nonmanifold_edges": 0,
+        "volume_mm3": 15268.804832140702
+      },
+      {
+        "name": "P79_RearUpper_3",
+        "components": 1,
+        "nonmanifold_edges": 0,
+        "volume_mm3": 1730.1582061446761
+      },
+      {
+        "name": "P79_RearLower_3",
+        "components": 1,
+        "nonmanifold_edges": 0,
+        "volume_mm3": 15269.539543128507
+      }
+    ],
+    "P80_repair_check": {
+      "repaired_part": "P80_RearUpper_2",
+      "source": "P79_RearUpper_3",
+      "mirror_world_X": true,
+      "nonmanifold_edges": 0,
+      "volume_mm3": 1730.1581810930713
+    },
+    "P80_motion_checks": {
+      "scope": "P80 rear printed upper/lower paths and PTK body/shaft,30 hip/knee poses vs shell/tray/E/MG/C71/F71/frontfeet plus selected internal pairs. Not whole robot, OEM horn, wiring, strength, calibrated/continuous or load acceptance.",
+      "exact_pairs": 789,
+      "rows": [
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 0,
+          "hits": [
+            {
+              "part": "P79_RearLower_2",
+              "other": "01_LowerBelly_Black",
+              "mm3": 2.943246120311641
+            },
+            {
+              "part": "P20_PTK_2_SHAFT",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.8971390906915531
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 5,
+          "hits": [
+            {
+              "part": "P79_RearLower_2",
+              "other": "01_LowerBelly_Black",
+              "mm3": 3.9346578286782403
+            },
+            {
+              "part": "P20_PTK_2_SHAFT",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.8971390906915531
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 10,
+          "hits": [
+            {
+              "part": "P79_RearLower_2",
+              "other": "01_LowerBelly_Black",
+              "mm3": 4.547033864891987
+            },
+            {
+              "part": "P20_PTK_2_SHAFT",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.8971390906915531
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 15,
+          "hits": [
+            {
+              "part": "P79_RearLower_2",
+              "other": "01_LowerBelly_Black",
+              "mm3": 4.554584921286262
+            },
+            {
+              "part": "P20_PTK_2_SHAFT",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.8971390906915531
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 20,
+          "hits": [
+            {
+              "part": "P79_RearLower_2",
+              "other": "01_LowerBelly_Black",
+              "mm3": 4.375793612249008
+            },
+            {
+              "part": "P20_PTK_2_SHAFT",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.8971390906915531
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 0,
+          "hits": [
+            {
+              "part": "P20_PTK_2_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 8.989530470657469
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 5,
+          "hits": [
+            {
+              "part": "P79_RearLower_2",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.01271682714837874
+            },
+            {
+              "part": "P20_PTK_2_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 8.989530470657469
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 10,
+          "hits": [
+            {
+              "part": "P79_RearLower_2",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.04680466749664802
+            },
+            {
+              "part": "P20_PTK_2_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 8.989530470657469
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 15,
+          "hits": [
+            {
+              "part": "P79_RearLower_2",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.09586482400295471
+            },
+            {
+              "part": "P20_PTK_2_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 8.989530470657469
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 20,
+          "hits": [
+            {
+              "part": "P79_RearLower_2",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.2102021185823144
+            },
+            {
+              "part": "P20_PTK_2_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 8.989530470657469
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 0,
+          "hits": [
+            {
+              "part": "P80_RearUpper_2",
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 3.364137795547336
+            },
+            {
+              "part": "P20_PTK_2_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 7.836224149999174
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 5,
+          "hits": [
+            {
+              "part": "P80_RearUpper_2",
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 3.364137795547336
+            },
+            {
+              "part": "P20_PTK_2_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 7.836224149999174
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 10,
+          "hits": [
+            {
+              "part": "P80_RearUpper_2",
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 3.364137795547336
+            },
+            {
+              "part": "P20_PTK_2_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 7.836224149999174
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 15,
+          "hits": [
+            {
+              "part": "P80_RearUpper_2",
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 3.364137795547336
+            },
+            {
+              "part": "P20_PTK_2_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 7.836224149999174
+            }
+          ]
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 20,
+          "hits": [
+            {
+              "part": "P80_RearUpper_2",
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 3.364137795547336
+            },
+            {
+              "part": "P20_PTK_2_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 7.836224149999174
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 0,
+          "hits": [
+            {
+              "part": "P79_RearUpper_3",
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 3.3631131921694006
+            },
+            {
+              "part": "P20_PTK_3_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 7.836310944004351
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 5,
+          "hits": [
+            {
+              "part": "P79_RearUpper_3",
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 3.3631131921694006
+            },
+            {
+              "part": "P20_PTK_3_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 7.836310944004351
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 10,
+          "hits": [
+            {
+              "part": "P79_RearUpper_3",
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 3.3631131921694006
+            },
+            {
+              "part": "P20_PTK_3_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 7.836310944004351
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 15,
+          "hits": [
+            {
+              "part": "P79_RearUpper_3",
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 3.3631131921694006
+            },
+            {
+              "part": "P20_PTK_3_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 7.836310944004351
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 20,
+          "hits": [
+            {
+              "part": "P79_RearUpper_3",
+              "other": "S71_UpperShell_InternalSeat_CandidateA",
+              "mm3": 3.3631131921694006
+            },
+            {
+              "part": "P20_PTK_3_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 7.836310944004351
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 0,
+          "hits": [
+            {
+              "part": "P20_PTK_3_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 8.989538619406696
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 5,
+          "hits": [
+            {
+              "part": "P79_RearLower_3",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.014602616210545483
+            },
+            {
+              "part": "P20_PTK_3_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 8.989538619406696
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 10,
+          "hits": [
+            {
+              "part": "P79_RearLower_3",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.05024227521918512
+            },
+            {
+              "part": "P20_PTK_3_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 8.989538619406696
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 15,
+          "hits": [
+            {
+              "part": "P79_RearLower_3",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.09997069653012502
+            },
+            {
+              "part": "P20_PTK_3_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 8.989538619406696
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 20,
+          "hits": [
+            {
+              "part": "P79_RearLower_3",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.2142016687990278
+            },
+            {
+              "part": "P20_PTK_3_BODY",
+              "other": "01_LowerBelly_Black",
+              "mm3": 8.989538619406696
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 0,
+          "hits": [
+            {
+              "part": "P79_RearLower_3",
+              "other": "01_LowerBelly_Black",
+              "mm3": 2.9777865886325077
+            },
+            {
+              "part": "P20_PTK_3_SHAFT",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.8971329817479017
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 5,
+          "hits": [
+            {
+              "part": "P79_RearLower_3",
+              "other": "01_LowerBelly_Black",
+              "mm3": 3.9654545746093524
+            },
+            {
+              "part": "P20_PTK_3_SHAFT",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.8971329817479017
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 10,
+          "hits": [
+            {
+              "part": "P79_RearLower_3",
+              "other": "01_LowerBelly_Black",
+              "mm3": 4.571406550943865
+            },
+            {
+              "part": "P20_PTK_3_SHAFT",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.8971329817479017
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 15,
+          "hits": [
+            {
+              "part": "P79_RearLower_3",
+              "other": "01_LowerBelly_Black",
+              "mm3": 4.595018533981066
+            },
+            {
+              "part": "P20_PTK_3_SHAFT",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.8971329817479017
+            }
+          ]
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 20,
+          "hits": [
+            {
+              "part": "P79_RearLower_3",
+              "other": "01_LowerBelly_Black",
+              "mm3": 4.409326746591658
+            },
+            {
+              "part": "P20_PTK_3_SHAFT",
+              "other": "01_LowerBelly_Black",
+              "mm3": 0.8971329817479017
+            }
+          ]
+        }
+      ]
+    },
+    "P81_motor_bay_checks": {
+      "cutter_names": [
+        "P81_MotorBayTool_2",
+        "P81_MotorBayTool_3"
+      ],
+      "nonmanifold_edges": 0,
+      "volume_mm3": 57240.20388290136,
+      "scope": "Additional motor+shaft upper-fixed clearance on black belly only. Convex hull conservative; no structural/continuous approval."
+    },
+    "P82_lower_checks": [
+      {
+        "leg": 2,
+        "components": 0,
+        "nonmanifold_edges": 0,
+        "volume_mm3": 0
+      },
+      {
+        "leg": 3,
+        "components": 1,
+        "nonmanifold_edges": 0,
+        "volume_mm3": 15256.071521137701
+      }
+    ],
+    "P83_lower_repair_check": {
+      "source": "P82_RearLower_3",
+      "nonmanifold_edges": 0,
+      "volume_mm3": 15255.896142688443,
+      "vertices": 899
+    },
+    "P84_motion_checks": {
+      "scope": "P83 repaired parts,30 combinations:4 rear movers vs black belly, lower vs orange; retest only changed areas after P80 789-pair check. No continuous distance, wiring, OEM horn, strength/load or full gait approval.",
+      "exact_pairs": 150,
+      "sole_checks": [
+        {
+          "leg": 2,
+          "old_vertices": 28,
+          "new_vertices": 28,
+          "max_bidirectional_vertex_distance_mm": 0.0005556203346972031
+        },
+        {
+          "leg": 3,
+          "old_vertices": 28,
+          "new_vertices": 28,
+          "max_bidirectional_vertex_distance_mm": 0.000562213221056994
+        }
+      ],
+      "rows": [
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 0,
+          "hits": []
+        },
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 5,
+          "hits": []
+        },
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 10,
+          "hits": []
+        },
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 15,
+          "hits": []
+        },
+        {
+          "leg": 2,
+          "hip_deg": -5,
+          "world_X_lift_deg": 20,
+          "hits": []
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 0,
+          "hits": []
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 5,
+          "hits": []
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 10,
+          "hits": []
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 15,
+          "hits": []
+        },
+        {
+          "leg": 2,
+          "hip_deg": 0,
+          "world_X_lift_deg": 20,
+          "hits": []
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 0,
+          "hits": []
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 5,
+          "hits": []
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 10,
+          "hits": []
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 15,
+          "hits": []
+        },
+        {
+          "leg": 2,
+          "hip_deg": 5,
+          "world_X_lift_deg": 20,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 0,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 5,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 10,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 15,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": -5,
+          "world_X_lift_deg": 20,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 0,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 5,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 10,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 15,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": 0,
+          "world_X_lift_deg": 20,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 0,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 5,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 10,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 15,
+          "hits": []
+        },
+        {
+          "leg": 3,
+          "hip_deg": 5,
+          "world_X_lift_deg": 20,
+          "hits": []
+        }
+      ]
+    },
+    "P84_final_geometry_audit": {
+      "stats": [
+        {
+          "name": "01_LowerBelly_Black",
+          "vertices": 7207,
+          "components": 3,
+          "nonmanifold_edges": 0,
+          "volume_mm3": 57240.20388290136
+        },
+        {
+          "name": "P80_RearUpper_2",
+          "vertices": 1091,
+          "components": 1,
+          "nonmanifold_edges": 0,
+          "volume_mm3": 1730.1581810930713
+        },
+        {
+          "name": "P79_RearUpper_3",
+          "vertices": 1091,
+          "components": 1,
+          "nonmanifold_edges": 0,
+          "volume_mm3": 1730.1582061446761
+        },
+        {
+          "name": "P83_RearLower_2",
+          "vertices": 899,
+          "components": 1,
+          "nonmanifold_edges": 0,
+          "volume_mm3": 15255.899107144181
+        },
+        {
+          "name": "P82_RearLower_3",
+          "vertices": 899,
+          "components": 1,
+          "nonmanifold_edges": 0,
+          "volume_mm3": 15256.071521137701
+        }
+      ],
+      "upper_geometry_identical_to_before_ports": true,
+      "bearing_play_sensitivity": [
+        {
+          "leg": 2,
+          "farthest_point_from_bushing_center_mm": 56.65199778065256,
+          "single_bush_angular_slack_upper_bound_deg": 5.710593137499643,
+          "corresponding_point_displacement_upper_bound_mm": 5.644091456721799
+        },
+        {
+          "leg": 3,
+          "farthest_point_from_bushing_center_mm": 56.65200209013193,
+          "single_bush_angular_slack_upper_bound_deg": 5.710593137499643,
+          "corresponding_point_displacement_upper_bound_mm": 5.644091886064039
+        }
+      ],
+      "bearing_note": "8mm journal/8.4mm bore,4mm bearing length are design values. atan(diam_clearance/length) is a conservative single-bush tilt bound, not measured play; real motor bearing/horn constraint may reduce it but remains unverified."
+    }
+  }
+}

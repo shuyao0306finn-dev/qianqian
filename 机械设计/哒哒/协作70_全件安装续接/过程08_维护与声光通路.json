@@ -1,0 +1,253 @@
+{
+  "sha256": "dfec52f444c97caab91efbdd3dced2c9d27312a380f1403501e1ed3e97f1654c",
+  "service_corridors": [
+    {
+      "path": "battery_up_72mm",
+      "swept_box_mm": [
+        [
+          -33.5,
+          -21,
+          28
+        ],
+        [
+          33.5,
+          16,
+          122
+        ]
+      ],
+      "removed_or_moving": [
+        "02_UpperShell_Orange",
+        "03_Upper_Deck_Tray_Printable",
+        "E02_battery_2S",
+        "E03_S2_PCB",
+        "E04_S2_headers_components",
+        "E05_S3_PCB",
+        "E06_S3_connector_and_module",
+        "E15_distribution_piece"
+      ],
+      "intersections_mm3": [],
+      "scope": "Conservative proxy geometric corridor after explicitly listed removals. Wiring, mounts, tolerance and hand grasp not validated."
+    },
+    {
+      "path": "T_battery_half_minusY_12mm_BLOCKED",
+      "swept_box_mm": [
+        [
+          -48,
+          -30,
+          39.5
+        ],
+        [
+          -40,
+          -4,
+          46.5
+        ]
+      ],
+      "removed_or_moving": [
+        "02_UpperShell_Orange",
+        "03_Upper_Deck_Tray_Printable",
+        "E12_AM1015_mated_battery_half",
+        "E03_S2_PCB",
+        "E04_S2_headers_components",
+        "E05_S3_PCB",
+        "E06_S3_connector_and_module",
+        "E15_distribution_piece"
+      ],
+      "intersections_mm3": [
+        [
+          "E13_AM1015_mated_robot_half",
+          0.00010681152344697392
+        ],
+        [
+          "01_LowerBelly_Black",
+          185.40625255129996
+        ]
+      ],
+      "scope": "Conservative proxy geometric corridor after explicitly listed removals. Wiring, mounts, tolerance and hand grasp not validated."
+    },
+    {
+      "path": "T_pair_lift_20mm",
+      "swept_box_mm": [
+        [
+          -48,
+          -18,
+          39.5
+        ],
+        [
+          -40,
+          10,
+          66.5
+        ]
+      ],
+      "removed_or_moving": [
+        "02_UpperShell_Orange",
+        "03_Upper_Deck_Tray_Printable",
+        "E12_AM1015_mated_battery_half",
+        "E13_AM1015_mated_robot_half",
+        "E03_S2_PCB",
+        "E04_S2_headers_components",
+        "E05_S3_PCB",
+        "E06_S3_connector_and_module",
+        "E15_distribution_piece"
+      ],
+      "intersections_mm3": [],
+      "scope": "Conservative proxy geometric corridor after explicitly listed removals. Wiring, mounts, tolerance and hand grasp not validated."
+    },
+    {
+      "path": "T_after_lift20_pull_minusY12",
+      "swept_box_mm": [
+        [
+          -48,
+          -30,
+          59.5
+        ],
+        [
+          -40,
+          -4,
+          66.5
+        ]
+      ],
+      "removed_or_moving": [
+        "02_UpperShell_Orange",
+        "03_Upper_Deck_Tray_Printable",
+        "E12_AM1015_mated_battery_half",
+        "E03_S2_PCB",
+        "E04_S2_headers_components",
+        "E05_S3_PCB",
+        "E06_S3_connector_and_module",
+        "E15_distribution_piece"
+      ],
+      "intersections_mm3": [
+        [
+          "E13_AM1015_mated_robot_half",
+          0.0001068115234469739
+        ]
+      ],
+      "scope": "Conservative proxy geometric corridor after explicitly listed removals. Wiring, mounts, tolerance and hand grasp not validated."
+    }
+  ],
+  "speaker_downward_rays": [
+    {
+      "origin": [
+        -10.0,
+        -40.0,
+        30.89900016784668
+      ],
+      "belly_hit": [
+        -10.0,
+        -40.0,
+        27.5
+      ],
+      "distance": 3.3990001678466797
+    },
+    {
+      "origin": [
+        -10.0,
+        -34.0,
+        30.89900016784668
+      ],
+      "belly_hit": [
+        -10.0,
+        -34.0,
+        27.5
+      ],
+      "distance": 3.399000406265259
+    },
+    {
+      "origin": [
+        -10.0,
+        -28.0,
+        30.89900016784668
+      ],
+      "belly_hit": [
+        -10.0,
+        -28.0,
+        27.5
+      ],
+      "distance": 3.399000644683838
+    },
+    {
+      "origin": [
+        0.0,
+        -40.0,
+        30.89900016784668
+      ],
+      "belly_hit": [
+        0.0,
+        -40.0,
+        27.5
+      ],
+      "distance": 3.3989999294281006
+    },
+    {
+      "origin": [
+        0.0,
+        -34.0,
+        30.89900016784668
+      ],
+      "belly_hit": [
+        0.0,
+        -34.0,
+        27.5
+      ],
+      "distance": 3.399000406265259
+    },
+    {
+      "origin": [
+        0.0,
+        -28.0,
+        30.89900016784668
+      ],
+      "belly_hit": [
+        0.0,
+        -28.0,
+        27.5
+      ],
+      "distance": 3.399000406265259
+    },
+    {
+      "origin": [
+        10.0,
+        -40.0,
+        30.89900016784668
+      ],
+      "belly_hit": [
+        10.0,
+        -40.0,
+        27.5
+      ],
+      "distance": 3.399000406265259
+    },
+    {
+      "origin": [
+        10.0,
+        -34.0,
+        30.89900016784668
+      ],
+      "belly_hit": [
+        10.0,
+        -34.0,
+        27.5
+      ],
+      "distance": 3.3990001678466797
+    },
+    {
+      "origin": [
+        10.0,
+        -28.0,
+        30.89900016784668
+      ],
+      "belly_hit": [
+        10.0,
+        -28.0,
+        27.5
+      ],
+      "distance": 3.399000406265259
+    }
+  ],
+  "optical_reference": {
+    "scope": "81 reference glass-plane rays, not calibrated active pixels; excludes cosmetic pane and future mask/posts/connectors",
+    "source_plane_Y_mm": -50.201,
+    "hits": [],
+    "tested": 81
+  }
+}

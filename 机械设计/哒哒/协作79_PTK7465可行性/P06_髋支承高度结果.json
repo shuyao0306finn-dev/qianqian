@@ -1,0 +1,224 @@
+{
+  "source_sha256": "278eeff487e10a966712faee6aae40d58dec3c498d9778cfac54081f4b265987",
+  "scope": "Single provisional hip module packaging. Only displayed components + old conservative MG box. Case-to-axis registration/actuator and original horn interface/chassis fastening NOT verified. A collision-free result is not completed load path.",
+  "trials": [
+    {
+      "hip_delta_z_mm": 0,
+      "nonzero_pairs": [
+        {
+          "part": "P06_Bearing688AZZ1_Envelope_0",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 27.30213106433165
+        },
+        {
+          "part": "P06_Bearing688AZZ1_Envelope_1",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 370.5638828516421
+        },
+        {
+          "part": "P06_FixedBearingHousing_PROPOSAL",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 338.57095561489155
+        },
+        {
+          "part": "P06_RotorHollowJournal_PROPOSAL",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 72.47742695445864
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 12.092507777026356
+        }
+      ],
+      "sum_pair_intersection_mm3": 821.0069042623504
+    },
+    {
+      "hip_delta_z_mm": -2,
+      "nonzero_pairs": [
+        {
+          "part": "P06_Bearing688AZZ1_Envelope_1",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 239.78540889389546
+        },
+        {
+          "part": "P06_FixedBearingHousing_PROPOSAL",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 241.02467025273106
+        },
+        {
+          "part": "P06_RotorHollowJournal_PROPOSAL",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 35.61613551219436
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 9.442713635779597
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 0.03128340379136052
+        }
+      ],
+      "sum_pair_intersection_mm3": 525.9002116983918
+    },
+    {
+      "hip_delta_z_mm": -4,
+      "nonzero_pairs": [
+        {
+          "part": "P06_Bearing688AZZ1_Envelope_1",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 81.11818676396186
+        },
+        {
+          "part": "P06_FixedBearingHousing_PROPOSAL",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 138.9285376362161
+        },
+        {
+          "part": "P06_RotorHollowJournal_PROPOSAL",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 4.224405353428611
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 7.784910796064651
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 3.436869249344369
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 4.484322214211254
+        }
+      ],
+      "sum_pair_intersection_mm3": 239.97723201322685
+    },
+    {
+      "hip_delta_z_mm": -6,
+      "nonzero_pairs": [
+        {
+          "part": "P06_Bearing688AZZ1_Envelope_1",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 2.85604199061355
+        },
+        {
+          "part": "P06_FixedBearingHousing_PROPOSAL",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 30.614893330153222
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 6.291474707647765
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 21.872599235521136
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "E03_S2_PCB",
+          "intersection_mm3": 2.828124761581499
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 38.262581279102896
+        }
+      ],
+      "sum_pair_intersection_mm3": 102.72571530462008
+    },
+    {
+      "hip_delta_z_mm": -8,
+      "nonzero_pairs": [
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 5.07634811927452
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 21.289964828494703
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "E03_S2_PCB",
+          "intersection_mm3": 1.0181266403196645
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 111.15288774083572
+        }
+      ],
+      "sum_pair_intersection_mm3": 138.53732732892462
+    },
+    {
+      "hip_delta_z_mm": -10,
+      "nonzero_pairs": [
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+          "intersection_mm3": 3.192608484454257
+        },
+        {
+          "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+          "fixed": "03_Upper_Deck_Tray_Printable",
+          "intersection_mm3": 21.73999248504696
+        },
+        {
+          "part": "HW_11_MG90S_Hip_FL_PosX",
+          "fixed": "01_LowerBelly_Black",
+          "intersection_mm3": 499.15027870518793
+        }
+      ],
+      "sum_pair_intersection_mm3": 524.0828796746891
+    }
+  ],
+  "minimum_trial": {
+    "hip_delta_z_mm": -6,
+    "nonzero_pairs": [
+      {
+        "part": "P06_Bearing688AZZ1_Envelope_1",
+        "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+        "intersection_mm3": 2.85604199061355
+      },
+      {
+        "part": "P06_FixedBearingHousing_PROPOSAL",
+        "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+        "intersection_mm3": 30.614893330153222
+      },
+      {
+        "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+        "fixed": "S71_UpperShell_InternalSeat_CandidateA",
+        "intersection_mm3": 6.291474707647765
+      },
+      {
+        "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+        "fixed": "03_Upper_Deck_Tray_Printable",
+        "intersection_mm3": 21.872599235521136
+      },
+      {
+        "part": "P06_DrivePlate_OEMHornInterface_OPEN",
+        "fixed": "E03_S2_PCB",
+        "intersection_mm3": 2.828124761581499
+      },
+      {
+        "part": "HW_11_MG90S_Hip_FL_PosX",
+        "fixed": "01_LowerBelly_Black",
+        "intersection_mm3": 38.262581279102896
+      }
+    ],
+    "sum_pair_intersection_mm3": 102.72571530462008
+  },
+  "candidate_sha256": "adf0e76625e97d1dca4fc3672d207de8aa11d1f65dd39b9faefd305c816b861f"
+}
