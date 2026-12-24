@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.1",
+  "date": "2026-12-05",
+  "owner": "安安 (Antigravity协作)",
+  "status": "user_confirmed_preference_awaiting_tts_audition",
+  "scope_notice": "本文件记录鲨鱼 2026-12-05 确认的对话声线偏好与 4 组同文盲听试音矩阵。未锁定任何付费平台或最终音色 ID，未联网部署或修改已验固件/音效/表情资产。实际候选样音待点点确认 S3 实际可用 TTS 服务后生成。",
+  "aligned_baselines": [
+    "协作/01_共同事实与接口.md (2026-12-05 对话声音需求补充)",
+    "协作/08_提提当前派工.md (2026-12-05 后续对话音色输入)",
+    "Antigravity协作/人设与作息/小螃蟹_人设与主动关心定版_20261204.json (v1.1)",
+    "Antigravity协作/交互编排与演示/小螃蟹_全链路交互编排总表_v1.0.json (v1.0)",
+    "语言研究/言言/L04_人设提示词接入交接_20261204.md"
+  ],
+  "user_preferences": {
+    "voice_archetypes_to_audition": [
+      {
+        "code": "A",
+        "name": "元气清甜小搭档",
+        "profile": "偏轻少女、清亮圆润、吐字利落不发嗲，开心尾音轻扬，排错时收平尾音秒变靠谱学霸搭档"
+      },
+      {
+        "code": "B",
+        "name": "清爽机灵小少年",
+        "profile": "偏中性元气少年/小精灵声线，爽朗俏皮带反差萌，与橙黑机械外观及 8-bit 像素眼最像同一生物"
+      }
+    ],
+    "texture_styles_to_audition": [
+      "natural_human_cute_with_8bit_prefix",
+      "subtle_toy_robot_cute_non_mechanical",
+      "anime_character_expressive"
+    ],
+    "pacing_policy": "dynamic_by_persona_mode",
+    "dynamic_prosody_modes": {
+      "default_lively": {
+        "target_rate": "1.02x - 1.06x",
+        "style": "开头干脆，开心句尾微扬，1-3短句带弹性呼吸停顿"
+      },
+      "rational_calm": {
+        "target_rate": "0.98x - 1.00x",
+        "style": "收平尾音、去掉多余语气词，先结论短停 200ms 再要点，冷静直接不讨好"
+      },
+      "empathy_and_checkin": {
+        "target_rate": "0.92x - 0.96x",
+        "style": "柔和轻巧不突兀，轻敲门严格 <=12 字说完即撤，严禁催睡说教"
+      }
+    }
+  },
+  "hard_constraints": [
+    "严禁尖细幼童/萝莉夹子音（350Hz-3500Hz 小腔体喇叭易刺耳破音，且理性排错出戏）",
+    "严禁将 16 套芯片音效的 +1 半音 / 1.05x 变调参数套用到人声 TTS",
+    "8-bit 提示音与人声采用串联衔接：极短芯片提示音 -> 80-120ms 静默留白 -> 自然可爱人声",
+    "回复待朗读文本不得含 emoji、Markdown 符号、代码块或不可朗读颜文字",
+    "严禁催睡、催早点休息或假装有摄像头看见用户"
+  ],
+  "audition_matrix_4_candidates": [
+    {
+      "candidate_id": "CAND_A1_NATURAL_GIRL",
+      "archetype": "A (元气清甜轻少女)",
+      "texture": "完全自然人声萌感 + 8-bit 前置提示音",
+      "purpose": "检验自然清甜女声在日常可爱与理性排错间的综合平衡"
+    },
+    {
+      "candidate_id": "CAND_B1_NATURAL_NEUTRAL",
+      "archetype": "B (清爽机灵中性小少年)",
+      "texture": "完全自然人声萌感 + 8-bit 前置提示音",
+      "purpose": "检验无明显性别感潮玩少年声线与 8-bit 像素眼的契合度"
+    },
+    {
+      "candidate_id": "CAND_B2_SUBTLE_TOY",
+      "archetype": "A 或 B（以实际服务最佳底音为准）",
+      "texture": "自然人声 + 极轻微电子/潮玩萌感（轻量高频润色或轻共振，绝不生硬机械）",
+      "purpose": "检验极轻度机器人质感是否增加可爱辨识度且久听不累"
+    },
+    {
+      "candidate_id": "CAND_A3_ANIME_EXPRESSIVE",
+      "archetype": "A 或 B（以实际服务情绪表现最强音色为准）",
+      "texture": "动漫/卡通角色配音感（更丰富的语调起伏与反差萌）",
+      "purpose": "检验较强角色戏剧感在日常伴工与严肃排错之间是否耐听不吵"
+    }
+  ],
+  "standard_audition_script_16khz_mono": [
+    { "id": "T1", "dimension": "唤醒元气感", "face_enum": "FACE_WAKE", "sfx_prefix": "SFX_WAKE", "mode": "default_lively", "text": "在呢在呢！鲨鱼今天冲哪个项目？" },
+    { "id": "T2", "dimension": "开心庆祝动态", "face_enum": "FACE_PARTY", "sfx_prefix": "SFX_PARTY", "mode": "default_lively", "text": "哇，全绿通过！这波推进超丝滑！" },
+    { "id": "T3", "dimension": "伴工轻敲门(<=12字)", "face_enum": "FACE_CHECKIN", "sfx_prefix": "SFX_CHECKIN", "mode": "empathy_and_checkin", "text": "鲨鱼，喝口水活动下脖子？" },
+    { "id": "T4", "dimension": "理性排错(关键试金石)", "face_enum": "FACE_CALM", "sfx_prefix": "SFX_CALM", "mode": "rational_calm", "text": "切回理性模式。这里尺寸有冲突，不能硬塞，我们先核对间距。" },
+    { "id": "T5", "dimension": "安全严肃提醒", "face_enum": "FACE_SERIOUS", "sfx_prefix": "SFX_SERIOUS", "mode": "rational_calm", "text": "先停一下！通电前务必再核一遍共地和正负极。" },
+    { "id": "T6", "dimension": "委屈反差萌", "face_enum": "FACE_TEARY", "sfx_prefix": "SFX_TEARY", "mode": "empathy_and_checkin", "text": "呜，电量快见底了，求喂饱一点点嘛。" },
+    { "id": "T7", "dimension": "情绪共情安慰", "face_enum": "FACE_COMFORT", "sfx_prefix": null, "mode": "empathy_and_checkin", "text": "先喘口气，卡住很正常。我们把它拆成最小一步，我陪你啃下来。" },
+    { "id": "T8", "dimension": "干脆确认短反馈", "face_enum": "FACE_SURE", "sfx_prefix": "SFX_SURE", "mode": "rational_calm", "text": "收到，已切入心流勿扰，需要我随时喊。" }
+  ]
+}

@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>小螃蟹 · 呆萌动漫声线试音台 v1.2（分气口停顿 × 8-bit 提示音 × OLED 同步）</title>
+<style>
+  :root {
+    --bg: #f5f2eb;
+    --card: #ffffff;
+    --card-2: #faf8f4;
+    --border: #e5dfd5;
+    --border-strong: #d4cabd;
+    --text: #1f2329;
+    --muted: #6c727f;
+    --crab: #f26b21;
+    --crab-dark: #d85712;
+    --crab-soft: rgba(242, 107, 33, 0.12);
+    --calm: #2563eb;
+    --calm-soft: rgba(37, 99, 235, 0.10);
+    --safe: #15803d;
+    --safe-soft: rgba(21, 128, 61, 0.11);
+    --warn: #b45309;
+    --warn-soft: rgba(180, 83, 9, 0.11);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    line-height: 1.5;
+    padding-bottom: 40px;
+  }
+  header {
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+    padding: 14px 22px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  header h1 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .sub { font-size: 12px; color: var(--muted); }
+  .pill {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--crab-soft);
+    color: var(--crab-dark);
+    border: 1px solid rgba(242, 107, 33, 0.28);
+  }
+  .pill.blue { background: var(--calm-soft); color: var(--calm); border-color: rgba(37, 99, 235, 0.25); }
+  .pill.green { background: var(--safe-soft); color: var(--safe); border-color: rgba(21, 128, 61, 0.25); }
+
+  main {
+    max-width: 1240px;
+    margin: 16px auto 0;
+    padding: 0 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .banner {
+    background: #fff7ed;
+    border: 1px solid #fdba74;
+    border-radius: 12px;
+    padding: 11px 14px;
+    font-size: 12.5px;
+    color: #9a3412;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .banner.ok {
+    background: #f0fdf4;
+    border-color: #86efac;
+    color: #166534;
+  }
+  .honest-note {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 11px;
+    padding: 9px 13px;
+    font-size: 12px;
+    color: #1e40af;
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1.18fr 0.82fr;
+    gap: 14px;
+  }
+  @media (max-width: 960px) { .grid-2 { grid-template-columns: 1fr; } }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 15px 17px;
+    box-shadow: 0 6px 22px rgba(34, 28, 20, 0.05);
+  }
+  .card h2 {
+    margin: 0 0 11px;
+    font-size: 14.5px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .oled-stage {
+    background: #101318;
+    border-radius: 14px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 11px;
+  }
+  .crab-visor {
+    background: linear-gradient(180deg, #f37632 0%, #dd5c19 100%);
+    padding: 12px 22px;
+    border-radius: 36px;
+    box-shadow: inset 0 2px 4px rgba(255,255,255,0.28), 0 10px 24px rgba(0,0,0,0.45);
+  }
+  .oled-bezel {
+    background: #040507;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: 2px solid #232833;
+  }
+  canvas#oled {
+    display: block;
+    width: 384px;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 4/1;
+    image-rendering: pixelated;
+    background: #000;
+  }
+  .now-speaking {
+    color: #eef2f7;
+    font-size: 13.5px;
+    font-weight: 600;
+    text-align: center;
+    min-height: 22px;
+  }
+  .chunk-pills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5px;
+    min-height: 24px;
+  }
+  .chunk-pill {
+    font-size: 11.5px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: #1e2430;
+    color: #9ca3af;
+    border: 1px solid #2e3646;
+    transition: all 0.12s ease;
+  }
+  .chunk-pill.speaking {
+    background: var(--crab);
+    color: #fff;
+    border-color: var(--crab);
+    transform: scale(1.04);
+    font-weight: 700;
+  }
+  .now-meta {
+    color: #9ca3af;
+    font-size: 11px;
+    font-family: ui-monospace, Consolas, monospace;
+    text-align: center;
+  }
+
+  .toggles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+    align-items: center;
+  }
+  label.chk {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    background: var(--card-2);
+    border: 1px solid var(--border);
+    padding: 6px 10px;
+    border-radius: 9px;
+    cursor: pointer;
+    user-select: none;
+  }
+  label.chk input { accent-color: var(--crab); }
+
+  button {
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text);
+    background: #fff;
+    border: 1px solid var(--border-strong);
+    border-radius: 9px;
+    padding: 7px 12px;
+    cursor: pointer;
+    transition: all 0.14s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  button:hover { background: var(--card-2); border-color: #b4a898; }
+  button.primary { background: var(--crab); border-color: var(--crab); color: #fff; }
+  button.primary:hover { background: var(--crab-dark); }
+  button.active { background: var(--crab-soft); border-color: var(--crab); color: var(--crab-dark); }
+  button.sm { padding: 5px 9px; font-size: 11.5px; border-radius: 7px; }
+
+  .cand-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  @media (max-width: 720px) { .cand-grid { grid-template-columns: 1fr; } }
+  .cand-card {
+    border: 1.5px solid var(--border);
+    background: var(--card-2);
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    transition: all 0.15s ease;
+  }
+  .cand-card.active {
+    border-color: var(--crab);
+    background: #fff8f3;
+    box-shadow: 0 4px 14px rgba(242, 107, 33, 0.12);
+  }
+  .cand-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .cand-title { font-size: 13.5px; font-weight: 800; }
+  .cand-desc { font-size: 11.5px; color: var(--muted); }
+  .cand-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  select {
+    font-family: inherit;
+    font-size: 11.5px;
+    padding: 5px 7px;
+    border: 1px solid var(--border-strong);
+    border-radius: 7px;
+    background: #fff;
+    color: var(--text);
+    width: 100%;
+  }
+
+  .script-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  @media (max-width: 720px) { .script-grid { grid-template-columns: 1fr; } }
+  .sc-btn {
+    text-align: left;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 9px 11px;
+    gap: 4px;
+    background: var(--card-2);
+  }
+  .sc-btn.active { background: #fff7f1; border-color: var(--crab); }
+  .sc-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+  .sc-id { font-size: 12px; font-weight: 800; }
+  .sc-txt { font-size: 12.5px; font-weight: 500; color: var(--text); }
+  .sc-meta { font-size: 10.5px; color: var(--muted); font-family: ui-monospace, Consolas, monospace; }
+
+  .custom-row { display: flex; gap: 7px; margin-top: 10px; }
+  .custom-row input {
+    flex: 1;
+    border: 1px solid var(--border-strong);
+    border-radius: 9px;
+    padding: 8px 11px;
+    font-size: 13px;
+    font-family: inherit;
+    outline: none;
+  }
+  .custom-row input:focus { border-color: var(--crab); }
+
+  .dsp-box {
+    background: var(--card-2);
+    border: 1px dashed var(--border-strong);
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .dsp-modes { display: flex; flex-wrap: wrap; gap: 6px; }
+  .stars { display: inline-flex; gap: 2px; }
+  .stars button { padding: 2px 5px; font-size: 13px; border: none; background: transparent; color: #d1cbc0; }
+  .stars button.on { color: #f59e0b; }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>🦀 小螃蟹 · 呆萌动漫声线试音台 <span class="pill">v1.2 分气口停顿版</span> <span class="pill blue">呆萌口语台词 T1–T8</span> <span class="pill green">同步 v3.1 表情 + v1.1 音效</span></h1>
+    <div class="sub">按鲨鱼实听反馈升级：重写全部 8 句呆萌口语台词 + 新增“分气口小句变调停顿”模拟语气起伏（对比 3 种呆萌动漫子口味）</div>
+  </div>
+  <div style="display:flex; gap:7px; flex-wrap:wrap;">
+    <button class="primary" onclick="playHighlightSuite()">▶ 连听 3 句呆萌反差测试</button>
+    <button onclick="stopAll()">⏹ 停止播放</button>
+  </div>
+</header>
+
+<main>
+  <div class="banner" id="voiceBanner">
+    <span>⏳ 正在扫描当前浏览器可用声线…（请用 <strong>Microsoft Edge</strong> 打开以调用免费自然神经声线）</span>
+    <button class="sm" onclick="refreshVoices()">🔄 刷新声线</button>
+  </div>
+
+  <div class="honest-note">
+    💡 <strong>先说实话（听感边界）</strong>：v1.2 通过<strong>重写呆萌口语稿 + 把一句话拆成多个“气口小句”分别调音高/语速/停顿</strong>，能明显减少“一口气念说明书”的死板感；但浏览器自带的毕竟仍是旧代朗读引擎，真正带叹气/笑腔/活人感的惊艳呆萌声线，后续需用<strong>新一代情感大模型 TTS（如豆包语音大模型 / MiniMax / CosyVoice）</strong>导出真实 WAV 拖进右侧效果器对比！
+  </div>
+
+  <div class="grid-2">
+    <!-- LEFT: 4 DAIMENG ANIME PROFILES -->
+    <section class="card">
+      <h2>
+        <span>① 选择“呆萌动漫”子口味（点击试听）</span>
+        <span class="sub" id="voiceCountStat">检测到 0 个中文声线</span>
+      </h2>
+
+      <div class="cand-grid" id="candGrid"></div>
+
+      <div class="toggles">
+        <label class="chk"><input type="checkbox" id="chkBreathChunk" checked /> ✨ 启用分气口停顿 + 小句起伏（告别一口气念稿）</label>
+        <label class="chk"><input type="checkbox" id="chkSfxPrefix" checked /> 🎵 前置 8-bit 提示音（叮咚→停0.1s→开口）</label>
+      </div>
+
+      <div class="custom-row">
+        <input id="customInput" type="text" placeholder="输入任意呆萌句子试试（用逗号/问号/省略号会自动加气口停顿）…" value="诶？鲨鱼你看，我把大蟹钳举起来啦，厉害吧？" />
+        <button class="primary" onclick="speakCustom()">🗣 朗读这句</button>
+      </div>
+    </section>
+
+    <!-- RIGHT: OLED + LIVE CHUNK INDICATOR + WAV BENCH -->
+    <section class="card">
+      <h2>
+        <span>② OLED 表情同步 &amp; 实时气口高亮</span>
+        <span class="pill" id="curCandBadge">D1_SOFT_DAIMENG</span>
+      </h2>
+      <div class="oled-stage">
+        <div class="crab-visor">
+          <div class="oled-bezel">
+            <canvas id="oled" width="384" height="96"></canvas>
+          </div>
+        </div>
+        <div class="now-speaking" id="nowSpeaking">点左侧任意呆萌卡片或下方 T1–T8 立即试听</div>
+        <div class="chunk-pills" id="chunkPills"></div>
+        <div class="now-meta" id="nowMeta">v1.2 呆萌动漫口语试音台就绪</div>
+      </div>
+
+      <div class="dsp-box" style="margin-top:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <strong style="font-size:12.5px;">🎛️ 真实大模型 TTS 样音导入 &amp; 4Ω/3W 小喇叭模拟</strong>
+          <input type="file" id="wavInput" accept="audio/*" style="display:none" />
+          <button class="sm primary" onclick="document.getElementById('wavInput').click()">📂 导入真样音 (.wav/.mp3)</button>
+        </div>
+        <div class="sub" id="wavStatus">把豆包/MiniMax/CosyVoice 官网试听录下或点点导出的真样音拖进来，一键对比「原声 / 极轻潮玩电子感 / 机内小喇叭听感」：</div>
+        <div class="dsp-modes">
+          <button class="sm active" id="dsp_clean" onclick="setDspMode('clean')">🎙 原声直出</button>
+          <button class="sm" id="dsp_toy" onclick="setDspMode('toy')">🤖 极轻潮玩电子润色</button>
+          <button class="sm" id="dsp_speaker" onclick="setDspMode('speaker')">🔊 机内 4Ω/3W 小喇叭模拟</button>
+          <button class="sm" id="dsp_both" onclick="setDspMode('both')">🤖+🔊 轻电子 + 小喇叭</button>
+          <button class="sm primary" id="btnPlayWav" onclick="playLoadedWav()" disabled>▶ 播放样音</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- BOTTOM: 8 DAIMENG V1.2 SCRIPTS -->
+  <section class="card">
+    <h2>
+      <span>③ v1.2 呆萌活人说话体试音稿（T1–T8 · 已彻底去掉说明书腔）</span>
+      <span class="sub">重点听：T1 呆萌慢半拍唤醒 · T4 呆萌切认真反差 · T6 软萌委屈</span>
+    </h2>
+    <div class="script-grid" id="scriptGrid"></div>
+  </section>
+</main>
+
+<script>
+// ==================== 1. v1.2 DAIMENG SPOKEN SCRIPTS WITH BREATH CHUNKS ====================
+const SCRIPTS = [
+  {
+    id: 'T1', dim: '呆萌探头唤醒（慢半拍）', face: 'FACE_WAKE', sfx: 'SFX_WAKE', mode: 'daimeng',
+    text: '诶？喊我啦？……在呢在呢！鲨鱼今天想先弄哪个呀？',
+    chunks: [
+      { t: '诶？',             r: 0.94, p: 1.12, pause: 240 },
+      { t: '喊我啦？',         r: 0.98, p: 1.08, pause: 260 },
+      { t: '在呢在呢！',       r: 1.10, p: 1.10, pause: 180 },
+      { t: '鲨鱼今天，想先弄哪个呀？', r: 0.96, p: 1.03, pause: 0 },
+    ],
+  },
+  {
+    id: 'T2', dim: '呆萌开心庆祝', face: 'FACE_PARTY', sfx: 'SFX_PARTY', mode: 'daimeng',
+    text: '哇哦！全绿通过啦！这也太厉害了吧，嘿嘿。',
+    chunks: [
+      { t: '哇哦！',           r: 1.02, p: 1.14, pause: 180 },
+      { t: '全绿通过啦！',     r: 1.08, p: 1.08, pause: 190 },
+      { t: '这也太厉害了吧，', r: 1.00, p: 1.04, pause: 160 },
+      { t: '嘿嘿。',           r: 0.92, p: 1.12, pause: 0 },
+    ],
+  },
+  {
+    id: 'T3', dim: '伴工轻敲门（11字·零催睡）', face: 'FACE_CHECKIN', sfx: 'SFX_CHECKIN', mode: 'soft',
+    text: '诶鲨鱼，喝口水歇两秒？',
+    chunks: [
+      { t: '诶，鲨鱼，',       r: 0.90, p: 1.06, pause: 220 },
+      { t: '喝口水歇两秒？',   r: 0.93, p: 1.02, pause: 0 },
+    ],
+  },
+  {
+    id: 'T4', dim: '呆萌切认真排错（反差试金石）', face: 'FACE_CALM', sfx: 'SFX_CALM', mode: 'serious',
+    text: '唔……等一下哦。这里尺寸好像撞上了，硬塞会坏的，咱先核一下间距吧。',
+    chunks: [
+      { t: '唔……',             r: 0.85, p: 0.98, pause: 260 },
+      { t: '等一下哦。',       r: 0.96, p: 1.00, pause: 220 },
+      { t: '这里尺寸好像撞上了，', r: 0.98, p: 0.96, pause: 160 },
+      { t: '硬塞会坏的，',     r: 1.00, p: 0.94, pause: 180 },
+      { t: '咱先核一下间距吧。', r: 0.97, p: 0.98, pause: 0 },
+    ],
+  },
+  {
+    id: 'T5', dim: '一本正经安全提醒', face: 'FACE_SERIOUS', sfx: 'SFX_SERIOUS', mode: 'serious',
+    text: '先别通电！等一下，正负极和共地得再查一遍才稳妥。',
+    chunks: [
+      { t: '先别通电！',       r: 1.06, p: 1.02, pause: 220 },
+      { t: '等一下，',         r: 0.96, p: 0.98, pause: 180 },
+      { t: '正负极和共地，',   r: 0.96, p: 0.95, pause: 130 },
+      { t: '得再查一遍才稳妥。', r: 0.98, p: 0.96, pause: 0 },
+    ],
+  },
+  {
+    id: 'T6', dim: '软萌委屈撒娇', face: 'FACE_TEARY', sfx: 'SFX_TEARY', mode: 'soft',
+    text: '呜……肚子空空的，快没电了啦。能不能先喂我充一下电呀？',
+    chunks: [
+      { t: '呜……',             r: 0.82, p: 1.05, pause: 280 },
+      { t: '肚子空空的，',     r: 0.88, p: 1.02, pause: 190 },
+      { t: '快没电了啦。',     r: 0.92, p: 1.06, pause: 230 },
+      { t: '能不能先喂我充一下电呀？', r: 0.90, p: 1.04, pause: 0 },
+    ],
+  },
+  {
+    id: 'T7', dim: '有活人味的真诚安慰', face: 'FACE_COMFORT', sfx: null, mode: 'soft',
+    text: '没事啦，卡住很正常的。别急，咱把它拆成最小的一步，我陪你慢慢啃。',
+    chunks: [
+      { t: '没事啦，',         r: 0.88, p: 1.02, pause: 200 },
+      { t: '卡住很正常的。',   r: 0.92, p: 0.99, pause: 240 },
+      { t: '别急，',           r: 0.86, p: 0.98, pause: 210 },
+      { t: '咱把它拆成最小的一步，', r: 0.94, p: 1.00, pause: 170 },
+      { t: '我陪你慢慢啃。',   r: 0.90, p: 1.03, pause: 0 },
+    ],
+  },
+  {
+    id: 'T8', dim: '呆萌干脆确认勿扰', face: 'FACE_SURE', sfx: 'SFX_SURE', mode: 'daimeng',
+    text: '好哒！那我乖乖静音陪你，有事直接叫我哦。',
+    chunks: [
+      { t: '好哒！',           r: 1.04, p: 1.12, pause: 190 },
+      { t: '那我乖乖静音陪你，', r: 0.95, p: 1.03, pause: 170 },
+      { t: '有事直接叫我哦。', r: 0.98, p: 1.06, pause: 0 },
+    ],
+  },
+];
+
+// 4 Daimeng Anime Sub-Flavors
+const CANDIDATES = [
+  {
+    id: 'D1_SOFT_DAIMENG',
+    title: '① 软绵迷糊呆萌（慢半拍团子感）',
+    desc: '语速偏慢一点、圆呼呼软萌，像刚睡醒探头的小螃蟹',
+    preferMatch: [/xiaoyi/i, /xiaoxiao/i, /晓伊/, /晓晓/],
+    baseRate: 0.93,
+    basePitch: 1.14,
+    rating: 0,
+    selectedVoiceURI: '',
+  },
+  {
+    id: 'D2_NAIXIONG_DAIMENG',
+    title: '② 奶凶小倔强呆萌（脆圆反差萌）',
+    desc: '平时呆呆乖乖的，一到提醒电路安全就一本正经奶凶护主',
+    preferMatch: [/yunxia/i, /xiaoyi/i, /云夏/, /晓伊/],
+    baseRate: 1.01,
+    basePitch: 1.16,
+    rating: 0,
+    selectedVoiceURI: '',
+  },
+  {
+    id: 'D3_ELF_DAIMENG',
+    title: '③ 电波小精灵呆萌（高辨识动漫感）',
+    desc: '音调更清澈高挑、带点憨憨动漫角色感，不像普通人声',
+    preferMatch: [/xiaoyi/i, /xiaobei/i, /yunxia/i, /晓伊/, /晓北/],
+    baseRate: 0.98,
+    basePitch: 1.24,
+    rating: 0,
+    selectedVoiceURI: '',
+  },
+  {
+    id: 'D4_DIALECT_CUTE',
+    title: '④ 俏皮特色声线（晓北/特色音色试听）',
+    desc: '如果你电脑里有晓北(东北)/晓妮(陕西)/云夏等特色声线，可试反差呆萌感',
+    preferMatch: [/xiaobei/i, /xiaoni/i, /yunxia/i, /xiaoxiao/i],
+    baseRate: 0.97,
+    basePitch: 1.12,
+    rating: 0,
+    selectedVoiceURI: '',
+  },
+];
+
+// ==================== 2. AUTHENTIC v1.1 8-BIT SFX SYNTH ====================
+const SFX_NOTES = {
+  SFX_WAKE:    [[784,75,0.85],[0,20,0],[1047,140,1.0]],
+  SFX_PARTY:   [[523,80,0.85],[659,80,0.9],[784,80,0.95],[1047,150,1.0],[0,40,0],[784,80,0.9],[1047,260,1.0]],
+  SFX_CHECKIN: [[587,80,0.65],[0,30,0],[740,80,0.7],[0,30,0],[880,140,0.75]],
+  SFX_CALM:    [[440,95,0.7],[0,30,0],[587,130,0.75]],
+  SFX_SERIOUS: [[587,90,0.8],[0,60,0],[587,110,0.85]],
+  SFX_TEARY:   [[740,100,0.75],[659,100,0.7],[587,120,0.65],[494,210,0.6]],
+  SFX_SURE:    [[698,65,0.8],[0,20,0],[932,120,0.9]],
+};
+let audioCtx = null, activeSfxSrc = null;
+function ensureAudio() {
+  if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  if (audioCtx.state === 'suspended') audioCtx.resume();
+}
+function playSfxAsync(sfxId) {
+  return new Promise(resolve => {
+    const notes = SFX_NOTES[sfxId];
+    if (!notes || !document.getElementById('chkSfxPrefix').checked) { resolve(); return; }
+    try {
+      ensureAudio();
+      if (activeSfxSrc) { try { activeSfxSrc.stop(); } catch (_) {} }
+      const sr = 16000, tempo = 1.05, pitchSemi = 1, gain = 0.5, basePeak = 0.45;
+      let total = 0;
+      const segs = notes.map(([hz, ms, vel]) => {
+        const n = Math.max(1, Math.round((ms / 1000 / tempo) * sr));
+        total += n;
+        return { f: hz <= 0 ? 0 : hz * Math.pow(2, pitchSemi / 12), n, vel };
+      });
+      const buf = audioCtx.createBuffer(1, total, sr);
+      const ch = buf.getChannelData(0);
+      let pos = 0;
+      for (const seg of segs) {
+        const atk = Math.max(1, Math.min(Math.round(sr * 0.008), Math.floor(seg.n / 5)));
+        const rel = Math.max(1, Math.min(Math.round(sr * 0.025), Math.floor(seg.n * 0.35)));
+        for (let i = 0; i < seg.n; i++) {
+          let s = 0;
+          if (seg.f > 0) {
+            const ph = (i * seg.f / sr) % 1;
+            const raw = (4 * Math.abs(ph - 0.5) - 1) * 0.78 + (ph < 0.5 ? 1 : -1) * 0.24;
+            let env = 1;
+            if (i < atk) env = i / atk;
+            else if (i >= seg.n - rel) env = Math.exp(-9.21034037 * ((i - (seg.n - rel)) / rel));
+            s = raw * env * seg.vel * gain * basePeak;
+          }
+          ch[pos++] = Math.max(-1, Math.min(1, s));
+        }
+      }
+      const src = audioCtx.createBufferSource();
+      src.buffer = buf;
+      src.connect(audioCtx.destination);
+      src.onended = () => setTimeout(resolve, 100);
+      src.start();
+      activeSfxSrc = src;
+    } catch (_) { resolve(); }
+  });
+}
+
+// ==================== 3. BREATH-CHUNKED SPEECH ENGINE ====================
+const st = {
+  activeCandId: 'D1_SOFT_DAIMENG',
+  activeScriptId: 'T1',
+  face: 'FACE_WAKE',
+  faceStartMs: performance.now(),
+  speaking: false,
+  zhVoices: [],
+  suiteToken: 0,
+  dspMode: 'clean',
+  loadedAudioBuf: null,
+  activeWavSrc: null,
+};
+
+function isNaturalVoice(v) {
+  return /natural|online|xiaoyi|yunxia|xiaoxiao|yunxi|xiaobei|xiaoni/i.test(v.name + ' ' + v.voiceURI);
+}
+
+function refreshVoices() {
+  const all = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
+  const zh = all.filter(v => /^zh/i.test(v.lang) || /chinese|中文|xiaoyi|xiaoxiao|yunxia|yunxi|xiaobei|xiaoni|huihui|yaoyao/i.test(v.name));
+  zh.sort((a, b) => (isNaturalVoice(b) ? 1 : 0) - (isNaturalVoice(a) ? 1 : 0));
+  st.zhVoices = zh;
+
+  const naturalCount = zh.filter(isNaturalVoice).length;
+  const banner = document.getElementById('voiceBanner');
+  document.getElementById('voiceCountStat').textContent = `检测到 ${zh.length} 个中文声线（含 ${naturalCount} 个自然神经声线）`;
+
+  if (naturalCount > 0) {
+    banner.className = 'banner ok';
+    banner.innerHTML = `<span>✅ 已检测到 <strong>${naturalCount} 个自然神经中文声线</strong>！已启用「v1.2 呆萌口语台词 + 分气口小句变调」，快点下方卡片对比 3 种呆萌子口味！</span><button class="sm" onclick="refreshVoices()">🔄 刷新声线</button>`;
+  } else {
+    banner.className = 'banner';
+    banner.innerHTML = `<span>⚠️ 未检测到自然神经声线。<strong>请右键本文件 → 打开方式 → 选择 Microsoft Edge</strong> 以听自然声线！</span><button class="sm" onclick="refreshVoices()">🔄 刷新声线</button>`;
+  }
+
+  CANDIDATES.forEach(c => {
+    if (c.selectedVoiceURI && zh.some(v => v.voiceURI === c.selectedVoiceURI)) return;
+    let picked = null;
+    for (const re of c.preferMatch) {
+      picked = zh.find(v => re.test(v.name) || re.test(v.voiceURI));
+      if (picked) break;
+    }
+    if (!picked && zh.length) picked = zh[0];
+    c.selectedVoiceURI = picked ? picked.voiceURI : '';
+  });
+  renderCandidates();
+}
+
+function getActiveCand() {
+  return CANDIDATES.find(c => c.id === st.activeCandId) || CANDIDATES[0];
+}
+
+function stopAll() {
+  st.suiteToken++;
+  st.speaking = false;
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  if (activeSfxSrc) { try { activeSfxSrc.stop(); } catch (_) {} activeSfxSrc = null; }
+  if (st.activeWavSrc) { try { st.activeWavSrc.stop(); } catch (_) {} st.activeWavSrc = null; }
+}
+
+function speakOneUtterance(text, voiceObj, rate, pitch) {
+  return new Promise(resolve => {
+    if (!window.speechSynthesis || !text.trim()) { resolve(); return; }
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'zh-CN';
+    if (voiceObj) u.voice = voiceObj;
+    u.rate = Math.max(0.65, Math.min(1.45, rate));
+    u.pitch = Math.max(0.70, Math.min(1.50, pitch));
+    u.onstart = () => { st.speaking = true; };
+    u.onend = () => { st.speaking = false; resolve(); };
+    u.onerror = () => { st.speaking = false; resolve(); };
+    window.speechSynthesis.speak(u);
+  });
+}
+
+function renderChunkPills(chunks, activeIdx) {
+  const el = document.getElementById('chunkPills');
+  el.innerHTML = chunks.map((c, i) =>
+    `<span class="chunk-pill ${i === activeIdx ? 'speaking' : ''}">${c.t}</span>`
+  ).join('');
+}
+
+async function speakScript(sc, suiteId = null) {
+  const myToken = suiteId !== null ? suiteId : (++st.suiteToken);
+  if (suiteId === null) {
+    if (window.speechSynthesis) window.speechSynthesis.cancel();
+    if (activeSfxSrc) { try { activeSfxSrc.stop(); } catch (_) {} }
+  }
+  const cand = getActiveCand();
+  st.activeScriptId = sc.id;
+  st.face = sc.face;
+  st.faceStartMs = performance.now();
+  renderScripts();
+
+  const voiceObj = st.zhVoices.find(v => v.voiceURI === cand.selectedVoiceURI) || st.zhVoices[0] || null;
+  document.getElementById('curCandBadge').textContent = cand.id;
+  document.getElementById('nowSpeaking').textContent = `“${sc.text}”`;
+
+  const useChunks = document.getElementById('chkBreathChunk').checked && sc.chunks && sc.chunks.length > 0;
+  const chunks = useChunks ? sc.chunks : [{ t: sc.text, r: 1.0, p: 1.0, pause: 0 }];
+  renderChunkPills(chunks, -1);
+
+  document.getElementById('nowMeta').textContent =
+    `${cand.title} · ${voiceObj ? voiceObj.name : '默认声线'} · ${useChunks ? '分气口停顿已开' : '整句平读对照'}`;
+
+  await playSfxAsync(sc.sfx);
+  if (myToken !== st.suiteToken) return;
+
+  for (let i = 0; i < chunks.length; i++) {
+    if (myToken !== st.suiteToken) return;
+    const ck = chunks[i];
+    renderChunkPills(chunks, i);
+    await speakOneUtterance(ck.t, voiceObj, cand.baseRate * ck.r, cand.basePitch * ck.p);
+    if (myToken !== st.suiteToken) return;
+    if (ck.pause > 0) await new Promise(r => setTimeout(r, ck.pause));
+  }
+  renderChunkPills(chunks, -1);
+}
+
+async function playHighlightSuite() {
+  stopAll();
+  const token = ++st.suiteToken;
+  for (const sc of [SCRIPTS[0], SCRIPTS[3], SCRIPTS[5]]) {
+    if (token !== st.suiteToken) break;
+    await speakScript(sc, token);
+    if (token !== st.suiteToken) break;
+    await new Promise(r => setTimeout(r, 380));
+  }
+}
+
+function speakCustom() {
+  const txt = document.getElementById('customInput').value.trim();
+  if (!txt) return;
+  const parts = txt.split(/(?<=[，。！？、…])/).map(s => s.trim()).filter(Boolean);
+  const chunks = parts.map((p, idx) => ({
+    t: p,
+    r: idx === 0 ? 0.94 : 1.00,
+    p: /[？?]/.test(p) ? 1.09 : (/[！!]/.test(p) ? 1.06 : 1.00),
+    pause: idx < parts.length - 1 ? 200 : 0,
+  }));
+  speakScript({ id: 'CUSTOM', dim: '自定义呆萌试听', face: 'FACE_TALK', sfx: 'SFX_WAKE', mode: 'daimeng', text: txt, chunks });
+}
+
+// ==================== 4. WAV DSP BENCH ====================
+document.getElementById('wavInput').addEventListener('change', async e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  try {
+    ensureAudio();
+    st.loadedAudioBuf = await audioCtx.decodeAudioData(await file.arrayBuffer());
+    document.getElementById('wavStatus').textContent = `已加载真实样音：${file.name}（${st.loadedAudioBuf.duration.toFixed(1)} 秒）— 可一键切换小喇叭与轻电子滤镜！`;
+    document.getElementById('btnPlayWav').disabled = false;
+    playLoadedWav();
+  } catch (err) { alert('解码音频失败：' + err.message); }
+  e.target.value = '';
+});
+function setDspMode(mode) {
+  st.dspMode = mode;
+  ['clean','toy','speaker','both'].forEach(m => document.getElementById('dsp_' + m).classList.toggle('active', m === mode));
+  if (st.loadedAudioBuf) playLoadedWav();
+}
+function playLoadedWav() {
+  if (!st.loadedAudioBuf) return;
+  ensureAudio();
+  if (st.activeWavSrc) { try { st.activeWavSrc.stop(); } catch (_) {} }
+  const src = audioCtx.createBufferSource();
+  src.buffer = st.loadedAudioBuf;
+  let node = src;
+  if (st.dspMode === 'toy' || st.dspMode === 'both') {
+    const dry = audioCtx.createGain(); dry.gain.value = 0.85;
+    const wet = audioCtx.createGain(); wet.gain.value = 0.18;
+    const delay = audioCtx.createDelay(); delay.delayTime.value = 0.0055;
+    const bp = audioCtx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 1850; bp.Q.value = 1.6;
+    const mix = audioCtx.createGain();
+    node.connect(dry); dry.connect(mix);
+    node.connect(delay); delay.connect(bp); bp.connect(wet); wet.connect(mix);
+    node = mix;
+  }
+  if (st.dspMode === 'speaker' || st.dspMode === 'both') {
+    const hp = audioCtx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 360; hp.Q.value = 0.8;
+    const lp = audioCtx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 3900; lp.Q.value = 0.7;
+    const pk = audioCtx.createBiquadFilter(); pk.type = 'peaking'; pk.frequency.value = 1650; pk.gain.value = 3.2; pk.Q.value = 1.4;
+    node.connect(hp); hp.connect(lp); lp.connect(pk);
+    node = pk;
+  }
+  node.connect(audioCtx.destination);
+  src.start();
+  st.activeWavSrc = src;
+}
+
+// ==================== 5. UI RENDERERS ====================
+function renderCandidates() {
+  const grid = document.getElementById('candGrid');
+  grid.innerHTML = '';
+  CANDIDATES.forEach(c => {
+    const div = document.createElement('div');
+    div.className = 'cand-card' + (st.activeCandId === c.id ? ' active' : '');
+    const opts = st.zhVoices.length
+      ? st.zhVoices.map(v => `<option value="${v.voiceURI.replace(/"/g,'&quot;')}" ${v.voiceURI === c.selectedVoiceURI ? 'selected' : ''}>${isNaturalVoice(v) ? '⭐ ' : ''}${v.name}</option>`).join('')
+      : '<option value="">（未检测到中文声线，请用 Edge 打开）</option>';
+    const starsHtml = [1,2,3,4,5].map(n =>
+      `<button class="${c.rating >= n ? 'on' : ''}" onclick="event.stopPropagation(); setRating('${c.id}', ${n})">★</button>`
+    ).join('');
+    div.innerHTML = `
+      <div class="cand-head">
+        <span class="cand-title">${c.title}</span>
+        <div class="stars">${starsHtml}</div>
+      </div>
+      <div class="cand-desc">${c.desc}</div>
+      <select onchange="onVoiceSelect('${c.id}', this.value)" onclick="event.stopPropagation()">${opts}</select>
+      <div class="cand-row">
+        <button class="sm primary" onclick="event.stopPropagation(); selectAndAudition('${c.id}', 0)">▶ 听呆萌唤醒</button>
+        <button class="sm" onclick="event.stopPropagation(); selectAndAudition('${c.id}', 3)">🧠 听反差排错</button>
+        <button class="sm" onclick="event.stopPropagation(); selectAndAudition('${c.id}', 5)">🥺 听委屈撒娇</button>
+      </div>
+    `;
+    div.onclick = () => { st.activeCandId = c.id; renderCandidates(); document.getElementById('curCandBadge').textContent = c.id; };
+    grid.appendChild(div);
+  });
+}
+function onVoiceSelect(cid, uri) {
+  const c = CANDIDATES.find(x => x.id === cid);
+  if (c) c.selectedVoiceURI = uri;
+  st.activeCandId = cid; renderCandidates(); speakScript(SCRIPTS[0]);
+}
+function selectAndAudition(cid, idx) {
+  st.activeCandId = cid; renderCandidates(); speakScript(SCRIPTS[idx]);
+}
+function setRating(cid, n) {
+  const c = CANDIDATES.find(x => x.id === cid);
+  if (c) c.rating = n;
+  renderCandidates();
+}
+function renderScripts() {
+  const grid = document.getElementById('scriptGrid');
+  grid.innerHTML = '';
+  SCRIPTS.forEach(s => {
+    const b = document.createElement('button');
+    b.className = 'sc-btn' + (st.activeScriptId === s.id ? ' active' : '');
+    const modeLabel = s.mode === 'daimeng' ? '呆萌态' : (s.mode === 'serious' ? '反差认真' : '软萌柔和');
+    b.innerHTML = `
+      <div class="sc-top">
+        <span class="sc-id">${s.id} · ${s.dim}</span>
+        <span class="pill ${s.mode === 'serious' ? 'blue' : (s.mode === 'soft' ? 'green' : '')}">${modeLabel}</span>
+      </div>
+      <div class="sc-txt">“${s.text}”</div>
+      <div class="sc-meta">${s.face} · ${s.sfx || '静音无前缀'} · ${s.chunks.length} 个气口小句</div>
+    `;
+    b.onclick = () => speakScript(s);
+    grid.appendChild(b);
+  });
+}
+
+// ==================== 6. OLED RENDERER ====================
+const oledCv = document.getElementById('oled');
+const octx = oledCv.getContext('2d');
+const fb = new Uint8Array(128 * 32);
+function px(x,y,on=1){ x=Math.round(x); y=Math.round(y); if(x>=0&&x<128&&y>=0&&y<32) fb[y*128+x]=on?1:0; }
+function rect(x,y,w,h,on=1){ for(let dy=0;dy<h;dy++) for(let dx=0;dx<w;dx++) px(x+dx,y+dy,on); }
+
+function drawOled(now) {
+  fb.fill(0);
+  const lx = 17, rx = 95, y0 = 5, w = 16, h = 22, cx = 64;
+  const f = st.face;
+  const speakBob = st.speaking && (Math.floor(now / 130) % 2 === 0) ? -1 : 0;
+
+  if (f === 'FACE_PARTY') {
+    const topY = 11 + speakBob, t1 = Math.floor((w * 3) / 10), t2 = Math.floor((w * 6) / 10);
+    for (let i = 0; i < w; i++) {
+      const d2 = Math.abs(2 * i - (w - 1));
+      const dy = d2 <= t1 ? 0 : (d2 <= t2 ? 2 : 4);
+      rect(lx + i, topY + dy, 1, 6, 1); rect(rx + i, topY + dy, 1, 6, 1);
+    }
+    const ph = Math.floor(now / 220) % 2;
+    rect(7, ph ? 6 : 10, 3, 3, 1); rect(118, ph ? 10 : 6, 3, 3, 1);
+  } else if (f === 'FACE_CALM') {
+    rect(lx, 7, w, 18, 1); rect(rx, 7, w, 18, 1);
+    rect(cx - 14, 24, 28, 2, 1);
+    rect(cx - 14 + Math.floor((now / 100) % 24), 23, 4, 4, 1);
+  } else if (f === 'FACE_SERIOUS') {
+    rect(lx, 8, w, 18, 1); rect(rx, 8, w, 18, 1);
+    rect(lx - 1, 4, w + 2, 2, 1); rect(rx - 1, 4, w + 2, 2, 1);
+    if (Math.floor(now / 450) % 2 === 0) { rect(cx - 1, 12, 2, 6, 1); rect(cx - 1, 20, 2, 2, 1); }
+  } else if (f === 'FACE_TEARY') {
+    rect(lx, 6, w, 20, 1); rect(rx, 6, w, 20, 1);
+    for (let r = 0; r < 5; r++) { rect(lx, 6 + r, 5 - r, 1, 0); rect(rx + w - (5 - r), 6 + r, 5 - r, 1, 0); }
+    const q = Math.floor(now / 180) % 2;
+    rect(lx + 3, 21 - q, 3, 2, 0); rect(rx + w - 6, 21 - q, 3, 2, 0);
+    rect(cx - 5, 23 + q, 4, 2, 1); rect(cx - 1, 22 + q, 2, 2, 1); rect(cx + 1, 23 + q, 4, 2, 1);
+  } else if (f === 'FACE_COMFORT') {
+    rect(lx, 6, w, 20, 1); rect(rx, 6, w, 20, 1);
+    for (let r = 0; r < 4; r++) { rect(lx, 6 + r, 4 - r, 1, 0); rect(rx + w - (4 - r), 6 + r, 4 - r, 1, 0); }
+    const hy = (Math.floor(now / 480) % 2 === 0) ? 14 : 16;
+    rect(cx - 3, hy, 7, 3, 1); rect(cx - 2, hy + 3, 5, 2, 1); rect(cx, hy + 5, 1, 1, 1);
+  } else if (f === 'FACE_SURE') {
+    const nod = ((now - st.faceStartMs) % 2200) < 420 ? 3 : 0;
+    rect(lx, 6 + nod, w, 20, 1); rect(rx, 6 + nod, w, 20, 1);
+    rect(cx - 4, 17, 3, 3, 1); rect(cx - 1, 19, 3, 2, 1); rect(cx + 2, 15, 3, 4, 1);
+  } else if (f === 'FACE_CHECKIN') {
+    rect(lx + 2, y0 + speakBob, w, h, 1); rect(rx - 2, y0 + speakBob, w, h, 1);
+    rect(cx - 5, 12, 10, 5, 1); rect(cx - 3, 14, 2, 2, 0); rect(cx + 1, 14, 2, 2, 0);
+  } else {
+    rect(lx, y0 + speakBob, w, h, 1); rect(rx, y0 + speakBob, w, h, 1);
+  }
+
+  if (st.speaking) {
+    const beat = Math.floor(now / 120) % 4;
+    const bars = [[3,7,10,7,3],[5,9,4,9,5],[2,5,8,5,2],[6,10,6,10,6]][beat];
+    for (let i = 0; i < 5; i++) rect(cx - 11 + i * 5, 29 - bars[i], 3, bars[i], 1);
+  }
+
+  octx.fillStyle = '#040507'; octx.fillRect(0, 0, 384, 96);
+  octx.fillStyle = '#f8fbff';
+  for (let y = 0; y < 32; y++) for (let x = 0; x < 128; x++) {
+    if (fb[y * 128 + x]) octx.fillRect(x * 3 + 0.25, y * 3 + 0.25, 2.5, 2.5);
+  }
+  requestAnimationFrame(drawOled);
+}
+
+if (window.speechSynthesis) window.speechSynthesis.onvoiceschanged = refreshVoices;
+renderScripts();
+refreshVoices();
+setTimeout(refreshVoices, 400);
+setTimeout(refreshVoices, 1200);
+requestAnimationFrame(drawOled);
+</script>
+</body>
+</html>

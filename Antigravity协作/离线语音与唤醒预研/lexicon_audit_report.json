@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "verified_against_vocab": {
+    "mn6_cn_entries": 405,
+    "mn7_cn_entries": 405,
+    "vocab_identical": true,
+    "missing_syllables": 0
+  },
+  "budget": {
+    "total_phrases": 283,
+    "esp_sr_readme_limit": 300,
+    "esp_sr_header_limit": 400,
+    "headroom_under_300": 17,
+    "tier_counts": {
+      "volume_exact_0_100": 202,
+      "volume_alias": 45,
+      "volume_control": 11,
+      "standby_wake": 6,
+      "p0_stop_cancel": 7,
+      "mode_switch": 12
+    },
+    "standby_tier_count": 10,
+    "standby_min_syllables": 3
+  },
+  "checks": {
+    "all_unique_pinyins": true,
+    "all_len_under_63": true,
+    "all_syllables_ge_2": true,
+    "standby_no_2_syllable_phrases": true,
+    "non_volume_prefix_conflicts": 0,
+    "non_volume_substring_conflicts": 0,
+    "non_volume_phonetic_cross_intent_conflicts": 0,
+    "volume_numeric_prefix_pairs_expected": 346,
+    "volume_numeric_phonetic_pairs_expected": 2
+  },
+  "two_syllable_entries_active_mode_only": [
+    {
+      "chinese": "静音",
+      "pinyin": "jing yin",
+      "tier": "volume_control",
+      "standby": false
+    },
+    {
+      "chinese": "静音",
+      "pinyin": "jin yin",
+      "tier": "volume_control",
+      "standby": false
+    },
+    {
+      "chinese": "静音",
+      "pinyin": "jing yi",
+      "tier": "volume_control",
+      "standby": false
+    }
+  ],
+  "non_volume_prefix_conflicts_detail": [],
+  "non_volume_substring_conflicts_detail": [],
+  "non_volume_phonetic_cross_intent_detail": [],
+  "volume_numeric_phonetic_pairs_sample": [
+    {
+      "a": "音量调到四 (yin liang tiao dao si, volume_set:4)",
+      "b": "音量调到十 (yin liang tiao dao shi, volume_set:10)",
+      "diff": [
+        "si",
+        "shi"
+      ],
+      "involves_non_volume": false
+    },
+    {
+      "a": "调到四 (tiao dao si, volume_set:4)",
+      "b": "调到十 (tiao dao shi, volume_set:10)",
+      "diff": [
+        "si",
+        "shi"
+      ],
+      "involves_non_volume": false
+    }
+  ]
+}

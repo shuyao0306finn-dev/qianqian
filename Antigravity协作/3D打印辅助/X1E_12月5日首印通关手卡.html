@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>小螃蟹 · 12月5日 X1E 自主首印通关手卡</title>
+<style>
+  :root {
+    --bg: #0f1116;
+    --panel: #171b23;
+    --panel-2: #1f2530;
+    --border: #2c3342;
+    --text: #eef2f7;
+    --muted: #98a2b3;
+    --crab: #f07b3f;
+    --crab-dim: rgba(240, 123, 63, 0.16);
+    --ok: #38c172;
+    --warn: #f59e0b;
+    --danger: #ef4444;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+    line-height: 1.55;
+    padding-bottom: 48px;
+  }
+  header {
+    background: #131720;
+    border-bottom: 1px solid var(--border);
+    padding: 18px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  header h1 { margin: 0; font-size: 18px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .badge {
+    font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px;
+    background: var(--crab-dim); color: var(--crab); border: 1px solid rgba(240,123,63,0.35);
+  }
+  .sub { font-size: 12px; color: var(--muted); }
+  .progress-wrap {
+    min-width: 200px; display: flex; flex-direction: column; gap: 4px; align-items: flex-end;
+  }
+  .bar-bg { width: 200px; height: 8px; background: #232936; border-radius: 999px; overflow: hidden; }
+  .bar-fill { height: 100%; width: 0%; background: var(--crab); transition: width 0.2s ease; }
+
+  main {
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 20px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .card h2 {
+    margin: 0 0 10px;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .step-num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 22px; height: 22px; border-radius: 6px;
+    background: var(--crab-dim); color: var(--crab); font-size: 12px; font-weight: 700; margin-right: 6px;
+  }
+  .alert {
+    padding: 10px 13px; border-radius: 10px; font-size: 12.5px; margin: 10px 0;
+    border-left: 3px solid var(--warn); background: rgba(245, 158, 11, 0.1); color: #fde68a;
+  }
+  .alert.danger { border-left-color: var(--danger); background: rgba(239, 68, 68, 0.11); color: #fecaca; }
+  .alert.info { border-left-color: var(--crab); background: var(--crab-dim); color: #ffd8c2; }
+
+  .checklist { display: flex; flex-direction: column; gap: 8px; }
+  label.chk {
+    display: flex; align-items: flex-start; gap: 10px;
+    background: var(--panel-2); border: 1px solid var(--border); border-radius: 10px;
+    padding: 10px 12px; cursor: pointer; font-size: 13px; transition: border-color 0.15s;
+  }
+  label.chk:hover { border-color: #4b5568; }
+  label.chk input { margin-top: 3px; accent-color: var(--crab); transform: scale(1.15); }
+  label.chk.done { opacity: 0.65; }
+  label.chk.done span { text-decoration: line-through; color: var(--muted); }
+  .hint { display: block; font-size: 11.5px; color: var(--muted); margin-top: 2px; text-decoration: none !important; }
+
+  .parts-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 8px; }
+  @media (max-width: 760px) { .parts-grid { grid-template-columns: repeat(2, 1fr); } }
+  .part-box {
+    background: #12161e; border: 1px solid #283040; border-radius: 10px; padding: 10px 12px;
+  }
+  .part-box strong { color: var(--crab); font-size: 14px; }
+  .part-box .dim { font-size: 11.5px; color: var(--muted); font-family: ui-monospace, Consolas, monospace; margin: 3px 0; }
+  .part-box p { margin: 4px 0 0; font-size: 12px; color: #d5dce8; }
+
+  .form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  @media (max-width: 640px) { .form-grid { grid-template-columns: 1fr; } }
+  .field { display: flex; flex-direction: column; gap: 4px; }
+  .field label { font-size: 12px; color: var(--muted); }
+  .field input, .field select, .field textarea {
+    background: #0e1118; border: 1px solid var(--border); border-radius: 8px;
+    padding: 8px 10px; color: var(--text); font-size: 13px; font-family: inherit; outline: none;
+  }
+  .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--crab); }
+
+  .fit-table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13px; }
+  .fit-table th, .fit-table td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+  .fit-table th { background: #131720; color: var(--muted); font-size: 12px; }
+  .fit-table select, .fit-table input {
+    width: 100%; background: #0e1118; border: 1px solid var(--border); border-radius: 6px;
+    padding: 6px 8px; color: var(--text); font-size: 12.5px;
+  }
+
+  .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  button {
+    background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+    border-radius: 8px; padding: 8px 14px; font-size: 13px; cursor: pointer; font-family: inherit;
+  }
+  button:hover { border-color: #556078; background: #272e3c; }
+  button.primary { background: var(--crab); border-color: var(--crab); color: #16100c; font-weight: 700; }
+  button.primary:hover { filter: brightness(1.08); }
+  pre#reportOut {
+    background: #0b0e14; border: 1px solid var(--border); border-radius: 10px;
+    padding: 12px; font-size: 12px; color: #d3dceb; white-space: pre-wrap;
+    font-family: ui-monospace, Consolas, monospace; margin: 10px 0 0;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>小螃蟹 · 12月5日 X1E 自主首印通关手卡 <span class="badge">小白友好</span> <span class="badge">离线自动保存</span></h1>
+    <div class="sub">对齐协作 50 与哒哒首包（首批 4 件：O1 / G02 / G03 / G04）· 现场边打边勾，结束一键生成标准回报发给哒哒和提提</div>
+  </div>
+  <div class="progress-wrap">
+    <div class="sub" id="progText">已完成 0 / 16 步</div>
+    <div class="bar-bg"><div class="bar-fill" id="progFill"></div></div>
+  </div>
+</header>
+
+<main>
+  <!-- 概览：这4件是什么 -->
+  <section class="card">
+    <h2><span><span class="step-num">0</span>先搞懂：为什么先印这 4 个小件，不直接印整机？</span></h2>
+    <div class="sub">这 4 个零件都很小，专门用来摸清“学院这台 X1E + 这卷耗材”的真实热胀冷缩公差，避免整壳印几小时结果装不进去。</div>
+    <div class="parts-grid">
+      <div class="part-box">
+        <strong>O1 · 屏幕支座</strong>
+        <div class="dim">16 × 14 × 11 mm</div>
+        <p>查 Φ1.6×3.2mm 盲孔成形与座面平整度（以后拧 M2 螺钉用）。</p>
+      </div>
+      <div class="part-box">
+        <strong>G02 · 偏紧档</strong>
+        <div class="dim">20 × 38 × 4 mm</div>
+        <p>MG90S 舵机槽，每侧留 0.2mm 间隙（最紧）。</p>
+      </div>
+      <div class="part-box">
+        <strong>G03 · 中间档</strong>
+        <div class="dim">20 × 38 × 4 mm</div>
+        <p>MG90S 舵机槽，每侧留 0.3mm 间隙（适中）。</p>
+      </div>
+      <div class="part-box">
+        <strong>G04 · 偏松档</strong>
+        <div class="dim">20 × 38 × 4 mm</div>
+        <p>MG90S 舵机槽，每侧留 0.4mm 间隙（最松）。</p>
+      </div>
+    </div>
+    <div class="alert info">
+      💡 <strong>如果上午印完还有时间？</strong> 试配完立刻把下面的“一键回报”发回给哒哒和提提：哒哒已经备好了 <code>G槽按实测改参.py</code> 和两个局部候选（<code>P2 屏窗双支座</code> / <code>P3 H7 插线侧壁</code>），审核通过后下午可以接续印；<strong>未改好电池仓和公差的整机壳/8条腿明天不要抢打</strong>。
+    </div>
+  </section>
+
+  <!-- 第1步：出门打包 -->
+  <section class="card">
+    <h2><span><span class="step-num">1</span>出门前打包清单（带齐不跑第二趟）</span></h2>
+    <div class="checklist">
+      <label class="chk"><input type="checkbox" data-k="p1" /><span><strong>解压好首批四件审核包</strong><span class="hint">路径：<code>机械设计/哒哒/协作30_首批小试件/首批四件_送印审核包.zip</code>，确认里面 <code>模型/</code> 下有 4 个 <code>.stl</code> 文件，并准备好电脑或 U 盘传文件。</span></span></label>
+      <label class="chk"><input type="checkbox" data-k="p2" /><span><strong>带上同一只断电 MG90S 舵机样机 + 数显卡尺</strong><span class="hint">现场冷却后当场试 G04 → G03 → G02 的松紧度。</span></span></label>
+      <label class="chk"><input type="checkbox" data-k="p3" /><span><strong>带一支细油性记号笔（或贴纸）</strong><span class="hint">超级重要！G02/G03/G04 肉眼长得几乎一样，冷却取件时必须立刻按位置标号防混。</span></span></label>
+      <label class="chk"><input type="checkbox" data-k="p4" /><span><strong>如 M2×4 螺钉已到货可顺手带上（没到也不影响打印）</strong><span class="hint">注意：真实 OLED 屏幕留在安全处，不要拿去攻牙或承力。</span></span></label>
+    </div>
+  </section>
+
+  <!-- 第2步：现场问清设备信息 -->
+  <section class="card">
+    <h2><span><span class="step-num">2</span>到学院先确认现场 4 项条件（填好会自动写进回报）</span></h2>
+    <div class="form-grid">
+      <div class="field"><label>实际耗材类型（问老师：PLA / PETG / 其他？品牌/颜色）</label><input id="f_mat" placeholder="例：拓竹 PLA Basic 灰色 / 橙色" /></div>
+      <div class="field"><label>实际喷嘴直径</label><select id="f_noz"><option value="0.4 mm">0.4 mm（X1E 默认）</option><option value="0.2 mm">0.2 mm</option><option value="0.6 mm">0.6 mm</option><option value="其他">其他（备注里写）</option></select></div>
+      <div class="field"><label>打印板类型（PEI 纹理板 / 工程板等）</label><input id="f_plate" placeholder="例：纹理 PEI 板" /></div>
+      <div class="field"><label>切片层高与配置（起点建议 0.16 mm）</label><input id="f_layer" value="0.16 mm" placeholder="例：0.16 mm Optimal @BBL X1E" /></div>
+      <div class="field"><label>孔/轮廓补偿设置（三槽必须保持一致）</label><input id="f_comp" value="默认 0（未额外补偿）" /></div>
+      <div class="field"><label>切片预计总用时 & 耗材克数</label><input id="f_time" placeholder="例：约 38 分钟，18g" /></div>
+    </div>
+    <div class="alert">
+      🌧️ <strong>关于老师说的“容易受潮”</strong>：开始前顺口问一句老师——“这卷料平时怎么封存/烘干？打完是不是放回密封袋+干燥剂？” 只要确认当前线卷能正常出料不噼啪冒气泡，就放心先打这 4 个小件。
+    </div>
+  </section>
+
+  <!-- 第3步：Bambu Studio 切片与打印 -->
+  <section class="card">
+    <h2><span><span class="step-num">3</span>Bambu Studio 切片 & X1E 上机 6 步通关</span></h2>
+    <div class="checklist">
+      <label class="chk"><input type="checkbox" data-k="s1" /><span><strong>只导入 4 个 <code>.stl</code> 文件（各 1 件），单位毫米、比例 100%</strong><span class="hint">不要导入 <code>.step</code>；千万不要为了好装而手动缩放模型！</span></span></label>
+      <label class="chk"><input type="checkbox" data-k="s2" /><span><strong>检查摆放朝向</strong><span class="hint">G02 / G03 / G04：宽面贴平台、中间方形通槽竖直朝上；O1：外侧平面贴平台、Φ1.6 盲孔朝上。</span></span></label>
+      <label class="chk"><input type="checkbox" data-k="s3" /><span><strong>选中机型「Bambu Lab X1E」与现场对应的喷嘴 / 耗材 / 打印板</strong><span class="hint">G02/G03/G04 必须同盘、同料、同补偿，对比才有意义。</span></span></label>
+      <label class="chk"><input type="checkbox" data-k="s4" /><span><strong>点击「切片单盘」，务必切到「预览」逐层检查！</strong><span class="hint">检查 3 件事：① G 槽完全贯通没封口；② O1 盲孔内部<strong>绝对没有支撑堵死</strong>；③ O1 孔底封底连续无破洞。</span></span></label>
+      <label class="chk"><input type="checkbox" data-k="s5" /><span><strong>拍一张切片盘面摆放位置照片（记住谁在左、谁在中、谁在右）</strong><span class="hint">防止打印完冷却取下来后分不清 G02 / G03 / G04。</span></span></label>
+      <label class="chk"><input type="checkbox" data-k="s6" /><span><strong>发送打印并盯完前 2 层首层</strong><span class="hint">确认贴板平整不翘边、不拉丝成团；机器运行中切勿把手伸进舱内。</span></span></label>
+    </div>
+    <div class="alert danger">
+      ⛔ <strong>遇到弹窗警告怎么办？</strong> 如果切片软件提示“模型需要修复 / 自动缩放 / 盲孔被堵”，只暂停那个有异常的零件，其余正常的照常打，并把警告截图留给哒哒。
+    </div>
+  </section>
+
+  <!-- 第4步：冷却后现场试配 -->
+  <section class="card">
+    <h2><span><span class="step-num">4</span>冷却取件 & 当场试配（按 G04 → G03 → G02 顺序）</span></h2>
+    <div class="checklist" style="margin-bottom:12px;">
+      <label class="chk"><input type="checkbox" data-k="t1" /><span><strong>等热床冷却后轻取零件，立刻按刚才的摆放位置写上编号（G02 / G03 / G04 / O1）</strong><span class="hint">先保留原样，不要用锉刀或美工刀打磨槽壁。</span></span></label>
+      <label class="chk"><input type="checkbox" data-k="t2" /><span><strong>握住断电 MG90S 塑料外壳，从最松的 G04 开始轻试 → 再 G03 → 再 G02</strong><span class="hint">让舵机线自然避开；遇明显卡住立刻停，不蛮力硬塞、不掰输出轴。</span></span></label>
+      <label class="chk"><input type="checkbox" data-k="t3" /><span><strong>检查 O1 支座的盲孔成形、座面平整度和底壁是否连续</strong><span class="hint">如果没有 M2 盲孔丝锥/限深工具，记“固定待验”即可，<strong>切勿拿机牙螺钉硬拧</strong>！</span></span></label>
+      <label class="chk"><input type="checkbox" data-k="t4" /><span><strong>拍一张 4 件带编号同框的清晰照片</strong><span class="hint">同组发给哒哒和提提即可，不用重复逐件量旧尺寸。</span></span></label>
+    </div>
+
+    <table class="fit-table">
+      <thead>
+        <tr>
+          <th style="width:90px;">件号</th>
+          <th style="width:180px;">轻插/轻拔手感</th>
+          <th style="width:160px;">实测关键尺寸（可选）</th>
+          <th>晃动 / 卡点 / 现象备注</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>G04</strong><br><span class="sub">每侧 0.4mm</span></td>
+          <td><select id="fit_g04"><option value="待试">待试</option><option value="偏松/明显晃动">偏松 / 明显晃动</option><option value="刚好合适（轻装轻取）">刚好合适（轻装轻取）</option><option value="略紧但可插拔">略紧但可插拔</option><option value="卡住插不进">卡住插不进</option></select></td>
+          <td><input id="dim_g04" placeholder="槽宽×长 mm" /></td>
+          <td><input id="note_g04" placeholder="如：长边顺滑、短边略晃" /></td>
+        </tr>
+        <tr>
+          <td><strong>G03</strong><br><span class="sub">每侧 0.3mm</span></td>
+          <td><select id="fit_g03"><option value="待试">待试</option><option value="偏松/明显晃动">偏松 / 明显晃动</option><option value="刚好合适（轻装轻取）">刚好合适（轻装轻取）</option><option value="略紧但可插拔">略紧但可插拔</option><option value="卡住插不进">卡住插不进</option></select></td>
+          <td><input id="dim_g03" placeholder="槽宽×长 mm" /></td>
+          <td><input id="note_g03" placeholder="如：手感最好、基本不晃" /></td>
+        </tr>
+        <tr>
+          <td><strong>G02</strong><br><span class="sub">每侧 0.2mm</span></td>
+          <td><select id="fit_g02"><option value="待试">待试</option><option value="偏松/明显晃动">偏松 / 明显晃动</option><option value="刚好合适（轻装轻取）">刚好合适（轻装轻取）</option><option value="略紧但可插拔">略紧但可插拔</option><option value="卡住插不进">卡住插不进</option></select></td>
+          <td><input id="dim_g02" placeholder="槽宽×长 mm" /></td>
+          <td><input id="note_g02" placeholder="如：短边/首层毛边卡住" /></td>
+        </tr>
+        <tr>
+          <td><strong>O1</strong><br><span class="sub">OLED 支座</span></td>
+          <td><select id="fit_o1"><option value="待试">待试</option><option value="成形良好（固定待验）">成形良好（无丝锥，固定待验）</option><option value="成形+攻牙拆装3次通过">成形 + 攻牙拆装 3 次通过</option><option value="孔堵/偏小/有毛刺">孔堵 / 偏小 / 有毛刺</option><option value="开裂/打穿/滑牙">开裂 / 打穿 / 滑牙</option></select></td>
+          <td><input id="dim_o1" placeholder="孔径/深度 mm" /></td>
+          <td><input id="note_o1" placeholder="如：盲孔通透、底壁完整" /></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="checklist" style="margin-top:12px;">
+      <label class="chk"><input type="checkbox" data-k="e1" /><span><strong>收尾：保存本次切片项目文件，按学院规则封存耗材并整理桌面</strong></span></label>
+      <label class="chk"><input type="checkbox" data-k="e2" /><span><strong>复制下方标准回报 + 编号同框照，发给哒哒和提提（准备第二批）</strong></span></label>
+    </div>
+  </section>
+
+  <!-- 第5步：一键生成回报 -->
+  <section class="card">
+    <h2>
+      <span><span class="step-num">5</span>一键生成标准回报（直接复制发给哒哒 & 提提）</span>
+      <div class="btn-row" style="margin:0;">
+        <button class="primary" onclick="copyReport()">📋 一键复制回报文本</button>
+        <button onclick="resetAll()">清空重填</button>
+      </div>
+    </h2>
+    <pre id="reportOut"></pre>
+  </section>
+</main>
+
+<script>
+const STORAGE_KEY = 'crab_x1e_checklist_20261205_v1';
+const FIELD_IDS = ['f_mat','f_noz','f_plate','f_layer','f_comp','f_time',
+  'fit_g04','dim_g04','note_g04','fit_g03','dim_g03','note_g03',
+  'fit_g02','dim_g02','note_g02','fit_o1','dim_o1','note_o1'];
+
+function saveState() {
+  const data = { checks: {}, fields: {} };
+  document.querySelectorAll('input[type="checkbox"]').forEach(el => {
+    data.checks[el.dataset.k] = el.checked;
+  });
+  FIELD_IDS.forEach(id => {
+    const el = document.getElementById(id);
+    if (el) data.fields[id] = el.value;
+  });
+  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(data)); } catch (_) {}
+}
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return;
+    const data = JSON.parse(raw);
+    if (data.checks) {
+      document.querySelectorAll('input[type="checkbox"]').forEach(el => {
+        if (el.dataset.k in data.checks) el.checked = !!data.checks[el.dataset.k];
+      });
+    }
+    if (data.fields) {
+      FIELD_IDS.forEach(id => {
+        const el = document.getElementById(id);
+        if (el && id in data.fields) el.value = data.fields[id];
+      });
+    }
+  } catch (_) {}
+}
+
+function v(id, fallback = '未填') {
+  const el = document.getElementById(id);
+  const val = el ? el.value.trim() : '';
+  return val || fallback;
+}
+
+function updateUI() {
+  const chks = Array.from(document.querySelectorAll('input[type="checkbox"]'));
+  let done = 0;
+  chks.forEach(c => {
+    c.closest('label.chk')?.classList.toggle('done', c.checked);
+    if (c.checked) done++;
+  });
+  document.getElementById('progText').textContent = `已完成 ${done} / ${chks.length} 步`;
+  document.getElementById('progFill').style.width = `${Math.round((done / chks.length) * 100)}%`;
+
+  const report = [
+    `【12月5日 学院 X1E 首批四件自主试印回报】`,
+    `- 设备与参数：Bambu Lab X1E | 耗材：${v('f_mat')} | 喷嘴：${v('f_noz')} | 打印板：${v('f_plate')}`,
+    `- 切片设置：层高/配置 ${v('f_layer')} | 补偿：${v('f_comp')} | 预计用时与用料：${v('f_time')}`,
+    `- 三档舵机槽试配（同一只断电 MG90S，原样未打磨，顺序 G04→G03→G02）：`,
+    `  * G04 (0.4mm)：${v('fit_g04')} | 尺寸：${v('dim_g04','未量')} | 备注：${v('note_g04','无')}`,
+    `  * G03 (0.3mm)：${v('fit_g03')} | 尺寸：${v('dim_g03','未量')} | 备注：${v('note_g03','无')}`,
+    `  * G02 (0.2mm)：${v('fit_g02')} | 尺寸：${v('dim_g02','未量')} | 备注：${v('note_g02','无')}`,
+    `- O1 OLED 支座：${v('fit_o1')} | 尺寸：${v('dim_o1','未量')} | 备注：${v('note_o1','无')}`,
+    `- 附：已拍 4 件带编号同框照；请哒哒和提提根据以上结果决定是否需要微调 G 槽或推进第二批（P2/P3）审核。`
+  ].join('\n');
+
+  document.getElementById('reportOut').textContent = report;
+  saveState();
+}
+
+function copyReport() {
+  const txt = document.getElementById('reportOut').textContent;
+  navigator.clipboard?.writeText(txt).then(() => {
+    alert('已复制标准回报文本！直接发给哒哒和提提即可～');
+  }).catch(() => alert('可直接框选下方文本手动复制。'));
+}
+
+function resetAll() {
+  if (!confirm('确定要清空所有勾选和填写记录吗？')) return;
+  try { localStorage.removeItem(STORAGE_KEY); } catch (_) {}
+  location.reload();
+}
+
+loadState();
+document.querySelectorAll('input[type="checkbox"]').forEach(el => el.addEventListener('change', updateUI));
+FIELD_IDS.forEach(id => {
+  const el = document.getElementById(id);
+  if (el) {
+    el.addEventListener('input', updateUI);
+    el.addEventListener('change', updateUI);
+  }
+});
+updateUI();
+</script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-23",
+  "owner": "安安 (Antigravity协作)",
+  "note": "Flattened-path-safe unified flash & recovery plan. Default mode is offline verification only (zero COM access).",
+  "recommended_hardware_order": [
+    "1. S3 现役 A77-LOCAL-MICVOL-2 直接接电复测 6 句语音调音量（无需重刷）",
+    "2. S3 刷入 a80-s3 (A80-UNIFIED-LINK-1) 做单板联网配网与「钳钳」实听",
+    "3. S2 刷入 a78-s2 (A78-S2-FACE-LINK-1)，待牛牛核准 UART1 接线/防回灌后双板实线联调",
+    "回退基线：a77-s3-recover (S3 本地语音) / v31-s2-recover (S2 30态纯屏)"
+  ],
+  "profiles": {
+    "a81-s3": {
+      "firmware_id": "A81-CRAB-TOOLS-1",
+      "role": "S3 联网联动升级版（本地倒计时/定点闹钟 + 24表情中英文主动触发 + 静默唤醒不啰嗦）",
+      "chip": "esp32s3",
+      "chip_id": 9,
+      "baud": 460800,
+      "flash_mode": "dio",
+      "flash_freq": "80m",
+      "flash_size": "16MB",
+      "safety_notice": "先断电拔掉双板红/棕/白三根跳线与 S2 USB；仅接 S3 右侧 CH340 USB 和原装 H4 喇叭，断开 S2/UART/电池/舵机。",
+      "images": [
+        {
+          "name": "bootloader",
+          "offset": "0x0",
+          "path": "Antigravity协作/统一联网联动_A80/artifacts/esp32s3_a81/bootloader.bin",
+          "size": 16256,
+          "sha256": "82CF8E7208F0D60BB3CC43B550EF82AEA435365D654608AB3E79312C5EEC4035",
+          "check_esp_header": true
+        },
+        {
+          "name": "partition_table",
+          "offset": "0x8000",
+          "path": "Antigravity协作/统一联网联动_A80/artifacts/esp32s3_a81/partition-table.bin",
+          "size": 3072,
+          "sha256": "4811619CACAE08EF2E0E71B7220C6033A346CA5DA7CA179082408C963EF530B5",
+          "check_esp_header": false
+        },
+        {
+          "name": "ota_data_initial",
+          "offset": "0xd000",
+          "path": "Antigravity协作/统一联网联动_A80/artifacts/esp32s3_a81/ota_data_initial.bin",
+          "size": 8192,
+          "sha256": "7D2C7AC4888BFD75CD5F56E8D61F69595121183AFC81556C876732FD3782C62F",
+          "check_esp_header": false
+        },
+        {
+          "name": "app",
+          "offset": "0x20000",
+          "path": "Antigravity协作/统一联网联动_A80/artifacts/esp32s3_a81/xiaozhi.bin",
+          "size": 2311440,
+          "max_partition_bytes": 4128768,
+          "sha256": "2D5A2792FA7F331FD073F9CFC0B533823328EB749D45C8599FC365C62EFE071A",
+          "check_esp_header": true
+        },
+        {
+          "name": "assets",
+          "offset": "0x800000",
+          "path": "Antigravity协作/统一联网联动_A80/artifacts/esp32s3_a81/generated_assets.bin",
+          "size": 3976386,
+          "max_partition_bytes": 8388608,
+          "sha256": "5E4981FE35C9D3B76D79240EEE3EBBB642D233EA97F2EFC0F9B63A9C1B456678",
+          "check_esp_header": false
+        }
+      ]
+    },
+    "a80-s3": {
+      "firmware_id": "A80-UNIFIED-LINK-1",
+      "role": "S3 统一联网与双板表情联动主固件候选",
+      "chip": "esp32s3",
+      "chip_id": 9,
+      "baud": 460800,
+      "flash_mode": "dio",
+      "flash_freq": "80m",
+      "flash_size": "16MB",
+      "safety_notice": "仅接 S3 右侧 CH340 USB 和原装 H4 喇叭；断开 S2/UART/电池/舵机。",
+      "images": [
+        {
+          "name": "bootloader",
+          "offset": "0x0",
+          "path": "Antigravity协作/统一联网联动_A80/artifacts/esp32s3_unified/bootloader.bin",
+          "size": 16256,
+          "sha256": "82CF8E7208F0D60BB3CC43B550EF82AEA435365D654608AB3E79312C5EEC4035",
+          "check_esp_header": true
+        },
+        {
+          "name": "partition_table",
+          "offset": "0x8000",
+          "path": "Antigravity协作/统一联网联动_A80/artifacts/esp32s3_unified/partition-table.bin",
+          "size": 3072,
+          "sha256": "4811619CACAE08EF2E0E71B7220C6033A346CA5DA7CA179082408C963EF530B5",
+          "check_esp_header": false
+        },
+        {
+          "name": "ota_data_initial",
+          "offset": "0xd000",
+          "path": "Antigravity协作/统一联网联动_A80/artifacts/esp32s3_unified/ota_data_initial.bin",
+          "size": 8192,
+          "sha256": "7D2C7AC4888BFD75CD5F56E8D61F69595121183AFC81556C876732FD3782C62F",
+          "check_esp_header": false
+        },
+        {
+          "name": "app",
+          "offset": "0x20000",
+          "path": "Antigravity协作/统一联网联动_A80/artifacts/esp32s3_unified/xiaozhi.bin",
+          "size": 2299024,
+          "max_partition_bytes": 4128768,
+          "sha256": "D771DC5D70BD144EEAC9EE74B3D228A94E838DEB368F8228A4429B9DEA305F98",
+          "check_esp_header": true
+        },
+        {
+          "name": "assets",
+          "offset": "0x800000",
+          "path": "Antigravity协作/统一联网联动_A80/artifacts/esp32s3_unified/generated_assets.bin",
+          "size": 3976386,
+          "max_partition_bytes": 8388608,
+          "sha256": "5E4981FE35C9D3B76D79240EEE3EBBB642D233EA97F2EFC0F9B63A9C1B456678",
+          "check_esp_header": false
+        }
+      ]
+    },
+    "a78-s2": {
+      "firmware_id": "A78-S2-FACE-LINK-1",
+      "role": "S2 双板表情接收与 V31 30 态无白框屏驱固件",
+      "chip": "esp32s2",
+      "chip_id": 2,
+      "baud": 460800,
+      "flash_mode": "dio",
+      "flash_freq": "80m",
+      "flash_size": "4MB",
+      "safety_notice": "裸 S2 按住 0+RST 进下载模式仅接电脑 USB；断开 OLED 七线/S3/UART/电池/舵机。",
+      "images": [
+        {
+          "name": "bootloader",
+          "offset": "0x1000",
+          "path": "Antigravity协作/双板表情联动_A78/artifacts/esp32s2/bootloader.bin",
+          "size": 22336,
+          "sha256": "3B185214A2F8F12F88756368B5DF96ACB88DBDD2C76C63E6B6AFC3B2DF5402FA",
+          "check_esp_header": true
+        },
+        {
+          "name": "partition_table",
+          "offset": "0x8000",
+          "path": "Antigravity协作/双板表情联动_A78/artifacts/esp32s2/partition-table.bin",
+          "size": 3072,
+          "sha256": "7F00B6C042A89B15B0CAC534F82ED988CAF29278FF5700B0C511EB1B5BB7C820",
+          "check_esp_header": false
+        },
+        {
+          "name": "app",
+          "offset": "0x10000",
+          "path": "Antigravity协作/双板表情联动_A78/artifacts/esp32s2/crab_face_link_a78.bin",
+          "size": 189248,
+          "max_partition_bytes": 1048576,
+          "sha256": "051DFF358A6CEF1A25905C1CE4038240BABC846D9CD6F606E8864658BB74E827",
+          "check_esp_header": true
+        }
+      ]
+    },
+    "a77-s3-recover": {
+      "firmware_id": "A77-LOCAL-MICVOL-2",
+      "role": "S3 离线语音调音量回退基线（当前已驻留实板）",
+      "chip": "esp32s3",
+      "chip_id": 9,
+      "baud": 460800,
+      "flash_mode": "dio",
+      "flash_freq": "80m",
+      "flash_size": "16MB",
+      "safety_notice": "仅接 S3 右侧 CH340 USB 和原装 H4 喇叭；断开 S2/UART/电池/舵机。",
+      "images": [
+        {
+          "name": "bootloader",
+          "offset": "0x0",
+          "path": "Antigravity协作/电子接力_S76修复/artifacts/local/bootloader/bootloader.bin",
+          "size": 16256,
+          "sha256": "A66C5AF93AB65D6FA23A22310661B14A972AA77DBB71626E7D266F7F2738C0D2",
+          "check_esp_header": true
+        },
+        {
+          "name": "partition_table",
+          "offset": "0x8000",
+          "path": "Antigravity协作/电子接力_S76修复/artifacts/local/partition_table/partition-table.bin",
+          "size": 3072,
+          "sha256": "4811619CACAE08EF2E0E71B7220C6033A346CA5DA7CA179082408C963EF530B5",
+          "check_esp_header": false
+        },
+        {
+          "name": "ota_data_initial",
+          "offset": "0xd000",
+          "path": "Antigravity协作/电子接力_S76修复/artifacts/local/ota_data_initial.bin",
+          "size": 8192,
+          "sha256": "7D2C7AC4888BFD75CD5F56E8D61F69595121183AFC81556C876732FD3782C62F",
+          "check_esp_header": false
+        },
+        {
+          "name": "app",
+          "offset": "0x20000",
+          "path": "Antigravity协作/电子接力_S76修复/artifacts/local/xiaozhi.bin",
+          "size": 2221472,
+          "max_partition_bytes": 4128768,
+          "sha256": "686ABDD8A6340507F7E144A8298656B9173C46563FB2C2BB8C765C9A7F79B6B4",
+          "check_esp_header": true
+        },
+        {
+          "name": "assets",
+          "offset": "0x800000",
+          "path": "Antigravity协作/电子接力_S76修复/artifacts/local/generated_assets.bin",
+          "size": 3703805,
+          "max_partition_bytes": 8388608,
+          "sha256": "9C548D7F315DD6B9169836A56EC8FE1344AEC1D877CCFAF19689DFC092ABF388",
+          "check_esp_header": false
+        }
+      ]
+    },
+    "v31-s2-recover": {
+      "firmware_id": "V31-FINAL-1",
+      "role": "S2 独立 30 态无白框演示回退基线（只读复用点点已验镜像）",
+      "chip": "esp32s2",
+      "chip_id": 2,
+      "baud": 460800,
+      "flash_mode": "dio",
+      "flash_freq": "80m",
+      "flash_size": "4MB",
+      "safety_notice": "裸 S2 按住 0+RST 进下载模式仅接电脑 USB；断开 OLED 七线/S3/UART/电池/舵机。",
+      "images": [
+        {
+          "name": "bootloader",
+          "offset": "0x1000",
+          "path": "嵌入式开发/点点/V31/images/bootloader.bin",
+          "size": 13792,
+          "sha256": "34D00EAA9EA72A54D1319D8A91F3B6C3ACCCF9478E85BA4C75F97034749DC977",
+          "check_esp_header": true
+        },
+        {
+          "name": "partition_table",
+          "offset": "0x8000",
+          "path": "嵌入式开发/点点/V31/images/partitions.bin",
+          "size": 3072,
+          "sha256": "148B959CBFF1C38AA8E1D5C0BA9D612C54997B945E56A63F41223EEF650653A1",
+          "check_esp_header": false
+        },
+        {
+          "name": "boot_app0",
+          "offset": "0xe000",
+          "path": "嵌入式开发/点点/V31/images/boot_app0.bin",
+          "size": 8192,
+          "sha256": "F94C5D786A7A8FAB06AC5D10E33BF37711A6697636DC037559EA19CC410A17F0",
+          "check_esp_header": false
+        },
+        {
+          "name": "app",
+          "offset": "0x10000",
+          "path": "嵌入式开发/点点/V31/images/firmware.bin",
+          "size": 261936,
+          "max_partition_bytes": 1310720,
+          "sha256": "06EEE91DC128C544F022888EB650F85CB99BAABFD230AE4BB16563BD5AC75C11",
+          "check_esp_header": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.3",
+  "date": "2026-12-05",
+  "owner": "安安 (Antigravity协作)",
+  "status": "user_locked_soft_shota_doubao_eval_pending_audition",
+  "supersedes": "Antigravity协作/语音风格/小螃蟹_呆萌动漫声线偏好_v1.2.json",
+  "scope_notice": "基于鲨鱼 2026-12-05 实听 v1.2 后进一步明确锁定：偏好「② 奶凶小倔强呆萌」节奏 + 「软萌小正太」动漫角色声线，并提出优先评估「火山引擎·豆包语音合成大模型（Doubao BigModel TTS）」。当前仅做评估选型与官方网页试听指引，未开通付费服务、未锁定最终 voice_type、未读取或写入任何 API 凭据、未联网或修改固件。",
+  "locked_voice_persona": {
+    "core_archetype": "软萌小正太（动漫角色感 · 呆萌软润）",
+    "contrast_flavor": "平时呆呆软萌、圆呼呼带自然气口和轻笑；遇到电路安全提醒或尺寸冲突时秒切「奶凶小倔强护主」反差萌",
+    "non_negotiable_quality": "必须具备真实活人感（叹气、轻笑、软绵气声、自然情绪起伏），一票否决传统无情绪朗读机/播音腔",
+    "speaker_target": "ESP32-S3 ES8311 16kHz 单声道 + 机内原配 H4 小腔体喇叭（350Hz-3500Hz 黄金清晰区）",
+    "sfx_separation": "16 套 8-bit 提示音 (+1半音/1.05x) 独立于人声，采用「短提示音 -> 100ms 静默留白 -> 情感人声」串联"
+  },
+  "primary_engine_candidate": {
+    "provider": "火山引擎 · 豆包语音合成大模型（Doubao TTS / Seed-TTS 2.0+）",
+    "why_selected": [
+      "支持新一代大模型多情感表达与自然气口/停顿/语气变化，避免旧版朗读机感",
+      "开源 xiaozhi-esp32-server 原生支持接入 DoubaoTTS（与小螃蟹 S3 当前 xiaozhi 2.2.6 路线天然对齐）",
+      "若预置大模型音色库中未找到 100% 惊艳的软萌小正太，后续还可评估豆包声音复刻大模型（需合规音源）"
+    ],
+    "audition_pitfall_warning": "试听时务必优先选择「大模型音色 (*_bigtts / 2.0 多情感)」，避免误选老一代传统 BVxxx_streaming 播音引擎",
+    "official_console_url": "https://console.volcengine.com/speech/app",
+    "search_keywords_in_console": ["小正太", "正太", "萌娃", "少年", "童声", "动漫", "软萌", "呆萌", "二次元", "多情感"],
+    "billing_and_credential_boundary": "未开通、未付费、未绑定账号；API 凭据严禁写入聊天、文档或代码仓库，仅在用户确认后通过本地隔离配置接入"
+  },
+  "core_audition_script_v1_3": [
+    { "id": "T1", "dimension": "软萌小正太探头唤醒", "face_enum": "FACE_WAKE", "sfx_prefix": "SFX_WAKE", "text": "诶？喊我啦？……在呢在呢！鲨鱼今天想先弄哪个呀？" },
+    { "id": "T2", "dimension": "软萌开心庆祝", "face_enum": "FACE_PARTY", "sfx_prefix": "SFX_PARTY", "text": "哇哦！全绿通过啦！这也太厉害了吧，嘿嘿。" },
+    { "id": "T3", "dimension": "伴工轻敲门(11字·零催睡)", "face_enum": "FACE_CHECKIN", "sfx_prefix": "SFX_CHECKIN", "text": "诶鲨鱼，喝口水歇两秒？" },
+    { "id": "T4", "dimension": "呆萌切认真排错", "face_enum": "FACE_CALM", "sfx_prefix": "SFX_CALM", "text": "唔……等一下哦。这里尺寸好像撞上了，硬塞会坏的，咱先核一下间距吧。" },
+    { "id": "T5", "dimension": "奶凶护主安全提醒(核心反差)", "face_enum": "FACE_SERIOUS", "sfx_prefix": "SFX_SERIOUS", "text": "先别通电！等一下，正负极和共地得再查一遍才稳妥。" },
+    { "id": "T6", "dimension": "软萌委屈撒娇(气口试金石)", "face_enum": "FACE_TEARY", "sfx_prefix": "SFX_TEARY", "text": "呜……肚子空空的，快没电了啦。能不能先喂我充一下电呀？" },
+    { "id": "T7", "dimension": "暖心陪伴安慰", "face_enum": "FACE_COMFORT", "sfx_prefix": null, "text": "没事啦，卡住很正常的。别急，咱把它拆成最小的一步，我陪你慢慢啃。" },
+    { "id": "T8", "dimension": "软萌干脆勿扰确认", "face_enum": "FACE_SURE", "sfx_prefix": "SFX_SURE", "text": "好哒！那我乖乖静音陪你，有事直接叫我哦。" }
+  ]
+}
