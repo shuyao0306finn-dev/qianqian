@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-07",
+  "files": [
+    {
+      "name": "Crab71_Interfaces.blend",
+      "bytes": 18023752,
+      "sha256": "e26ccfb87f13004fdcec9593856d95b6fc918a612efcd68e383d07f8982582ca"
+    },
+    {
+      "name": "交接提提_协作71.md",
+      "bytes": 8624,
+      "sha256": "5fd367185add9d65650987fe5da78a5c3463ca254ebdcf5b1141bc76a4df9e28"
+    },
+    {
+      "name": "复核71_光路工具与保护.py",
+      "bytes": 6343,
+      "sha256": "7c75dfdc520c522ed2d0250802ba5a10902c5b6ab3444ea1a164465ea397cbdc"
+    },
+    {
+      "name": "复核71_质量支撑.py",
+      "bytes": 2475,
+      "sha256": "7c4e90eb1471caff5f862fb73bc8d8626c59b353d96573e2dcff532f0d575e28"
+    },
+    {
+      "name": "复核71_过程14.py",
+      "bytes": 7907,
+      "sha256": "73059daee4b62daaccaf0ea63ab7abae7390febaa6107d99a92f79cae79df53a"
+    },
+    {
+      "name": "复核71_过程15.py",
+      "bytes": 9202,
+      "sha256": "17af48f96ca57e025c0599b3f531ea1dc5aeca0a2ac0ec7c93b86a3825d11f48"
+    },
+    {
+      "name": "对照A_内收开关与过程15固定.blend",
+      "bytes": 18023752,
+      "sha256": "1b1ff3a5eb3449849868f415a0f446fbd01d1f23ea104851f9601fa22c50ea29"
+    },
+    {
+      "name": "渲染71_过程14.py",
+      "bytes": 5881,
+      "sha256": "e8d3b37d36b09b4c6bdab72a4efbc24a466f0a1c8e42095419cd6185daa269aa"
+    },
+    {
+      "name": "渲染71_过程15.py",
+      "bytes": 3228,
+      "sha256": "d3ef2d650a7f912f859f59a3207e506375e4e52f0365fea7582da4e6369363f7"
+    },
+    {
+      "name": "续接位置.md",
+      "bytes": 4185,
+      "sha256": "bd825b659123d029985bb355191dd3635323f598f7278a2bb1344c6fcbd683f0"
+    },
+    {
+      "name": "补绘12_13过程图.py",
+      "bytes": 1439,
+      "sha256": "1c28a7f6e8c8b244f9ba4200a02543350fe7387bc334a07e35b00d763f53cb83"
+    },
+    {
+      "name": "调整15只读求交配置.py",
+      "bytes": 470,
+      "sha256": "e27b3963e0f9e0075da9621a6ede1bb7e9fe996d5532badb3b6456979b8a0f47"
+    },
+    {
+      "name": "跨日模型身份核对.json",
+      "bytes": 247,
+      "sha256": "ff3cf6f555d66673378f0fa53f7342f51ffcc2a7b5d9d96d1f4f59fea1588e6f"
+    },
+    {
+      "name": "跨日身份核对.py",
+      "bytes": 1146,
+      "sha256": "72bec47b28a0436187b036ca6d18d4b184ba682bf969ee64bdf196276436bad4"
+    },
+    {
+      "name": "过程09_喇叭座与压片.png",
+      "bytes": 680063,
+      "sha256": "2867c88df383c7dcb7f997e58906f1b0a4d6841756d94a0f38cdf389bc1dc856"
+    },
+    {
+      "name": "过程09_底部隐藏声孔.png",
+      "bytes": 620826,
+      "sha256": "4c43b03e6901f2a179d36140578a71b51954dcf83a3e43e10ecb6c4e1074fda0"
+    },
+    {
+      "name": "过程09_贯通声孔与可拆喇叭座.blend",
+      "bytes": 13858492,
+      "sha256": "633cac6f8b2970b4834c5d61b16ad288e42fe5bcd165aa662f0c06618e365f55"
+    },
+    {
+      "name": "过程10_后孔薄座.png",
+      "bytes": 654513,
+      "sha256": "30e10e4ca9a595f27d3eb35835e55bdb9477bb2683e908edd13e21e9124e7203"
+    },
+    {
+      "name": "过程10_后孔薄座候选B.blend",
+      "bytes": 14547204,
+      "sha256": "2549b47f696066627a9fd70024f559926c6ef05c7f0591c0569269c3254d0019"
+    },
+    {
+      "name": "过程10_整机外观.png",
+      "bytes": 680639,
+      "sha256": "3c63a0194df925bd46d3a17ef67e7dd8f147d935acbdea54f95fa59ca81d6522"
+    },
+    {
+      "name": "过程11_T插头提取托架.blend",
+      "bytes": 14610424,
+      "sha256": "775d42bf5ce5fe1d3b6fbc4f85b038607bf45ee5bb7c3a25f7ffec4c9a8fc173"
+    },
+    {
+      "name": "过程12_13视图身份.json",
+      "bytes": 564,
+      "sha256": "c0b9ff97622baa330ae3c1401b1a8ebc902ea1d982d419b1ce7ee394ffd860c1"
+    },
+    {
+      "name": "过程12_OLED螺钉与双板可拆边夹.blend",
+      "bytes": 15280012,
+      "sha256": "d89748b86cec9e723b768ba41638e41a7c05ca7b2036f4436cb256f58976e4d8"
+    },
+    {
+      "name": "过程12_双板边夹_修前.png",
+      "bytes": 760912,
+      "sha256": "08c739692f60100def6a023d23911a020d8aabaf25d3094c107ec78dccf78ee8"
+    },
+    {
+      "name": "过程12前_MCP续修起点.blend",
+      "bytes": 14670152,
+      "sha256": "f24b466d6c37b85842833329d702a30f4587aa81a71fdbcc292c3e852685d8ae"
+    },
+    {
+      "name": "过程13_下层固定_修前.png",
+      "bytes": 758900,
+      "sha256": "0963106b020b0f84ce02a8d120157d59ba7df66acc9c2d40f9f0591f776a409a"
+    },
+    {
+      "name": "过程13_电池横梁与双稳压托座.blend",
+      "bytes": 16622816,
+      "sha256": "da178dcea70e9602df971e2d8a4ce2f883cc6bba9a78fcee33a5d89106880eae"
+    },
+    {
+      "name": "过程14_T插头可释放盖.png",
+      "bytes": 650735,
+      "sha256": "2563a60e3bbb5a9bcee92a759d8540aa8b036dea4845e123af5f929ec187bd29"
+    },
+    {
+      "name": "过程14_下层可拆固定.png",
+      "bytes": 793628,
+      "sha256": "b2723022c4c52db81b3f3f6729e3bc49e2d423fc5add512edf8875342b93d271"
+    },
+    {
+      "name": "过程14_双板边夹布局.png",
+      "bytes": 785810,
+      "sha256": "8cf245c54603f93b857e0e8cb5312f8e1dfd2b39260f666a859fe6f9fd77d4c4"
+    },
+    {
+      "name": "过程14_开关A_剖面候选.png",
+      "bytes": 647050,
+      "sha256": "3778b38ca872377871ae74b269a12f658dfff1257ec65f38f68c258412b8da2f"
+    },
+    {
+      "name": "过程14_开关A_同角度.png",
+      "bytes": 650273,
+      "sha256": "2808cc2f6cffea7aad937b89372dbee6724d5873c8c976e6496e0ce98bde9b5a"
+    },
+    {
+      "name": "过程14_开关B_剖面候选.png",
+      "bytes": 647716,
+      "sha256": "097361e8412019dd83a032687d8af2656b498217d8b81542d9cefe367882eab0"
+    },
+    {
+      "name": "过程14_开关B_同角度.png",
+      "bytes": 650520,
+      "sha256": "f8e7392de5c73f3ac947b2de6b75bacdcf0fd5dcd7ceb5e2f22424791b6d7929"
+    },
+    {
+      "name": "过程14_开关双候选与可释放固定.blend",
+      "bytes": 17755176,
+      "sha256": "7e563997f9cb6bb2d2467c06a2743889ec97e288acbc2b34464814ba38538535"
+    },
+    {
+      "name": "过程14_承托与限位_移去电池示意.png",
+      "bytes": 795043,
+      "sha256": "a922add71dda80342f0090407faae0b46242fcb5bcfafbc53328fbbac092aefd"
+    },
+    {
+      "name": "过程14_整机外观.png",
+      "bytes": 682438,
+      "sha256": "e3ad2ce756d071cb1f4ec0ff7c4752d1f8c2b314a6a124a64c051e5e1af841bd"
+    },
+    {
+      "name": "过程14_装配与服务检查.json",
+      "bytes": 20747,
+      "sha256": "bf0edbbb66ab6272702c49604d4f2d0d8e1b80f19e0090025eb01be04316ed9b"
+    },
+    {
+      "name": "过程14_视图身份.json",
+      "bytes": 772,
+      "sha256": "d567365b10e12ab7727aa91a0859d5089bcd4b31ec8a9b736941aa3a403f5bbe"
+    },
+    {
+      "name": "过程15_下层可拆固定.png",
+      "bytes": 794182,
+      "sha256": "ea7d182ffd2ca134bea052431bb2f3dde6dfed0c84f134455d7e10df0451ca0f"
+    },
+    {
+      "name": "过程15_光路工具与保护.json",
+      "bytes": 11700,
+      "sha256": "dc1b5528a051e86628ebc82aa21f79ae2e2947f0020db56d045b7d0c4e5c8ae3"
+    },
+    {
+      "name": "过程15_双板边夹布局.png",
+      "bytes": 785688,
+      "sha256": "5dbb41fa8ca41ad6516fd8a16af3854752c4ddefb7a2e2b70146cdb6e1cbe968"
+    },
+    {
+      "name": "过程15_承托与限位_移去电池示意.png",
+      "bytes": 795292,
+      "sha256": "e15542027319d1ee2a24232b53958c43eaf990b726eefc83e5163bb8401871b2"
+    },
+    {
+      "name": "过程15_整机外观.png",
+      "bytes": 682644,
+      "sha256": "2c92870cfdfb33e17ee56245a9192232fb32919524e1f62cdf7dafb6254006fa"
+    },
+    {
+      "name": "过程15_装配与服务检查.json",
+      "bytes": 23750,
+      "sha256": "5f33bb85ebb238fdbf80a764a831a700efc85f4aee5192f52a11f001f9e9089c"
+    },
+    {
+      "name": "过程15_视图身份.json",
+      "bytes": 955,
+      "sha256": "8c18a09c0e7d0d2e6e1518e7c82f5f161ee018c54025fd82c6608abb24fc2d6f"
+    },
+    {
+      "name": "过程15_质量与支撑更新.json",
+      "bytes": 26594,
+      "sha256": "a38fc4070aae76701c91b7fa9bfd6e8582f1b08999b6303a79d91e0b084a3845"
+    },
+    {
+      "name": "过程15_边夹让位与壳内柱连通.blend",
+      "bytes": 18023192,
+      "sha256": "29b312a1ba5b22e9130ba69ddda95e958e7cad581442b01e1906fabcd24b8a55"
+    }
+  ]
+}
