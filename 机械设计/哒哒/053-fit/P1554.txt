@@ -1,0 +1,5 @@
+08_UBEC_57_open self 0 edges 0 wind 0
+22_S2_TRIAL self 0 edges 0 wind 0
+23_Shell_upper self 0 edges 0 wind 0
+24_Belly_seam_down self 0 edges 0 wind 0
+29_UBEC_roof_check self 0 edges 0 wind 0
