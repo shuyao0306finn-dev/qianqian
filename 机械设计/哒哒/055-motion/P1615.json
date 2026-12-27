@@ -1,0 +1,632 @@
+{
+ "01_C71_Battery_RemovableCrossbar.stl": {
+  "plate": "P1418A",
+  "triangles": 404,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 828.3180858465959,
+  "stl_mm3": 828.3180860127085,
+  "centroidMaxDistance": 3.803097231944657e-07,
+  "min_mm": [
+   94.00026,
+   153.92498,
+   0.0
+  ],
+  "max_mm": [
+   172.1002584,
+   159.3249801,
+   2.0
+  ],
+  "passed": true,
+  "sha256": "bc439474262f0d69add654cc60222c91a1c35622d443a3e4a56639fddcbd7f88"
+ },
+ "07_C71_T_RemovableLid.stl": {
+  "plate": "P1418A",
+  "triangles": 484,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 631.1448967679651,
+  "stl_mm3": 631.1449051342945,
+  "centroidMaxDistance": 2.311795063233944e-07,
+  "min_mm": [
+   120.19975,
+   131.7249802,
+   0.0
+  ],
+  "max_mm": [
+   154.19975,
+   141.92498,
+   2.0
+  ],
+  "passed": true,
+  "sha256": "133251480f0b06261fcc419c6e3b2c221b486212fa6a7503e8ebbe066f38134e"
+ },
+ "05_C71_S3_RemovableRail.stl": {
+  "plate": "P1418A",
+  "triangles": 582,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 186.31894002508045,
+  "stl_mm3": 186.3189375043561,
+  "centroidMaxDistance": 1.0156692582635387e-07,
+  "min_mm": [
+   127.34527,
+   113.675,
+   0.0
+  ],
+  "max_mm": [
+   151.34527,
+   119.7250002,
+   3.20000076
+  ],
+  "passed": true,
+  "sha256": "7094fae3a93ce44c16a7e9708c80228fe30d451881d25a41a22c0b17f806de16"
+ },
+ "04_C71_Fuse_RearKeeper.stl": {
+  "plate": "P1418A",
+  "triangles": 224,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 81.7314316235363,
+  "stl_mm3": 81.73143144371275,
+  "centroidMaxDistance": 5.72113488991818e-09,
+  "min_mm": [
+   100.8997498,
+   126.92499,
+   0.0
+  ],
+  "max_mm": [
+   108.19975,
+   141.92498999999998,
+   1.200000048
+  ],
+  "passed": true,
+  "sha256": "d3158c725bac6ecd7e6743cbfa85f8aed21882b1b1479c73ec4fa37cd60a09d5"
+ },
+ "02_C71_DFR_logic_RearKeeper.stl": {
+  "plate": "P1418A",
+  "triangles": 378,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 167.58609542869007,
+  "stl_mm3": 167.58609281458072,
+  "centroidMaxDistance": 1.2440310298260574e-07,
+  "min_mm": [
+   166.10024,
+   116.37937,
+   0.0
+  ],
+  "max_mm": [
+   172.10024,
+   130.37937,
+   9.25
+  ],
+  "passed": true,
+  "sha256": "de197aac1b038e5ff172367bd8d08b29db1074e8ffee28ee72a4dde3f2e089f9"
+ },
+ "03_C71_DFR_motor_RearKeeper.stl": {
+  "plate": "P1418A",
+  "triangles": 378,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 167.5860233768246,
+  "stl_mm3": 167.58601976769032,
+  "centroidMaxDistance": 1.565330020790525e-07,
+  "min_mm": [
+   109.36037904000001,
+   105.33713,
+   0.0
+  ],
+  "max_mm": [
+   115.36038,
+   119.33713,
+   9.25000096
+  ],
+  "passed": true,
+  "sha256": "8f7719706ffdbb608bf4a866688b1c349b476dfc8d021ec86663b3aa4b8ca973"
+ },
+ "06_C71_SpeakerClamps0.stl": {
+  "plate": "P1418A",
+  "triangles": 144,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 70.4461672766181,
+  "stl_mm3": 70.4461672437028,
+  "centroidMaxDistance": 4.044598877831896e-09,
+  "min_mm": [
+   83.89973,
+   134.25497,
+   0.0
+  ],
+  "max_mm": [
+   88.89973,
+   142.05496924,
+   2.0
+  ],
+  "passed": true,
+  "sha256": "08f8def53772f09c60b1f7229a3ae9968594a4912c9c562c32a0fa12b2189e56"
+ },
+ "06_C71_SpeakerClamps1.stl": {
+  "plate": "P1418A",
+  "triangles": 144,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 70.44616728034065,
+  "stl_mm3": 70.4461672437028,
+  "centroidMaxDistance": 3.929230788974553e-09,
+  "min_mm": [
+   136.33849,
+   96.67502,
+   0.0
+  ],
+  "max_mm": [
+   144.13848924,
+   101.67502,
+   2.0
+  ],
+  "passed": true,
+  "sha256": "d9b0c43439f03c9106cc5884bacaab172984b16714ed9256e1955f57d5e05655"
+ },
+ "09_P279_TGrip.stl": {
+  "plate": "P1418B",
+  "triangles": 948,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 1302.522437090134,
+  "stl_mm3": 1302.5224972392214,
+  "centroidMaxDistance": 9.800061888430658e-07,
+  "min_mm": [
+   122.49999,
+   110.50001,
+   0.0
+  ],
+  "max_mm": [
+   133.49999286,
+   145.50001,
+   24.9000092
+  ],
+  "passed": true,
+  "sha256": "01470c43f929eae601d60315d752350828b6ec0e632b69a85b0c788d087f240e"
+ },
+ "18_P170_FrontLower_1.stl": {
+  "plate": "P1421_5",
+  "triangles": 446126,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 7798.201686817719,
+  "stl_mm3": 7798.201696444347,
+  "centroidMaxDistance": 1.2197061796279928e-06,
+  "min_mm": [
+   133.8127147918819,
+   94.9446979359094,
+   0.0
+  ],
+  "max_mm": [
+   171.16040257414073,
+   161.05495028688608,
+   38.6861686
+  ],
+  "passed": true,
+  "sha256": "2df95175c23e7fddd3595c5c5d6703d0300e1e7b6ecf0ffe70201085c039480c"
+ },
+ "17_P289_2.stl": {
+  "plate": "P1421_5",
+  "triangles": 431432,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 7666.816815482696,
+  "stl_mm3": 7666.816799141059,
+  "centroidMaxDistance": 1.3622581407744393e-06,
+  "min_mm": [
+   84.83958702801047,
+   95.29795594465405,
+   0.0
+  ],
+  "max_mm": [
+   121.81253954530862,
+   160.70047698173906,
+   38.6580544
+  ],
+  "passed": true,
+  "sha256": "2672f8ff1bb87bc817b47e2d2353a21d7ec5d1168ffb4069f0783a67088e9aea"
+ },
+ "20_P316_Rear_3.stl": {
+  "plate": "P1421_6",
+  "triangles": 3590,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 15923.547573767699,
+  "stl_mm3": 15923.547347017082,
+  "centroidMaxDistance": 9.6233530836327e-07,
+  "min_mm": [
+   109.82598334529659,
+   134.00012633281884,
+   0.0
+  ],
+  "max_mm": [
+   155.5188305886193,
+   158.37551027867954,
+   61.3087388
+  ],
+  "passed": true,
+  "sha256": "df7494730706e284ad9d6909de65b6da62cae7bebccd5702c60b14db939c8638"
+ },
+ "19_P316_Rear_2.stl": {
+  "plate": "P1421_6",
+  "triangles": 3672,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 15923.54923762683,
+  "stl_mm3": 15923.549286117246,
+  "centroidMaxDistance": 9.842811729985908e-07,
+  "min_mm": [
+   109.9997968962237,
+   97.62286731791079,
+   0.0
+  ],
+  "max_mm": [
+   155.68826629260704,
+   121.99850631071992,
+   61.3179512
+  ],
+  "passed": true,
+  "sha256": "275aaed90643902e37dca2550a08a0fd3bd18652b0f360b5c18440b5c02efabd"
+ },
+ "21_P297_DoubleSpacer.stl": {
+  "plate": "P1421_6",
+  "triangles": 718,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 18.752557699017842,
+  "stl_mm3": 18.75255783460841,
+  "centroidMaxDistance": 1.0136478147632584e-07,
+  "min_mm": [
+   100.30701724374161,
+   124.80875822324136,
+   0.0
+  ],
+  "max_mm": [
+   106.054397511543,
+   130.55486331523832,
+   3.78726482
+  ],
+  "passed": true,
+  "sha256": "1ef40236006c1ebe701f23e353193799fa75e66838a80a4e6cc7d3a15ffcd062"
+ },
+ "10_S2_updated_tray.stl": {
+  "plate": "P1439B",
+  "triangles": 3578,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 14246.089888701827,
+  "stl_mm3": 14246.08870567721,
+  "centroidMaxDistance": 1.9211189882359833e-06,
+  "min_mm": [
+   78.6,
+   91.62501,
+   0.0
+  ],
+  "max_mm": [
+   177.3999954,
+   164.37501,
+   23.4000016
+  ],
+  "passed": true,
+  "sha256": "2cc834ad40dd3e287950c7d5d038338f5627b4b03dba97c87083407d98450bc4"
+ },
+ "11_P300_Joined.stl": {
+  "plate": "P1469A",
+  "triangles": 28166,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 60025.03803155115,
+  "stl_mm3": 60025.03708840517,
+  "centroidMaxDistance": 2.7247443714947567e-06,
+  "min_mm": [
+   45.200762421044345,
+   69.57512592948918,
+   0.0
+  ],
+  "max_mm": [
+   210.7992156737483,
+   186.42482970269052,
+   28.5005646
+  ],
+  "passed": true,
+  "sha256": "24663d77ddb4cc10c1b9d3efa5a3848d9ce4dc239ba38889a717de954f657475"
+ },
+ "12_S71_UpperShell_InternalSeat_CandidateA.stl": {
+  "plate": "P1469B",
+  "triangles": 12164,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 70060.31647368317,
+  "stl_mm3": 70060.31661164173,
+  "centroidMaxDistance": 1.981696319653704e-06,
+  "min_mm": [
+   43.87519,
+   69.16171,
+   0.0
+  ],
+  "max_mm": [
+   212.1247932,
+   186.8383076,
+   42.9611588
+  ],
+  "passed": true,
+  "sha256": "4ae9e8f55084ee1c16b043bba55c422522d90f96a1afb63caa451ad1c7c6e338"
+ },
+ "13_Arm.stl": {
+  "plate": "P1513",
+  "triangles": 24070,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 5595.11900193162,
+  "stl_mm3": 5595.118998541196,
+  "centroidMaxDistance": 3.485916808205588e-07,
+  "min_mm": [
+   119.31148100445844,
+   154.49086421966155,
+   0.0
+  ],
+  "max_mm": [
+   189.99447954935113,
+   194.697226883486,
+   56.9493026
+  ],
+  "passed": true,
+  "sha256": "12880640b003c8203649b0da785b7afa7fb619a8bec94d9a5ce05d662ed25489"
+ },
+ "14_Arm.stl": {
+  "plate": "P1513",
+  "triangles": 25802,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 5808.383259739104,
+  "stl_mm3": 5808.3832647025665,
+  "centroidMaxDistance": 9.977816900138328e-07,
+  "min_mm": [
+   111.67380888897978,
+   106.97781519743447,
+   0.0
+  ],
+  "max_mm": [
+   190.08344991551078,
+   142.49014565647082,
+   56.953083
+  ],
+  "passed": true,
+  "sha256": "287ca745a84ed7588454db3af2a6d281b4b7536db97cd5520527ec81a8629ef1"
+ },
+ "15_P289_5.stl": {
+  "plate": "P1513",
+  "triangles": 7618,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 3056.9837660114968,
+  "stl_mm3": 3056.9837659504337,
+  "centroidMaxDistance": 9.645306574234915e-07,
+  "min_mm": [
+   65.98064525559633,
+   134.57340640814365,
+   0.0
+  ],
+  "max_mm": [
+   99.59416020781654,
+   194.64166012342173,
+   45.7000008
+  ],
+  "passed": true,
+  "sha256": "92f11ac8ad7ef749f4a652b4defa791c0b1fd0db2dafd63299234141d7d8867a"
+ },
+ "16_P289_6.stl": {
+  "plate": "P1513",
+  "triangles": 7594,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 3059.802513706522,
+  "stl_mm3": 3059.8025115801543,
+  "centroidMaxDistance": 1.0005792989764215e-06,
+  "min_mm": [
+   129.73557588918356,
+   61.30012792356586,
+   0.0
+  ],
+  "max_mm": [
+   189.80383027931134,
+   94.9136446510627,
+   45.7000008
+  ],
+  "passed": true,
+  "sha256": "0c0afb25c6167eb02bff3ed84ccb6dbc087ff6ecc0558931984294fd83c69c3a"
+ },
+ "25_Gate.stl": {
+  "plate": "P1513",
+  "triangles": 964,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 247.0184374781965,
+  "stl_mm3": 247.01844152945432,
+  "centroidMaxDistance": 3.573607656432984e-07,
+  "min_mm": [
+   115.13257967640459,
+   147.83159989728685,
+   0.0
+  ],
+  "max_mm": [
+   128.27496748553804,
+   160.35246000294094,
+   18.9396801
+  ],
+  "passed": true,
+  "sha256": "dd4105cab2880e7e68a083a192183f61383033266405a1dc7c67479aa759b3c1"
+ },
+ "26_Gate.stl": {
+  "plate": "P1513",
+  "triangles": 964,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 247.01856020983666,
+  "stl_mm3": 247.0185576288006,
+  "centroidMaxDistance": 3.191441756293357e-07,
+  "min_mm": [
+   92.50016705544402,
+   114.58130848460442,
+   0.0
+  ],
+  "max_mm": [
+   100.51116246581057,
+   127.83722116684365,
+   20.6869298
+  ],
+  "passed": true,
+  "sha256": "00b2f3f2c953f7be3f56fbe519eb7efc00b1290341eacd6b39d6330765933987"
+ },
+ "27_PTK_trial.stl": {
+  "plate": "P1519",
+  "triangles": 10536,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 3302.8844557812204,
+  "stl_mm3": 3302.8844448693358,
+  "centroidMaxDistance": 8.860902502530142e-07,
+  "min_mm": [
+   111.89998774162851,
+   121.9525381718543,
+   0.0
+  ],
+  "max_mm": [
+   144.10001134164216,
+   150.29745217401702,
+   34.4000206
+  ],
+  "passed": true,
+  "sha256": "14c002e875e25df7bbbf6a5ea0b50346bee73df7013582b2a200958431e60378"
+ },
+ "28_PTK_gate.stl": {
+  "plate": "P1519",
+  "triangles": 964,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 247.0186911382901,
+  "stl_mm3": 247.0186919226613,
+  "centroidMaxDistance": 3.2101025442903077e-07,
+  "min_mm": [
+   119.70826,
+   105.70254856,
+   0.0
+  ],
+  "max_mm": [
+   141.5082668,
+   109.95255,
+   5.15000296
+  ],
+  "passed": true,
+  "sha256": "0d2a8dfbceb8f9deba8ced3482bbbd6d6ad68ee3fecf183149a53b8a135bef80"
+ },
+ "29_UBEC_roof_check.stl": {
+  "plate": "P1551",
+  "triangles": 788,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 5142.6570236892885,
+  "stl_mm3": 5142.657102161665,
+  "centroidMaxDistance": 6.683064275378749e-07,
+  "min_mm": [
+   119.43,
+   140.51256,
+   0.0
+  ],
+  "max_mm": [
+   176.520004,
+   165.1125604,
+   12.10000038
+  ],
+  "passed": true,
+  "sha256": "6906b982ab2d17c6a300c509597af7794f08fcf9883b3a2b5c624f2a80bd18c4"
+ },
+ "22_S2_TRIAL.stl": {
+  "plate": "P1551",
+  "triangles": 1230,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 1507.4871091134685,
+  "stl_mm3": 1507.4871519292708,
+  "centroidMaxDistance": 9.82092988928115e-07,
+  "min_mm": [
+   132.02,
+   98.96257,
+   0.0
+  ],
+  "max_mm": [
+   176.52,
+   128.5125692,
+   8.20000076
+  ],
+  "passed": true,
+  "sha256": "26f95d1c7d15ea9cae8d69d8252d604204e591148e087886a318167bd0c6c162"
+ },
+ "08_UBEC_57_open.stl": {
+  "plate": "P1551",
+  "triangles": 770,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 1377.6274168916698,
+  "stl_mm3": 1377.6273927251825,
+  "centroidMaxDistance": 5.333717449138944e-07,
+  "min_mm": [
+   79.4799892,
+   135.11256,
+   0.0
+  ],
+  "max_mm": [
+   107.42999,
+   165.1125658,
+   18.45000076
+  ],
+  "passed": true,
+  "sha256": "2113956264c581126386560098c233d9c0167261bb1db60a97bde3689b588de0"
+ },
+ "24_Belly_seam_down.stl": {
+  "plate": "P1551",
+  "triangles": 1040,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 877.6999261422726,
+  "stl_mm3": 877.6999171409451,
+  "centroidMaxDistance": 3.930065489829657e-07,
+  "min_mm": [
+   108.01999,
+   112.05733,
+   0.0
+  ],
+  "max_mm": [
+   120.02000430000001,
+   123.1125735,
+   20.4810256
+  ],
+  "passed": true,
+  "sha256": "3f4c9159dee28c708ea88bd16adae28203b8585fd538031351d2af78fb0f7d40"
+ },
+ "23_Shell_upper.stl": {
+  "plate": "P1551",
+  "triangles": 624,
+  "badEdges": 0,
+  "duplicateDirected": 0,
+  "mm3": 495.2758194364141,
+  "stl_mm3": 495.275818883892,
+  "centroidMaxDistance": 1.376453469503034e-07,
+  "min_mm": [
+   108.02,
+   90.88744,
+   0.0
+  ],
+  "max_mm": [
+   120.02,
+   100.35453156,
+   10.0
+  ],
+  "passed": true,
+  "sha256": "dfe80a0037e5dae45b27d7658f6e9e46b860e3af874821dc92d8d47fe04caddd"
+ }
+}
