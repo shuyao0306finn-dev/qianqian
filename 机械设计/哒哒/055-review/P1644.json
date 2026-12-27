@@ -1,0 +1,426 @@
+[
+ {
+  "event": [
+   "ACT_IDLE_BREATHE",
+   "t0"
+  ],
+  "result": "PREVIEW_a6",
+  "active": "t0",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_IDLE_BREATHE",
+   "t0"
+  ],
+  "result": "DUPLICATE",
+  "active": "t0",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t0",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t0"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_COMFORT_NOD",
+   "t1"
+  ],
+  "result": "PREVIEW_b1",
+  "active": "t1",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_COMFORT_NOD",
+   "t1"
+  ],
+  "result": "DUPLICATE",
+  "active": "t1",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t1",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t1"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_CURIOUS_TILT",
+   "t2"
+  ],
+  "result": "PREVIEW_a0",
+  "active": "t2",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_CURIOUS_TILT",
+   "t2"
+  ],
+  "result": "DUPLICATE",
+  "active": "t2",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t2",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t2"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_WAVE_RIGHT",
+   "t3"
+  ],
+  "result": "PREVIEW_wave_visual",
+  "active": "t3",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_WAVE_RIGHT",
+   "t3"
+  ],
+  "result": "DUPLICATE",
+  "active": "t3",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t3",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t3"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_SHY_TUCK",
+   "t4"
+  ],
+  "result": "PREVIEW_a7",
+  "active": "t4",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_SHY_TUCK",
+   "t4"
+  ],
+  "result": "DUPLICATE",
+  "active": "t4",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t4",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t4"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_HAPPY_BOUNCE",
+   "a"
+  ],
+  "result": "UNREGISTERED_OR_HELD",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_CELEBRATE_CLAWS",
+   "b"
+  ],
+  "result": "UNREGISTERED_OR_HELD",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_SLEEP_SETTLE",
+   "c"
+  ],
+  "result": "UNREGISTERED_OR_HELD",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "angles:90",
+   "d"
+  ],
+  "result": "UNREGISTERED_OR_HELD",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_WAVE_RIGHT",
+   "e",
+   0
+  ],
+  "result": "INVALID",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_WAVE_RIGHT",
+   "f"
+  ],
+  "result": "PREVIEW_wave_visual",
+  "active": "f",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_CURIOUS_TILT",
+   "g"
+  ],
+  "result": "BUSY",
+  "active": "f",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_STOP_HOLD",
+   "s"
+  ],
+  "result": "CANCEL_NOW",
+  "active": "",
+  "waiting": "s",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "f"
+  ],
+  "result": "STALE",
+  "active": "",
+  "waiting": "s",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACK",
+   "s"
+  ],
+  "result": "NO_COMPLETION",
+  "active": "",
+  "waiting": "s",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "WALK_FORWARD",
+   "next"
+  ],
+  "result": "WAIT_STOP",
+  "active": "",
+  "waiting": "s",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s",
+   100,
+   false
+  ],
+  "result": "UNTRUSTED",
+  "active": "",
+  "waiting": "s",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "other"
+  ],
+  "result": "STALE",
+  "active": "",
+  "waiting": "s",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s",
+   0
+  ],
+  "result": "INVALID",
+  "active": "",
+  "waiting": "s",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s"
+  ],
+  "result": "STOP_CONFIRMED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "WALK_FORWARD",
+   "next"
+  ],
+  "result": "DUPLICATE",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "WALK_FORWARD",
+   "new"
+  ],
+  "result": "UNREGISTERED_OR_HELD",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_COMFORT_NOD",
+   "live"
+  ],
+  "result": "PREVIEW_b1",
+  "active": "live",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "OFFLINE",
+   "loss"
+  ],
+  "result": "CANCEL_AND_LATCH",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_COMFORT_NOD",
+   "late"
+  ],
+  "result": "LOCKED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "POWER_FAULT",
+   "f"
+  ],
+  "result": "CANCEL_AND_LATCH",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_IDLE_BREATHE",
+   "late"
+  ],
+  "result": "LOCKED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ }
+]

@@ -1,0 +1,186 @@
+{
+ "K1": {
+  "zone": 0,
+  "centroid_path_range": [
+   37.499255787294835,
+   40.924597916661014
+  ],
+  "max_exit_displacement_bound": 26.319702459536664,
+  "hip_span_deg": 29.999999999999996,
+  "wire_entry": [
+   -54.95,
+   -28.0,
+   58.54988
+  ],
+  "jr_face": [
+   -21.0,
+   -37.0,
+   76.0
+  ],
+  "loop_with_two_leads": 73.76197061936841,
+  "tail": 35.41618404083648,
+  "straight_proxy": 166.65141890642622,
+  "balance250": 83.34858109357378
+ },
+ "K0": {
+  "zone": 1,
+  "centroid_path_range": [
+   43.26927370375725,
+   48.455001749675986
+  ],
+  "max_exit_displacement_bound": 24.959074912244926,
+  "hip_span_deg": 29.999999999999996,
+  "wire_entry": [
+   45.6,
+   -34.0,
+   58.55
+  ],
+  "jr_face": [
+   40.5,
+   -14.0,
+   63.0
+  ],
+  "loop_with_two_leads": 73.76197061936841,
+  "tail": 22.302746467643846,
+  "straight_proxy": 160.66985432695216,
+  "balance250": 89.33014567304784
+ },
+ "K2": {
+  "zone": 2,
+  "centroid_path_range": [
+   28.96311552485001,
+   31.552378164526107
+  ],
+  "max_exit_displacement_bound": 8.009994967383756,
+  "hip_span_deg": 9.205200283759634,
+  "wire_entry": [
+   -6.4,
+   35.0,
+   58.54988
+  ],
+  "jr_face": [
+   -15.0,
+   42.0,
+   65.0
+  ],
+  "loop_with_two_leads": 73.76197061936841,
+  "tail": 12.82813127522477,
+  "straight_proxy": 133.92821580402637,
+  "balance250": 116.07178419597363
+ },
+ "K3": {
+  "zone": 3,
+  "centroid_path_range": [
+   31.956200088988655,
+   34.54952554996085
+  ],
+  "max_exit_displacement_bound": 7.906395913523224,
+  "hip_span_deg": 9.08589099913302,
+  "wire_entry": [
+   2.6500000000000004,
+   35.0,
+   58.54988
+  ],
+  "jr_face": [
+   12.0,
+   42.0,
+   65.0
+  ],
+  "loop_with_two_leads": 73.76197061936841,
+  "tail": 13.342542936576967,
+  "straight_proxy": 137.44521269375832,
+  "balance250": 112.55478730624168
+ },
+ "H1": {
+  "zone": 4,
+  "centroid_path_range": [
+   72.53269793451383,
+   72.53269793451383
+  ],
+  "max_exit_displacement_bound": 0.0,
+  "hip_span_deg": 0.0,
+  "wire_entry": [
+   0.5999999999999996,
+   17.45,
+   78.0
+  ],
+  "jr_face": [
+   -5.75,
+   -24.0,
+   78.75
+  ],
+  "loop_with_two_leads": 73.76197061936841,
+  "tail": 29.257264055273524,
+  "straight_proxy": 190.94478469675954,
+  "balance250": 59.05521530324046
+ },
+ "H0": {
+  "zone": 5,
+  "centroid_path_range": [
+   53.444196426391834,
+   53.444196426391834
+  ],
+  "max_exit_displacement_bound": 0.0,
+  "hip_span_deg": 0.0,
+  "wire_entry": [
+   33.6,
+   17.45,
+   78.0
+  ],
+  "jr_face": [
+   40.5,
+   -14.0,
+   71.0
+  ],
+  "loop_with_two_leads": 73.76197061936841,
+  "tail": 20.99315364589132,
+  "straight_proxy": 165.71074394620294,
+  "balance250": 84.28925605379706
+ },
+ "H2": {
+  "zone": 6,
+  "centroid_path_range": [
+   62.42279106443611,
+   62.42279106443611
+  ],
+  "max_exit_displacement_bound": 0.0,
+  "hip_span_deg": 0.0,
+  "wire_entry": [
+   -39.45012,
+   -35.0,
+   40.4
+  ],
+  "jr_face": [
+   -14.0,
+   -35.0,
+   49.0
+  ],
+  "loop_with_two_leads": 73.76197061936841,
+  "tail": 15.213990666961775,
+  "straight_proxy": 166.13325542441825,
+  "balance250": 83.86674457558175
+ },
+ "H3": {
+  "zone": 7,
+  "centroid_path_range": [
+   59.561515311138386,
+   59.561515311138386
+  ],
+  "max_exit_displacement_bound": 0.0,
+  "hip_span_deg": 0.0,
+  "wire_entry": [
+   3.4000000000000004,
+   16.54988,
+   71.5
+  ],
+  "jr_face": [
+   37.0,
+   31.0,
+   62.0
+  ],
+  "loop_with_two_leads": 73.76197061936841,
+  "tail": 34.951578963108375,
+  "straight_proxy": 181.3725395890347,
+  "balance250": 68.62746041096531
+ }
+}
