@@ -1,0 +1,124 @@
+{
+ "T58_H1_15_female": {
+  "touch_or_overlap_mm3": [
+   [
+    "T58_H1_15_pin",
+    2.4576
+   ],
+   [
+    "T58_H1_15_base",
+    1e-05
+   ]
+  ],
+  "other_low": {},
+  "DFR_motor": 10.0,
+  "rear_min": 8.0
+ },
+ "T58_H1_16_female": {
+  "touch_or_overlap_mm3": [
+   [
+    "T58_H1_16_pin",
+    2.4576
+   ],
+   [
+    "T58_H1_16_base",
+    1e-05
+   ]
+  ],
+  "other_low": {},
+  "DFR_motor": 10.0,
+  "rear_min": 8.0
+ },
+ "T58_H2_1_female": {
+  "touch_or_overlap_mm3": [
+   [
+    "T58_H2_1_pin",
+    2.4576
+   ],
+   [
+    "T58_H2_1_base",
+    2e-05
+   ]
+  ],
+  "other_low": {},
+  "DFR_motor": 10.0
+ },
+ "B36_female_J3-6": {
+  "touch_or_overlap_mm3": [
+   [
+    "B36_pinbase_J3-6",
+    0.0
+   ]
+  ],
+  "other_low": {},
+  "DFR_motor": 10.0
+ },
+ "B36_female_J3-7": {
+  "touch_or_overlap_mm3": [
+   [
+    "B36_pinbase_J3-7",
+    0.0
+   ]
+  ],
+  "other_low": {},
+  "DFR_motor": 10.0
+ },
+ "B36_female_J4-6": {
+  "touch_or_overlap_mm3": [
+   [
+    "B36_JR5",
+    7.06417
+   ],
+   [
+    "B36_pinbase_J4-6",
+    0.0
+   ]
+  ],
+  "other_low": {},
+  "DFR_motor": 10.0
+ },
+ "B36_female_J4-7": {
+  "touch_or_overlap_mm3": [
+   [
+    "B36_JR5",
+    7.06417
+   ],
+   [
+    "B36_pinbase_J4-7",
+    0.0
+   ]
+  ],
+  "other_low": {},
+  "DFR_motor": 10.0
+ },
+ "T58_OLED_1": {
+  "touch_or_overlap_mm3": [
+   [
+    "E01_OLED17009",
+    "not_manifold"
+   ]
+  ],
+  "other_low": {},
+  "DFR_motor": 10.0
+ },
+ "T58_OLED_2": {
+  "touch_or_overlap_mm3": [
+   [
+    "E01_OLED17009",
+    "not_manifold"
+   ]
+  ],
+  "other_low": {},
+  "DFR_motor": 10.0
+ },
+ "T58_OLED_3": {
+  "touch_or_overlap_mm3": [
+   [
+    "E01_OLED17009",
+    "not_manifold"
+   ]
+  ],
+  "other_low": {},
+  "DFR_motor": 10.0
+ }
+}

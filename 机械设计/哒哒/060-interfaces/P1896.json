@@ -1,0 +1,20 @@
+{
+  "S3": {
+    "P278_ServiceTray": [
+      "E05_S3_PCB",
+      0.5
+    ]
+  },
+  "released_S3": {},
+  "H7": {},
+  "UBEC": {},
+  "S2": {},
+  "lens_inward": {},
+  "lens_down": {
+    "S71_UpperShell_InternalSeat_CandidateA": [
+      "T60_glass",
+      1.25
+    ]
+  },
+  "lid": {}
+}

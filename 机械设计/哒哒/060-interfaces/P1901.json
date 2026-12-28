@@ -1,0 +1,37 @@
+{
+ "dxf_mm": [
+  77,
+  24.5,
+  5.5,
+  1
+ ],
+ "open_mm": [
+  74,
+  21.6,
+  4
+ ],
+ "pocket_mm": [
+  77.6,
+  25.1,
+  5.8
+ ],
+ "gap_glass_mm": 0.5,
+ "worst_plate_shell_intersect_mm3": 0.0,
+ "worst_gap_before_assembly_error_mm": 0.36999999999999744,
+ "plate_top_overlap_mm3": 0.0,
+ "tape_missing_backing_mm3": 0.0,
+ "top_to_bottom_mm3": 1.485795167284343e-06,
+ "lower_seam_mm": 0.5999816519960203,
+ "coaxial_checks": {
+  "S56_M2x4_head0": [
+   37.5,
+   -37.900001525878906,
+   45.04999923706055
+  ],
+  "S56_M2x4_shank0": [
+   37.5,
+   -37.900001525878906,
+   47.650001525878906
+  ]
+ }
+}

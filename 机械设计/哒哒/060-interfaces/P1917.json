@@ -1,0 +1,206 @@
+{
+ "T58_NKK / T58_H1_15": [
+  [
+   0.74869,
+   "T58_NKK1",
+   "T58_H1_15_female"
+  ],
+  [
+   3.66801,
+   "T60_power1",
+   "T58_H1_15_female"
+  ]
+ ],
+ "T58_NKK / T58_H1": [
+  [
+   0.74869,
+   "T58_NKK1",
+   "T58_H1_15_female"
+  ],
+  [
+   2.16924,
+   "T60_power1",
+   "T58_H1_12_pin"
+  ]
+ ],
+ "T58_NKK / W57_Return_JR2": [
+  [
+   0.95758,
+   "T58_NKK1",
+   "W57_Return_JR2"
+  ],
+  [
+   8.57617,
+   "T60_power1",
+   "W57_Return_JR2"
+  ]
+ ],
+ "T58_H1_15 / E16": [
+  [
+   0.86309,
+   "T58_H1_15_bend",
+   "E16_DFR0753_motor"
+  ],
+  [
+   2.11073,
+   "T58_H1_15_bend",
+   "E16_DFR0753_motor"
+  ]
+ ],
+ "T58_H1_16 / E16": [
+  [
+   0.97351,
+   "T58_H1_16_bend",
+   "E16_DFR0753_motor"
+  ],
+  [
+   3.48137,
+   "T58_H1_16_bend",
+   "E16_DFR0753_motor"
+  ]
+ ],
+ "T58_H1_15_bend / T58_H1_16_bend": [
+  [
+   0.432,
+   "T58_H1_15_bend",
+   "T58_H1_16_bend"
+  ],
+  [
+   0.94,
+   "T58_H1_15_bend",
+   "T58_H1_16_bend"
+  ]
+ ],
+ "T58_H2_1_female / P278": [
+  [
+   2.54782,
+   "T58_H2_1_female",
+   "P278_ServiceTray"
+  ],
+  [
+   2.54782,
+   "T58_H2_1_female",
+   "P278_ServiceTray"
+  ]
+ ],
+ "B36_UB / B36_female_J5": [
+  [
+   2.58785,
+   "B36_UB_input85",
+   "B36_female_J5-2_OLED"
+  ],
+  [
+   3.73665,
+   "B36_UB_input85",
+   "B36_female_J5-2_OLED"
+  ]
+ ],
+ "B36_UB / S71": [
+  [
+   0.84073,
+   "B36_UB_input85",
+   "S71_UpperShell_InternalSeat_CandidateA"
+  ],
+  [
+   0.84,
+   "B36_UB_body70",
+   "S71_UpperShell_InternalSeat_CandidateA"
+  ]
+ ],
+ "P1401 / C71_Fuse": [
+  [
+   0.5,
+   "P1401_UBEC_rail",
+   "C71_Fuse_RearKeeper"
+  ],
+  [
+   0.5,
+   "P1401_UBEC_rail",
+   "C71_Fuse_RearKeeper"
+  ]
+ ],
+ "P1401 / E10": [
+  [
+   0.85,
+   "P1401_UBEC_rail",
+   "E10_fuse_holder.002"
+  ],
+  [
+   0.85,
+   "P1401_UBEC_rail",
+   "E10_fuse_holder.002"
+  ]
+ ],
+ "T58_UBlead / T58_S2": [
+  [
+   1.27855,
+   "T58_UBlead_IN0",
+   "T58_S2_J3-6_RX16_BROWN"
+  ],
+  [
+   2.25286,
+   "T58_UBlead_IN0",
+   "T58_S2_J3-6_RX16_BROWN"
+  ]
+ ],
+ "T58_UBlead / E10": [
+  [
+   1.24566,
+   "T58_UBlead_OUT1",
+   "E10_fuse_holder.002"
+  ],
+  [
+   1.73004,
+   "T58_UBlead_OUT1",
+   "E10_fuse_holder.002"
+  ]
+ ],
+ "T58_OLED / S71": [
+  [
+   0.71,
+   "T58_OLED_1",
+   "S71_UpperShell_InternalSeat_CandidateA"
+  ],
+  [
+   0.71,
+   "T58_OLED_1",
+   "S71_UpperShell_InternalSeat_CandidateA"
+  ]
+ ],
+ "T58_H7 / S71": [
+  [
+   1.16,
+   "T58_H7_1",
+   "S71_UpperShell_InternalSeat_CandidateA"
+  ],
+  [
+   1.16,
+   "T58_H7_1",
+   "S71_UpperShell_InternalSeat_CandidateA"
+  ]
+ ],
+ "W57_Return_JR2 / S71": [
+  [
+   0.37719,
+   "W57_Return_JR2",
+   "S71_UpperShell_InternalSeat_CandidateA"
+  ],
+  [
+   1.49019,
+   "W57_Return_JR2",
+   "S71_UpperShell_InternalSeat_CandidateA"
+  ]
+ ],
+ "T58_H1_16_bend / P278": [
+  [
+   4.0136,
+   "T58_H1_16_bend",
+   "P278_ServiceTray"
+  ],
+  [
+   0.18687,
+   "T58_H1_16_bend",
+   "P278_ServiceTray"
+  ]
+ ]
+}

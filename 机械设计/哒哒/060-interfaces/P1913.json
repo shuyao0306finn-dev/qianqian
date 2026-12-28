@@ -1,0 +1,82 @@
+{
+ "T60_E09_cover / T58_H1_15": [
+  2.90876,
+  "T60_E09_cover10",
+  "T58_H1_15_female"
+ ],
+ "T60_E09_cover / T58_H1_16": [
+  5.28322,
+  "T60_E09_cover10",
+  "T58_H1_16_female"
+ ],
+ "T60_E09_cover10 / P278": [
+  1.8,
+  "T60_E09_cover10",
+  "P278_ServiceTray"
+ ],
+ "T60_E09_cover10 / T58_H1": [
+  2.27394,
+  "T60_E09_cover10",
+  "T58_H1_13_pin"
+ ],
+ "T58_H1_15_bend / T58_H1_16_bend": [
+  0.94,
+  "T58_H1_15_bend",
+  "T58_H1_16_bend"
+ ],
+ "T58_H1_16 / E16": [
+  3.48137,
+  "T58_H1_16_bend",
+  "E16_DFR0753_motor"
+ ],
+ "T58_H1_15 / E16": [
+  2.11073,
+  "T58_H1_15_bend",
+  "E16_DFR0753_motor"
+ ],
+ "T60_power / T58_H1_16": [
+  6.20774,
+  "T60_power1",
+  "T58_H1_16_female"
+ ],
+ "T58_UBlead / T58_UBlead": [
+  0.49968,
+  "T58_UBlead_IN0",
+  "T58_UBlead_IN1"
+ ],
+ "T58_H1_16_bend / P278": [
+  0.18687,
+  "T58_H1_16_bend",
+  "P278_ServiceTray"
+ ],
+ "B36_UB / T60_H4": [
+  7.56558,
+  "B36_UB_body70",
+  "T60_H4_lead0"
+ ],
+ "T60_E09_cover10 / T60_E09_cover11": [
+  2.0,
+  "T60_E09_cover10",
+  "T60_E09_cover11"
+ ],
+ "T58_UBlead_IN / inactive_old_Slack5_box": [
+  1.00418,
+  "T58_UBlead_IN0",
+  0.0
+ ],
+ "B36_UB / inactive_old_Slack5_box": [
+  0.0,
+  "B36_UB_input85",
+  169.66953
+ ],
+ "T60_Web / inactive_old_Slack5_box": [
+  8.0,
+  "T60_Web",
+  0.0
+ ],
+ "P1401 / inactive_old_Slack5_box": [
+  0.0,
+  "P1401_UBEC_rail",
+  63.39398
+ ]
+}
