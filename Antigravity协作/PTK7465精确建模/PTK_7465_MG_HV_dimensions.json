@@ -1,0 +1,132 @@
+{
+  "dimensions": {
+    "model": "PTK 7465 MG HV (5.5kg.cm @ 7.4V, 2S Lipo ready, 12g)",
+    "frame_note": "Matches Dada P20_PTK_*_BODY local frame: X=length (shaft at X=0), Y=height from bottom, Z=width",
+    "body_length_mm": 23.9,
+    "body_x_min_mm": -6.3,
+    "body_x_max_mm": 17.6,
+    "body_width_mm": 12.0,
+    "flange_length_mm": 31.8,
+    "flange_x_min_mm": -10.25,
+    "flange_x_max_mm": 21.55,
+    "flange_y_bottom_mm": 16.4,
+    "flange_thickness_mm": 1.5,
+    "flange_y_top_mm": 17.9,
+    "hole_center_span_mm": 27.8,
+    "hole_x_left_mm": -8.25,
+    "hole_x_right_mm": 19.55,
+    "hole_diameter_mm": 2.0,
+    "case_top_y_mm": 22.0,
+    "main_boss_center_x_mm": 0.0,
+    "main_boss_diameter_mm": 11.8,
+    "main_boss_y_bottom_mm": 22.0,
+    "main_boss_y_step_mm": 25.8,
+    "main_boss_collar_diameter_mm": 10.6,
+    "main_boss_y_top_mm": 26.6,
+    "secondary_boss_center_x_mm": 6.1,
+    "secondary_boss_diameter_mm": 6.6,
+    "secondary_boss_x_max_mm": 9.4,
+    "secondary_boss_y_bottom_mm": 22.0,
+    "secondary_boss_y_top_mm": 25.0,
+    "secondary_pin_center_x_mm": 6.1,
+    "secondary_pin_diameter_mm": 3.4,
+    "secondary_pin_x_max_mm": 7.8,
+    "secondary_pin_y_bottom_mm": 25.0,
+    "secondary_pin_y_top_mm": 26.0,
+    "shaft_diameter_mm": 5.0,
+    "shaft_spline": "25T",
+    "shaft_y_bottom_mm": 26.6,
+    "shaft_y_top_mm": 29.8,
+    "wire_exit_x_min_mm": -8.5,
+    "wire_exit_x_max_mm": -6.3,
+    "wire_exit_y_min_mm": 2.0,
+    "wire_exit_y_max_mm": 6.0,
+    "wire_exit_width_z_mm": 4.4,
+    "electrical_official": {
+      "voltage_range_v": "4.8V - 8.4V (2S Lipo ready)",
+      "stall_torque_5v_kgcm": 3.8,
+      "stall_torque_6v_kgcm": 4.5,
+      "stall_torque_7_4v_kgcm": 5.5,
+      "stall_torque_8_4v_kgcm": 5.8,
+      "speed_6v_sec_60deg": 0.092,
+      "speed_7_4v_sec_60deg": 0.075,
+      "pwm_range_us": "500 - 2500",
+      "neutral_us": 1520,
+      "refresh_hz": 333,
+      "mass_g": 12.0
+    }
+  },
+  "mesh_audit": {
+    "BODY": {
+      "verts": 499,
+      "faces": 270,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "volume_mm3": 6987.499,
+      "watertight": true
+    },
+    "SECONDARY_BOSS_ONLY": {
+      "verts": 192,
+      "faces": 100,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "volume_mm3": 111.396,
+      "watertight": true
+    },
+    "SHAFT": {
+      "verts": 96,
+      "faces": 50,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "volume_mm3": 62.653,
+      "watertight": true
+    },
+    "WIRE_ROOT": {
+      "verts": 8,
+      "faces": 6,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "volume_mm3": 38.72,
+      "watertight": true
+    },
+    "ZUP_FULL": {
+      "verts": 597,
+      "faces": 320,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "volume_mm3": 7050.152,
+      "watertight": true
+    }
+  },
+  "collision_audit": {
+    "checked": true,
+    "part27_stl_sha256_prefix": "14c002e875e2 (identical across P1518/P1519/P1541_B/P1605_P1519)",
+    "part28_stl_sha256_prefix": "0d2a8dfbceb8 (identical across P1518/P1519/P1541_B/P1605_P1519)",
+    "part27_local_bbox_mm": {
+      "x": [-10.45, 21.75],
+      "y": [-11.65, 16.69],
+      "z": [-14.40, 20.00]
+    },
+    "part27_alignment_formula": "X_27 = X_servo, Y_27 = Z_servo, Z_27 = 26.60 - Y_servo",
+    "part27_seated_and_sliding_dx0_to_30mm": {
+      "secondary_boss_overlap_mm3": 0.0,
+      "secondary_boss_min_clearance_seated_mm": 5.319,
+      "secondary_boss_min_clearance_sliding_mm": 4.131,
+      "secondary_boss_vs_part28_min_clearance_mm": 10.154,
+      "front_ear_seat_min_clearance_mm": 0.0,
+      "front_ear_seat_coplanar_hits_at_dx0": 110,
+      "front_ear_seat_gap_at_dx0_mm": 0.070,
+      "rear_entry_throat_width_y_mm": 12.700,
+      "rear_entry_single_side_clearance_mm": 0.350,
+      "part28_vs_rear_ear_min_clearance_mm": 0.0,
+      "top_down_drop_dz2_interference_mm3": 59.278
+    },
+    "p1812_full_assembly_4slots": {
+      "blend_file": "P1812_preview.blend",
+      "placeholder_local_bbox_matches_exact": true,
+      "secondary_boss_vs_rigid_brackets_overlap_mm3": 0.0,
+      "secondary_boss_vs_horn_plan_envelope_min_dist_mm": 1.000,
+      "note": "Secondary boss upper pin cap reaches Y=26.0mm (only 1.00mm below P156/P191 HornPlanEnvelope); Dada must substitute accurate PTK model to verify real horn thickness and motion clearance."
+    }
+  }
+}

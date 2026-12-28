@@ -1,0 +1,100 @@
+﻿blender.exe : TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+At line:202 char:1
++ & "C:\Program Files\Blender Foundation\Blender 4.2\blender.exe" --bac ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (TBBmalloc: skip...function _msize:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+BlenderMCP addon registered
+==========================================================
+1. S2 + 10 DUPONT HEADERS + WIRE BEND vs 08 (P1401_UBEC_rail) & UBEC & UPPER SHELL
+==========================================================
+  B36_PCB                   : ([11.5, 45.9], [-26.0, -0.6], [57.0, 58.7])
+  P1401_UBEC_rail           : ([-13.0, 17.0], [-25.7, 2.25], [59.05, 77.5])
+  B36_UB_input85            : ([-20.72, -8.72], [-15.2, 2.0], [77.5, 86.0])
+  B36_UB_body70             : ([-8.72, 30.46], [-15.2, 2.0], [77.5, 84.5])
+  B36_UB_sleeve             : ([30.46, 36.37], [-12.6, -0.6], [77.5, 83.5])
+  P1275_磁环假设                : ([1.5, 10.5], [-32.0, -16.0], [66.0, 82.0])
+  P1275_插头假设                : ([-21.0, -5.0], [-34.5, -29.5], [77.0, 81.0])
+  B36_female_J2-8_OLED         XY=( 36.84, -1.87) Z=[61.24, 73.7] | 14mm_shell_hit=[] | wire_hit=['B36_UB_sleeve', 'S71_UpperShell_InternalSeat_CandidateA'] | directly_above=['S71_UpperShell_InternalSeat_CandidateA@Z=84.38(clr=10.68mm)']
+  B36_female_J3-6_RX16_BROWN   XY=( 31.76,-24.73) Z=[61.24, 73.7] | 14mm_shell_hit=[] | wire_hit=['S71_UpperShell_InternalSeat_CandidateA'] | directly_above=['S71_UpperShell_InternalSeat_CandidateA@Z=83.09(clr=9.39mm)']
+  B36_female_J3-7_GND_RED      XY=( 34.30,-24.73) Z=[61.24, 73.7] | 14mm_shell_hit=[] | wire_hit=['S71_UpperShell_InternalSeat_CandidateA'] | directly_above=['S71_UpperShell_InternalSeat_CandidateA@Z=82.63(clr=8.93mm)']
+  B36_female_J4-6_TX17_WHITE   XY=( 31.76,-22.19) Z=[61.24, 73.7] | 14mm_shell_hit=[] | wire_hit=['S71_UpperShell_InternalSeat_CandidateA'] | directly_above=['S71_UpperShell_InternalSeat_CandidateA@Z=83.66(clr=9.96mm)']
+  B36_female_J4-7_OLED_GND     XY=( 34.30,-22.19) Z=[61.24, 73.7] | 14mm_shell_hit=[] | wire_hit=['S71_UpperShell_InternalSeat_CandidateA'] | directly_above=['S71_UpperShell_InternalSeat_CandidateA@Z=83.20(clr=9.50mm)']
+  B36_female_J5-2_OLED         XY=( 21.60, -4.41) Z=[61.24, 73.7] | 14mm_shell_hit=[] | wire_hit=['B36_UB_body70'] | directly_above=['B36_UB_body70@Z=77.50(clr=3.80mm)', 'S71_UpperShell_InternalSeat_CandidateA@Z=86.73(clr=13.03mm)']
+  B36_female_J5-3_OLED         XY=( 24.14, -4.41) Z=[61.24, 73.7] | 14mm_shell_hit=[] | wire_hit=['B36_UB_body70'] | directly_above=['B36_UB_body70@Z=77.50(clr=3.80mm)', 'S71_UpperShell_InternalSeat_CandidateA@Z=86.43(clr=12.73mm)']
+  B36_female_J5-4_OLED         XY=( 26.68, -4.41) Z=[61.24, 73.7] | 14mm_shell_hit=[] | wire_hit=['B36_UB_body70'] | directly_above=['B36_UB_body70@Z=77.50(clr=3.80mm)', 'S71_UpperShell_InternalSeat_CandidateA@Z=86.12(clr=12.42mm)']
+  B36_female_J5-6_OLED         XY=( 31.76, -4.41) Z=[61.24, 73.7] | 14mm_shell_hit=[] | wire_hit=['B36_UB_sleeve', 'S71_UpperShell_InternalSeat_CandidateA'] | directly_above=['B36_UB_sleeve@Z=77.50(clr=3.80mm)', 'S71_UpperShell_InternalSeat_CandidateA@Z=85.29(clr=11.59mm)']
+  B36_female_J5-7_OLED         XY=( 34.30, -4.41) Z=[61.24, 73.7] | 14mm_shell_hit=[] | wire_hit=['B36_UB_sleeve', 'S71_UpperShell_InternalSeat_CandidateA'] | directly_above=['B36_UB_sleeve@Z=77.50(clr=3.80mm)', 'S71_UpperShell_InternalSeat_CandidateA@Z=84.87(clr=11.17mm)']
+
+==========================================================
+2. S3 CORE BOARD (E05/E06) + REAL VERTICAL UART1 DUPONT + USB-C + SPEAKER PLUG vs SHELL/TRAY
+==========================================================
+  E05_S3_PCB                            : ([-31.55, 31.55], [2.5, 30.5], [60.8, 62.5])
+  E06_S3_connector_and_module           : ([-29.0, 30.5], [3.6, 29.2], [62.5, 74.5])
+  C71_S3_RemovableRail                  : ([-36.4, -30.35], [4.5, 28.5], [60.5, 63.7])
+  P278_ServiceTray                      : ([-49.4, 49.4], [-28.25, 44.5], [51.9, 75.3])
+  S71_UpperShell_InternalSeat_CandidateA: ([-84.12, 84.12], [-55.83, 61.85], [47.5, 90.46])
+  P300_Joined                           : ([-82.8, 82.8], [-55.35, 61.5], [25.0, 53.5])
+  Shell inner roof Z directly above S3 board (S3 PCB top Z=62.50, E06 top Z=74.50):
+    S3_pin_row_Ymin : X=-27->Z=85.6(above_PCB=23.1mm) | X=-12->Z=87.2(above_PCB=24.7mm) | X=3->Z=87.5(above_PCB=25.0mm) | X=18->Z=86.6(above_PCB=24.1mm) | X=27->Z=85.6(above_PCB=23.1mm)
+    S3_center       : X=-27->Z=83.6(above_PCB=21.1mm) | X=-12->Z=85.1(above_PCB=22.6mm) | X=3->Z=85.4(above_PCB=22.9mm) | X=18->Z=84.5(above_PCB=22.0mm) | X=27->Z=83.6(above_PCB=21.1mm)
+    S3_pin_row_Ymax : X=-27->Z=80.4(above_PCB=17.9mm) | X=-12->Z=81.7(above_PCB=19.2mm) | X=3->Z=82.0(above_PCB=19.5mm) | X=18->Z=81.2(above_PCB=18.7mm) | X=27->Z=80.4(above_PCB=17.9mm)
+
+==========================================================
+3. OLED 17009 (E01) BACKSIDE H7 7-PIN DUPONT SPACE CHECK
+==========================================================
+  E01_OLED17009 bbox: X=[-32.62, 32.62] Y=[-49.25, -41.25] Z=[39.11, 69.89]
+  Clearance behind OLED (shooting +Y from OLED back Y=-41.25):
+    OLED back (X=-22.6, Z= 54.5) -> + 9.15mm hits A82_JR0
+    OLED back (X=-22.6, Z= 63.9) -> + 9.15mm hits A82_JR0
+    OLED back (X= -7.6, Z= 54.5) -> +14.65mm hits P278_ServiceTray
+    OLED back (X= -7.6, Z= 63.9) -> +16.90mm hits E10_fuse_holder.002
+    OLED back (X=  0.0, Z= 54.5) -> +14.65mm hits P278_ServiceTray
+    OLED back (X=  7.6, Z= 54.5) -> +14.65mm hits P278_ServiceTray
+    OLED back (X=  7.6, Z= 63.9) -> +16.45mm hits F71_S2_M2x4_Head_-23
+    OLED back (X= 22.6, Z= 54.5) -> +12.90mm hits P278_ServiceTray
+
+==========================================================
+4. MG90S HIP SERVOS (A82_Hip0..3) BOLT SPAN & REAL DIMENSIONS AUDIT
+==========================================================
+  Hip0: body=([52.26, 64.54], [-30.21, -7.49], [35.5, 59.72]) | bolt_center_span=27.90mm (MG90S real ~27.5-28.0mm)
+  Hip1: body=([-63.54, -51.26], [-25.11, -2.39], [35.5, 59.72]) | bolt_center_span=27.90mm (MG90S real ~27.5-28.0mm)
+  Hip2: body=([-63.54, -51.26], [12.99, 35.71], [35.5, 59.72]) | bolt_center_span=27.90mm (MG90S real ~27.5-28.0mm)
+  Hip3: body=([51.26, 63.54], [12.99, 35.71], [35.5, 59.72]) | bolt_center_span=27.90mm (MG90S real ~27.5-28.0mm)
+
+==========================================================
+5. NKK SWITCH, FUSE HOLDER, BATTERY, DFR0753, SPEAKER BBOX & CLEARANCE
+==========================================================
+  E02_battery_2S                  : ([-33.5, 33.5], [-19.5, 17.5], [28.5, 50.5])
+  E07_speaker                     : ([-17.5, 17.5], [-46.5, -21.5], [30.9, 37.1])
+  E08_NKK_switch_body             : ([-11.3, 11.3], [39.0, 60.5], [51.6, 66.6])
+  E09_NKK_terminal_sleeves        : ([-6.6, 6.6], [31.5, 38.5], [54.5, 61.6])
+  E17_NKK_flange_ENVELOPE         : ([-14.8, 14.8], [60.5, 63.5], [48.6, 69.6])
+  E10_fuse_holder.002             : ([-45.5, -0.5], [-24.25, -1.75], [56.5, 75.0])
+  E16_DFR0753_logic               : ([-12.5, 12.5], [21.0, 41.0], [30.0, 37.7])
+  E16_DFR0753_motor               : ([-12.5, 12.5], [23.8, 43.8], [43.5, 51.2])
+  E12_AM1015_mated_battery_half   : ([-47.0, -39.0], [-18.0, -4.0], [39.5, 46.5])
+  E13_AM1015_mated_robot_half     : ([-47.0, -39.0], [-4.0, 10.0], [39.5, 46.5])
+  E14_battery_DC_tail_socket      : ([38.0, 50.0], [-7.0, -1.0], [39.5, 46.5])
+
+==========================================================
+6. FULL STATIC INTERFERENCE CHECK (ALL ACTIVE VISIBLE PARTS, EXCLUDING _service/BOLTS/HORN-SHAFT)
+==========================================================
+  Checking 23 structural parts vs 105 hardware/wire objects + struct-vs-struct...
+  TOTAL_OVERLAPS_GT_0.05mm3 = 10
+    OVERLAP  669.240 mm3 (  17 faces) : B36_MCU  <-->  B36_solder
+    OVERLAP   86.801 mm3 ( 116 faces) : A82_Drive3_0  <-->  A82_Hip3_3
+    OVERLAP   86.801 mm3 ( 116 faces) : A82_Drive2_0  <-->  A82_Hip2_3
+    OVERLAP   86.801 mm3 ( 114 faces) : A82_Drive1_0  <-->  A82_Hip1_3
+    OVERLAP   86.801 mm3 ( 118 faces) : A82_Drive0_0  <-->  A82_Hip0_3
+    OVERLAP   25.755 mm3 (  14 faces) : B36_solder  <-->  B36_USB
+    OVERLAP    2.387 mm3 (  37 faces) : A82_Drive3_1  <-->  A82_Hip3_3
+    OVERLAP    2.387 mm3 (  40 faces) : A82_Drive2_1  <-->  A82_Hip2_3
+    OVERLAP    2.387 mm3 (  36 faces) : A82_Drive1_1  <-->  A82_Hip1_3
+    OVERLAP    2.387 mm3 (  43 faces) : A82_Drive0_1  <-->  A82_Hip0_3
+BlenderMCP addon unregistered
+Blender 4.2.20 LTS (hash 6df22026265d built 2026-04-21 01:34:26)
+Read blend: "<WORKSPACE>\机械设计\哒哒\协作79_PTK7465可行性\P1812_preview.blend"
+
+Blender quit
