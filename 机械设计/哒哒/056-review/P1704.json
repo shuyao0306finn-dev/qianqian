@@ -1,0 +1,1280 @@
+[
+ {
+  "event": [
+   "ACT_IDLE_BREATHE",
+   "t0"
+  ],
+  "result": "PREVIEW_a6",
+  "active": "t0",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_IDLE_BREATHE",
+   "t0"
+  ],
+  "result": "DUPLICATE",
+  "active": "t0",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t0",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t0"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_COMFORT_NOD",
+   "t1"
+  ],
+  "result": "PREVIEW_b1",
+  "active": "t1",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_COMFORT_NOD",
+   "t1"
+  ],
+  "result": "DUPLICATE",
+  "active": "t1",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t1",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t1"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_CURIOUS_TILT",
+   "t2"
+  ],
+  "result": "PREVIEW_a0",
+  "active": "t2",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_CURIOUS_TILT",
+   "t2"
+  ],
+  "result": "DUPLICATE",
+  "active": "t2",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t2",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t2"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_WAVE_RIGHT",
+   "t3"
+  ],
+  "result": "PREVIEW_wave_visual",
+  "active": "t3",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_WAVE_RIGHT",
+   "t3"
+  ],
+  "result": "DUPLICATE",
+  "active": "t3",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t3",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t3"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_SHY_TUCK",
+   "t4"
+  ],
+  "result": "PREVIEW_a7",
+  "active": "t4",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_SHY_TUCK",
+   "t4"
+  ],
+  "result": "DUPLICATE",
+  "active": "t4",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t4",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t4"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_SIDE_A",
+   "t5"
+  ],
+  "result": "PREVIEW_Side A",
+  "active": "t5",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_SIDE_A",
+   "t5"
+  ],
+  "result": "DUPLICATE",
+  "active": "t5",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t5",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t5"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_SIDE_B",
+   "t6"
+  ],
+  "result": "PREVIEW_Side B",
+  "active": "t6",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_SIDE_B",
+   "t6"
+  ],
+  "result": "DUPLICATE",
+  "active": "t6",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t6",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t6"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_TURN_CW",
+   "t7"
+  ],
+  "result": "PREVIEW_Turn CW 1",
+  "active": "t7",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_TURN_CW",
+   "t7"
+  ],
+  "result": "DUPLICATE",
+  "active": "t7",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t7",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t7"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_TURN_CCW",
+   "t8"
+  ],
+  "result": "PREVIEW_Turn CCW 1",
+  "active": "t8",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_TURN_CCW",
+   "t8"
+  ],
+  "result": "DUPLICATE",
+  "active": "t8",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t8",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t8"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_WAVE_A",
+   "t9"
+  ],
+  "result": "PREVIEW_Wave A",
+  "active": "t9",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_WAVE_A",
+   "t9"
+  ],
+  "result": "DUPLICATE",
+  "active": "t9",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t9",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t9"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_WAVE_B",
+   "t10"
+  ],
+  "result": "PREVIEW_Wave B",
+  "active": "t10",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_WAVE_B",
+   "t10"
+  ],
+  "result": "DUPLICATE",
+  "active": "t10",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t10",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t10"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "t11"
+  ],
+  "result": "PREVIEW_Forward",
+  "active": "t11",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "t11"
+  ],
+  "result": "DUPLICATE",
+  "active": "t11",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_NONE",
+   "n"
+  ],
+  "result": "NO_NEW_MOTION",
+  "active": "t11",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "t11"
+  ],
+  "result": "FINISHED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_SIDE_A",
+   "m0"
+  ],
+  "result": "PREVIEW_Side A",
+  "active": "m0",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_STOP_HOLD",
+   "s0"
+  ],
+  "result": "CANCEL_NOW",
+  "active": "",
+  "waiting": "s0",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACK",
+   "s0"
+  ],
+  "result": "NO_COMPLETION",
+  "active": "",
+  "waiting": "s0",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s0",
+   50,
+   false
+  ],
+  "result": "UNTRUSTED",
+  "active": "",
+  "waiting": "s0",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "stale"
+  ],
+  "result": "STALE",
+  "active": "",
+  "waiting": "s0",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "p0"
+  ],
+  "result": "WAIT_STOP",
+  "active": "",
+  "waiting": "s0",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s0"
+  ],
+  "result": "STOP_CONFIRMED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "p0"
+  ],
+  "result": "DUPLICATE",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_SIDE_B",
+   "m1"
+  ],
+  "result": "PREVIEW_Side B",
+  "active": "m1",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_STOP_HOLD",
+   "s1"
+  ],
+  "result": "CANCEL_NOW",
+  "active": "",
+  "waiting": "s1",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACK",
+   "s1"
+  ],
+  "result": "NO_COMPLETION",
+  "active": "",
+  "waiting": "s1",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s1",
+   50,
+   false
+  ],
+  "result": "UNTRUSTED",
+  "active": "",
+  "waiting": "s1",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "stale"
+  ],
+  "result": "STALE",
+  "active": "",
+  "waiting": "s1",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "p1"
+  ],
+  "result": "WAIT_STOP",
+  "active": "",
+  "waiting": "s1",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s1"
+  ],
+  "result": "STOP_CONFIRMED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "p1"
+  ],
+  "result": "DUPLICATE",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_TURN_CW",
+   "m2"
+  ],
+  "result": "PREVIEW_Turn CW 1",
+  "active": "m2",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_STOP_HOLD",
+   "s2"
+  ],
+  "result": "CANCEL_NOW",
+  "active": "",
+  "waiting": "s2",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACK",
+   "s2"
+  ],
+  "result": "NO_COMPLETION",
+  "active": "",
+  "waiting": "s2",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s2",
+   50,
+   false
+  ],
+  "result": "UNTRUSTED",
+  "active": "",
+  "waiting": "s2",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "stale"
+  ],
+  "result": "STALE",
+  "active": "",
+  "waiting": "s2",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "p2"
+  ],
+  "result": "WAIT_STOP",
+  "active": "",
+  "waiting": "s2",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s2"
+  ],
+  "result": "STOP_CONFIRMED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "p2"
+  ],
+  "result": "DUPLICATE",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_TURN_CCW",
+   "m3"
+  ],
+  "result": "PREVIEW_Turn CCW 1",
+  "active": "m3",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_STOP_HOLD",
+   "s3"
+  ],
+  "result": "CANCEL_NOW",
+  "active": "",
+  "waiting": "s3",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACK",
+   "s3"
+  ],
+  "result": "NO_COMPLETION",
+  "active": "",
+  "waiting": "s3",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s3",
+   50,
+   false
+  ],
+  "result": "UNTRUSTED",
+  "active": "",
+  "waiting": "s3",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "stale"
+  ],
+  "result": "STALE",
+  "active": "",
+  "waiting": "s3",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "p3"
+  ],
+  "result": "WAIT_STOP",
+  "active": "",
+  "waiting": "s3",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s3"
+  ],
+  "result": "STOP_CONFIRMED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "p3"
+  ],
+  "result": "DUPLICATE",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_WAVE_A",
+   "m4"
+  ],
+  "result": "PREVIEW_Wave A",
+  "active": "m4",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_STOP_HOLD",
+   "s4"
+  ],
+  "result": "CANCEL_NOW",
+  "active": "",
+  "waiting": "s4",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACK",
+   "s4"
+  ],
+  "result": "NO_COMPLETION",
+  "active": "",
+  "waiting": "s4",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s4",
+   50,
+   false
+  ],
+  "result": "UNTRUSTED",
+  "active": "",
+  "waiting": "s4",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "stale"
+  ],
+  "result": "STALE",
+  "active": "",
+  "waiting": "s4",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "p4"
+  ],
+  "result": "WAIT_STOP",
+  "active": "",
+  "waiting": "s4",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s4"
+  ],
+  "result": "STOP_CONFIRMED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "p4"
+  ],
+  "result": "DUPLICATE",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_WAVE_B",
+   "m5"
+  ],
+  "result": "PREVIEW_Wave B",
+  "active": "m5",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_STOP_HOLD",
+   "s5"
+  ],
+  "result": "CANCEL_NOW",
+  "active": "",
+  "waiting": "s5",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACK",
+   "s5"
+  ],
+  "result": "NO_COMPLETION",
+  "active": "",
+  "waiting": "s5",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s5",
+   50,
+   false
+  ],
+  "result": "UNTRUSTED",
+  "active": "",
+  "waiting": "s5",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "stale"
+  ],
+  "result": "STALE",
+  "active": "",
+  "waiting": "s5",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "p5"
+  ],
+  "result": "WAIT_STOP",
+  "active": "",
+  "waiting": "s5",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s5"
+  ],
+  "result": "STOP_CONFIRMED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "p5"
+  ],
+  "result": "DUPLICATE",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "m6"
+  ],
+  "result": "PREVIEW_Forward",
+  "active": "m6",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_STOP_HOLD",
+   "s6"
+  ],
+  "result": "CANCEL_NOW",
+  "active": "",
+  "waiting": "s6",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACK",
+   "s6"
+  ],
+  "result": "NO_COMPLETION",
+  "active": "",
+  "waiting": "s6",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s6",
+   50,
+   false
+  ],
+  "result": "UNTRUSTED",
+  "active": "",
+  "waiting": "s6",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "stale"
+  ],
+  "result": "STALE",
+  "active": "",
+  "waiting": "s6",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "p6"
+  ],
+  "result": "WAIT_STOP",
+  "active": "",
+  "waiting": "s6",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s6"
+  ],
+  "result": "STOP_CONFIRMED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "PREVIEW_FORWARD",
+   "p6"
+  ],
+  "result": "DUPLICATE",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_HAPPY_BOUNCE",
+   "a"
+  ],
+  "result": "UNREGISTERED_OR_HELD",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_CELEBRATE_CLAWS",
+   "b"
+  ],
+  "result": "UNREGISTERED_OR_HELD",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_SLEEP_SETTLE",
+   "c"
+  ],
+  "result": "UNREGISTERED_OR_HELD",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "angles:90",
+   "d"
+  ],
+  "result": "UNREGISTERED_OR_HELD",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_WAVE_RIGHT",
+   "e",
+   0
+  ],
+  "result": "INVALID",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_WAVE_RIGHT",
+   "f"
+  ],
+  "result": "PREVIEW_wave_visual",
+  "active": "f",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_CURIOUS_TILT",
+   "g"
+  ],
+  "result": "BUSY",
+  "active": "f",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_STOP_HOLD",
+   "s"
+  ],
+  "result": "CANCEL_NOW",
+  "active": "",
+  "waiting": "s",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "DONE",
+   "f"
+  ],
+  "result": "STALE",
+  "active": "",
+  "waiting": "s",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACK",
+   "s"
+  ],
+  "result": "NO_COMPLETION",
+  "active": "",
+  "waiting": "s",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "WALK_FORWARD",
+   "next"
+  ],
+  "result": "WAIT_STOP",
+  "active": "",
+  "waiting": "s",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s",
+   100,
+   false
+  ],
+  "result": "UNTRUSTED",
+  "active": "",
+  "waiting": "s",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "other"
+  ],
+  "result": "STALE",
+  "active": "",
+  "waiting": "s",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s",
+   0
+  ],
+  "result": "INVALID",
+  "active": "",
+  "waiting": "s",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "STOP_DONE",
+   "s"
+  ],
+  "result": "STOP_CONFIRMED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "WALK_FORWARD",
+   "next"
+  ],
+  "result": "DUPLICATE",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "WALK_FORWARD",
+   "new"
+  ],
+  "result": "UNREGISTERED_OR_HELD",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_COMFORT_NOD",
+   "live"
+  ],
+  "result": "PREVIEW_b1",
+  "active": "live",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "OFFLINE",
+   "loss"
+  ],
+  "result": "CANCEL_AND_LATCH",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_COMFORT_NOD",
+   "late"
+  ],
+  "result": "LOCKED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "POWER_FAULT",
+   "f"
+  ],
+  "result": "CANCEL_AND_LATCH",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ },
+ {
+  "event": [
+   "ACT_IDLE_BREATHE",
+   "late"
+  ],
+  "result": "LOCKED",
+  "active": "",
+  "waiting": "",
+  "physical_output": "ACT_NONE"
+ }
+]

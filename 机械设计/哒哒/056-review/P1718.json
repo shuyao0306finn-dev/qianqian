@@ -1,0 +1,156 @@
+{
+ "Listen": {
+  "samples": 52,
+  "immediate_failed": 0,
+  "min_immediate": 66.60532919533267,
+  "mu_max": 0.014074953963486502,
+  "hold_candidates": 52,
+  "max_wait": 0.0,
+  "max_travel": 0.0,
+  "min_settled": 66.60532919533267,
+  "max_later_lifts": 0
+ },
+ "Tilt": {
+  "samples": 52,
+  "immediate_failed": 0,
+  "min_immediate": 55.97561133197126,
+  "mu_max": 0.11077005067823607,
+  "hold_candidates": 52,
+  "max_wait": 0.0,
+  "max_travel": 0.0,
+  "min_settled": 55.97561133197126,
+  "max_later_lifts": 0
+ },
+ "Nod": {
+  "samples": 52,
+  "immediate_failed": 0,
+  "min_immediate": 66.60532919533267,
+  "mu_max": 0.029958564536508733,
+  "hold_candidates": 52,
+  "max_wait": 0.0,
+  "max_travel": 0.0,
+  "min_settled": 66.60532919533267,
+  "max_later_lifts": 0
+ },
+ "Lift gaze": {
+  "samples": 52,
+  "immediate_failed": 0,
+  "min_immediate": 63.51528757674207,
+  "mu_max": 0.0423559811427918,
+  "hold_candidates": 52,
+  "max_wait": 0.0,
+  "max_travel": 0.0,
+  "min_settled": 63.51528757674207,
+  "max_later_lifts": 0
+ },
+ "Wave A": {
+  "samples": 262,
+  "immediate_failed": 0,
+  "min_immediate": 4.607978336839357,
+  "mu_max": 0.02374711113720768,
+  "hold_candidates": 111,
+  "max_wait": 3.02,
+  "max_travel": 2.6381617652786074,
+  "min_settled": 59.19841582273225,
+  "max_later_lifts": 1
+ },
+ "Side A": {
+  "samples": 123,
+  "immediate_failed": 27,
+  "min_immediate": -7.362416266042178,
+  "mu_max": 0.40286840870420737,
+  "hold_candidates": 30,
+  "max_wait": 0.24,
+  "max_travel": 4.849769465673864,
+  "min_settled": 57.41418020061763,
+  "max_later_lifts": 1
+ },
+ "Turn CW 1": {
+  "samples": 108,
+  "immediate_failed": 21,
+  "min_immediate": -2.77058434192784,
+  "mu_max": 0.4511727168173629,
+  "hold_candidates": 30,
+  "max_wait": 0.28,
+  "max_travel": 9.020396216723325,
+  "min_settled": 49.52003198765373,
+  "max_later_lifts": 2
+ },
+ "Turn CW 2": {
+  "samples": 108,
+  "immediate_failed": 21,
+  "min_immediate": -2.7705843419278438,
+  "mu_max": 0.45117271681736476,
+  "hold_candidates": 30,
+  "max_wait": 0.28,
+  "max_travel": 9.020396216723327,
+  "min_settled": 49.520031987653724,
+  "max_later_lifts": 2
+ },
+ "Side B": {
+  "samples": 123,
+  "immediate_failed": 33,
+  "min_immediate": -5.6231434808813,
+  "mu_max": 0.4091203435321043,
+  "hold_candidates": 30,
+  "max_wait": 0.38,
+  "max_travel": 5.806672380015237,
+  "min_settled": 58.80911314105066,
+  "max_later_lifts": 2
+ },
+ "Wave B": {
+  "samples": 262,
+  "immediate_failed": 0,
+  "min_immediate": 4.042153307432445,
+  "mu_max": 0.026467557135334403,
+  "hold_candidates": 111,
+  "max_wait": 3.02,
+  "max_travel": 2.6180281190592245,
+  "min_settled": 59.38939454529661,
+  "max_later_lifts": 1
+ },
+ "Turn CCW 1": {
+  "samples": 108,
+  "immediate_failed": 18,
+  "min_immediate": 2.1006835508415485,
+  "mu_max": 0.43901739456243005,
+  "hold_candidates": 30,
+  "max_wait": 0.28,
+  "max_travel": 8.616857479308141,
+  "min_settled": 50.11080378043497,
+  "max_later_lifts": 2
+ },
+ "Turn CCW 2": {
+  "samples": 108,
+  "immediate_failed": 18,
+  "min_immediate": 2.100683550841529,
+  "mu_max": 0.4390173945624307,
+  "hold_candidates": 30,
+  "max_wait": 0.28,
+  "max_travel": 8.61685747930814,
+  "min_settled": 50.11080378043498,
+  "max_later_lifts": 2
+ },
+ "Forward": {
+  "samples": 180,
+  "immediate_failed": 18,
+  "min_immediate": 0.0808679189381234,
+  "mu_max": 0.3226894210746866,
+  "hold_candidates": 60,
+  "max_wait": 0.2,
+  "max_travel": 6.112600234230155,
+  "min_settled": 51.38351842050578,
+  "max_later_lifts": 1
+ },
+ "Rest": {
+  "samples": 41,
+  "immediate_failed": 0,
+  "min_immediate": 66.6053291953327,
+  "mu_max": 0.029958564536508598,
+  "hold_candidates": 41,
+  "max_wait": 0.0,
+  "max_travel": 0.0,
+  "min_settled": 66.6053291953327,
+  "max_later_lifts": 0
+ }
+}

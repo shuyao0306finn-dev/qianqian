@@ -1,0 +1,58 @@
+{
+ "Side A": {
+  "states": 123,
+  "transitions": 123,
+  "min_mm": 3.050983191271383,
+  "max_mu": 0.26546041443092566,
+  "min_fz": 5.733278614616693,
+  "max_steps": 10
+ },
+ "Turn CW 1": {
+  "states": 108,
+  "transitions": 132,
+  "min_mm": 3.0685295578329033,
+  "max_mu": 0.3121478221707692,
+  "min_fz": 5.584397563931078,
+  "max_steps": 6
+ },
+ "Turn CW 2": {
+  "states": 108,
+  "transitions": 132,
+  "min_mm": 3.0684916299639973,
+  "max_mu": 0.3121478221707702,
+  "min_fz": 5.5843975639311045,
+  "max_steps": 6
+ },
+ "Side B": {
+  "states": 123,
+  "transitions": 150,
+  "min_mm": 3.0509831912713974,
+  "max_mu": 0.24972513896851575,
+  "min_fz": 5.8135426946614785,
+  "max_steps": 10
+ },
+ "Turn CCW 1": {
+  "states": 108,
+  "transitions": 108,
+  "min_mm": 3.1336620472340844,
+  "max_mu": 0.30631071290499456,
+  "min_fz": 5.584397563931105,
+  "max_steps": 5
+ },
+ "Turn CCW 2": {
+  "states": 108,
+  "transitions": 108,
+  "min_mm": 3.133662047234081,
+  "max_mu": 0.3063107129049948,
+  "min_fz": 5.584397563931084,
+  "max_steps": 5
+ },
+ "Forward": {
+  "states": 180,
+  "transitions": 210,
+  "min_mm": 3.5349490343040344,
+  "max_mu": 0.22649976084734663,
+  "min_fz": 5.880591870118614,
+  "max_steps": 9
+ }
+}

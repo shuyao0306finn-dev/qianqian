@@ -1,0 +1,72 @@
+{
+ "Side A": {
+  "tick_div": 8,
+  "n": 123,
+  "failed": 3,
+  "worst_delay": 0.2,
+  "gap": 3.156044143851245,
+  "travel": 4.444769813150992,
+  "extra": 0,
+  "extra_count": 0
+ },
+ "Turn CW 1": {
+  "tick_div": 8,
+  "n": 108,
+  "failed": 3,
+  "worst_delay": 0.12,
+  "gap": 3.112152143411688,
+  "travel": 1.9715658100358258,
+  "extra": 0,
+  "extra_count": 0
+ },
+ "Turn CW 2": {
+  "tick_div": 8,
+  "n": 108,
+  "failed": 3,
+  "worst_delay": 0.12,
+  "gap": 3.1122185954845953,
+  "travel": 1.9715658100358266,
+  "extra": 0,
+  "extra_count": 0
+ },
+ "Side B": {
+  "tick_div": 8,
+  "n": 123,
+  "failed": 3,
+  "worst_delay": 0.2,
+  "gap": 3.148652857127205,
+  "travel": 4.4278665139903834,
+  "extra": 0,
+  "extra_count": 0
+ },
+ "Turn CCW 1": {
+  "tick_div": 8,
+  "n": 108,
+  "failed": 3,
+  "worst_delay": 0.1,
+  "gap": 3.0822401945966664,
+  "travel": 1.4252408664650071,
+  "extra": 0,
+  "extra_count": 0
+ },
+ "Turn CCW 2": {
+  "tick_div": 8,
+  "n": 108,
+  "failed": 3,
+  "worst_delay": 0.1,
+  "gap": 3.0822401945966744,
+  "travel": 1.4252408664650063,
+  "extra": 0,
+  "extra_count": 0
+ },
+ "Forward": {
+  "tick_div": 8,
+  "n": 180,
+  "failed": 0,
+  "worst_delay": 0.18,
+  "gap": 3.0293716706373726,
+  "travel": 5.0663856189179315,
+  "extra": 0,
+  "extra_count": 0
+ }
+}
