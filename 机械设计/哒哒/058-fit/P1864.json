@@ -1,0 +1,108 @@
+{
+ "T58_UBlead to S71": {
+  "T58_UBlead_IN0": 1.4121,
+  "T58_UBlead_IN1": 1.5638,
+  "T58_UBlead_OUT0": 1.5783,
+  "T58_UBlead_OUT1": 1.6177
+ },
+ "T58_UBlead to T58_S2": {
+  "T58_UBlead_IN0": 1.2786,
+  "T58_UBlead_IN1": 2.8746,
+  "T58_UBlead_OUT0": 59.4263,
+  "T58_UBlead_OUT1": 59.6577
+ },
+ "T58_UBlead to E10": {
+  "T58_UBlead_IN0": 20.267,
+  "T58_UBlead_IN1": 20.267,
+  "T58_UBlead_OUT0": 2.1701,
+  "T58_UBlead_OUT1": 1.2544
+ },
+ "B36_female to S71": {
+  "B36_female_J3-6_RX16_BROWN": 7.0192,
+  "B36_female_J4-6_TX17_WHITE": 7.5992,
+  "B36_female_J3-7_GND_RED": 6.579,
+  "B36_female_J4-7_OLED_GND": 7.1501,
+  "B36_female_J5-2_OLED": 11.2356,
+  "B36_female_J5-3_OLED": 10.9239,
+  "B36_female_J5-4_OLED": 10.5381,
+  "B36_female_J5-6_OLED": 9.6871,
+  "B36_female_J5-7_OLED": 9.2601,
+  "B36_female_J2-8_OLED": 8.6723
+ },
+ "B36_UB_ to S71": {
+  "B36_UB_input85": 0.8407,
+  "B36_UB_body70": 0.86,
+  "B36_UB_sleeve": 0.86
+ },
+ "T58_S2_ to S71": {
+  "T58_S2_J3-6_RX16_BROWN": 1.8636,
+  "T58_S2_J4-6_TX17_WHITE": 3.4376,
+  "T58_S2_J3-7_GND_RED": 1.4969,
+  "T58_S2_J4-7_OLED_GND": 3.0227,
+  "T58_S2_J5-2_OLED": 5.7176,
+  "T58_S2_J5-3_OLED": 5.395,
+  "T58_S2_J5-4_OLED": 5.0729,
+  "T58_S2_J5-6_OLED": 4.2767,
+  "T58_S2_J5-7_OLED": 3.8459,
+  "T58_S2_J2-8_OLED": 2.3209
+ },
+ "T58_H7_ to S71": {
+  "T58_H7_1": 1.16,
+  "T58_H7_2": 1.16,
+  "T58_H7_3": 1.16,
+  "T58_H7_4": 2.053,
+  "T58_H7_5": 2.9037,
+  "T58_H7_6": 2.9037,
+  "T58_H7_7": 2.9037
+ },
+ "T58_OLED_ to S71": {
+  "T58_OLED_1": 0.71,
+  "T58_OLED_2": 0.71,
+  "T58_OLED_3": 0.71,
+  "T58_OLED_4": 1.1425,
+  "T58_OLED_5": 2.43,
+  "T58_OLED_6": 2.43,
+  "T58_OLED_7": 2.43
+ },
+ "T58_NKK to E05": {
+  "T58_NKK0": 11.99,
+  "T58_NKK1": 7.7752
+ },
+ "T58_NKK to T58_H1_": {
+  "T58_NKK0": 3.9934,
+  "T58_NKK1": 0.7487
+ },
+ "T58_H1_16_bend to P20_PTK_2": {
+  "T58_H1_16_bend": 1.6542
+ },
+ "T58_H2_1_bend to E02": {
+  "T58_H2_1_bend": 2.8112
+ },
+ "T58_NKK to P275_": {
+  "T58_NKK0": 3.5566,
+  "T58_NKK1": 13.1545
+ },
+ "T58_NKK to E16": {
+  "T58_NKK0": 2.9,
+  "T58_NKK1": 1.5236
+ },
+ "T58_NKK to W57_Return": {
+  "T58_NKK0": 5.2217,
+  "T58_NKK1": 0.96
+ },
+ "B36_UB_ to F71_Fuse": {
+  "B36_UB_input85": 28.0939,
+  "B36_UB_body70": 0.9708,
+  "B36_UB_sleeve": 9.0937
+ },
+ "B36_UB_ to C71_Fuse": {
+  "B36_UB_input85": 22.2327,
+  "B36_UB_body70": 0.75,
+  "B36_UB_sleeve": 2.0986
+ },
+ "B36_UB_ to T58_S2": {
+  "B36_UB_input85": 2.082,
+  "B36_UB_body70": 14.0861,
+  "B36_UB_sleeve": 53.2645
+ }
+}

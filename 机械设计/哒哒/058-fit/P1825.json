@@ -1,0 +1,104 @@
+{
+ "0": {
+  "horn": "P156_HornPlanEnvelope_0",
+  "horn_y": [
+   27.000005236616744,
+   29.800013101452862
+  ],
+  "axial_mm": 1.0000052366167438,
+  "mount_boss": {},
+  "mount_root": {},
+  "body_touches": {
+   "P96_35_bolt": [
+    6,
+    13
+   ],
+   "P96_36_bolt": [
+    4,
+    13
+   ],
+   "P96_37_bolt": [
+    6,
+    18
+   ],
+   "P96_38_bolt": [
+    4,
+    18
+   ]
+  },
+  "knee_hits": {},
+  "knee_deg": [
+   -7.862233105036956,
+   43.500002947381006
+  ],
+  "closest_sample": 0.999998152256012
+ },
+ "1": {
+  "horn": "P156_HornPlanEnvelope_1",
+  "horn_y": [
+   26.999983904078476,
+   29.799994424341435
+  ],
+  "axial_mm": 0.9999839040784764,
+  "mount_boss": {},
+  "mount_root": {},
+  "body_touches": {
+   "P96_43_bolt": [
+    6,
+    13
+   ],
+   "P96_44_bolt": [
+    4,
+    13
+   ],
+   "P96_45_bolt": [
+    6,
+    18
+   ],
+   "P96_46_bolt": [
+    4,
+    18
+   ]
+  },
+  "knee_hits": {},
+  "knee_deg": [
+   -43.50000294446805,
+   7.863759716936989
+  ],
+  "closest_sample": 0.9999746084213257
+ },
+ "2": {
+  "horn": "P191_RearHornPlanEnvelope_2",
+  "horn_y": [
+   26.99999993946505,
+   29.800000642954885
+  ],
+  "axial_mm": 0.9999999394650487,
+  "mount_boss": {},
+  "mount_root": {},
+  "body_touches": {},
+  "knee_hits": {},
+  "knee_deg": [
+   -11.654164130776687,
+   4.204623027302588
+  ],
+  "closest_sample": 1.0
+ },
+ "3": {
+  "horn": "P191_RearHornPlanEnvelope_3",
+  "horn_y": [
+   26.99999901681906,
+   29.799998810636303
+  ],
+  "axial_mm": 0.9999990168190607,
+  "mount_boss": {},
+  "mount_root": {},
+  "body_touches": {},
+  "knee_hits": {},
+  "knee_deg": [
+   -4.192151128296381,
+   11.389335097171728
+  ],
+  "closest_sample": 1.0
+ }
+}

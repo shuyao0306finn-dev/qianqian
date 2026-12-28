@@ -1,0 +1,33 @@
+{
+ "S3": {
+  "T58_S2_J5-2_OLED": [
+   "T58_H2_1_female",
+   12.5
+  ],
+  "T58_S2_J5-3_OLED": [
+   "T58_H2_1_bend",
+   23.9
+  ],
+  "T58_S2_J5-4_OLED": [
+   "T58_H2_1_bend",
+   24.1
+  ]
+ },
+ "OLED_down": {},
+ "S3_without_S2": {},
+ "OLED": {
+  "S71_UpperShell_InternalSeat_CandidateA": [
+   "T58_OLED_1",
+   0.9
+  ]
+ },
+ "UBEC": {},
+ "S2": {},
+ "S2_without_UB": {},
+ "USB": {
+  "P289_5": [
+   "E05_S3_PCB",
+   8.5
+  ]
+ }
+}
