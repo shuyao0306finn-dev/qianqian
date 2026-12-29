@@ -1,0 +1,23 @@
+{
+ "objects": 366,
+ "changed": [
+  "W57_K0_to_JR5_V",
+  "W57_K2_to_JR2_V",
+  "W57_K3_to_JR3_V",
+  "W57_K1_to_JR6_V"
+ ],
+ "neutral_intersection_mm3": {
+  "W57_K0_to_JR5": {
+   "HV_0_WIRE_ROOT": 13.127537
+  },
+  "W57_K2_to_JR2": {
+   "HV_2_WIRE_ROOT": 12.582727
+  },
+  "W57_K3_to_JR3": {
+   "HV_3_WIRE_ROOT": 12.891587
+  },
+  "W57_K1_to_JR6": {
+   "HV_1_WIRE_ROOT": 12.75725
+  }
+ }
+}
