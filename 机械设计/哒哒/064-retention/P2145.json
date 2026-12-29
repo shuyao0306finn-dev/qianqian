@@ -1,0 +1,23 @@
+{
+ "P289_5": {
+  "min101": 0.824578,
+  "axis_radius_max": 43.208357,
+  "continuous_lower": 0.792681,
+  "removed": 2.355907,
+  "rim_samples": 5311,
+  "min_y_thickness": 1.520757,
+  "min_oblique_sample": 1.497272,
+  "max_outer_delta": 0.0
+ },
+ "P289_6": {
+  "min101": 0.777454,
+  "axis_radius_max": 43.208357,
+  "continuous_lower": 0.74501,
+  "removed": 2.670563,
+  "rim_samples": 5311,
+  "min_y_thickness": 1.520757,
+  "min_oblique_sample": 1.497272,
+  "max_outer_delta": 0.0
+ },
+ "post_removal_to_lower_gap": 2.575391
+}

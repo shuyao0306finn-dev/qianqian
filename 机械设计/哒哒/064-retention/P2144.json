@@ -1,0 +1,108 @@
+{
+ "changed": [
+  "S71_UpperShell_InternalSeat_CandidateA_V",
+  "S71_UpperShell_InternalSeat_CandidateA_F",
+  "P289_5_V",
+  "P289_5_F",
+  "P289_6_V",
+  "P289_6_F"
+ ],
+ "neutral_pairs": {
+  "count": 145,
+  "added": [],
+  "cleared": []
+ },
+ "guides": {
+  "front": [
+   0.894997,
+   "A82_Drive3_1",
+   3,
+   0,
+   0
+  ],
+  "rear": [
+   4.752266,
+   "P289_5",
+   2,
+   36,
+   0
+  ]
+ },
+ "parts": 372,
+ "results": {
+  "0": {
+   "carrier_base_lid_tray_H2_keeper": [
+    0.78495,
+    0.40141,
+    0.72932,
+    2.775,
+    5.0,
+    1.4998
+   ],
+   "max_len_err": 0.0
+  },
+  "1": {
+   "carrier_base_lid_tray_H2_keeper": [
+    0.57711,
+    0.49846,
+    1.19005,
+    5.0,
+    0.45097,
+    1.42209
+   ],
+   "max_len_err": 0.0
+  },
+  "2": {
+   "carrier_base_lid_tray_H2_keeper": [
+    0.60259,
+    0.74866,
+    1.07652,
+    0.59542,
+    5.0,
+    0.91051,
+    2.63264
+   ],
+   "max_len_err": 0.0,
+   "lid_open": [
+    [
+     0.9526,
+     12.75
+    ],
+    [
+     0.936,
+     13.75
+    ],
+    [
+     0.9171,
+     13.75
+    ]
+   ]
+  },
+  "3": {
+   "carrier_base_lid_tray_H2_keeper": [
+    0.5926,
+    0.75086,
+    1.13238,
+    0.56231,
+    5.0,
+    0.91074,
+    2.62943
+   ],
+   "max_len_err": 0.0,
+   "lid_open": [
+    [
+     0.9131,
+     13.75
+    ],
+    [
+     0.9258,
+     14.0
+    ],
+    [
+     0.9621,
+     13.75
+    ]
+   ]
+  }
+ }
+}
