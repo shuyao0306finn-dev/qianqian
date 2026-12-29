@@ -1,0 +1,152 @@
+{
+ "P278 / P300": [
+  0.0,
+  "P278_ServiceTray",
+  "P300_Joined",
+  0.0
+ ],
+ "P278 / B36_PCB": [
+  0.0,
+  "P278_ServiceTray",
+  "B36_PCB",
+  0.0
+ ],
+ "P278 / P1401": [
+  0.0,
+  "P278_ServiceTray",
+  "P1401_UBEC_rail",
+  0.0
+ ],
+ "P278 / C71_Fuse_Rear": [
+  0.0,
+  "P278_ServiceTray",
+  "C71_Fuse_RearKeeper",
+  0.0
+ ],
+ "P300 / S71": [
+  0.0,
+  "P300_Joined",
+  "S71_UpperShell_InternalSeat_CandidateA",
+  0.0
+ ],
+ "P300 / E02": [
+  0.0,
+  "P300_Joined",
+  "E02_battery_2S",
+  0.0
+ ],
+ "T61_NKK / E08": [
+  0.0,
+  "T61_NKK_separator",
+  "E08_NKK_switch_body",
+  0.0
+ ],
+ "P275 / E16_DFR0753_motor": [
+  0.21571,
+  "P275_G01",
+  "E16_DFR0753_motor",
+  0.0
+ ],
+ "T60_power / T58_H1_15_female": [
+  11.12817,
+  "T60_power0",
+  "T58_H1_15_female",
+  0.0
+ ],
+ "T60_E09_cover / T58_H1_15_female": [
+  10.1409,
+  "T60_E09_cover00",
+  "T58_H1_15_female",
+  0.0
+ ],
+ "T58_H1_15_bend / P20_PTK_2_BODY": [
+  4.18254,
+  "T58_H1_15_bend",
+  "P20_PTK_2_BODY",
+  0.0
+ ],
+ "T58_H1_16_bend / P20_PTK_2_BODY": [
+  2.11473,
+  "T58_H1_16_bend",
+  "P20_PTK_2_BODY",
+  0.0
+ ],
+ "W57_Return_JR3 / P278": [
+  0.5,
+  "W57_Return_JR3",
+  "P278_ServiceTray",
+  0.0
+ ],
+ "W57_Return_JR2 / T58_H1": [
+  1.84312,
+  "W57_Return_JR2",
+  "T58_H1_12_base",
+  0.0
+ ],
+ "A82_JR2 / T58_H1": [
+  1.09312,
+  "A82_JR2",
+  "T58_H1_14_base",
+  0.0
+ ],
+ "T61_DC / E14": [
+  0.0,
+  "T61_DC_local_only",
+  "E14_battery_DC_tail_socket",
+  0.0
+ ],
+ "T61_DC / E02": [
+  0.0,
+  "T61_DC_local_only",
+  "E02_battery_2S",
+  0.0
+ ],
+ "T58_UBlead / T58_S2": [
+  2.18369,
+  "T58_UBlead_IN0",
+  "T58_S2_J3-6_RX16_BROWN",
+  0.0
+ ],
+ "B36_female / B36_UB": [
+  3.73665,
+  "B36_female_J5-2_OLED",
+  "B36_UB_input85",
+  0.0
+ ],
+ "P275 / T58_H1": [
+  7.21883,
+  "P275_P03",
+  "T58_H1_5_pin",
+  0.0
+ ],
+ "T60_power / E05": [
+  6.083,
+  "T60_power0",
+  "E05_S3_PCB",
+  0.0
+ ],
+ "P278": [
+  1,
+  13669.8549,
+  [
+   -49.4,
+   -28.25,
+   49.5,
+   49.4,
+   44.5,
+   78.39
+  ]
+ ],
+ "P300": [
+  1,
+  60857.1586,
+  [
+   -82.8,
+   -55.351,
+   24.999,
+   82.8,
+   61.5,
+   63.36
+  ]
+ ]
+}
