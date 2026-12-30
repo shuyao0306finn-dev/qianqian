@@ -1,0 +1,1532 @@
+{
+ "E71_Speaker_M2x4_Heads_0": {
+  "stage": "1",
+  "objects": [
+   "C71_SpeakerClamps",
+   "E01_OLED17009",
+   "E07_speaker",
+   "E71_Speaker_M2x4_Shanks",
+   "F71_OLED_M2x4_Head_-29.02242",
+   "F71_OLED_M2x4_Head_28.97758",
+   "F71_OLED_M2x4_Shank_-29.02242",
+   "F71_OLED_M2x4_Shank_28.97758",
+   "P300_Joined",
+   "T58_H7_1",
+   "T58_H7_2",
+   "T58_H7_3",
+   "T58_H7_4",
+   "T58_H7_5",
+   "T58_H7_6",
+   "T58_H7_7",
+   "T58_OLED_1",
+   "T58_OLED_2",
+   "T58_OLED_3",
+   "T58_OLED_4",
+   "T58_OLED_5",
+   "T58_OLED_6",
+   "T58_OLED_7",
+   "other_speaker_head"
+  ],
+  "p": [
+   -21.5,
+   -34.0,
+   40.5
+  ],
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "rod": [
+   1.22,
+   "C71_SpeakerClamps",
+   {}
+  ],
+  "rod_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "head_motion": [
+   0.002,
+   "C71_SpeakerClamps",
+   {}
+  ],
+  "shank_length": 4.0,
+  "head_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaft_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaftname": "E71_Speaker_M2x4_Shanks",
+  "shaft_static": {
+   "P300_Joined": 2.24741
+  },
+  "shaft_swept": {
+   "P300_Joined": 2.24741
+  },
+  "shaft_diff": {}
+ },
+ "F71_OLED_M2x4_Head_-29.02242": {
+  "stage": "1",
+  "objects": [
+   "C71_SpeakerClamps",
+   "E01_OLED17009",
+   "E07_speaker",
+   "E71_Speaker_M2x4_Heads",
+   "E71_Speaker_M2x4_Shanks",
+   "F71_OLED_M2x4_Head_28.97758",
+   "F71_OLED_M2x4_Shank_-29.02242",
+   "F71_OLED_M2x4_Shank_28.97758",
+   "P300_Joined",
+   "T58_H7_1",
+   "T58_H7_2",
+   "T58_H7_3",
+   "T58_H7_4",
+   "T58_H7_5",
+   "T58_H7_6",
+   "T58_H7_7",
+   "T58_OLED_1",
+   "T58_OLED_2",
+   "T58_OLED_3",
+   "T58_OLED_4",
+   "T58_OLED_5",
+   "T58_OLED_6",
+   "T58_OLED_7"
+  ],
+  "p": [
+   -29.02242,
+   -44.05,
+   42.75
+  ],
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "rod": [
+   1.22,
+   "F71_OLED_M2x4_Shank_-29.02242",
+   {}
+  ],
+  "rod_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle": [
+   0.85819,
+   "P300_Joined",
+   {}
+  ],
+  "handle_entry": [
+   0.85819,
+   "P300_Joined",
+   {}
+  ],
+  "head_motion": [
+   0.002,
+   "F71_OLED_M2x4_Shank_-29.02242",
+   {}
+  ],
+  "shank_length": 4.0,
+  "head_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaft_in": [
+   2.346,
+   "E01_OLED17009",
+   {}
+  ],
+  "shaftname": "F71_OLED_M2x4_Shank_-29.02242",
+  "shaft_static": {
+   "P300_Joined": 2.72382
+  },
+  "shaft_swept": {
+   "P300_Joined": 2.72382
+  },
+  "shaft_diff": {}
+ },
+ "F71_OLED_M2x4_Head_28.97758": {
+  "stage": "1",
+  "objects": [
+   "C71_SpeakerClamps",
+   "E01_OLED17009",
+   "E07_speaker",
+   "E71_Speaker_M2x4_Heads",
+   "E71_Speaker_M2x4_Shanks",
+   "F71_OLED_M2x4_Head_-29.02242",
+   "F71_OLED_M2x4_Shank_-29.02242",
+   "F71_OLED_M2x4_Shank_28.97758",
+   "P300_Joined",
+   "T58_H7_1",
+   "T58_H7_2",
+   "T58_H7_3",
+   "T58_H7_4",
+   "T58_H7_5",
+   "T58_H7_6",
+   "T58_H7_7",
+   "T58_OLED_1",
+   "T58_OLED_2",
+   "T58_OLED_3",
+   "T58_OLED_4",
+   "T58_OLED_5",
+   "T58_OLED_6",
+   "T58_OLED_7"
+  ],
+  "p": [
+   28.97758,
+   -44.05,
+   42.75
+  ],
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "rod": [
+   1.22,
+   "F71_OLED_M2x4_Shank_28.97758",
+   {}
+  ],
+  "rod_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "head_motion": [
+   0.002,
+   "F71_OLED_M2x4_Shank_28.97758",
+   {}
+  ],
+  "shank_length": 4.0,
+  "head_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaft_in": [
+   1.48,
+   "T58_OLED_1",
+   {}
+  ],
+  "shaftname": "F71_OLED_M2x4_Shank_28.97758",
+  "shaft_static": {
+   "P300_Joined": 2.72382
+  },
+  "shaft_swept": {
+   "P300_Joined": 2.72382
+  },
+  "shaft_diff": {}
+ },
+ "F71_S2_M2x4_Head_-6": {
+  "stage": "5",
+  "objects": [
+   "B36_JR1",
+   "B36_JR5",
+   "B36_MCU",
+   "B36_PCB",
+   "B36_USB",
+   "B36_buttonL",
+   "B36_buttonR",
+   "B36_female_J2-8_OLED",
+   "B36_female_J3-6_RX16_BROWN",
+   "B36_female_J3-7_GND_RED",
+   "B36_female_J4-6_TX17_WHITE",
+   "B36_female_J4-7_OLED_GND",
+   "B36_female_J5-2_OLED",
+   "B36_female_J5-3_OLED",
+   "B36_female_J5-4_OLED",
+   "B36_female_J5-6_OLED",
+   "B36_female_J5-7_OLED",
+   "B36_pinbase_J2-8",
+   "B36_pinbase_J3-6",
+   "B36_pinbase_J3-7",
+   "B36_pinbase_J4-6",
+   "B36_pinbase_J4-7",
+   "B36_pinbase_J5-2",
+   "B36_pinbase_J5-3",
+   "B36_pinbase_J5-4",
+   "B36_pinbase_J5-6",
+   "B36_pinbase_J5-7",
+   "B36_pinbase_J5-8",
+   "B36_solder",
+   "B36_unused14",
+   "F71_S2_M2x4_Head_-23",
+   "F71_S2_M2x4_Shank_-23",
+   "F71_S2_M2x4_Shank_-6",
+   "P278_ServiceTray",
+   "P64_Keeper_Pin_2",
+   "P64_Keeper_Pin_3",
+   "T58_S2_J2-8_OLED",
+   "T58_S2_J3-6_RX16_BROWN",
+   "T58_S2_J3-7_GND_RED",
+   "T58_S2_J4-6_TX17_WHITE",
+   "T58_S2_J4-7_OLED_GND",
+   "T58_S2_J5-2_OLED",
+   "T58_S2_J5-3_OLED",
+   "T58_S2_J5-4_OLED",
+   "T58_S2_J5-6_OLED",
+   "T58_S2_J5-7_OLED",
+   "T64_Lace_Pin_2",
+   "T64_Lace_Pin_3"
+  ],
+  "p": [
+   8.0,
+   -6.0,
+   64.9
+  ],
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "rod": [
+   1.22,
+   "F71_S2_M2x4_Shank_-6",
+   {}
+  ],
+  "rod_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "head_motion": [
+   0.002,
+   "F71_S2_M2x4_Shank_-6",
+   {}
+  ],
+  "shank_length": 4.0,
+  "head_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaft_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaftname": "F71_S2_M2x4_Shank_-6",
+  "shaft_static": {
+   "P278_ServiceTray": 2.25549
+  },
+  "shaft_swept": {
+   "P278_ServiceTray": 2.25549
+  },
+  "shaft_diff": {}
+ },
+ "F71_Battery_M2x4_Head_-36.6": {
+  "stage": "4",
+  "objects": [
+   "A82_Bolt0_-1",
+   "A82_Bolt0_1",
+   "A82_Bolt1_-1",
+   "A82_Bolt1_1",
+   "A82_Bolt2_-1",
+   "A82_Bolt2_1",
+   "A82_Bolt3_-1",
+   "A82_Bolt3_1",
+   "A82_Cap0_-1",
+   "A82_Cap0_1",
+   "A82_Cap1_-1",
+   "A82_Cap1_1",
+   "A82_Cap2_-1",
+   "A82_Cap2_1",
+   "A82_Cap3_-1",
+   "A82_Cap3_1",
+   "A82_Hip0_0",
+   "A82_Hip0_1",
+   "A82_Hip0_2",
+   "A82_Hip0_3",
+   "A82_Hip1_0",
+   "A82_Hip1_1",
+   "A82_Hip1_2",
+   "A82_Hip1_3",
+   "A82_Hip2_0",
+   "A82_Hip2_1",
+   "A82_Hip2_2",
+   "A82_Hip2_3",
+   "A82_Hip3_0",
+   "A82_Hip3_1",
+   "A82_Hip3_2",
+   "A82_Hip3_3",
+   "C71_Battery_RemovableCrossbar",
+   "C71_DFR_logic_RearKeeper",
+   "C71_DFR_motor_RearKeeper",
+   "C71_SpeakerClamps",
+   "C71_T_RemovableLid",
+   "E01_OLED17009",
+   "E02_battery_2S",
+   "E07_speaker",
+   "E12_AM1015_mated_battery_half",
+   "E13_AM1015_mated_robot_half",
+   "E14_battery_DC_tail_socket",
+   "E16_DFR0753_logic",
+   "E16_DFR0753_motor",
+   "E71_Speaker_M2x4_Heads",
+   "E71_Speaker_M2x4_Shanks",
+   "F71_Battery_M2x4_Head_36.6",
+   "F71_Battery_M2x4_Shank_-36.6",
+   "F71_Battery_M2x4_Shank_36.6",
+   "F71_DFR_logic_M2x4_Head",
+   "F71_DFR_logic_M2x4_Shank",
+   "F71_DFR_motor_M2x4_Head",
+   "F71_DFR_motor_M2x4_Shank",
+   "F71_OLED_M2x4_Head_-29.02242",
+   "F71_OLED_M2x4_Head_28.97758",
+   "F71_OLED_M2x4_Shank_-29.02242",
+   "F71_OLED_M2x4_Shank_28.97758",
+   "F71_T_M2x4_Head_-40.5",
+   "F71_T_M2x4_Head_-45.5",
+   "F71_T_M2x4_Shank_-40.5",
+   "F71_T_M2x4_Shank_-45.5",
+   "P279_TGrip",
+   "P300_Joined",
+   "T58_H7_1",
+   "T58_H7_2",
+   "T58_H7_3",
+   "T58_H7_4",
+   "T58_H7_5",
+   "T58_H7_6",
+   "T58_H7_7",
+   "T58_MG_risk0",
+   "T58_MG_risk1",
+   "T58_MG_risk2",
+   "T58_MG_risk3",
+   "T58_OLED_1",
+   "T58_OLED_2",
+   "T58_OLED_3",
+   "T58_OLED_4",
+   "T58_OLED_5",
+   "T58_OLED_6",
+   "T58_OLED_7",
+   "T61_DC_local_only"
+  ],
+  "p": [
+   -36.6,
+   14.5,
+   54.0
+  ],
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "rod": [
+   1.22,
+   "C71_Battery_RemovableCrossbar",
+   {}
+  ],
+  "rod_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "head_motion": [
+   0.002,
+   "C71_Battery_RemovableCrossbar",
+   {}
+  ],
+  "shank_length": 4.0,
+  "head_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaft_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaftname": "F71_Battery_M2x4_Shank_-36.6",
+  "shaft_static": {
+   "P300_Joined": 2.25549
+  },
+  "shaft_swept": {
+   "P300_Joined": 2.25549
+  },
+  "shaft_diff": {}
+ },
+ "F71_Battery_M2x4_Head_36.6": {
+  "stage": "4",
+  "objects": [
+   "A82_Bolt0_-1",
+   "A82_Bolt0_1",
+   "A82_Bolt1_-1",
+   "A82_Bolt1_1",
+   "A82_Bolt2_-1",
+   "A82_Bolt2_1",
+   "A82_Bolt3_-1",
+   "A82_Bolt3_1",
+   "A82_Cap0_-1",
+   "A82_Cap0_1",
+   "A82_Cap1_-1",
+   "A82_Cap1_1",
+   "A82_Cap2_-1",
+   "A82_Cap2_1",
+   "A82_Cap3_-1",
+   "A82_Cap3_1",
+   "A82_Hip0_0",
+   "A82_Hip0_1",
+   "A82_Hip0_2",
+   "A82_Hip0_3",
+   "A82_Hip1_0",
+   "A82_Hip1_1",
+   "A82_Hip1_2",
+   "A82_Hip1_3",
+   "A82_Hip2_0",
+   "A82_Hip2_1",
+   "A82_Hip2_2",
+   "A82_Hip2_3",
+   "A82_Hip3_0",
+   "A82_Hip3_1",
+   "A82_Hip3_2",
+   "A82_Hip3_3",
+   "C71_Battery_RemovableCrossbar",
+   "C71_DFR_logic_RearKeeper",
+   "C71_DFR_motor_RearKeeper",
+   "C71_SpeakerClamps",
+   "C71_T_RemovableLid",
+   "E01_OLED17009",
+   "E02_battery_2S",
+   "E07_speaker",
+   "E12_AM1015_mated_battery_half",
+   "E13_AM1015_mated_robot_half",
+   "E14_battery_DC_tail_socket",
+   "E16_DFR0753_logic",
+   "E16_DFR0753_motor",
+   "E71_Speaker_M2x4_Heads",
+   "E71_Speaker_M2x4_Shanks",
+   "F71_Battery_M2x4_Head_-36.6",
+   "F71_Battery_M2x4_Shank_-36.6",
+   "F71_Battery_M2x4_Shank_36.6",
+   "F71_DFR_logic_M2x4_Head",
+   "F71_DFR_logic_M2x4_Shank",
+   "F71_DFR_motor_M2x4_Head",
+   "F71_DFR_motor_M2x4_Shank",
+   "F71_OLED_M2x4_Head_-29.02242",
+   "F71_OLED_M2x4_Head_28.97758",
+   "F71_OLED_M2x4_Shank_-29.02242",
+   "F71_OLED_M2x4_Shank_28.97758",
+   "F71_T_M2x4_Head_-40.5",
+   "F71_T_M2x4_Head_-45.5",
+   "F71_T_M2x4_Shank_-40.5",
+   "F71_T_M2x4_Shank_-45.5",
+   "P279_TGrip",
+   "P300_Joined",
+   "T58_H7_1",
+   "T58_H7_2",
+   "T58_H7_3",
+   "T58_H7_4",
+   "T58_H7_5",
+   "T58_H7_6",
+   "T58_H7_7",
+   "T58_MG_risk0",
+   "T58_MG_risk1",
+   "T58_MG_risk2",
+   "T58_MG_risk3",
+   "T58_OLED_1",
+   "T58_OLED_2",
+   "T58_OLED_3",
+   "T58_OLED_4",
+   "T58_OLED_5",
+   "T58_OLED_6",
+   "T58_OLED_7",
+   "T61_DC_local_only"
+  ],
+  "p": [
+   36.6,
+   14.5,
+   54.0
+  ],
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "rod": [
+   1.22,
+   "C71_Battery_RemovableCrossbar",
+   {}
+  ],
+  "rod_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "head_motion": [
+   0.002,
+   "C71_Battery_RemovableCrossbar",
+   {}
+  ],
+  "shank_length": 4.0,
+  "head_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaft_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaftname": "F71_Battery_M2x4_Shank_36.6",
+  "shaft_static": {
+   "P300_Joined": 2.25549
+  },
+  "shaft_swept": {
+   "P300_Joined": 2.25549
+  },
+  "shaft_diff": {}
+ },
+ "F71_DFR_motor_M2x4_Head": {
+  "stage": "4",
+  "objects": [
+   "A82_Bolt0_-1",
+   "A82_Bolt0_1",
+   "A82_Bolt1_-1",
+   "A82_Bolt1_1",
+   "A82_Bolt2_-1",
+   "A82_Bolt2_1",
+   "A82_Bolt3_-1",
+   "A82_Bolt3_1",
+   "A82_Cap0_-1",
+   "A82_Cap0_1",
+   "A82_Cap1_-1",
+   "A82_Cap1_1",
+   "A82_Cap2_-1",
+   "A82_Cap2_1",
+   "A82_Cap3_-1",
+   "A82_Cap3_1",
+   "A82_Hip0_0",
+   "A82_Hip0_1",
+   "A82_Hip0_2",
+   "A82_Hip0_3",
+   "A82_Hip1_0",
+   "A82_Hip1_1",
+   "A82_Hip1_2",
+   "A82_Hip1_3",
+   "A82_Hip2_0",
+   "A82_Hip2_1",
+   "A82_Hip2_2",
+   "A82_Hip2_3",
+   "A82_Hip3_0",
+   "A82_Hip3_1",
+   "A82_Hip3_2",
+   "A82_Hip3_3",
+   "C71_Battery_RemovableCrossbar",
+   "C71_DFR_logic_RearKeeper",
+   "C71_DFR_motor_RearKeeper",
+   "C71_SpeakerClamps",
+   "C71_T_RemovableLid",
+   "E01_OLED17009",
+   "E02_battery_2S",
+   "E07_speaker",
+   "E12_AM1015_mated_battery_half",
+   "E13_AM1015_mated_robot_half",
+   "E14_battery_DC_tail_socket",
+   "E16_DFR0753_logic",
+   "E16_DFR0753_motor",
+   "E71_Speaker_M2x4_Heads",
+   "E71_Speaker_M2x4_Shanks",
+   "F71_Battery_M2x4_Head_-36.6",
+   "F71_Battery_M2x4_Head_36.6",
+   "F71_Battery_M2x4_Shank_-36.6",
+   "F71_Battery_M2x4_Shank_36.6",
+   "F71_DFR_logic_M2x4_Head",
+   "F71_DFR_logic_M2x4_Shank",
+   "F71_DFR_motor_M2x4_Shank",
+   "F71_OLED_M2x4_Head_-29.02242",
+   "F71_OLED_M2x4_Head_28.97758",
+   "F71_OLED_M2x4_Shank_-29.02242",
+   "F71_OLED_M2x4_Shank_28.97758",
+   "F71_T_M2x4_Head_-40.5",
+   "F71_T_M2x4_Head_-45.5",
+   "F71_T_M2x4_Shank_-40.5",
+   "F71_T_M2x4_Shank_-45.5",
+   "P279_TGrip",
+   "P300_Joined",
+   "T58_H7_1",
+   "T58_H7_2",
+   "T58_H7_3",
+   "T58_H7_4",
+   "T58_H7_5",
+   "T58_H7_6",
+   "T58_H7_7",
+   "T58_MG_risk0",
+   "T58_MG_risk1",
+   "T58_MG_risk2",
+   "T58_MG_risk3",
+   "T58_OLED_1",
+   "T58_OLED_2",
+   "T58_OLED_3",
+   "T58_OLED_4",
+   "T58_OLED_5",
+   "T58_OLED_6",
+   "T58_OLED_7",
+   "T61_DC_local_only"
+  ],
+  "p": [
+   0.0,
+   20.8,
+   55.8
+  ],
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "rod": [
+   1.22,
+   "C71_DFR_motor_RearKeeper",
+   {}
+  ],
+  "rod_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "head_motion": [
+   0.002,
+   "C71_DFR_motor_RearKeeper",
+   {}
+  ],
+  "shank_length": 4.0,
+  "head_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaft_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaftname": "F71_DFR_motor_M2x4_Shank",
+  "shaft_static": {
+   "P300_Joined": 2.70057
+  },
+  "shaft_swept": {
+   "P300_Joined": 2.70057
+  },
+  "shaft_diff": {}
+ },
+ "F71_DFR_logic_M2x4_Head": {
+  "stage": "3",
+  "objects": [
+   "C71_DFR_logic_RearKeeper",
+   "C71_SpeakerClamps",
+   "C71_T_RemovableLid",
+   "E01_OLED17009",
+   "E07_speaker",
+   "E12_AM1015_mated_battery_half",
+   "E13_AM1015_mated_robot_half",
+   "E16_DFR0753_logic",
+   "E71_Speaker_M2x4_Heads",
+   "E71_Speaker_M2x4_Shanks",
+   "F71_DFR_logic_M2x4_Shank",
+   "F71_OLED_M2x4_Head_-29.02242",
+   "F71_OLED_M2x4_Head_28.97758",
+   "F71_OLED_M2x4_Shank_-29.02242",
+   "F71_OLED_M2x4_Shank_28.97758",
+   "F71_T_M2x4_Head_-40.5",
+   "F71_T_M2x4_Head_-45.5",
+   "F71_T_M2x4_Shank_-40.5",
+   "F71_T_M2x4_Shank_-45.5",
+   "P279_TGrip",
+   "P300_Joined",
+   "T58_H7_1",
+   "T58_H7_2",
+   "T58_H7_3",
+   "T58_H7_4",
+   "T58_H7_5",
+   "T58_H7_6",
+   "T58_H7_7",
+   "T58_OLED_1",
+   "T58_OLED_2",
+   "T58_OLED_3",
+   "T58_OLED_4",
+   "T58_OLED_5",
+   "T58_OLED_6",
+   "T58_OLED_7"
+  ],
+  "p": [
+   0.0,
+   44.0,
+   42.3
+  ],
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "rod": [
+   1.22,
+   "C71_DFR_logic_RearKeeper",
+   {}
+  ],
+  "rod_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "head_motion": [
+   0.002,
+   "C71_DFR_logic_RearKeeper",
+   {}
+  ],
+  "shank_length": 4.0,
+  "head_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaft_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaftname": "F71_DFR_logic_M2x4_Shank",
+  "shaft_static": {
+   "P300_Joined": 2.70057
+  },
+  "shaft_swept": {
+   "P300_Joined": 2.70057
+  },
+  "shaft_diff": {}
+ },
+ "F71_T_M2x4_Head_-45.5": {
+  "stage": "2",
+  "objects": [
+   "C71_T_RemovableLid",
+   "E12_AM1015_mated_battery_half",
+   "E13_AM1015_mated_robot_half",
+   "F71_T_M2x4_Head_-40.5",
+   "F71_T_M2x4_Shank_-40.5",
+   "F71_T_M2x4_Shank_-45.5",
+   "P279_TGrip"
+  ],
+  "p": [
+   -45.5,
+   13.0,
+   50.9
+  ],
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "rod": [
+   0.64709,
+   "F71_T_M2x4_Head_-40.5",
+   {}
+  ],
+  "rod_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "head_motion": [
+   0.002,
+   "C71_T_RemovableLid",
+   {}
+  ],
+  "shank_length": 4.0,
+  "head_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaft_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaftname": "F71_T_M2x4_Shank_-45.5",
+  "shaft_static": {
+   "P279_TGrip": 2.25549
+  },
+  "shaft_swept": {
+   "P279_TGrip": 2.25549
+  },
+  "shaft_diff": {}
+ },
+ "F71_T_M2x4_Head_-40.5": {
+  "stage": "2",
+  "objects": [
+   "C71_T_RemovableLid",
+   "E12_AM1015_mated_battery_half",
+   "E13_AM1015_mated_robot_half",
+   "F71_T_M2x4_Head_-45.5",
+   "F71_T_M2x4_Shank_-40.5",
+   "F71_T_M2x4_Shank_-45.5",
+   "P279_TGrip"
+  ],
+  "p": [
+   -41.6,
+   13.0,
+   50.9
+  ],
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "rod": [
+   0.64709,
+   "F71_T_M2x4_Head_-45.5",
+   {}
+  ],
+  "rod_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "head_motion": [
+   0.002,
+   "C71_T_RemovableLid",
+   {}
+  ],
+  "shank_length": 4.0,
+  "head_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaft_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaftname": "F71_T_M2x4_Shank_-40.5",
+  "shaft_static": {
+   "P279_TGrip": 2.25549
+  },
+  "shaft_swept": {
+   "P279_TGrip": 2.25549
+  },
+  "shaft_diff": {}
+ },
+ "A82_Cap1_1": {
+  "stage": "4",
+  "objects": [
+   "A82_Bolt0_-1",
+   "A82_Bolt0_1",
+   "A82_Bolt1_-1",
+   "A82_Bolt1_1",
+   "A82_Bolt2_-1",
+   "A82_Bolt2_1",
+   "A82_Bolt3_-1",
+   "A82_Bolt3_1",
+   "A82_Cap0_-1",
+   "A82_Cap0_1",
+   "A82_Cap1_-1",
+   "A82_Cap2_-1",
+   "A82_Cap2_1",
+   "A82_Cap3_-1",
+   "A82_Cap3_1",
+   "A82_Hip0_0",
+   "A82_Hip0_1",
+   "A82_Hip0_2",
+   "A82_Hip0_3",
+   "A82_Hip1_0",
+   "A82_Hip1_1",
+   "A82_Hip1_2",
+   "A82_Hip1_3",
+   "A82_Hip2_0",
+   "A82_Hip2_1",
+   "A82_Hip2_2",
+   "A82_Hip2_3",
+   "A82_Hip3_0",
+   "A82_Hip3_1",
+   "A82_Hip3_2",
+   "A82_Hip3_3",
+   "C71_Battery_RemovableCrossbar",
+   "C71_DFR_logic_RearKeeper",
+   "C71_DFR_motor_RearKeeper",
+   "C71_SpeakerClamps",
+   "C71_T_RemovableLid",
+   "E01_OLED17009",
+   "E02_battery_2S",
+   "E07_speaker",
+   "E12_AM1015_mated_battery_half",
+   "E13_AM1015_mated_robot_half",
+   "E14_battery_DC_tail_socket",
+   "E16_DFR0753_logic",
+   "E16_DFR0753_motor",
+   "E71_Speaker_M2x4_Heads",
+   "E71_Speaker_M2x4_Shanks",
+   "F71_Battery_M2x4_Head_-36.6",
+   "F71_Battery_M2x4_Head_36.6",
+   "F71_Battery_M2x4_Shank_-36.6",
+   "F71_Battery_M2x4_Shank_36.6",
+   "F71_DFR_logic_M2x4_Head",
+   "F71_DFR_logic_M2x4_Shank",
+   "F71_DFR_motor_M2x4_Head",
+   "F71_DFR_motor_M2x4_Shank",
+   "F71_OLED_M2x4_Head_-29.02242",
+   "F71_OLED_M2x4_Head_28.97758",
+   "F71_OLED_M2x4_Shank_-29.02242",
+   "F71_OLED_M2x4_Shank_28.97758",
+   "F71_T_M2x4_Head_-40.5",
+   "F71_T_M2x4_Head_-45.5",
+   "F71_T_M2x4_Shank_-40.5",
+   "F71_T_M2x4_Shank_-45.5",
+   "P279_TGrip",
+   "P300_Joined",
+   "T58_H7_1",
+   "T58_H7_2",
+   "T58_H7_3",
+   "T58_H7_4",
+   "T58_H7_5",
+   "T58_H7_6",
+   "T58_H7_7",
+   "T58_MG_risk0",
+   "T58_MG_risk1",
+   "T58_MG_risk2",
+   "T58_MG_risk3",
+   "T58_OLED_1",
+   "T58_OLED_2",
+   "T58_OLED_3",
+   "T58_OLED_4",
+   "T58_OLED_5",
+   "T58_OLED_6",
+   "T58_OLED_7",
+   "T61_DC_local_only"
+  ],
+  "p": [
+   -57.4,
+   0.2,
+   56.53
+  ],
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "rod": [
+   1.08678,
+   "A82_Hip1_0",
+   {}
+  ],
+  "rod_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "head_motion": [
+   0.002,
+   "A82_Hip1_1",
+   {}
+  ],
+  "shank_length": 6.0,
+  "head_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaft_in": [
+   1.586,
+   "A82_Hip1_0",
+   {}
+  ],
+  "shaftname": "A82_Bolt1_1",
+  "shaft_static": {
+   "P300_Joined": 3.80339
+  },
+  "shaft_swept": {
+   "P300_Joined": 3.80339
+  },
+  "shaft_diff": {}
+ },
+ "A82_Cap2_-1": {
+  "stage": "4",
+  "objects": [
+   "A82_Bolt0_-1",
+   "A82_Bolt0_1",
+   "A82_Bolt1_-1",
+   "A82_Bolt1_1",
+   "A82_Bolt2_-1",
+   "A82_Bolt2_1",
+   "A82_Bolt3_-1",
+   "A82_Bolt3_1",
+   "A82_Cap0_-1",
+   "A82_Cap0_1",
+   "A82_Cap1_-1",
+   "A82_Cap1_1",
+   "A82_Cap2_1",
+   "A82_Cap3_-1",
+   "A82_Cap3_1",
+   "A82_Hip0_0",
+   "A82_Hip0_1",
+   "A82_Hip0_2",
+   "A82_Hip0_3",
+   "A82_Hip1_0",
+   "A82_Hip1_1",
+   "A82_Hip1_2",
+   "A82_Hip1_3",
+   "A82_Hip2_0",
+   "A82_Hip2_1",
+   "A82_Hip2_2",
+   "A82_Hip2_3",
+   "A82_Hip3_0",
+   "A82_Hip3_1",
+   "A82_Hip3_2",
+   "A82_Hip3_3",
+   "C71_Battery_RemovableCrossbar",
+   "C71_DFR_logic_RearKeeper",
+   "C71_DFR_motor_RearKeeper",
+   "C71_SpeakerClamps",
+   "C71_T_RemovableLid",
+   "E01_OLED17009",
+   "E02_battery_2S",
+   "E07_speaker",
+   "E12_AM1015_mated_battery_half",
+   "E13_AM1015_mated_robot_half",
+   "E14_battery_DC_tail_socket",
+   "E16_DFR0753_logic",
+   "E16_DFR0753_motor",
+   "E71_Speaker_M2x4_Heads",
+   "E71_Speaker_M2x4_Shanks",
+   "F71_Battery_M2x4_Head_-36.6",
+   "F71_Battery_M2x4_Head_36.6",
+   "F71_Battery_M2x4_Shank_-36.6",
+   "F71_Battery_M2x4_Shank_36.6",
+   "F71_DFR_logic_M2x4_Head",
+   "F71_DFR_logic_M2x4_Shank",
+   "F71_DFR_motor_M2x4_Head",
+   "F71_DFR_motor_M2x4_Shank",
+   "F71_OLED_M2x4_Head_-29.02242",
+   "F71_OLED_M2x4_Head_28.97758",
+   "F71_OLED_M2x4_Shank_-29.02242",
+   "F71_OLED_M2x4_Shank_28.97758",
+   "F71_T_M2x4_Head_-40.5",
+   "F71_T_M2x4_Head_-45.5",
+   "F71_T_M2x4_Shank_-40.5",
+   "F71_T_M2x4_Shank_-45.5",
+   "P279_TGrip",
+   "P300_Joined",
+   "T58_H7_1",
+   "T58_H7_2",
+   "T58_H7_3",
+   "T58_H7_4",
+   "T58_H7_5",
+   "T58_H7_6",
+   "T58_H7_7",
+   "T58_MG_risk0",
+   "T58_MG_risk1",
+   "T58_MG_risk2",
+   "T58_MG_risk3",
+   "T58_OLED_1",
+   "T58_OLED_2",
+   "T58_OLED_3",
+   "T58_OLED_4",
+   "T58_OLED_5",
+   "T58_OLED_6",
+   "T58_OLED_7",
+   "T61_DC_local_only"
+  ],
+  "p": [
+   -57.4,
+   10.4,
+   56.53
+  ],
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "rod": [
+   1.08678,
+   "A82_Hip2_0",
+   {}
+  ],
+  "rod_entry": [
+   2.27223,
+   "A82_Hip2_2",
+   {}
+  ],
+  "handle": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "head_motion": [
+   0.002,
+   "A82_Hip2_1",
+   {}
+  ],
+  "shank_length": 6.0,
+  "head_in": [
+   1.14607,
+   "A82_Hip2_2",
+   {}
+  ],
+  "shaft_in": [
+   1.586,
+   "A82_Hip2_0",
+   {}
+  ],
+  "shaftname": "A82_Bolt2_-1",
+  "shaft_static": {
+   "P300_Joined": 3.80339
+  },
+  "shaft_swept": {
+   "P300_Joined": 3.80339
+  },
+  "shaft_diff": {}
+ },
+ "P96_36_bolt": {
+  "stage": "6",
+  "objects": [
+   "A82_Center0",
+   "A82_Drive0_0",
+   "A82_Drive0_1",
+   "A82_Tie0_10",
+   "A82_Tie0_13",
+   "HV_0_WIRE_ROOT",
+   "P20_PTK_0_BODY",
+   "P20_PTK_0_SHAFT",
+   "P289_0",
+   "P96_25_Gate",
+   "P96_31_bolt",
+   "P96_32_bolt",
+   "P96_33_bolt",
+   "P96_34_bolt",
+   "P96_35_bolt",
+   "P96_37_bolt",
+   "P96_38_bolt",
+   "TestPin_0_10",
+   "TestPin_0_13"
+  ],
+  "p": [
+   81.10847,
+   -50.07039,
+   28.7247
+  ],
+  "axis": [
+   0.63692,
+   -0.60393,
+   -0.47916
+  ],
+  "rod": [
+   0.44678,
+   "P20_PTK_0_BODY",
+   {}
+  ],
+  "rod_entry": [
+   0.49458,
+   "P289_0",
+   {}
+  ],
+  "handle": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "head_motion": [
+   0.00198,
+   "P20_PTK_0_BODY",
+   {}
+  ],
+  "shank_length": 4.000007,
+  "head_in": [
+   0.24407,
+   "P289_0",
+   {}
+  ],
+  "shaft_in": [
+   0.946,
+   "P20_PTK_0_BODY",
+   {}
+  ],
+  "shaftname": "P96_35_bolt",
+  "shaft_static": {
+   "P289_0": 2.25832,
+   "P20_PTK_0_BODY": 0.01134
+  },
+  "shaft_swept": {
+   "P289_0": 2.25832,
+   "P20_PTK_0_BODY": 0.01134
+  },
+  "shaft_diff": {}
+ },
+ "P96_44_bolt": {
+  "stage": "6",
+  "objects": [
+   "A82_Center1",
+   "A82_Drive1_0",
+   "A82_Drive1_1",
+   "A82_Tie1_10",
+   "A82_Tie1_13",
+   "HV_1_WIRE_ROOT",
+   "P20_PTK_1_BODY",
+   "P20_PTK_1_SHAFT",
+   "P340_Arc",
+   "P96_26_Gate",
+   "P96_39_bolt",
+   "P96_40_bolt",
+   "P96_41_bolt",
+   "P96_42_bolt",
+   "P96_43_bolt",
+   "P96_45_bolt",
+   "P96_46_bolt",
+   "TestPin_1_10",
+   "TestPin_1_13"
+  ],
+  "p": [
+   -93.89954,
+   -40.98389,
+   31.77036
+  ],
+  "axis": [
+   -0.63693,
+   -0.60393,
+   -0.47916
+  ],
+  "rod": [
+   0.44679,
+   "P20_PTK_1_BODY",
+   {}
+  ],
+  "rod_entry": [
+   0.49458,
+   "P340_Arc",
+   {}
+  ],
+  "handle": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "head_motion": [
+   0.00198,
+   "P20_PTK_1_BODY",
+   {}
+  ],
+  "shank_length": 4.000008,
+  "head_in": [
+   0.24407,
+   "P340_Arc",
+   {}
+  ],
+  "shaft_in": [
+   0.94601,
+   "P20_PTK_1_BODY",
+   {}
+  ],
+  "shaftname": "P96_43_bolt",
+  "shaft_static": {
+   "P340_Arc": 2.25832,
+   "P20_PTK_1_BODY": 0.01131
+  },
+  "shaft_swept": {
+   "P340_Arc": 2.25833,
+   "P20_PTK_1_BODY": 0.01131
+  },
+  "shaft_diff": {}
+ },
+ "P96_46_bolt": {
+  "stage": "6",
+  "objects": [
+   "A82_Center1",
+   "A82_Drive1_0",
+   "A82_Drive1_1",
+   "A82_Tie1_10",
+   "A82_Tie1_13",
+   "HV_1_WIRE_ROOT",
+   "P20_PTK_1_BODY",
+   "P20_PTK_1_SHAFT",
+   "P340_Arc",
+   "P96_26_Gate",
+   "P96_39_bolt",
+   "P96_40_bolt",
+   "P96_41_bolt",
+   "P96_42_bolt",
+   "P96_43_bolt",
+   "P96_44_bolt",
+   "P96_45_bolt",
+   "TestPin_1_10",
+   "TestPin_1_13"
+  ],
+  "p": [
+   -74.77149,
+   -61.15709,
+   31.77032
+  ],
+  "axis": [
+   -0.63693,
+   -0.60393,
+   -0.47916
+  ],
+  "rod": [
+   0.44678,
+   "P20_PTK_1_BODY",
+   {}
+  ],
+  "rod_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle": [
+   3,
+   "limit",
+   {}
+  ],
+  "handle_entry": [
+   3,
+   "limit",
+   {}
+  ],
+  "head_motion": [
+   0.00198,
+   "P20_PTK_1_BODY",
+   {}
+  ],
+  "shank_length": 4.000007,
+  "head_in": [
+   3,
+   "limit",
+   {}
+  ],
+  "shaft_in": [
+   0.946,
+   "P20_PTK_1_BODY",
+   {}
+  ],
+  "shaftname": "P96_45_bolt",
+  "shaft_static": {
+   "P20_PTK_1_BODY": 0.01132,
+   "P96_26_Gate": 2.25831
+  },
+  "shaft_swept": {
+   "P20_PTK_1_BODY": 0.01132,
+   "P96_26_Gate": 2.25832
+  },
+  "shaft_diff": {}
+ }
+}

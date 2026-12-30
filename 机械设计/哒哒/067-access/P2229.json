@@ -1,0 +1,496 @@
+{
+ "0": {
+  "old_new_hub": [
+   0.049546,
+   0.330009
+  ],
+  "old_new_arm": [
+   0.004997,
+   0.004997
+  ],
+  "hip_sample_min": [
+   0.169994,
+   3.412298
+  ],
+  "knee_sample_min": 0.399998,
+  "seat_offset": {
+   "-0.2": {
+    "hub_boss_gap": 0.0,
+    "boss_overlap": 0.13064,
+    "arm_bracket_overlap": 0.0,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.0
+   },
+   "-0.17": {
+    "hub_boss_gap": 0.0,
+    "boss_overlap": 2.5e-05,
+    "arm_bracket_overlap": 0.0,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.0
+   },
+   "0": {
+    "hub_boss_gap": 0.169994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 0.0,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.0
+   },
+   "0.1": {
+    "hub_boss_gap": 0.269994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 4.190052,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.751
+   },
+   "0.2": {
+    "hub_boss_gap": 0.369994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 8.600505,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 1.823956
+   },
+   "0.35": {
+    "hub_boss_gap": 0.519994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 15.216184,
+    "hub_bracket_overlap": 0.006309,
+    "hub_screw_overlap": 3.43339
+   }
+  },
+  "slot": {
+   "27.5": [
+    [
+     0.0,
+     0.00016
+    ],
+    [
+     0.12069,
+     0.0
+    ],
+    [
+     0.20738,
+     0.0
+    ]
+   ],
+   "27.9": [
+    [
+     0.09769,
+     0.0
+    ],
+    [
+     0.24737,
+     0.0
+    ],
+    [
+     0.34715,
+     0.0
+    ]
+   ],
+   "28.3": [
+    [
+     0.0,
+     0.37971
+    ],
+    [
+     0.04884,
+     0.0
+    ],
+    [
+     0.14863,
+     0.0
+    ]
+   ]
+  },
+  "minBend": 3.303741,
+  "wire_min": [
+   0.821964,
+   0.401413,
+   0.729324,
+   2.775004,
+   4.0
+  ],
+  "removed_mm3": 0.394361
+ },
+ "1": {
+  "old_new_hub": [
+   0.047764,
+   0.330009
+  ],
+  "old_new_arm": [
+   0.005005,
+   0.005005
+  ],
+  "hip_sample_min": [
+   0.169994,
+   2.244995
+  ],
+  "knee_sample_min": 0.399979,
+  "seat_offset": {
+   "-0.2": {
+    "hub_boss_gap": 0.0,
+    "boss_overlap": 0.13064,
+    "arm_bracket_overlap": 0.0,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.0
+   },
+   "-0.17": {
+    "hub_boss_gap": 0.0,
+    "boss_overlap": 2.5e-05,
+    "arm_bracket_overlap": 0.0,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.0
+   },
+   "0": {
+    "hub_boss_gap": 0.169994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 0.0,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.0
+   },
+   "0.1": {
+    "hub_boss_gap": 0.269994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 4.189715,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.751
+   },
+   "0.2": {
+    "hub_boss_gap": 0.369994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 8.600168,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 1.823956
+   },
+   "0.35": {
+    "hub_boss_gap": 0.519994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 15.215847,
+    "hub_bracket_overlap": 0.00622,
+    "hub_screw_overlap": 3.433389
+   }
+  },
+  "slot": {
+   "27.5": [
+    [
+     0.0,
+     0.00016
+    ],
+    [
+     0.12069,
+     0.0
+    ],
+    [
+     0.20738,
+     0.0
+    ]
+   ],
+   "27.9": [
+    [
+     0.09769,
+     0.0
+    ],
+    [
+     0.24737,
+     0.0
+    ],
+    [
+     0.34715,
+     0.0
+    ]
+   ],
+   "28.3": [
+    [
+     0.0,
+     0.37971
+    ],
+    [
+     0.04884,
+     0.0
+    ],
+    [
+     0.14863,
+     0.0
+    ]
+   ]
+  },
+  "minBend": 1.885422,
+  "wire_min": [
+   0.447212,
+   0.498461,
+   1.190052,
+   4.0,
+   0.591822
+  ],
+  "removed_mm3": 18.029139,
+  "web_samples": 3205,
+  "web_min": [
+   1.73512,
+   -24.0,
+   41.81,
+   0.0
+  ],
+  "web_outer_change": 0.0
+ },
+ "2": {
+  "old_new_hub": [
+   0.030006,
+   0.330009
+  ],
+  "old_new_arm": [
+   0.004997,
+   0.004997
+  ],
+  "hip_sample_min": [
+   0.169994,
+   3.39945
+  ],
+  "knee_sample_min": 0.400002,
+  "seat_offset": {
+   "-0.2": {
+    "hub_boss_gap": 0.0,
+    "boss_overlap": 0.13064,
+    "arm_bracket_overlap": 0.0,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.0
+   },
+   "-0.17": {
+    "hub_boss_gap": 0.0,
+    "boss_overlap": 2.5e-05,
+    "arm_bracket_overlap": 0.0,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.0
+   },
+   "0": {
+    "hub_boss_gap": 0.169994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 0.0,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.0
+   },
+   "0.1": {
+    "hub_boss_gap": 0.269994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 3.010763,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.751
+   },
+   "0.2": {
+    "hub_boss_gap": 0.369994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 8.36871,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 1.823956
+   },
+   "0.35": {
+    "hub_boss_gap": 0.519994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 16.914305,
+    "hub_bracket_overlap": 0.297395,
+    "hub_screw_overlap": 3.43339
+   }
+  },
+  "slot": {
+   "27.5": [
+    [
+     0.0,
+     0.00016
+    ],
+    [
+     0.12069,
+     0.0
+    ],
+    [
+     0.20738,
+     0.0
+    ]
+   ],
+   "27.9": [
+    [
+     0.09769,
+     0.0
+    ],
+    [
+     0.24737,
+     0.0
+    ],
+    [
+     0.34715,
+     0.0
+    ]
+   ],
+   "28.3": [
+    [
+     0.0,
+     0.37971
+    ],
+    [
+     0.04884,
+     0.0
+    ],
+    [
+     0.14863,
+     0.0
+    ]
+   ]
+  },
+  "minBend": 1.919781,
+  "rear_section": [
+   69.097285,
+   58.377076
+  ],
+  "wire_min": [
+   0.66291,
+   0.766338,
+   1.050822,
+   0.595421,
+   4.0,
+   0.910182
+  ],
+  "lid_open": [
+   [
+    0.78632,
+    2.25
+   ],
+   [
+    0.75473,
+    2.5
+   ],
+   [
+    0.73808,
+    2.5
+   ]
+  ],
+  "removed_mm3": 4.68204
+ },
+ "3": {
+  "old_new_hub": [
+   0.030006,
+   0.330009
+  ],
+  "old_new_arm": [
+   0.004997,
+   0.004997
+  ],
+  "hip_sample_min": [
+   0.169994,
+   3.399405
+  ],
+  "knee_sample_min": 0.400002,
+  "seat_offset": {
+   "-0.2": {
+    "hub_boss_gap": 0.0,
+    "boss_overlap": 0.13064,
+    "arm_bracket_overlap": 0.0,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.0
+   },
+   "-0.17": {
+    "hub_boss_gap": 0.0,
+    "boss_overlap": 2.5e-05,
+    "arm_bracket_overlap": 0.0,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.0
+   },
+   "0": {
+    "hub_boss_gap": 0.169994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 0.0,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.0
+   },
+   "0.1": {
+    "hub_boss_gap": 0.269994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 3.010766,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 0.751
+   },
+   "0.2": {
+    "hub_boss_gap": 0.369994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 8.36871,
+    "hub_bracket_overlap": 0.0,
+    "hub_screw_overlap": 1.823956
+   },
+   "0.35": {
+    "hub_boss_gap": 0.519994,
+    "boss_overlap": 0.0,
+    "arm_bracket_overlap": 16.914299,
+    "hub_bracket_overlap": 0.297395,
+    "hub_screw_overlap": 3.43339
+   }
+  },
+  "slot": {
+   "27.5": [
+    [
+     0.0,
+     0.00016
+    ],
+    [
+     0.12069,
+     0.0
+    ],
+    [
+     0.20738,
+     0.0
+    ]
+   ],
+   "27.9": [
+    [
+     0.09769,
+     0.0
+    ],
+    [
+     0.24737,
+     0.0
+    ],
+    [
+     0.34715,
+     0.0
+    ]
+   ],
+   "28.3": [
+    [
+     0.0,
+     0.37971
+    ],
+    [
+     0.04884,
+     0.0
+    ],
+    [
+     0.14863,
+     0.0
+    ]
+   ]
+  },
+  "minBend": 1.923546,
+  "rear_section": [
+   69.06905,
+   58.324407
+  ],
+  "wire_min": [
+   0.767809,
+   0.82041,
+   1.082519,
+   0.56231,
+   4.0,
+   0.911017
+  ],
+  "lid_open": [
+   [
+    0.72675,
+    2.5
+   ],
+   [
+    0.74339,
+    2.5
+   ],
+   [
+    0.76861,
+    2.25
+   ]
+  ],
+  "removed_mm3": 4.682037
+ }
+}
