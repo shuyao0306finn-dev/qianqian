@@ -1,0 +1,96 @@
+{
+ "2": {
+  "slide": 0.049545,
+  "A": {
+   "old_tool_overlap": 14.847248,
+   "old_cap_overlap": 20.336825,
+   "new_tool_gap": 0.598714,
+   "new_cap_gap": 0.349249,
+   "motor_to_cap_after_005": 0.050001,
+   "blocked_mounted": {
+    "P300_Joined": 25.41729,
+    "A82_Hip2_0": 86.48407
+   },
+   "tip_to_far_side": 0.5,
+   "remaining_web": 2.95,
+   "tip_sweep": {
+    "P289_5": 2.76298,
+    "servo": 0.00895
+   },
+   "screw_vs_others": {},
+   "pilot_r": [
+    0.798287,
+    0.800001
+   ]
+  },
+  "B": {
+   "old_tool_overlap": 0.0,
+   "old_cap_overlap": 0.0,
+   "new_tool_gap": 0.598715,
+   "new_cap_gap": 0.34925,
+   "motor_to_cap_after_005": 0.049997,
+   "blocked_mounted": {
+    "P191_RearHornPlanEnvelope_2": 14.58084,
+    "P316_Rear_2": 31.15476
+   },
+   "tip_to_far_side": 0.5,
+   "remaining_web": 1.95,
+   "tip_sweep": {
+    "P289_5": 2.76298,
+    "servo": 0.00894
+   },
+   "screw_vs_others": {},
+   "pilot_r": [
+    0.798286,
+    0.800002
+   ]
+  }
+ },
+ "3": {
+  "slide": 0.049545,
+  "A": {
+   "old_tool_overlap": 14.847248,
+   "old_cap_overlap": 20.336825,
+   "new_tool_gap": 0.598714,
+   "new_cap_gap": 0.349249,
+   "motor_to_cap_after_005": 0.049997,
+   "blocked_mounted": {
+    "P300_Joined": 25.41732,
+    "A82_Hip3_0": 86.48407
+   },
+   "tip_to_far_side": 0.5,
+   "remaining_web": 2.95,
+   "tip_sweep": {
+    "P289_6": 2.76298,
+    "servo": 0.00894
+   },
+   "screw_vs_others": {},
+   "pilot_r": [
+    0.798287,
+    0.800001
+   ]
+  },
+  "B": {
+   "old_tool_overlap": 0.0,
+   "old_cap_overlap": 0.0,
+   "new_tool_gap": 0.598715,
+   "new_cap_gap": 0.34925,
+   "motor_to_cap_after_005": 0.049997,
+   "blocked_mounted": {
+    "P191_RearHornPlanEnvelope_3": 14.58082,
+    "P316_Rear_3": 31.15438
+   },
+   "tip_to_far_side": 0.5,
+   "remaining_web": 1.95,
+   "tip_sweep": {
+    "P289_6": 2.76298,
+    "servo": 0.00895
+   },
+   "screw_vs_others": {},
+   "pilot_r": [
+    0.798286,
+    0.800002
+   ]
+  }
+ }
+}

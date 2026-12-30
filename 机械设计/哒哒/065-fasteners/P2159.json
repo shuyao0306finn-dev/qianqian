@@ -1,0 +1,316 @@
+{
+ "E71_Speaker_M2x4_Heads_0": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 20.92361,
+   "A82_JR0": 162.11353,
+   "W57_H1_to_JR0": 5.76413,
+   "W57_K1_to_JR6": 5.20553,
+   "P1275_插头假设": 14.68385
+  },
+  "cap": {
+   "W57_K1_to_JR6": 6.98326
+  }
+ },
+ "E71_Speaker_M2x4_Heads_1": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 20.92361
+  },
+  "cap": {}
+ },
+ "F71_OLED_M2x4_Head_-29.02242": {
+  "tool": {
+   "E02_battery_2S": 260.79133,
+   "P20_PTK_2_BODY": 8.81052,
+   "W57_K1_to_JR6": 12.09698
+  },
+  "cap": {
+   "W57_K1_to_JR6": 1.50269
+  }
+ },
+ "F71_OLED_M2x4_Head_28.97758": {
+  "tool": {
+   "E02_battery_2S": 260.79133,
+   "P20_PTK_3_BODY": 8.81051
+  },
+  "cap": {}
+ },
+ "F71_S2_M2x4_Head_-23": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 18.35272
+  },
+  "cap": {}
+ },
+ "F71_S2_M2x4_Head_-6": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 17.03263,
+   "P1401_UBEC_rail": 9.86779,
+   "B36_UB_input85": 59.91152
+  },
+  "cap": {}
+ },
+ "F71_Battery_M2x4_Head_-36.6": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 18.9158,
+   "P278_ServiceTray": 16.34233,
+   "E05_S3_PCB": 2.76566,
+   "T60_USB2": 16.07113
+  },
+  "cap": {
+   "P278_ServiceTray": 7.59189
+  }
+ },
+ "F71_Battery_M2x4_Head_36.6": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 18.9158,
+   "A82_JR7": 70.48414
+  },
+  "cap": {
+   "A82_JR7": 19.18736
+  }
+ },
+ "F71_DFR_motor_M2x4_Head": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 18.27342,
+   "E05_S3_PCB": 12.14632,
+   "T60_radio": 12.03086,
+   "T60_power0": 14.29988
+  },
+  "cap": {
+   "T60_power0": 3.10417
+  }
+ },
+ "F71_DFR_logic_M2x4_Head": {
+  "tool": {
+   "E16_DFR0753_motor": 4.39024,
+   "S71_UpperShell_InternalSeat_CandidateA": 22.02537,
+   "E08_NKK_switch_body": 105.72622
+  },
+  "cap": {
+   "E16_DFR0753_motor": 6.14918
+  }
+ },
+ "F71_Fuse_M2x4_Head": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 17.47264
+  },
+  "cap": {}
+ },
+ "F71_T_M2x4_Head_-45.5": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 19.34566,
+   "P289_5": 24.10911
+  },
+  "cap": {}
+ },
+ "F71_T_M2x4_Head_-40.5": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 19.12528,
+   "P278_ServiceTray": 17.56101
+  },
+  "cap": {
+   "P278_ServiceTray": 22.30249
+  }
+ },
+ "A82_Cap0_-1": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 23.84367,
+   "T58_MG_risk0": 18.57513
+  },
+  "cap": {
+   "T58_MG_risk0": 14.51721
+  }
+ },
+ "A82_Cap0_1": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 20.41179
+  },
+  "cap": {}
+ },
+ "A82_Center0": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 22.15214
+  },
+  "cap": {}
+ },
+ "A82_Tie0_10": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 22.80708
+  },
+  "cap": {}
+ },
+ "A82_Tie0_13": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 23.159
+  },
+  "cap": {
+   "S71_UpperShell_InternalSeat_CandidateA": 0.01693
+  }
+ },
+ "A82_Cap1_-1": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 22.70013,
+   "T58_MG_risk1": 18.57511
+  },
+  "cap": {
+   "T58_MG_risk1": 14.51719
+  }
+ },
+ "A82_Cap1_1": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 20.24887,
+   "A82_JR4": 24.72949
+  },
+  "cap": {
+   "A82_JR4": 8.40615
+  }
+ },
+ "A82_Center1": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 21.4812
+  },
+  "cap": {}
+ },
+ "A82_Tie1_10": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 22.29582
+  },
+  "cap": {
+   "S71_UpperShell_InternalSeat_CandidateA": 2.44065
+  }
+ },
+ "A82_Tie1_13": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 22.48837
+  },
+  "cap": {
+   "S71_UpperShell_InternalSeat_CandidateA": 10.01205
+  }
+ },
+ "A82_Cap2_-1": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 20.47575,
+   "A82_JR4": 14.04166
+  },
+  "cap": {
+   "A82_JR4": 5.21921
+  }
+ },
+ "A82_Cap2_1": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 23.40781
+  },
+  "cap": {}
+ },
+ "A82_Center2": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 20.93571
+  },
+  "cap": {}
+ },
+ "A82_Tie2_10": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 21.42182
+  },
+  "cap": {
+   "S71_UpperShell_InternalSeat_CandidateA": 3.6824
+  }
+ },
+ "A82_Tie2_13": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 21.515
+  },
+  "cap": {
+   "S71_UpperShell_InternalSeat_CandidateA": 8.13411
+  }
+ },
+ "A82_Cap3_-1": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 20.47575
+  },
+  "cap": {}
+ },
+ "A82_Cap3_1": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 23.40781
+  },
+  "cap": {}
+ },
+ "A82_Center3": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 20.93571
+  },
+  "cap": {}
+ },
+ "A82_Tie3_10": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 21.42182
+  },
+  "cap": {
+   "S71_UpperShell_InternalSeat_CandidateA": 3.6824
+  }
+ },
+ "A82_Tie3_13": {
+  "tool": {
+   "S71_UpperShell_InternalSeat_CandidateA": 21.515
+  },
+  "cap": {
+   "S71_UpperShell_InternalSeat_CandidateA": 8.13413
+  }
+ },
+ "S56_M2x4_head0": {
+  "tool": {},
+  "cap": {}
+ },
+ "S56_M2x4_head1": {
+  "tool": {},
+  "cap": {}
+ },
+ "S56_M2x4_head2": {
+  "tool": {},
+  "cap": {}
+ },
+ "S56_M2x4_head3": {
+  "tool": {},
+  "cap": {}
+ },
+ "P96_32_bolt": {
+  "tool": {},
+  "cap": {}
+ },
+ "P96_34_bolt": {
+  "tool": {},
+  "cap": {}
+ },
+ "P96_36_bolt": {
+  "tool": {
+   "P156_HornPlanEnvelope_0": 9.65575,
+   "P289_2": 15.81776
+  },
+  "cap": {}
+ },
+ "P96_38_bolt": {
+  "tool": {},
+  "cap": {}
+ },
+ "P96_40_bolt": {
+  "tool": {},
+  "cap": {}
+ },
+ "P96_42_bolt": {
+  "tool": {},
+  "cap": {}
+ },
+ "P96_44_bolt": {
+  "tool": {
+   "P170_FrontLower_1": 13.26314
+  },
+  "cap": {}
+ },
+ "P96_46_bolt": {
+  "tool": {
+   "P156_HornPlanEnvelope_1": 19.61079,
+   "P170_FrontLower_1": 8.85112
+  },
+  "cap": {}
+ }
+}

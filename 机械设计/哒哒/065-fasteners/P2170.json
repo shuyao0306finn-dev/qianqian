@@ -1,0 +1,684 @@
+{
+ "switch_up": {
+  "E05_S3_PCB": [
+   6.25,
+   "T60_power0",
+   0.0263
+  ],
+  "T58_H1_9_pin": [
+   4.75,
+   "T60_power0",
+   0.00987
+  ],
+  "T60_radio": [
+   8.25,
+   "T60_power0",
+   0.07203
+  ],
+  "T58_H1_9_base": [
+   10.75,
+   "T60_power0",
+   0.13015
+  ],
+  "T58_H1_8_base": [
+   11.25,
+   "T60_power0",
+   0.00626
+  ],
+  "W57_Return_JR3": [
+   3.25,
+   "T60_E09_cover11",
+   0.01407
+  ],
+  "T58_H1_6_pin": [
+   5.75,
+   "T60_power1",
+   0.00539
+  ],
+  "T58_H1_6_base": [
+   11.75,
+   "T60_power1",
+   0.04097
+  ],
+  "T58_H1_5_base": [
+   12.25,
+   "T60_power1",
+   0.01605
+  ],
+  "T58_H1_5_pin": [
+   16.0,
+   "T60_power1",
+   0.00085
+  ],
+  "W57_Return_JR2": [
+   7.0,
+   "T61_NKK_separator",
+   0.13424
+  ]
+ },
+ "switch_out": {
+  "T58_H1_9_pin": [
+   4.5,
+   "T60_power0",
+   0.00018
+  ],
+  "T58_H1_6_pin": [
+   4.75,
+   "T60_power1",
+   0.01425
+  ]
+ },
+ "tray": {
+  "W57_Return_JR2": [
+   0.5,
+   "P278_ServiceTray",
+   0.26632
+  ],
+  "W57_H0_to_JR1": [
+   0.75,
+   "P278_ServiceTray",
+   0.00013
+  ],
+  "W57_Return_JR3": [
+   0.75,
+   "P278_ServiceTray",
+   1.6875
+  ],
+  "W57_K2_to_JR2": [
+   1.0,
+   "P278_ServiceTray",
+   0.20025
+  ],
+  "W57_K3_to_JR3": [
+   1.0,
+   "P278_ServiceTray",
+   0.22312
+  ],
+  "A82_JR7": [
+   1.25,
+   "P278_ServiceTray",
+   31.36737
+  ],
+  "W57_H3_to_JR7": [
+   3.75,
+   "P278_ServiceTray",
+   0.00406
+  ],
+  "W57_K0_to_JR5": [
+   4.0,
+   "P278_ServiceTray",
+   0.00317
+  ],
+  "A82_JR4": [
+   4.25,
+   "P278_ServiceTray",
+   11.375
+  ],
+  "A82_JR3": [
+   4.75,
+   "P278_ServiceTray",
+   0.0001
+  ],
+  "A82_JR2": [
+   5.0,
+   "P278_ServiceTray",
+   33.91391
+  ]
+ },
+ "crossbar": {
+  "P275_P03": [
+   0.75,
+   "C71_Battery_RemovableCrossbar",
+   0.1144
+  ],
+  "P275_G01": [
+   0.75,
+   "C71_Battery_RemovableCrossbar",
+   0.1448
+  ],
+  "A82_JR7": [
+   4.25,
+   "C71_Battery_RemovableCrossbar",
+   1.17396
+  ],
+  "E05_S3_PCB": [
+   14.25,
+   "C71_Battery_RemovableCrossbar",
+   0.21765
+  ],
+  "T60_USB2": [
+   16.0,
+   "C71_Battery_RemovableCrossbar",
+   0.01326
+  ],
+  "T60_buttons": [
+   17.25,
+   "C71_Battery_RemovableCrossbar",
+   0.00019
+  ],
+  "T60_header": [
+   19.25,
+   "C71_Battery_RemovableCrossbar",
+   0.23504
+  ],
+  "T60_H4_socket": [
+   19.5,
+   "C71_Battery_RemovableCrossbar",
+   0.00039
+  ],
+  "T60_radio": [
+   21.0,
+   "C71_Battery_RemovableCrossbar",
+   0.11853
+  ],
+  "T60_antenna": [
+   23.5,
+   "C71_Battery_RemovableCrossbar",
+   2e-05
+  ],
+  "T60_H4_PH2": [
+   25.5,
+   "C71_Battery_RemovableCrossbar",
+   0.00011
+  ],
+  "T60_H4_lead0": [
+   28.5,
+   "C71_Battery_RemovableCrossbar",
+   0.06621
+  ],
+  "T60_H4_lead1": [
+   28.75,
+   "C71_Battery_RemovableCrossbar",
+   0.04042
+  ]
+ },
+ "Tlid": {
+  "P279_TGrip": [
+   0.25,
+   "C71_T_RemovableLid",
+   0.09001
+  ],
+  "A82_JR4": [
+   10.5,
+   "C71_T_RemovableLid",
+   19.20007
+  ],
+  "P289_5": [
+   19.5,
+   "C71_T_RemovableLid",
+   0.2799
+  ],
+  "B36_UB_sleeve": [
+   27.75,
+   "C71_T_RemovableLid",
+   3.47702
+  ],
+  "T58_UBlead_OUT1": [
+   28.0,
+   "C71_T_RemovableLid",
+   0.02134
+  ],
+  "T58_UBlead_OUT0": [
+   28.75,
+   "C71_T_RemovableLid",
+   0.02158
+  ]
+ },
+ "battery": {
+  "P275_P03": [
+   0.5,
+   "E02_battery_2S",
+   0.03491
+  ],
+  "P275_G01": [
+   0.5,
+   "E02_battery_2S",
+   0.03491
+  ],
+  "B36_MCU": [
+   3.75,
+   "E02_battery_2S",
+   42.65325
+  ],
+  "B36_solder": [
+   3.75,
+   "E02_battery_2S",
+   78.7713
+  ],
+  "T58_H2_1_bend": [
+   4.0,
+   "E02_battery_2S",
+   0.01516
+  ],
+  "B36_PCB": [
+   6.75,
+   "E02_battery_2S",
+   102.438
+  ],
+  "B36_pinbase_J5-2": [
+   8.25,
+   "E02_battery_2S",
+   0.3125
+  ],
+  "B36_pinbase_J5-3": [
+   8.25,
+   "E02_battery_2S",
+   0.3125
+  ],
+  "B36_pinbase_J5-4": [
+   8.25,
+   "E02_battery_2S",
+   0.3125
+  ],
+  "B36_pinbase_J5-6": [
+   8.25,
+   "E02_battery_2S",
+   0.3125
+  ],
+  "B36_pinbase_J5-7": [
+   8.25,
+   "E02_battery_2S",
+   0.01625
+  ],
+  "P1401_UBEC_rail": [
+   8.75,
+   "E02_battery_2S",
+   2.34001
+  ],
+  "T58_H2_1_female": [
+   8.75,
+   "E02_battery_2S",
+   0.01669
+  ],
+  "F71_S2_M2x4_Shank_-6": [
+   9.25,
+   "E02_battery_2S",
+   0.15663
+  ],
+  "T58_H2_22_pin": [
+   9.5,
+   "E02_battery_2S",
+   0.04334
+  ],
+  "T58_H2_21_pin": [
+   9.75,
+   "E02_battery_2S",
+   0.0054
+  ],
+  "B36_JR1": [
+   9.75,
+   "E02_battery_2S",
+   40.0
+  ],
+  "T58_H2_20_pin": [
+   10.25,
+   "E02_battery_2S",
+   0.0612
+  ],
+  "T58_H2_19_pin": [
+   10.5,
+   "E02_battery_2S",
+   0.01854
+  ],
+  "T58_H2_18_pin": [
+   10.75,
+   "E02_battery_2S",
+   3e-05
+  ],
+  "B36_female_J5-2_OLED": [
+   10.75,
+   "E02_battery_2S",
+   0.06247
+  ],
+  "B36_female_J5-3_OLED": [
+   10.75,
+   "E02_battery_2S",
+   0.06247
+  ],
+  "B36_female_J5-4_OLED": [
+   10.75,
+   "E02_battery_2S",
+   0.06247
+  ],
+  "B36_female_J5-6_OLED": [
+   10.75,
+   "E02_battery_2S",
+   0.06247
+  ],
+  "B36_female_J5-7_OLED": [
+   10.75,
+   "E02_battery_2S",
+   0.00325
+  ],
+  "T58_H2_17_pin": [
+   11.25,
+   "E02_battery_2S",
+   0.03608
+  ],
+  "T58_H2_16_pin": [
+   11.5,
+   "E02_battery_2S",
+   0.00241
+  ],
+  "T58_H2_15_pin": [
+   12.0,
+   "E02_battery_2S",
+   0.05393
+  ],
+  "T58_H2_14_pin": [
+   12.25,
+   "E02_battery_2S",
+   0.01231
+  ],
+  "T58_H2_13_pin": [
+   12.75,
+   "E02_battery_2S",
+   0.07179
+  ],
+  "T58_H2_12_pin": [
+   13.0,
+   "E02_battery_2S",
+   0.02881
+  ],
+  "F71_S2_M2x4_Head_-6": [
+   13.25,
+   "E02_battery_2S",
+   0.47964
+  ],
+  "T58_H2_11_pin": [
+   13.25,
+   "E02_battery_2S",
+   0.00077
+  ],
+  "T58_H2_10_pin": [
+   13.75,
+   "E02_battery_2S",
+   0.04667
+  ],
+  "T58_H2_9_pin": [
+   14.0,
+   "E02_battery_2S",
+   0.00725
+  ],
+  "T58_H2_8_pin": [
+   14.5,
+   "E02_battery_2S",
+   0.06452
+  ],
+  "T58_H2_7_pin": [
+   14.75,
+   "E02_battery_2S",
+   0.02166
+  ],
+  "T58_H2_6_pin": [
+   15.0,
+   "E02_battery_2S",
+   0.00012
+  ],
+  "T58_H2_22_base": [
+   15.25,
+   "E02_battery_2S",
+   0.00612
+  ],
+  "T58_H2_5_pin": [
+   15.5,
+   "E02_battery_2S",
+   0.0394
+  ],
+  "T58_H2_21_base": [
+   15.5,
+   "E02_battery_2S",
+   0.02195
+  ],
+  "T58_H2_4_pin": [
+   15.75,
+   "E02_battery_2S",
+   0.0036
+  ],
+  "T58_H2_20_base": [
+   15.75,
+   "E02_battery_2S",
+   3e-05
+  ],
+  "T58_H2_3_pin": [
+   16.25,
+   "E02_battery_2S",
+   0.05726
+  ],
+  "T58_H2_19_base": [
+   16.25,
+   "E02_battery_2S",
+   0.05654
+  ],
+  "T58_H2_2_pin": [
+   16.5,
+   "E02_battery_2S",
+   0.01504
+  ],
+  "T58_H2_18_base": [
+   16.5,
+   "E02_battery_2S",
+   0.0024
+  ],
+  "E05_S3_PCB": [
+   16.75,
+   "E02_battery_2S",
+   0.05195
+  ],
+  "T58_H2_1_pin": [
+   17.0,
+   "E02_battery_2S",
+   0.07511
+  ],
+  "T58_H2_17_base": [
+   17.0,
+   "E02_battery_2S",
+   0.11594
+  ],
+  "T58_H2_16_base": [
+   17.25,
+   "E02_battery_2S",
+   0.01344
+  ],
+  "T58_H2_15_base": [
+   17.75,
+   "E02_battery_2S",
+   0.20656
+  ],
+  "B36_JR5": [
+   17.75,
+   "E02_battery_2S",
+   40.0
+  ],
+  "T58_H2_14_base": [
+   18.0,
+   "E02_battery_2S",
+   0.03985
+  ],
+  "T58_H2_13_base": [
+   18.25,
+   "E02_battery_2S",
+   0.00077
+  ],
+  "T58_H2_12_base": [
+   18.75,
+   "E02_battery_2S",
+   0.08834
+  ],
+  "T60_USB2": [
+   18.75,
+   "E02_battery_2S",
+   0.14812
+  ],
+  "T58_H2_11_base": [
+   19.0,
+   "E02_battery_2S",
+   0.00748
+  ],
+  "T58_H2_10_base": [
+   19.5,
+   "E02_battery_2S",
+   0.1656
+  ],
+  "T58_H2_9_base": [
+   19.75,
+   "E02_battery_2S",
+   0.02682
+  ],
+  "T60_buttons": [
+   19.75,
+   "E02_battery_2S",
+   0.21759
+  ],
+  "T58_H2_8_base": [
+   20.0,
+   "E02_battery_2S",
+   0.00012
+  ],
+  "T58_H2_7_base": [
+   20.5,
+   "E02_battery_2S",
+   0.06551
+  ],
+  "T58_H2_6_base": [
+   20.75,
+   "E02_battery_2S",
+   0.0036
+  ],
+  "T58_H2_5_base": [
+   21.25,
+   "E02_battery_2S",
+   0.13027
+  ],
+  "T58_H2_4_base": [
+   21.5,
+   "E02_battery_2S",
+   0.01699
+  ],
+  "T60_header": [
+   21.5,
+   "E02_battery_2S",
+   0.17498
+  ],
+  "T58_H2_3_base": [
+   22.0,
+   "E02_battery_2S",
+   0.22716
+  ],
+  "T60_H4_socket": [
+   22.0,
+   "E02_battery_2S",
+   0.2351
+  ],
+  "T58_H2_2_base": [
+   22.25,
+   "E02_battery_2S",
+   0.047
+  ],
+  "T58_H2_1_base": [
+   22.5,
+   "E02_battery_2S",
+   0.00137
+  ],
+  "T60_radio": [
+   23.25,
+   "E02_battery_2S",
+   0.08142
+  ],
+  "T58_S2_J5-2_OLED": [
+   25.0,
+   "E02_battery_2S",
+   0.57931
+  ],
+  "T58_S2_J5-3_OLED": [
+   25.0,
+   "E02_battery_2S",
+   0.57931
+  ],
+  "T58_S2_J5-4_OLED": [
+   25.0,
+   "E02_battery_2S",
+   0.57931
+  ],
+  "T58_S2_J5-6_OLED": [
+   25.0,
+   "E02_battery_2S",
+   0.57931
+  ],
+  "T60_Web": [
+   25.25,
+   "E02_battery_2S",
+   9.1646
+  ],
+  "T60_antenna": [
+   26.0,
+   "E02_battery_2S",
+   0.18584
+  ],
+  "B36_UB_input85": [
+   27.0,
+   "E02_battery_2S",
+   51.45
+  ],
+  "B36_UB_body70": [
+   27.0,
+   "E02_battery_2S",
+   167.29826
+  ],
+  "T60_H4_PH2": [
+   28.0,
+   "E02_battery_2S",
+   0.20805
+  ],
+  "T58_S2_J4-6_TX17_WHITE": [
+   28.5,
+   "E02_battery_2S",
+   0.02597
+  ],
+  "T58_UBlead_IN0": [
+   30.25,
+   "E02_battery_2S",
+   0.00228
+  ],
+  "T58_UBlead_IN1": [
+   30.5,
+   "E02_battery_2S",
+   0.01781
+  ],
+  "T60_H4_lead0": [
+   30.75,
+   "E02_battery_2S",
+   0.02518
+  ],
+  "T60_H4_lead1": [
+   31.0,
+   "E02_battery_2S",
+   0.01104
+  ],
+  "B36_pinbase_J5-8": [
+   14.75,
+   "T61_DC_local_only",
+   0.16999
+  ],
+  "B36_pinbase_J2-8": [
+   15.25,
+   "T61_DC_local_only",
+   0.01661
+  ],
+  "B36_unused14": [
+   17.25,
+   "T61_DC_local_only",
+   0.00975
+  ],
+  "B36_female_J2-8_OLED": [
+   17.75,
+   "T61_DC_local_only",
+   0.00977
+  ],
+  "T58_S2_J5-7_OLED": [
+   31.25,
+   "T61_DC_local_only",
+   0.05358
+  ]
+ }
+}

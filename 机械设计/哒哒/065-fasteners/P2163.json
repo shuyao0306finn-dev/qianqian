@@ -1,0 +1,146 @@
+{
+ "changed": [
+  "P289_5_V",
+  "P289_5_F",
+  "P289_6_V",
+  "P289_6_F",
+  "P65_R2_A_cap_V",
+  "P65_R2_A_cap_F",
+  "P65_R2_A_shaft_V",
+  "P65_R2_A_shaft_F",
+  "P65_R2_B_cap_V",
+  "P65_R2_B_cap_F",
+  "P65_R2_B_shaft_V",
+  "P65_R2_B_shaft_F",
+  "P65_R3_A_cap_V",
+  "P65_R3_A_cap_F",
+  "P65_R3_A_shaft_V",
+  "P65_R3_A_shaft_F",
+  "P65_R3_B_cap_V",
+  "P65_R3_B_cap_F",
+  "P65_R3_B_shaft_V",
+  "P65_R3_B_shaft_F"
+ ],
+ "legs": {
+  "2": {
+   "P65_R2_A_cap": {},
+   "P65_R2_A_shaft": {
+    "P289_5": 2.76298,
+    "P20_PTK_2_BODY": 0.00895
+   },
+   "P65_R2_B_cap": {
+    "P20_PTK_2_BODY": 2e-05
+   },
+   "P65_R2_B_shaft": {
+    "P289_5": 2.76298,
+    "P20_PTK_2_BODY": 0.00894
+   },
+   "A_fixed_min": [
+    2.291588,
+    "E02_battery_2S",
+    0
+   ],
+   "A_hip_neutral": [
+    6,
+    "none"
+   ],
+   "A_vs_P191_RearHornPlanEnvelope_2": [
+    10.0,
+    0
+   ],
+   "A_vs_P316_Rear_2": [
+    10.0,
+    0
+   ],
+   "B_fixed_min": [
+    1.22536,
+    "P300_Joined",
+    100
+   ],
+   "B_hip_neutral": [
+    6,
+    "none"
+   ],
+   "B_vs_P191_RearHornPlanEnvelope_2": [
+    7.900002,
+    2
+   ],
+   "B_vs_P316_Rear_2": [
+    10.0,
+    0
+   ],
+   "support_lid": 0.824578,
+   "pin_approach": {
+    "0": [
+     0.349249,
+     0.598714
+    ],
+    "1": [
+     0.34925,
+     0.598715
+    ]
+   }
+  },
+  "3": {
+   "P65_R3_A_cap": {
+    "P20_PTK_3_BODY": 2e-05
+   },
+   "P65_R3_A_shaft": {
+    "P289_6": 2.76298,
+    "P20_PTK_3_BODY": 0.00894
+   },
+   "P65_R3_B_cap": {
+    "P20_PTK_3_BODY": 2e-05
+   },
+   "P65_R3_B_shaft": {
+    "P289_6": 2.76298,
+    "P20_PTK_3_BODY": 0.00895
+   },
+   "A_fixed_min": [
+    2.291017,
+    "E02_battery_2S",
+    100
+   ],
+   "A_hip_neutral": [
+    6,
+    "none"
+   ],
+   "A_vs_P191_RearHornPlanEnvelope_3": [
+    10.0,
+    0
+   ],
+   "A_vs_P316_Rear_3": [
+    10.0,
+    0
+   ],
+   "B_fixed_min": [
+    1.153518,
+    "P300_Joined",
+    0
+   ],
+   "B_hip_neutral": [
+    6,
+    "none"
+   ],
+   "B_vs_P191_RearHornPlanEnvelope_3": [
+    7.900002,
+    65
+   ],
+   "B_vs_P316_Rear_3": [
+    10.0,
+    0
+   ],
+   "support_lid": 0.777454,
+   "pin_approach": {
+    "0": [
+     0.349249,
+     0.598714
+    ],
+    "1": [
+     0.34925,
+     0.598715
+    ]
+   }
+  }
+ }
+}
