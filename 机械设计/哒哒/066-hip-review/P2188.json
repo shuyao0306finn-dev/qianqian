@@ -1,0 +1,101 @@
+{
+  "hips": {
+    "0": {
+      "same_cover_overlap_mm3": {
+        "A82_Hip0_2": 37.44951
+      },
+      "moving_min_mm_part_sample": [
+        0.169994,
+        "A82_Drive0_0",
+        0
+      ],
+      "wire_mm_capped_at_8": 0.79702,
+      "A82_Cap0_-1": {
+        "tool_to_boss_mm": 9.55,
+        "remaining_tool_hits_mm3": {}
+      },
+      "A82_Cap0_1": {
+        "tool_to_boss_mm": 8.55,
+        "remaining_tool_hits_mm3": {}
+      }
+    },
+    "1": {
+      "same_cover_overlap_mm3": {
+        "A82_Hip1_2": 37.44952
+      },
+      "moving_min_mm_part_sample": [
+        0.169994,
+        "A82_Drive1_0",
+        0
+      ],
+      "wire_mm_capped_at_8": 8.0,
+      "A82_Cap1_-1": {
+        "tool_to_boss_mm": 9.55,
+        "remaining_tool_hits_mm3": {}
+      },
+      "A82_Cap1_1": {
+        "tool_to_boss_mm": 8.55,
+        "remaining_tool_hits_mm3": {
+          "A82_JR4": 24.72949
+        }
+      }
+    },
+    "2": {
+      "same_cover_overlap_mm3": {
+        "A82_Hip2_2": 37.44952
+      },
+      "moving_min_mm_part_sample": [
+        0.169994,
+        "A82_Drive2_0",
+        0
+      ],
+      "wire_mm_capped_at_8": 8.0,
+      "A82_Cap2_-1": {
+        "tool_to_boss_mm": 9.55,
+        "remaining_tool_hits_mm3": {
+          "A82_JR4": 14.04166
+        }
+      },
+      "A82_Cap2_1": {
+        "tool_to_boss_mm": 8.55,
+        "remaining_tool_hits_mm3": {}
+      }
+    },
+    "3": {
+      "same_cover_overlap_mm3": {
+        "A82_Hip3_2": 37.44952
+      },
+      "moving_min_mm_part_sample": [
+        0.169994,
+        "A82_Drive3_0",
+        0
+      ],
+      "wire_mm_capped_at_8": 8.0,
+      "A82_Cap3_-1": {
+        "tool_to_boss_mm": 9.55,
+        "remaining_tool_hits_mm3": {}
+      },
+      "A82_Cap3_1": {
+        "tool_to_boss_mm": 8.55,
+        "remaining_tool_hits_mm3": {}
+      }
+    }
+  },
+  "blocked": [
+    "E71_Speaker_M2x4_Heads_0",
+    "F71_OLED_M2x4_Head_-29.02242",
+    "F71_OLED_M2x4_Head_28.97758",
+    "F71_S2_M2x4_Head_-6",
+    "F71_Battery_M2x4_Head_-36.6",
+    "F71_Battery_M2x4_Head_36.6",
+    "F71_DFR_motor_M2x4_Head",
+    "F71_DFR_logic_M2x4_Head",
+    "F71_T_M2x4_Head_-45.5",
+    "F71_T_M2x4_Head_-40.5",
+    "A82_Cap1_1",
+    "A82_Cap2_-1",
+    "P96_36_bolt",
+    "P96_44_bolt",
+    "P96_46_bolt"
+  ]
+}
